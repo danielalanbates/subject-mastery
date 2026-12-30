@@ -94,11 +94,10 @@ docs/DEPTH_EXPANSION_PLAN.md.
 - Progress 2026-12-30 (same day, later): m92 modules m02-m12 drafted
   and registered contract-green; m13 (measure theory II) and m14
   (real analysis II) second-pass modules also drafted and registered.
-  Narration: m01-m12 each narrated once with hear-back pass
-  (96/96 after segment rewrites); a later verbaliser change
-  (single-letter application reads "of", \neg/\equiv spoken) staled
-  76 recordings, re-render sweep in progress at commit time; m13
-  (in sweep) and m14 (queued after) finish the set. Verbaliser
+  Narration: complete 2026-12-30 — all 112 m92 lessons (m01-m14)
+  narrated with Hadley, hear-back pass, in ~/sm-audio (76 stale
+  recordings re-rendered after the application verbaliser change;
+  4 segment rewrites in m13/m14 for ASR loops). Verbaliser
   hardening from ASR
   failures: token joining with spaces (no more "cosinetheta" glue),
   `<`/`>` spoken, `|` dropped, `\iff`, `\mapsto`, `\operatorname{Gal}(...)`

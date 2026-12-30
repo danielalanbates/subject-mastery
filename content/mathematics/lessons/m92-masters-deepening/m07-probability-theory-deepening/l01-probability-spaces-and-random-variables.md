@@ -1,0 +1,22 @@
+# Probability Spaces and Random Variables
+
+Kolmogorov's axioms made probability a branch of measure theory. A probability space is a measurable space $(\Omega, \mathcal{F})$ with a probability measure $\mathbb{P}$ satisfying $\mathbb{P}(\Omega) = 1$. A random variable is a measurable function $X : \Omega \to \mathbb{R}$ (or into a Borel space generally). This lesson builds the framework and the distribution theory that follows from it.
+
+$\sigma$-algebras from the measure module are the events. Probability measures are countably additive with total mass one; disjoint unions add, complements subtract: $\mathbb{P}(A^c) = 1 - \mathbb{P}(A)$. Conditional probability $\mathbb{P}(A \mid B) = \frac{\mathbb{P}(A \cap B)}{\mathbb{P}(B)}$ for $\mathbb{P}(B) > 0$ is the workhorse definition, and Bayes' theorem rearranges it into posterior form: $\mathbb{P}(B \mid A) = \frac{\mathbb{P}(A \mid B) \mathbb{P}(B)}{\mathbb{P}(A)}$. Independence of events $A$ and $B$ means $\mathbb{P}(A \cap B) = \mathbb{P}(A)\mathbb{P}(B)$; $\sigma$-algebras $\mathcal{F}_1, \mathcal{F}_2$ are independent when every pair of events, one from each, is independent. Independence is the absence of information flow, and most of probability is the study of approximately independent structures.
+
+Random variables push information forward. The law (distribution) of $X$ is the pushforward measure $\mathbb{P}_X(B) = \mathbb{P}(X \in B) = \mathbb{P}(X^{-1}(B))$ on $\mathbb{R}$. Discrete laws concentrate on atoms; continuous laws have densities $f$ with $\mathbb{P}(X \in B) = \int_B f(x) \, dx$, $f \geq 0$, $\int f = 1$; general laws mix both. The cumulative distribution function $F_X(x) = \mathbb{P}(X \leq x)$ determines the law completely. Bernoulli, binomial, Poisson, geometric, exponential, normal, and uniform are the named residents every application uses.
+
+Filtrations and processes carry the theory into time. A filtration $\mathcal{F}_n$ is an increasing sequence of $\sigma$-algebras, information revealed by time $n$. A stochastic process is a family of random variables indexed by time; adapted means $X_n$ is $\mathcal{F}_n$-measurable. Martingales, conditional expectations given $\mathcal{F}_n$, and stopping times belong to later lessons in this module and the stochastic calculus sequence; the vocabulary is planted here because every modern application — finance, filtering, queueing — speaks it natively.
+
+Constructions justify existence. Product spaces with product measures give independent coordinates; canonical path space $\mathbb{R}^{\mathbb{N}}$ with cylinder $\sigma$-algebra carries the sequence of coin flips as coordinate projections. Kolmogorov's extension theorem says consistent finite-dimensional distributions determine a unique measure on path space — the license to specify processes by their finite-dimensional marginals. Simulation, Monte Carlo, and Bayesian computation all rest on constructive versions of this existence.
+
+Existence questions are where the axioms earn their keep. Finite sample spaces with counting measures model dice and cards; $[0,1]$ with Lebesgue measure models uniform randomness; product spaces model independent repetitions without limit. The axiom of choice lurks: nonmeasurable Vitali sets from the measure module show that not every subset can be an event with a consistent probability, so the $\sigma$-algebra $\mathcal{F}$ is a genuine modeling choice, not bookkeeping. Choosing $\mathcal{F}$ is choosing which questions the model can ask.
+
+For practice, students should compute $\mathbb{P}(X \leq x)$ for the exponential law with density $\lambda e^{-\lambda x}$ on $x \geq 0$, obtaining $1 - e^{-\lambda x}$. They should verify independence of coin flips on $\{H, T\}^{\mathbb{N}}$ with fair-coin product measure for the first two coordinates. Finally, they should use Bayes' theorem on a medical test: prevalence one percent, sensitivity ninety-nine percent, false positive rate five percent; compute the posterior probability of disease given a positive test and explain the base-rate effect in two sentences.
+
+## Key ideas
+- Probability spaces are measured specially: $\sigma$-algebras of events with total mass one.
+- Conditional probability and Bayes' theorem update information; independence is zero information flow.
+- Laws are pushforward measures; distribution functions determine them completely.
+- Filtrations organize information over time; adapted processes and martingales live there.
+- Product measures and Kolmogorov extension construct independent sequences from finite-dimensional data.

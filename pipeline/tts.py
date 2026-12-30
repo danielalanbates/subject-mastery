@@ -471,7 +471,8 @@ _MATH_CMD_WORDS = {
     "zeta": "zeta", "eta": "eta", "theta": "theta", "iota": "iota", "kappa": "kappa",
     "lambda": "lambda", "mu": "mu", "nu": "nu", "xi": "xi", "rho": "rho", "sigma": "sigma",
     "tau": "tau", "phi": "phi", "chi": "chi", "psi": "psi", "omega": "omega",
-    "Gamma": "capital gamma", "Delta": "capital delta", "Theta": "capital theta",
+    "Gamma": "capital gamma", "varepsilon": "epsilon", "vartheta": "theta",
+    "varphi": "phi", "varrho": "rho", "varsigma": "sigma", "varpi": "pi", "Delta": "capital delta", "Theta": "capital theta",
     "Lambda": "capital lambda", "Xi": "capital xi", "Pi": "capital pi", "Sigma": "capital sigma",
     "Phi": "capital phi", "Psi": "capital psi", "Omega": "capital omega",
     "le": "less than or equal to", "leq": "less than or equal to", "ge": "greater than or equal to",
@@ -480,6 +481,7 @@ _MATH_CMD_WORDS = {
     "subset": "subset", "subseteq": "subset of", "supset": "superset", "cup": "union",
     "cap": "intersect", "emptyset": "the empty set", "partial": "partial", "nabla": "del",
     "forall": "for all", "exists": "there exists", "Rightarrow": "implies", "to": "to",
+    "mapsto": "maps to", "iff": "if and only if",
     "rightarrow": "to", "leftarrow": "from", "times": "times", "cdot": "times",
     "div": "divided by", "pm": "plus or minus", "mp": "minus or plus", "propto": "proportional to",
     "sim": "is similar to", "cong": "is congruent to", "perp": "perpendicular to",
@@ -589,7 +591,15 @@ def _verbalise_tex(tex):
                 out.append(_MATH_BLACKBOARD.get(a.strip(), _verbalise_tex(a)))
             elif cmd in ("mathbf", "mathrm", "mathit", "mathcal", "mathscr", "mathfrak", "text", "operatorname"):
                 a, i = _tex_arg(tex, i)
-                out.append(_verbalise_tex(a))
+                # Plain words inside \text{...} stay whole words; letter-by-letter spacing
+                # would make the voice spell them out.
+                word = a if re.fullmatch(r"[A-Za-z ]+", a) else _verbalise_tex(a)
+                if cmd == "operatorname" and i < n and tex[i] == "(":
+                    j = tex.find(")", i)
+                    if j > 0:  # Gal(E/F) -> "Gal of E over F", never "Gal times ..."
+                        word = f"{word} of {_verbalise_tex(tex[i + 1:j])}"
+                        i = j + 1
+                out.append(word)
             elif cmd in ("overline", "bar"):
                 a, i = _tex_arg(tex, i)
                 out.append(f"{_verbalise_tex(a)} bar")
@@ -605,7 +615,13 @@ def _verbalise_tex(tex):
             elif cmd in ("left", "right", "big", "Big", "bigg", "Bigg"):
                 _a, i = _tex_arg(tex, i)  # bracket size word: drop it, keep following text
             elif cmd in _MATH_CMD_WORDS:
-                out.append(_MATH_CMD_WORDS[cmd])
+                word = _MATH_CMD_WORDS[cmd]
+                if cmd in ("det", "dim", "ker", "gcd", "Pr") and i < n and tex[i] == "(":
+                    j = tex.find(")", i)
+                    if j > 0:  # det(A) -> "determinant of A", never "determinant times A"
+                        word = f"{word} of {_verbalise_tex(tex[i + 1:j])}"
+                        i = j + 1
+                out.append(word)
             else:
                 out.append(cmd)  # unknown command: the bare word is read acceptably
             continue
@@ -624,19 +640,34 @@ def _verbalise_tex(tex):
             out.append(_MATH_UNI[ch])
             i += 1
             continue
+        if ch == "<":
+            out.append(" less than ")
+            i += 1
+            continue
+        if ch == ">":
+            out.append(" greater than ")
+            i += 1
+            continue
+        if ch == "|":  # absolute-value bars: prose around the span carries the meaning
+            i += 1
+            continue
         if ch == "-":
             out.append("minus")
             i += 1
             continue
         out.append(ch)
         i += 1
-    s = "".join(out)
+    # Join with spaces: consecutive verbalised pieces (\cos then \theta, d then \nu) must not
+    # glue into one unreadable token. Punctuationspacing is repaired below and in the base rules.
+    s = " ".join(out)
+    s = re.sub(r"(\d)\s*\.\s*(\d)", r"\1.\2", s)
+    s = re.sub(r"(\d)\s*,\s*(\d)", r"\1, \2", s)
     # Function application speaks as "f of x"; other parentheses are dropped (they would
     # otherwise become stray commas in the shared base normaliser).
-    s = re.sub(r"([fghFGH])\(([^()]*)\)", r"\1 of \2", s)
-    s = re.sub(r"\b((?:sine|cosine|tangent|secant|cosecant|cotangent|log|natural log|exponential))\(([^()]*)\)",
+    s = re.sub(r"([fghFGH])\s*\(\s*([^()]*?)\s*\)", r"\1 of \2", s)
+    s = re.sub(r"\b((?:sine|cosine|tangent|secant|cosecant|cotangent|log|natural log|exponential))\s*\(\s*([^()]*?)\s*\)",
                r"\1 of \2", s)
-    s = re.sub(r"([A-Za-z])\(([^()]*)\)", r"\1 times \2", s)  # implicit product n(n+1)
+    s = re.sub(r"([A-Za-z])\s*\(([^()]*)\)", r"\1 times \2", s)  # implicit product n(n+1)
     s = s.replace("(", " ").replace(")", " ")
     s = re.sub(r"\s+", " ", s)
     s = re.sub(r"(?<![A-Za-z])dx\b", "d x", s)                  # the differential

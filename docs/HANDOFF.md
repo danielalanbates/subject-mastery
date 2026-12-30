@@ -91,3 +91,19 @@ docs/DEPTH_EXPANSION_PLAN.md.
 - Next: finish mathematics master's expansion module by module
   (m92 levels), then other STEM subjects; watch the Cloudflare Pages
   25,000-file deployment limit (see plan doc).
+- Progress 2026-12-30 (same day, later): m92 modules m02-m06 drafted,
+  registered, contract-green, and fully narrated with Hadley (48/48
+  lessons across m01-m06 pass hear-back, durations 286-362s); m07
+  probability drafted and rendering. Verbaliser hardening from ASR
+  failures: token joining with spaces (no more "cosinetheta" glue),
+  `<`/`>` spoken, `|` dropped, `\iff`, `\mapsto`, `\operatorname{Gal}(...)`
+  and `\det(...)` read as "of", `\text{...}` kept as whole words,
+  varepsilon-family spellings. Lesson-length floor: write_lessons._count
+  strips symbols and counts alphanumeric tokens, so symbol-dense
+  drafts run short on prose_words; draft long and check counts early.
+- Narration loop that works: dump speech_segments for the failing
+  segment (tts messages are 1-based), rewrite formula-dense sentences
+  in plain prose, recount with write_lessons.prose_words, update
+  provenance words, --retry-failed. Phonon worker occasionally fails
+  to start immediately after a prior job; it starts cleanly by hand —
+  retry once.

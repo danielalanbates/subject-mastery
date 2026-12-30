@@ -1097,6 +1097,288 @@
               "summary": "Learners will transform integrals by Jacobians and iterate integrals over product spaces under Tonelli and Fubini."
             }
           ]
+        },
+        {
+          "id": "m02-advanced-real-analysis-deepening",
+          "title": "Advanced Real Analysis Deepening",
+          "summary": "Real analysis rebuilt at full depth: completeness, continuity, Riemann integration, and uniform convergence.",
+          "lessons": [
+            {
+              "id": "l01-completeness-suprema-and-cauchy-sequences",
+              "title": "Completeness, Suprema, and Cauchy Sequences",
+              "summary": "Learners will build real analysis on completeness: suprema, Cauchy sequences, and equivalent convergence criteria."
+            },
+            {
+              "id": "l02-limits-and-continuity",
+              "title": "Limits and Continuity",
+              "summary": "Learners will define continuity in epsilon-delta and sequential forms and apply the extreme value theorem."
+            },
+            {
+              "id": "l03-uniform-continuity-and-compactness",
+              "title": "Uniform Continuity and Compactness",
+              "summary": "Learners will distinguish uniform from pointwise continuity, prove Heine-Cantor, and use compactness and uniform limits."
+            },
+            {
+              "id": "l04-derivatives-and-the-mean-value-theorem",
+              "title": "Derivatives and the Mean Value Theorem",
+              "summary": "Learners will compute derivatives by the limit definition and rules, and prove and apply the mean value theorem."
+            },
+            {
+              "id": "l05-the-riemann-integral",
+              "title": "The Riemann Integral",
+              "summary": "Learners will construct the Riemann integral from partitions and characterize integrability by the Lebesgue criterion."
+            },
+            {
+              "id": "l06-fundamental-theorem-of-calculus",
+              "title": "The Fundamental Theorem of Calculus",
+              "summary": "Learners will prove both parts of the fundamental theorem and derive substitution and integration by parts."
+            },
+            {
+              "id": "l07-uniform-convergence-and-series-of-functions",
+              "title": "Uniform Convergence and Series of Functions",
+              "summary": "Learners will prove preservation theorems for uniform convergence and apply the M-test and power series theory."
+            },
+            {
+              "id": "l08-improper-integrals-and-convergence-tests",
+              "title": "Improper Integrals and Convergence Tests",
+              "summary": "Learners will define improper integrals and decide convergence with comparison, p-integral, and Dirichlet tests."
+            }
+          ]
+        },
+        {
+          "id": "m03-complex-analysis-deepening",
+          "title": "Complex Analysis Deepening",
+          "summary": "Complex analysis at full depth: holomorphic functions, contour integrals, residues, and conformal maps.",
+          "lessons": [
+            {
+              "id": "l01-complex-numbers-and-elementary-functions",
+              "title": "Complex Numbers and Elementary Functions",
+              "summary": "Learners will extend exponentials, trigonometry, and logarithms to the complex plane and handle branches."
+            },
+            {
+              "id": "l02-holomorphic-functions-and-cauchy-riemann",
+              "title": "Holomorphic Functions and Cauchy-Riemann Equations",
+              "summary": "Learners will characterize complex differentiability by the Cauchy-Riemann equations and classify singularities."
+            },
+            {
+              "id": "l03-contour-integrals-and-cauchy-theorem",
+              "title": "Contour Integrals and Cauchy's Theorem",
+              "summary": "Learners will integrate along contours and prove path independence from Cauchy's theorem."
+            },
+            {
+              "id": "l04-cauchy-integral-formula",
+              "title": "The Cauchy Integral Formula",
+              "summary": "Learners will derive analyticity, maximum modulus, and Liouville's theorem from the integral formula."
+            },
+            {
+              "id": "l05-power-series-and-laurent-expansions",
+              "title": "Power Series and Laurent Expansions",
+              "summary": "Learners will expand holomorphic functions in Taylor and Laurent series and read singularities from principal parts."
+            },
+            {
+              "id": "l06-residues-and-residue-theorem",
+              "title": "Residues and the Residue Theorem",
+              "summary": "Learners will evaluate contour and real integrals by residues, including keyhole contours."
+            },
+            {
+              "id": "l07-mobius-transformations-and-conformal-maps",
+              "title": "Mobius Transformations and Conformal Maps",
+              "summary": "Learners will use Mobius transformations and the Riemann mapping theorem to transplant boundary problems."
+            },
+            {
+              "id": "l08-harmonic-functions-and-schwarz-lemma",
+              "title": "Harmonic Functions and the Schwarz Lemma",
+              "summary": "Learners will solve Laplace's equation via holomorphic functions and prove the Schwarz lemma."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-abstract-algebra-deepening",
+          "title": "Advanced Abstract Algebra Deepening",
+          "summary": "Abstract algebra at full depth: groups, rings, fields, and Galois theory.",
+          "lessons": [
+            {
+              "id": "l01-groups-and-examples",
+              "title": "Groups and Examples",
+              "summary": "Learners will master group axioms through symmetric, dihedral, cyclic, and matrix examples."
+            },
+            {
+              "id": "l02-subgroups-cosets-and-lagrange",
+              "title": "Subgroups, Cosets, and Lagrange's Theorem",
+              "summary": "Learners will partition groups into cosets, prove Lagrange's theorem, and count with orbit-stabilizer and Burnside."
+            },
+            {
+              "id": "l03-homomorphisms-and-isomorphism-theorems",
+              "title": "Homomorphisms and the Isomorphism Theorems",
+              "summary": "Learners will use kernels, images, and the three isomorphism theorems to relate groups and quotients."
+            },
+            {
+              "id": "l04-quotient-groups",
+              "title": "Quotient Groups",
+              "summary": "Learners will form quotient groups by normal subgroups, meet simple groups, and stack extensions."
+            },
+            {
+              "id": "l05-rings-and-ideals",
+              "title": "Rings and Ideals",
+              "summary": "Learners will develop rings, ideals, quotient rings, and unique factorization in Z and F[x]."
+            },
+            {
+              "id": "l06-field-extensions",
+              "title": "Field Extensions",
+              "summary": "Learners will adjoin roots, compute extension degrees by the tower law, and build splitting fields."
+            },
+            {
+              "id": "l07-galois-theory-foundations",
+              "title": "Galois Theory: Foundations",
+              "summary": "Learners will establish the Galois correspondence between subgroups and intermediate fields."
+            },
+            {
+              "id": "l08-galois-theory-applications",
+              "title": "Galois Theory: Applications",
+              "summary": "Learners will decide constructibility, regular polygons, and radical solvability by Galois groups."
+            }
+          ]
+        },
+        {
+          "id": "m05-general-topology-deepening",
+          "title": "General Topology Deepening",
+          "summary": "General topology at full depth: bases, products, continuity, connectedness, compactness, and homotopy.",
+          "lessons": [
+            {
+              "id": "l01-topological-spaces-and-open-sets",
+              "title": "Topological Spaces and Open Sets",
+              "summary": "Learners will axiomatize openness, build interiors and closures, and grade spaces by separation axioms."
+            },
+            {
+              "id": "l02-bases-product-and-countability",
+              "title": "Bases, Products, and Countability",
+              "summary": "Learners will specify topologies by bases and subbases, form product and quotient topologies, and use countability properties."
+            },
+            {
+              "id": "l03-continuity-and-homeomorphisms",
+              "title": "Continuity and Homeomorphisms",
+              "summary": "Learners will characterize continuity by preimages and closures, and distinguish homeomorphisms from continuous bijections."
+            },
+            {
+              "id": "l04-connectedness",
+              "title": "Connectedness",
+              "summary": "Learners will separate connectedness from path-connectedness and apply connectedness to intermediate value arguments."
+            },
+            {
+              "id": "l05-compactness",
+              "title": "Compactness",
+              "summary": "Learners will prove finite-subcover compactness results and derive boundedness, attainment, and uniform continuity."
+            },
+            {
+              "id": "l06-complete-metric-spaces-and-baire-category",
+              "title": "Complete Metric Spaces and Baire Category",
+              "summary": "Learners will complete metric spaces and apply Baire category to genericity and existence proofs."
+            },
+            {
+              "id": "l07-separation-and-metrization",
+              "title": "Separation Axioms and Metrization",
+              "summary": "Learners will climb the separation ladder, prove Urysohn's lemma ideas, and apply metrization theorems."
+            },
+            {
+              "id": "l08-homotopy-and-fundamental-group",
+              "title": "Homotopy and the Fundamental Group",
+              "summary": "Learners will deform maps, compute fundamental groups of circles and spheres, and lift maps to coverings."
+            }
+          ]
+        },
+        {
+          "id": "m06-functional-analysis-deepening",
+          "title": "Functional Analysis Deepening",
+          "summary": "Functional analysis at full depth: Banach and Hilbert spaces, operators, spectral theory, and weak topologies.",
+          "lessons": [
+            {
+              "id": "l01-normed-and-banach-spaces",
+              "title": "Normed and Banach Spaces",
+              "summary": "Learners will build normed spaces, operator norms, duals, and the standing Banach examples."
+            },
+            {
+              "id": "l02-inner-product-and-hilbert-spaces",
+              "title": "Inner Product and Hilbert Spaces",
+              "summary": "Learners will use orthogonal projection, orthonormal bases, and Riesz representation in Hilbert spaces."
+            },
+            {
+              "id": "l03-bounded-operators-and-adjoints",
+              "title": "Bounded Operators and Adjoints",
+              "summary": "Learners will compose bounded operators, form adjoints, and meet spectrum and compact operator theory."
+            },
+            {
+              "id": "l04-hahn-banach-theorem",
+              "title": "The Hahn-Banach Theorem",
+              "summary": "Learners will extend dominated functionals and separate convex sets by continuous linear functionals."
+            },
+            {
+              "id": "l05-baire-consequences-uniform-boundedness",
+              "title": "Baire Consequences: Uniform Boundedness and Open Mapping",
+              "summary": "Learners will apply Baire category to uniform boundedness, open mapping, and closed graph theorems."
+            },
+            {
+              "id": "l06-spectral-theorem-self-adjoint",
+              "title": "Spectral Theory for Self-Adjoint Operators",
+              "summary": "Learners will build the functional calculus and diagonalize self-adjoint and compact operators."
+            },
+            {
+              "id": "l07-weak-topologies",
+              "title": "Weak Topologies and Weak Convergence",
+              "summary": "Learners will converge weakly, compactify dual balls by Banach-Alaoglu, and use reflexivity."
+            },
+            {
+              "id": "l08-fourier-transform-on-hilbert-space",
+              "title": "The Fourier Transform on Hilbert Space",
+              "summary": "Learners will extend the Fourier transform to a unitary on L2 and solve equations by multipliers."
+            }
+          ]
+        },
+        {
+          "id": "m07-probability-theory-deepening",
+          "title": "Probability Theory Deepening",
+          "summary": "Probability at full depth: sample spaces, limit theorems, martingales, Markov chains, and Brownian motion.",
+          "lessons": [
+            {
+              "id": "l01-probability-spaces-and-random-variables",
+              "title": "Probability Spaces and Random Variables",
+              "summary": "Learners will build probability from Kolmogorov axioms and push measures forward to laws of random variables."
+            },
+            {
+              "id": "l02-expectation-variance-and-independence",
+              "title": "Expectation, Variance, and Independence",
+              "summary": "Learners will compute expectations, covariances, and conditional expectations and use generating functions."
+            },
+            {
+              "id": "l03-laws-of-large-numbers",
+              "title": "Laws of Large Numbers",
+              "summary": "Learners will distinguish modes of convergence and prove weak and strong laws of large numbers."
+            },
+            {
+              "id": "l04-central-limit-theorem",
+              "title": "The Central Limit Theorem",
+              "summary": "Learners will prove Gaussian limits by characteristic functions and quantify errors by Berry-Esseen and Edgeworth."
+            },
+            {
+              "id": "l05-martingales",
+              "title": "Martingales",
+              "summary": "Learners will use Doob convergence, decomposition, and optional stopping for fair processes."
+            },
+            {
+              "id": "l06-markov-chains",
+              "title": "Markov Chains",
+              "summary": "Learners will classify states, find stationary distributions, and apply the ergodic theorem and reversibility."
+            },
+            {
+              "id": "l07-brownian-motion",
+              "title": "Brownian Motion",
+              "summary": "Learners will construct Wiener processes, apply reflection and quadratic variation, and meet Ito calculus."
+            },
+            {
+              "id": "l08-poisson-processes-and-renewal-theory",
+              "title": "Poisson Processes and Renewal Theory",
+              "summary": "Learners will build Poisson processes from exponential clocks and solve renewal reward asymptotics."
+            }
+          ]
         }
       ]
     }

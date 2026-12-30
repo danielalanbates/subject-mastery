@@ -105,6 +105,17 @@ docs/DEPTH_EXPANSION_PLAN.md.
   varepsilon-family spellings. Lesson-length floor: write_lessons._count
   strips symbols and counts alphanumeric tokens, so symbol-dense
   drafts run short on prose_words; draft long and check counts early.
+- Progress 2026-12-30 (later): second-pass modules m15-m19 (complex
+  analysis II, abstract algebra II, topology II, functional analysis II,
+  probability II) drafted, padded to contract prose counts, registered,
+  and narrated with Hadley — 40 lessons, 307-390s each, hear-back pass
+  (5.3-17.1% words off after retakes), all in ~/sm-audio. Two ASR
+  failures repaired by segment rewrites (m15 l07 bullets: accented name
+  and letter abbreviation; m16 l02: subscript-heavy practice paragraph
+  rewritten in words). Mathematics m92 now stands at 152 narrated
+  lessons across 19 modules; level remains planned. Next: third-pass
+  deepening modules toward the 300-450 lesson master's target, then
+  upper-division and entry-level deepening, then other STEM subjects.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

@@ -16,6 +16,13 @@
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 930,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 52,
       "words": 768
     },
@@ -36,6 +43,13 @@
       "review_issues": 6,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 917,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 88,
       "words": 873
     },
@@ -55,6 +69,13 @@
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 929,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 95,
       "words": 791
     },
@@ -76,6 +97,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 934,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 70,
       "words": 750
     },
@@ -97,6 +125,13 @@
       "review_issues": 13,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 929,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 105,
       "words": 803
     },
@@ -116,6 +151,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 930,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 6,
       "words": 770
     },
@@ -135,6 +177,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 893,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 5,
       "words": 732
     },
@@ -154,6 +203,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 933,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 5,
       "words": 733
     },
@@ -171,6 +227,13 @@
       "review_issues": 4,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 934,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 9,
       "words": 783
     },
@@ -190,6 +253,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 887,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 6,
       "words": 829
     },
@@ -209,6 +279,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 935,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 5,
       "words": 716
     },
@@ -228,6 +305,13 @@
       "review_issues": 6,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 854,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 21,
       "words": 876
     },
@@ -245,6 +329,13 @@
       "review_issues": 6,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 868,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 126,
       "words": 836
     },
@@ -265,6 +356,13 @@
       "review_issues": 3,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 928,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 75,
       "words": 899
     },
@@ -284,6 +382,13 @@
       "review_issues": 6,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 853,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 124,
       "words": 796
     },
@@ -305,6 +410,13 @@
       "review_issues": 10,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 868,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 149,
       "words": 846
     },
@@ -325,6 +437,13 @@
       "review_issues": 1,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 869,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 85,
       "words": 901
     },
@@ -344,6 +463,13 @@
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 891,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 42,
       "words": 823
     },
@@ -363,6 +489,13 @@
       "review_issues": 9,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 909,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 81,
       "words": 862
     },
@@ -382,6 +515,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 870,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 57,
       "words": 908
     },
@@ -402,6 +542,13 @@
       "review_issues": 1,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.6-flash",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 885,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 56,
       "words": 837
     },

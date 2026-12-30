@@ -583,9 +583,114 @@ KOINE_GREEK_WORDS = {
 # A sentence can open with a Greek form, so each lowercase key also matches capitalized (Graphei, Tou).
 KOINE_GREEK_WORDS.update({k[0].upper() + k[1:]: v for k, v in list(KOINE_GREEK_WORDS.items())
                           if k[0].islower() and k[0].upper() + k[1:] not in KOINE_GREEK_WORDS})
+# Biblical Hebrew: modern Israeli values, as module m01 and m02 teach them (a "ah", e "eh", i "ee",
+# o "oh", u "oo", ch and kh "kh", q "k", waw "v", ts "ts", ay "eye" and ey "ay"). Doubled letters are
+# read single, as modern Israeli speakers say them (hashshamayim "hah shah mah yeem"); a final h after
+# a vowel is silent. The plain transliteration (docs/VOICE.md) is spelled for the ear already, so the
+# entries were generated from it by one rule set (syllables split before a single consonant and
+# between two) and read over by hand. BIBLICAL_HEBREW_CONTEXT handles the transliterations that are
+# also English words: the letter he ("hay") and the letter sin ("seen") only where the lesson names
+# the letter, and am, people. Left as written because the voice already reads them acceptably: aleph,
+# bet, resh, tet, mem, torah, elohim, amen, ben, dam, em, el, et, hem, rosh, eden, and the English
+# names (Moses, Isaiah, Deborah...). Greek forms quoted in these lessons use the Koine Greek values.
+BIBLICAL_HEBREW_CONTEXT = [
+    # the letter he: in a list of letter names, after the, a, final, letter, with, sounded, In
+    (r"\b(aleph|bet|gimel|dalet|waw|zayin|chet|tet|yod|kaf|lamed|mem|nun|samekh|ayin|pe|tsade|qof|resh|shin|sin|tav),( and)? he\b", r"\1,\2 hay"),
+    (r"\b(aleph|bet|gimel|dalet|waw|zayin|chet|tet|yod|kaf|lamed|mem|nun|samekh|ayin|pe|tsade|qof|resh|shin|sin|tav) and he\b", r"\1 and hay"),
+    (r"\bhe(?=,? (?:and )?(?:aleph|bet|gimel|dalet|waw|zayin|chet|tet|yod|kaf|lamed|mem|nun|samekh|ayin|pe|tsade|qof|resh|shin|sin|tav)\b)", "hay"),
+    (r"\b(the|a|A|this|final|first|second|letter|with|sounded|In) he\b", r"\1 hay"),
+    (r"\bonly he(?=\.)", "only hay"),
+    (r"\bhe(?= (?:with (?:a )?(?:patach|segol|qamets|chatef|dot|shureq)|without a dot|has a gap|from chet|the h of|in the middle|marks vowels))", "hay"),
+    (r"\bHe(?= marks)", "hay"),
+    # the letter sin, beside shin or samekh
+    (r"\b((?:[Ss]hin|samekh|both)(?:,| and| from)? )sin\b", r"\1seen"),
+    (r"\bsin(?=,? (?:an s|and samekh|alike))", "seen"),
+    # am, people
+    (r"\bam(?=,? (?:people|chakham)\b)", "ahm"),
+]
+BIBLICAL_HEBREW_WORDS = {
+    # added 2026-12-30 for the rewritten modules 1 to 4 (letters, vowels and syllables, nouns, adjectives)
+    "ach": "ahkh", "achi": "ah khee", "ad": "ahd", "agathos": "ah gah thoss", "alpayim": "ahl pah yeem",
+    "anashim": "ah nah sheem", "ani": "ah nee", "anokhi": "ah noh khee", "anthropos": "ahn throh poss",
+    "aratsot": "ah rah tsoht", "ari": "ah ree", "arim": "ah reem", "arum": "ah room", "av": "ahv",
+    "avot": "ah voht", "avraham": "ahv rah hahm", "ayim": "ah yeem", "ayin": "ah yeen", "az": "ahz",
+    "banim": "bah neem", "banot": "bah noht", "banu": "bah noo", "bat": "baht", "batim": "bah teem",
+    "bayamim": "bah yah meem", "bayit": "bah yeet", "BeGaD": "beh gahd", "begad": "beh gahd",
+    "begadkefat": "beh gahd keh faht", "bemidbar": "beh meed bahr", "beno": "beh noh",
+    "berit": "beh reet", "bohu": "boh hoo", "boqer": "boh ker", "bukr": "bookr", "cha": "khah",
+    "chakham": "khah khahm", "chakhamim": "khah khah meem", "chatef": "khah tef", "chatuf": "khah toof",
+    "chesed": "kheh sed", "chet": "khet", "chireq": "khee rek", "chokhmah": "khohkh mah",
+    "cholem": "khoh lem", "choshekh": "khoh shekh", "dagesh": "dah ghesh", "dah": "dah",
+    "dalet": "dah let", "dalets": "dah lets", "davar": "dah vahr", "derekh": "deh rekh",
+    "devarim": "deh vah reem", "devash": "deh vahsh", "dever": "deh ver", "devorah": "deh voh rah",
+    "diber": "dee ber", "dol": "dohl", "dvorah": "dvoh rah", "eleh": "eh leh", "emet": "eh met",
+    "erets": "eh rets", "gadol": "gah dohl", "ge": "gheh", "gedolim": "gheh doh leem",
+    "gimel": "ghee mel", "goy": "goy", "ha": "hah", "haadam": "hah ah dahm", "haarets": "hah ah rets",
+    "habbayit": "hah bah yeet", "hachoshekh": "hah khoh shekh", "hadavar": "hah dah vahr",
+    "hagadol": "hah gah dohl", "hagedolah": "hah gheh doh lah", "hagoy": "hah goy", "hahar": "hah hahr",
+    "hahem": "hah hem", "hahu": "hah hoo", "haish": "hah eesh", "hal": "hahl", "hamaor": "hah mah ohr",
+    "hamayim": "hah mah yeem", "hamelekh": "hah meh lekh", "hammelekh": "hah meh lekh", "han": "hahn",
+    "haqatan": "hah kah tahn", "har": "hahr", "harasha": "hah rah shah", "harim": "hah reem",
+    "harosh": "hah rohsh", "hashamayim": "hah shah mah yeem", "hashanim": "hah shah neem",
+    "hashirim": "hah shee reem", "hashomer": "hah shoh mer", "hashshamayim": "hah shah mah yeem",
+    "hassus": "hah soos", "hatovah": "hah toh vah", "hatovot": "hah toh voht",
+    "hatsadiq": "hah tsah deek", "hayah": "hah yah", "hayamim": "hah yah meem",
+    "hayeladim": "hah yeh lah deem", "hayom": "hah yohm", "haytah": "high tah", "hayyom": "hah yohm",
+    "hazeh": "hah zeh", "hazot": "hah zoht", "hechakham": "heh khah khahm", "heharim": "heh hah reem",
+    "hekhal": "heh khahl", "henah": "heh nah", "hevel": "heh vel", "hi": "hee", "hineh": "hee neh",
+    "houtos": "hoo toss", "hu": "hoo", "iesous": "ee ay soos", "im": "eem", "ir": "eer", "ish": "eesh",
+    "ishah": "ee shah", "kaf": "kahf", "kafs": "kahfs", "kal": "kahl", "kan": "kahn",
+    "kefat": "keh faht", "KePaT": "keh faht", "kesef": "keh sef", "khaved": "khah ved", "khen": "khen",
+    "ki": "kee", "kokhav": "koh khahv", "kol": "kohl", "kotevim": "koh teh veem", "kotvim": "koht veem",
+    "lah": "lah", "lamed": "lah med", "laylah": "lie lah", "lechem": "leh khem", "lekh": "lekh",
+    "lemarbeh": "leh mahr beh", "lim": "leem", "lo": "loh", "lom": "lohm", "mah": "mah",
+    "malk": "mahlk", "malkah": "mahl kah", "malkat": "mahl kaht", "malkhut": "mahl khoot",
+    "malki": "mahl kee", "mapiq": "mah peek", "masorah": "mah soh rah", "matayim": "mah tah yeem",
+    "matoq": "mah tohk", "mayim": "mah yeem", "meari": "meh ah ree", "melakhim": "meh lah kheem",
+    "melekh": "meh lekh", "mem": "mem", "meod": "meh ohd", "midbar": "meed bahr",
+    "midevash": "mee deh vahsh", "mikh": "meekh", "mikhtav": "meekh tahv", "mikol": "mee kohl",
+    "milel": "mee lel", "milra": "meel rah", "mimekha": "mee meh khah", "min": "meen",
+    "mipeninim": "mee peh nee neem", "mish": "meesh", "mishkan": "meesh kahn",
+    "mizevach": "mee zeh vahkh", "mot": "moht", "naar": "nah ahr", "naqi": "nah kee",
+    "nashim": "nah sheem", "nefesh": "neh fesh", "nekhonah": "neh khoh nah", "ninveh": "neen veh",
+    "niqud": "nee kood", "noach": "noh ahkh", "nun": "noon", "ot": "oht", "ozen": "oh zen",
+    "oznayim": "ohz nah yeem", "panim": "pah neem", "patach": "pah tahkh", "pe": "peh",
+    "peninim": "peh nee neem", "qamets": "kah mets", "qibbuts": "kee boots", "qodesh": "koh desh",
+    "qof": "kohf", "qudsh": "koodsh", "ra": "rah", "raah": "rah ah", "raglayim": "rahg lah yeem",
+    "rah": "rah", "raq": "rahk", "rasha": "rah shah", "regel": "reh ghel", "reshaim": "reh shah eem",
+    "reshit": "reh sheet", "roo": "roo", "ruach": "roo ahkh", "sadeh": "sah deh", "samekh": "sah mekh",
+    "sefarim": "seh fah reem", "sefer": "seh fer", "segholate": "seh gohl ate",
+    "segholates": "seh gohl ates", "segol": "seh gohl", "sha": "shah", "shabat": "shah baht",
+    "shabos": "shah bohs", "shalem": "shah lem", "shalom": "shah lohm", "shamayim": "shah mah yeem",
+    "shanah": "shah nah", "shanim": "shah neem", "shemoa": "sheh moh ah", "shemot": "sheh moht",
+    "shenat": "sheh naht", "shenatayim": "sheh nah tah yeem", "sheva": "sheh vah", "shewa": "sheh vah",
+    "shewas": "sheh vahs", "shin": "sheen", "shir": "sheer", "shofekhot": "shoh feh khoht",
+    "shofet": "shoh fet", "shofetim": "shoh feh teem", "shureq": "shoo rek", "sifr": "seefr",
+    "sifri": "seef ree", "sus": "soos", "susah": "soo sah", "susim": "soo seem", "susot": "soo soht",
+    "tav": "tahv", "temimah": "teh mee mah", "tohu": "toh hoo", "torat": "toh raht",
+    "torot": "toh roht", "touto": "too toh", "tov": "tohv", "tovah": "toh vah", "tovim": "toh veem",
+    "tovot": "toh voht", "tsade": "tsah deh", "tsadiq": "tsah deek", "tsadiqim": "tsah dee keem",
+    "tsedaqah": "tseh dah kah", "tsedeq": "tseh dek", "tsere": "tseh reh",
+    "udevarim": "oo deh vah reem", "umelekh": "oo meh lekh", "ut": "oot", "uvayit": "oo vah yeet",
+    "uven": "oo ven", "va": "vah", "vaani": "vah ah nee", "valaylah": "vah lie lah", "vara": "vah rah",
+    "vavohu": "vah voh hoo", "vayhi": "vie hee", "ve": "veh", "vechoshekh": "veh khoh shekh",
+    "veemet": "veh eh met", "vehaarets": "veh hah ah rets", "venavon": "veh nah vohn",
+    "veyadayim": "veh yah dah yeem", "virushalayim": "vee roo shah lah yeem", "vohu": "voh hoo",
+    "waw": "vahv", "ya": "yah", "yaaqov": "yah ah kohv", "yad": "yahd", "yadayim": "yah dah yeem",
+    "yamim": "yah meem", "yayin": "yah yeen", "yehoshua": "yeh hoh shoo ah", "yehudah": "yeh hoo dah",
+    "yeladim": "yeh lah deem", "yerushalayim": "yeh roo shah lah yeem", "yir": "yeer",
+    "yirmeyahu": "yeer meh yah hoo", "yis": "yees", "yisrael": "yees rah el", "yod": "yohd",
+    "yom": "yohm", "yomayim": "yoh mah yeem", "zaqen": "zah ken", "zayin": "zah yeen", "zeh": "zeh",
+    "zeqenim": "zeh keh neem", "zera": "zeh rah", "zevach": "zeh vahkh", "zot": "zoht",
+}
+BIBLICAL_HEBREW_WORDS.update({k[0].upper() + k[1:]: v for k, v in list(BIBLICAL_HEBREW_WORDS.items())
+                              if k[0].islower() and k[0].upper() + k[1:] not in BIBLICAL_HEBREW_WORDS})
 RESPELL_SUBJECT = {"koine-greek": {2: KOINE_GREEK_CONTEXT + [
     (re.compile(r"\b(?:" + "|".join(sorted(KOINE_GREEK_WORDS, key=len, reverse=True)) + r")\b"),
-     lambda m: KOINE_GREEK_WORDS[m.group(0)])]}}
+     lambda m: KOINE_GREEK_WORDS[m.group(0)])]},
+                   "biblical-hebrew": {2: BIBLICAL_HEBREW_CONTEXT + [
+    (re.compile(r"\b(?:" + "|".join(sorted(BIBLICAL_HEBREW_WORDS, key=len, reverse=True)) + r")\b"),
+     lambda m: BIBLICAL_HEBREW_WORDS[m.group(0)])]}}
 DIGIT_WORDS = "zero one two three four five six seven eight nine".split()
 # Names that take a regnal number. Profile 2 reads a lone V or X as a numeral only after one of
 # these or a CARDINAL_BEFORE_ROMAN word, so "Let X be", "Malcolm X" and "Cygnus X" keep their letter.

@@ -1,29 +1,46 @@
 # Comparative and Superlative Formations
 
-If you want to say that one mountain is taller than another in English, you add the ending "er" to make the comparative form "taller." If you want to identify the absolute highest peak, you add the ending "est" to make "tallest." Alternatively, you insert words like "more" or "most." Biblical Hebrew, however, has no special ending or dedicated word for comparative or superlative adjectives. Instead, the language uses basic positive adjectives—words meaning "great," "good," or "wise"—and relies on prepositions and sentence structure.
+At Samson's wedding feast, in Judges chapter fourteen, verse eighteen, the men of the city answer his riddle with two questions, which the King James Version renders: What is sweeter than honey? and what is stronger than a lion? In Hebrew, sweeter than honey is matoq midevash, and stronger than a lion is az meari. Matoq means sweet, not sweeter, and az means strong, not stronger. Hebrew adjectives have no ending like the English er. The whole comparison sits in the small prefix on honey and on lion. How can a word for from turn sweet into sweeter?
 
-Building on what we have learned about attributive, predicate, substantive, and demonstrative adjectives, we can now see how Hebrew combines these descriptive words with prepositions to rank objects and ideas. The most common tool for building a comparative statement in Biblical Hebrew is the preposition min, which literally means "from" or "away from." Unlike strictly inseparable prepositions, min can stand as an independent word or prefix directly to a noun, often taking the short sound mi or me.
+The prefix is the preposition min, from. It can stand as a word on its own, but it is often joined to the next word, and then its nun disappears. Before most letters the nun is absorbed into the next consonant, which is doubled, so min and devash, honey, become midevash. Before a guttural or resh, which cannot double, the vowel lengthens instead, so min and ari, lion, become meari. These are the same adjustments the article makes, for the same reason.
 
-When placed after an adjective, min functions as a preposition of comparison. The underlying Hebrew logic views one quality as standing apart from another. If one thing is good from another, the first is marked out as superior to the second. In English, we translate this spatial relationship using the comparative word "than."
+To compare two things, Hebrew puts the adjective in its plain form and puts min before the thing compared against. Matoq midevash is literally sweet from honey. The sense is that the first thing stands out, in sweetness, away from the second. Many grammars explain the idiom this way, as a kind of distance. An English reader must supply the er, or the word more, every time.
 
-Consider a famous line from Proverbs chapter eight, verse eleven, rendered in transliteration as tovah chokmah mi-peninim. Here, the positive feminine adjective tovah, meaning "good," combines with the noun chokmah, meaning "wisdom." This is followed by the preposition min, prefixed as a short mi sound to the plural noun peninim, meaning "pearls" or "rubies." A word-for-word rendering yields "Good is wisdom from pearls." The King James Version translates this as "wisdom is better than rubies." The adjective tovah remains in its simple, positive form, but the preposition min transforms the sense into a comparative evaluation.
+The same construction can also mean too much for. In Exodus chapter eighteen, verse eighteen, Jethro tells Moses that his load of judging is too heavy for thee, in the King James Version. The Hebrew is khaved mimekha, heavy from you, with min carrying a suffix. Heavy beyond you means too heavy for you. The context decides between more than and too much for.
 
-The preposition min can also express comparison across an entire category by combining with the word kol, meaning "all" or "every." In Genesis chapter three, the serpent is described as arum mi-kol chayyat ha-sadeh. The adjective arum means "shrewd" or "crafty." Joined with mi-kol, the phrase literally reads "shrewd from all the beasts of the field." The King James Version translates this comparative idiom as "more subtil than any beast of the field."
+Hebrew has no superlative ending either, no equivalent of est. It shows the highest degree in other ways.
 
-When Biblical Hebrew expresses a superlative degree—the highest or extreme degree of a quality—it again uses context and phrase structure rather than a distinct suffix. One common method is using a positive adjective with the definite article within a defined group. For example, ha-qatan literally means "the small one." But when a father speaks of his sons and points to ha-qatan, context shows he means "the youngest." Expanded to ha-qatan mi-kol achav, literally "the small one from all his brothers," the English translation naturally becomes "the youngest of all his brothers."
+The article can do it. In First Samuel chapter sixteen, verse eleven, Jesse says of his sons, in the King James Version: There remaineth yet the youngest. The Hebrew is haqatan, the small one. When the group is known, the small one means the smallest. Between two, the same form means the smaller. Genesis chapter one, verse sixteen, speaks of hamaor hagadol and hamaor haqatan, which the King James Version renders the greater light and the lesser light.
 
-A second way to express a superlative idea is through a construct chain that repeats the same noun in singular and plural forms. This noun-doubling construction creates a superlative sense without using an adjective at all. A famous example is the phrase qodesh ha-qodashim, literally "holiness of the holinesses," or the holy of holies, translated in the King James Version as "the most holy place." Similarly, shir ha-shirim means "the song of songs," signaling the absolute finest song among all songs.
+A noun bound to its own plural can do it. The Song of Solomon opens shir hashirim, the song of songs, which means the finest song. This construction joins two nouns, and the lesson The Absolute and Construct States explains how such pairs are formed.
 
-Finally, Hebrew can intensify a positive adjective by adding the adverb me'od, meaning "very" or "exceedingly." At the conclusion of the creation account in Genesis chapter one, God observes everything that was made, and in the words of the King James Version, "it was very good," translating tov me'od. While me'od literally means "very," the phrase functions in narrative contexts to express an ultimate standard of completion.
+Min with kol, all, can do it. Genesis chapter three, verse one, says the serpent was more subtil than any beast of the field, and the Hebrew is arum mikol, subtle from all. More than all of them is the most of all.
 
-Grammarians usually explain the use of min in comparison as an idea of separation: the first item stands out away from the second. Rather than modifying the ending of a word, the language draws a physical distinction between two items using the preposition "from."
+Finally, meod, very, raises the degree without comparing anything. Tov meod is very good.
 
-Understanding these comparative and superlative formations completes our study of adjectives and noun phrases. We have seen how Hebrew nouns, adjectives, demonstratives, and prepositions work together to describe the world, establish definiteness, and draw comparisons. In our next lesson, we will turn our attention to the engine of Biblical Hebrew narrative: the verb system, beginning with the structure of triliteral roots and verbal stems.
+Here is a worked case, First Samuel chapter fifteen, verse twenty-two. Samuel rebukes Saul, in the King James Version: Behold, to obey is better than sacrifice. The Hebrew is hineh shemoa mizevach tov.
+
+Step one, find the adjective. Tov, good, is in its plain form, with no article, so it is a predicate.
+
+Step two, find its subject. Shemoa is a verb form used as a noun, to hear or to obey. To obey is good.
+
+Step three, find min. Mizevach is min joined to zevach, sacrifice, with the nun absorbed into the zayin.
+
+Step four, read the comparison. Good from sacrifice means good beyond sacrifice, so better than sacrifice.
+
+Step five, translate. Behold, to obey is better than sacrifice. Tov is placed last here, after the comparison, but the article rule settles that it is a predicate wherever it stands.
+
+Here is the usual mistake: reading min as from in every case. Good from sacrifice sounds like good that comes from sacrifice, which reverses Samuel's point. When min follows an adjective, test the comparison first: more than, or too much for. And do not read every adjective with the article as a superlative. Hamaor hagadol is the greater light because the verse compares two lights, not the greatest of many.
+
+Now a check. Proverbs chapter eight, verse eleven, says in the King James Version: For wisdom is better than rubies. The Hebrew is ki tovah chokhmah mipeninim. How is the comparison made, and why is the adjective tovah and not tov? Answer before going on.
+
+The comparison is made by min, joined to peninim, the precious stones, giving mipeninim, better than the stones. The adjective is tovah because chokhmah, wisdom, is feminine, and a predicate adjective agrees in gender. The meaning of peninim itself is uncertain. The King James Version says rubies, and others suggest corals or pearls.
+
+The lesson Inseparable and Independent Prepositions lists min, from, among the prepositions that stand alone. This lesson has shown it also joining the next word and doing the work of a comparative. You can now read a comparison made with min, tell more than from too much for, and recognize the article, the bound noun, mikol and meod as the ways Hebrew expresses the highest degree.
 
 ## Key ideas
-
-- Biblical Hebrew has no unique comparative or superlative adjective endings, relying instead on prepositions, context, and phrase syntax.
-- Comparative degree is primarily expressed by placing the preposition min, meaning "from" or "than," after a positive adjective.
-- Superlative degree can be indicated by an adjective with the definite article set within a specific group or category.
-- Construct chains that repeat a noun in singular and plural forms, such as shir ha-shirim, express the highest superlative degree.
-- The adverb me'od, meaning "very" or "exceedingly," intensifies positive adjectives to convey superlative force.
+- Hebrew adjectives have no comparative ending, so a comparison uses the plain adjective with min, from, before the thing compared against.
+- Joined to a word, min loses its nun, which doubles the next consonant or, before a guttural or resh, lengthens the vowel, as in midevash and meari.
+- The same construction can mean too much for, as khaved mimekha, too heavy for thee, shows, and the context decides.
+- The highest degree is shown by the article, as in haqatan, the youngest, by a bound plural, as in shir hashirim, by mikol, than all, or by meod, very.
+- Do not read min after an adjective as a plain from, since tov mizevach means better than sacrifice.

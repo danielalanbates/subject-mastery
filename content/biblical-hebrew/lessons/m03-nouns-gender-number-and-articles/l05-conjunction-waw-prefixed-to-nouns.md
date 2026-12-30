@@ -1,24 +1,46 @@
 # The Conjunction Waw Prefixed to Nouns
 
-Imagine you are reading a Hebrew sentence and you encounter a word that seems to begin with an extra letter. You recognize the root of the noun, but there is a small character attached to the front of it. In English, we use the word "and" to connect ideas, but in Hebrew, this function is handled by a prefix. This prefix is the letter Waw. It is not a separate word that stands alone. Rather, it is an inseparable attachment that clings to the front of the noun it connects. Learning how this prefix behaves is essential for understanding how Hebrew sentences flow together.
+Genesis chapter one, verse two, begins in the King James Version: And the earth was without form, and void. The Hebrew is vehaarets haytah tohu vavohu, and both of the English ands are there. The first is ve, joined to haarets, the earth. The second is va, joined to vohu, void. Both are the same word, and, written with the same letter, waw. Yet the vowel under it differs. If the meaning does not change, what does?
 
-The conjunction Waw is perhaps the most common prefix in the entire language. Because it is a prefix, it must adopt a vowel sound to make it pronounceable. The standard, default form of the conjunction is a Waw with a vocal Shewa, which produces a short, quick "weh" sound. For example, if you have the word "sus," meaning horse, adding the conjunction results in "wesus," which translates to "and a horse." This is the form you will meet most often.
+The Hebrew word for and is a single letter, waw, joined to the front of the next word. It never stands alone. Like the article, it is a prefix, and in this course prefixes are joined to the word they belong to. And like the article, it changes its vowel according to the word it meets. The meaning stays and, though context can make it but, then or so.
 
-Hebrew phonology requires adjustments to ensure smooth transitions between sounds. One such adjustment occurs when the Waw precedes a consonant that carries a vocal Shewa, or when it precedes the labial consonants: Bet, Mem, and Pe. In these instances, the conjunction takes the Shureq vowel, a Waw with a dot inside it, producing the "oo" sound. So "melekh," meaning king, becomes "umelekh," meaning "and a king." This avoids two shewas in a row, and it avoids the awkwardness of pronouncing two similar lip sounds at the start of a word. The language naturally favors a flow that is easy to speak and hear.
+A note on sound. In modern Israeli pronunciation the waw is said v, so the conjunction is ve. In the Tiberian reading of the Masoretes it was a w sound, closer to we, and some scholars write it that way.
 
-Another variation occurs when the Waw precedes a word beginning with a Yod that carries a vocal Shewa. In this case, the Waw takes a Hireq vowel, which is a dot underneath the letter, and the Yod loses its vocal Shewa. An example is the word for Jerusalem, "Yerushalayim." When you add the conjunction, it becomes "wirushalayim," with a long ee sound at the start. This shift prevents a clash of similar sounds and keeps the pronunciation crisp.
+The basic form is ve, waw with a vocal shewa. Most nouns take it: vehaarets, and the earth, vechoshekh, and darkness, in the same verse.
 
-You will also encounter specific rules when the Waw precedes a guttural consonant that carries a reduced vowel, known as a hateph vowel. Guttural letters often exert influence on the vowels around them. If the guttural has a hateph Patach, the Waw takes a Patach, resulting in an "ah" sound. If the guttural has a hateph Segol, the Waw takes a Segol, resulting in an "eh" sound. If the guttural has a hateph Qamets, the Waw takes a Qamets Hatuf, resulting in an "oh" sound. In these cases, the Waw does not receive a dagesh. For instance, attaching the conjunction to the word "ani," meaning I, results in "wa-ani."
+The first change comes before the lip letters bet, mem and pe. There the waw becomes the vowel u, written as a shureq. And a house is uvayit. And a king is umelekh. The reason is in the mouth. The lips are already moving to close for b, m or p, and a rounded u leads into that closing more easily than a w followed by a shewa would.
 
-Finally, you should be aware that the conjunction stands in front of every other prefix. When a noun has the definite article, the Waw goes before it. The word for the earth is ha-arets, and the earth with the conjunction is we-ha-arets, meaning and the earth. In the same way, wehammelekh means and the king. You will see this exact pattern in Genesis one, so it is worth recognizing now.
+The second change comes before a consonant that carries a vocal shewa, whatever the letter. And words is udevarim. Here the reason is a rule of syllables. A Hebrew word cannot begin with two vocal shewas in a row, and ve followed by de would be exactly that. So the waw becomes a full vowel, u, and the problem disappears.
 
-As you practice identifying these forms, look for the Waw at the beginning of words in your reading assignments. Try to strip away the prefix to find the underlying noun you have already learned. You will soon find that identifying the conjunction becomes second nature. It is a small piece of the puzzle, but it appears on nearly every page of the Hebrew Bible. Once you master how these connectors function, you are ready to start looking at how nouns interact with the descriptive words that modify them.
+There is one exception to that rule. Before a yod with a shewa, the waw takes a chireq, and the yod falls silent as a vowel letter. Jerusalem, yerushalayim, becomes virushalayim, as in yehudah virushalayim in Isaiah chapter one, verse one, which the King James Version renders Judah and Jerusalem.
 
-By understanding how to link nouns with "and," you are building the foundation for creating more complex noun phrases. This skill allows you to move beyond simple lists of words and into the realm of coherent, flowing prose. You are learning to see the architecture of the language. In the next lesson, we will build upon this by examining how attributive adjectives agree with their nouns in gender, number, and definiteness. Keep your focus on the patterns, as they will guide you through even the most complex passages. With consistent practice, you will find that these prefixes become invisible to your eyes, allowing you to focus entirely on the meaning of the text.
+The third change comes before the composite shewas of the guttural letters, which the lesson on guttural consonants introduced. The waw takes the full vowel that matches. Before a chatef patach it is va: I, ani, becomes vaani, and I. Before a chatef segol it is ve with a segol: truth, emet, becomes veemet, as in the frequent pair chesed veemet, kindness and truth.
+
+The last change is a matter of style more than rule. In close pairs, especially right before a stressed syllable, the waw often takes a qamets, giving va. That is the va of tohu vavohu, where the pair rule wins over the lip rule, though bohu begins with a bet. Other pairs do the same: yom valaylah, day and night, in Genesis chapter eight, verse twenty-two, and tov vara, good and evil, in Genesis chapter two, verse nine.
+
+Here is a worked case, the noun bayit, house, with and in front of it.
+
+Step one, look at the first letter. It is bet, one of the three lip letters, so the waw will become u.
+
+Step two, check for a shewa. Bayit begins with a full vowel, patach, so the shewa rule does not apply, but the lip rule already settles it.
+
+Step three, check the begadkefat letter. The bet now follows a vowel, the u, so it loses its dagesh and becomes soft, as the lesson on begadkefat letters taught.
+
+Step four, put it together. And a house is uvayit, with a u and a v sound.
+
+Step five, find the noun. Remove the u, restore the hard bet, and bayit is the word to look up.
+
+Here is the usual mistake: looking up a word with its conjunction still attached. A reader who meets uvayit and searches under a u or a waw will not find a house. The waw belongs to no noun. It must be removed first, and the vowel changes it caused must be undone, so the soft v goes back to a hard b. The same holds for udevarim, which a lexicon lists under davar.
+
+Now a check. Add and to two words: ben, son, and emet, truth. What form does the conjunction take in each, and why? Answer before going on.
+
+Ben begins with bet, a lip letter, so the conjunction becomes u, and the bet turns soft after the vowel: uven, and a son. Emet begins with an aleph carrying a chatef segol, so the waw takes the matching segol: veemet, and truth.
+
+The lesson Inseparable and Independent Prepositions shows the same habit in bet, kaf and lamed, single letters that take their vowel from the word they precede. The conjunction is the commonest of these prefixes. You can now choose the right form of and before any noun, give the reason for each form, and strip the conjunction off to find the noun underneath.
 
 ## Key ideas
-- The conjunction Waw is an inseparable prefix meaning "and" that attaches to the front of nouns.
-- The default form of the conjunction is a Waw with a vocal Shewa, producing a short "weh" sound.
-- Before labial consonants or words starting with a vocal Shewa, the conjunction takes the Shureq vowel to maintain rhythmic flow.
-- Before a Yod with a vocal Shewa, the Waw takes a Hireq vowel to avoid phonetic clashing.
-- Before gutturals with reduced vowels, the Waw adopts the corresponding short vowel, and the conjunction stands in front of the article and any other prefix.
+- The Hebrew word for and is waw joined to the next word, and its basic form is ve, as in vehaarets, and the earth.
+- Before bet, mem and pe it becomes u, because the lips are already closing, as in uvayit, and a house.
+- Before a vocal shewa it also becomes u, because a word cannot begin with two vocal shewas, except before a yod, as in virushalayim.
+- Before a composite shewa it takes the matching vowel, as in vaani and veemet, and in close pairs it often becomes va, as in tohu vavohu.
+- Always remove the conjunction, and undo any change it caused, before looking up the noun.

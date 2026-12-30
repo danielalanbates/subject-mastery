@@ -1,27 +1,42 @@
 # Masculine and Feminine Noun Patterns
 
-Imagine walking through an ancient marketplace in Jerusalem. You see a man holding a cup and a woman holding a table. In English, the words for cup and table do not carry a specific gender identity. They are simply objects. However, when you step into the world of Biblical Hebrew, every noun is assigned a gender. This is not about the physical traits of the object, but rather a grammatical categorization that dictates how that word interacts with other parts of the language. Understanding these patterns is your first step toward mastering the architecture of the Hebrew sentence.
+Genesis chapter two, verse twenty-three, ends in the King James Version: she shall be called Woman, because she was taken out of Man. The English keeps a play on words that the Hebrew makes even more plainly. Man is ish, and woman is ishah, the same sound with an a added at the end. Many scholars think the two words come from different roots, but the verse does not depend on etymology. A Hebrew listener heard in ishah the commonest feminine ending of the language. What are the endings that mark a noun as feminine, and how far can a reader trust them?
 
-In our previous lesson, we explored how the Masoretic pointing system governs the rhythm and stress of words. Now that you can hear the cadence of a Hebrew word, you are ready to look at how that word is shaped to indicate its gender. Hebrew nouns are classified as either masculine or feminine. While there are exceptions, the majority of nouns follow predictable patterns based on their endings.
+Every Hebrew noun is either masculine or feminine. Hebrew has no third gender, and gender here is a class of words, not a claim about the things they name. Its main use is agreement: adjectives, verbs and pronouns change their form to match the gender of the noun they go with, as module four will show. So the first question a reader asks of a new noun is which class it belongs to.
 
-Let us start with the masculine. In Hebrew, the masculine is the base or default form. Many masculine nouns end in a consonant sound. For example, the word for horse is sus, spelled samekh, vav, samekh. It ends with the consonant samekh. Because it lacks a specific feminine marker, it is grammatically masculine. If you look at a lexicon, you will find that a significant portion of nouns are masculine. They are masculine simply because they do not carry the specific suffix associated with the feminine.
+The masculine is the plain form. It has no ending of its own. Sus, horse, davar, word, and yom, day, are masculine, and so are most nouns that end in an ordinary consonant.
 
-The feminine, by contrast, is usually marked by a visible suffix. The most common marker for a feminine noun is the letter hey, which is usually preceded by the long vowel qamets, so that the ending sounds like ah. Take the word for horse, sus, and add a hey to the end, and you get susah, spelled samekh, vav, samekh, hey. This word, susah, means mare, or female horse. By changing that ending, the language tells you exactly what you need to know about the noun’s gender.
+The feminine usually carries an ending, and two kinds are worth holding onto. The first and commonest is a stressed a, written with qamets and then a he. Torah, instruction, malkah, queen, and susah, mare, end this way. The second kind ends in tav. It may be et, as in emet, truth, which begins with an aleph. It may be it, as in reshit, beginning, and berit, covenant. It may be ut, as in malkhut, kingdom. Or it may be a bare t, as in bat, daughter.
 
-Another common feminine ending involves the letter tav. It may sound like at or et, as in shabbat, meaning sabbath, and emet, meaning truth, or it may be a bare tav added straight to the word, as in bat, meaning daughter. Additionally, some abstract nouns end in the sound eet, spelled with a yod and a tav. For instance, the word reshit, meaning beginning, is built on the word rosh, meaning head.
+Why should two such different endings both mark the feminine? Because they were once one ending. Comparison with related languages and with Hebrew's own forms shows that the stressed a goes back to an older ending at, with a final t. At the end of a word the t fell away, and the he that follows the a is only a vowel letter. But the t comes back when the noun is bound to a following noun, a construction the lesson The Absolute and Construct States explains. Malkah, queen, becomes malkat in malkat sheva, the queen of Sheba, in First Kings chapter ten. The t was there all along.
 
-It is important to remember that these gender markers do not always correspond to biological sex. Hebrew speakers did not think of a table as having a gender in the way we think of people. Instead, think of these markers as filing labels. Just as a librarian uses tags to organize books, the Hebrew language uses gender markers to organize words so that adjectives and verbs can agree with them. A feminine noun requires a feminine adjective, and a masculine noun requires a masculine adjective.
+That history gives the reader a test. The feminine a is stressed, it is written with he, and it turns into at when the noun is bound to another.
 
-You must also be aware that these patterns are not absolute. Some masculine nouns end in a hey, such as the word laylah, meaning night, spelled lamed, yod, lamed, hey. This shows that the ah ending is not exclusively feminine. Conversely, some nouns are inherently feminine despite lacking these typical endings. The words yad, meaning hand, and eretz, meaning land or earth, are feminine. When you encounter these, you simply learn them as you build your vocabulary.
+Gender endings are a strong guide, not a law. Some nouns are feminine with no ending at all. Erets, land, and ir, city, are feminine, as is em, mother. So are most body parts that come in pairs: yad, hand, regel, foot, and ozen, ear. Natural sex wins where there is one, so em and bat are feminine whatever their shape.
 
-As you begin your study, look for these endings. Ask yourself: does this word end in a standard consonant, or does it feature that telltale tav or hey? If it ends in a plain consonant, it is likely masculine. If it ends in an ah sound spelled with hey, or in a tav, it is likely feminine. Be careful with an eh ending spelled with hey: words like sadeh, meaning field, are masculine. Developing this intuition is a process of pattern recognition. By training your ear to listen for the presence or absence of these specific endings, you are learning to hear the grammar of the language. You are moving beyond seeing words as isolated units and starting to see them as members of a structured system.
+Here is a worked case, the noun torah. Psalm nineteen, verse seven in English Bibles and verse eight in Hebrew ones, begins in the King James Version: The law of the LORD is perfect, converting the soul.
 
-Now that we have established how to identify the gender of a noun based on its final form, we must consider how these nouns function when we talk about more than one of them. We have mastered the singular gender patterns, but what happens when we move from one horse to two horses, or to a whole herd? In our next lesson, we will explore the mechanics of plural and dual forms, and see how Hebrew handles the transition from one to many.
+Step one, listen to the ending. Torah ends in an a written with he, the commonest feminine ending.
+
+Step two, check the stress. The word is said to rah, with the stress on the a, as the feminine ending requires.
+
+Step three, look at the bound form. In this verse the law of the LORD begins torat, with the t of the old ending restored.
+
+Step four, check agreement. The word for perfect in this verse is temimah, an adjective that ends in the same feminine a, matching its noun.
+
+Step five, conclude. Torah is feminine, and the verse confirms it three ways: by its ending, its bound form and its adjective.
+
+Here is the usual mistake: treating every final a as feminine. The word laylah, night, ends in an a written with he, yet it is masculine. The test catches it. Laylah is said lay lah, with the stress on the first syllable, so its final a is unstressed, and it is not the feminine ending. Many grammars explain it as a different, older ending. Nouns that end in eh written with he, such as sadeh, field, are masculine too.
+
+Now a check. Classify two nouns: berit, covenant, and sadeh, field. Which is feminine, and what tells you? Answer before going on.
+
+Berit is feminine, because it ends in it, one of the tav endings. Sadeh is masculine, because its final eh is not a feminine ending, though it is written with a he. The ending alone settles both, once you know which endings count.
+
+The Koine Greek lesson The Definite Article System calls gender a fact about the word, not about the thing, and Hebrew works the same way, with two genders where Greek has three. You can now identify the feminine endings, explain why the a ending turns into at, test a final a by its stress, and name the main nouns that are feminine without an ending.
 
 ## Key ideas
-
-- Hebrew nouns are grammatically classified as either masculine or feminine, regardless of the object's actual nature.
-- Masculine nouns typically function as the default form and often end in a consonant without a specific suffix.
-- Feminine nouns are frequently identified by specific endings, such as the hey, the tav ending, or the eet abstract ending.
-- Identifying the gender of a noun is essential for ensuring that adjectives and verbs agree with the noun in later sentence construction.
-- While exceptions like laylah exist, recognizing these standard lexical endings provides a reliable framework for categorizing most nouns in the Hebrew Bible.
+- Every Hebrew noun is masculine or feminine, and gender matters because adjectives, verbs and pronouns agree with it.
+- Masculine nouns have no ending of their own, while feminine nouns usually end in a stressed a written with he or in a tav ending such as et, it, ut or a bare t.
+- The feminine a goes back to an older at, and the t returns when the noun is bound to another, so malkah, queen, becomes malkat.
+- In torah the ending, the bound form torat and the adjective temimah all show the noun is feminine.
+- Some nouns are feminine without an ending, such as erets, ir and paired body parts, and laylah is masculine because its final a is unstressed.

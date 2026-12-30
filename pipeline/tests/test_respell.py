@@ -28,6 +28,18 @@ class SubjectRespellingTests(unittest.TestCase):
         self.assertIn("He answered the phone in the evening.", spoken)
         self.assertRegex(spoken, r"^[ -~]*$")   # plain ASCII for the voice
 
+    def test_biblical_hebrew_respells_letters_but_not_the_english_pronoun(self):
+        text = ("The gutturals are aleph, he, chet and ayin. A final he with a dot is sounded. "
+                "Hashshamayim and haarets. Shin and sin are one letter. If he continue a day, he spoke.")
+        spoken = tts.normalise(text, 2, "biblical-hebrew")
+        self.assertIn("The gutturals are aleph, hay, khet and ah yeen.", spoken)
+        self.assertIn("A final hay with a dot is sounded.", spoken)
+        self.assertIn("hah shah mah yeem and hah ah rets.", spoken)
+        self.assertIn("sheen and seen are one letter.", spoken)
+        self.assertIn("If he continue a day, he spoke.", spoken)
+        self.assertEqual(tts.normalise(text, 1, "biblical-hebrew"), tts.normalise(text, 1))
+        self.assertEqual(tts.normalise(text, 2, "linguistics"), tts.normalise(text, 2))
+
     def test_other_subjects_and_profile_one_are_unchanged(self):
         plain = tts.normalise(GREEK, 2)
         for subject in (None, "philosophy", "biblical-studies", "no-such-subject"):

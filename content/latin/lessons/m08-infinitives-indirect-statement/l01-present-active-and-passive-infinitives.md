@@ -1,24 +1,39 @@
 # Present Active and Passive Infinitives
 
-Imagine a Roman student standing before a wax tablet, trying to tell his teacher that he wishes to read the new poem. He says legere cupio, “I want to read,” and the teacher nods. That single word legere carries the whole idea of an action without naming a subject, a tense, or a mood. In the last lesson we saw how relative pronouns bind clauses together; today we turn to the verb forms that can stand alone as the object of another verb, the infinitives.
+In his history of Catiline's conspiracy, Sallust sums up Cato the Younger in five words: esse quam vidērī bonus mālēbat, he preferred to be good rather than to seem good. Its first three words, esse quam vidērī, which also occur in Cicero's essay On Friendship, are the state motto of North Carolina. The sentence turns on two infinitives, the forms translated with to. Esse, to be, is the infinitive of sum. Vidērī belongs to videō, see, but it is not the infinitive in the dictionary entry, vidēre, to see. Vidērī means to be seen, and from that, to seem. It is a passive infinitive. How are the two kinds formed in each conjugation, and how do they complete a verb like mālēbat, he preferred, a past form of mālō, prefer?
 
-An infinitive is the basic, uninflected form of a verb that expresses the action itself. In Latin it has two voices: active, where the subject performs the action, and passive, where the subject receives it. When an infinitive completes the meaning of verbs such as volo (I want), possum (I can), or debeo (I must), it is called a complementary infinitive because it completes the main verb’s sense.
+First, the difference between the two. An infinitive names an action without a person or a tense of its own. Its voice says how the subject relates to that action. In the active voice the subject does the action: laudāre, to praise. In the passive voice the subject receives it: laudārī, to be praised. Cato did not want to be seen as good by others if he was not good. He wanted the thing itself, and the passive vidērī carries the sense of being seen.
 
-The present active infinitive is formed by adding a characteristic ending to the present stem. In the first conjugation the ending is ARE, giving laudare “to praise.” In the second conjugation the ending is ERE, as in monere “to warn.” The third conjugation also uses ERE but with a short e in the stem, producing ducere “to lead.” The fourth conjugation adds IRE, yielding audire “to hear.” Each of these forms is identical for all persons and numbers; the subject is supplied by the governing verb.
+The present active infinitive is a form you already know. It is the second principal part, as the lesson Principal Parts and Verb Stems explained: amāre, monēre, regere, capere and audīre, one for each conjugation and the i-o group.
 
-The present passive infinitive follows a parallel pattern. First-conjugation verbs change ARE to ARI: laudari “to be praised.” Second-conjugation verbs change ERE to ERI: moneri “to be warned.” Third-conjugation verbs replace the active ERE with a long I: duci “to be led.” Fourth-conjugation verbs change IRE to IRI: audiri “to be heard.” Notice that the passive endings are the same across the conjugations except for the third, where the vowel shift marks the voice.
+The present passive infinitive is built from it in two ways. In the first, second and fourth conjugations, the final e of the r-e becomes a long i. So amāre becomes amārī, to be loved, monēre becomes monērī, to be warned, and audīre becomes audīrī, to be heard. The third conjugation, including its i-o verbs, works differently. It drops the whole e-r-e ending and adds a long i directly. So regere becomes regī, to be ruled, capere becomes capī, to be taken, and mittere becomes mittī, to be sent. The first group keeps its long stem vowel, ā, ē or ī, in front of the passive r-i. The third conjugation has no long stem vowel to keep, and its passive is the shortest form of all.
 
-Let us work through a pair of sentences. Puer laudare vult means “The boy wants to praise.” Here laudare is the present active infinitive complementing vult. If we switch to the passive voice we say Puella laudari vult, “The girl wants to be praised.” The only change is the infinitive ending; the main verb vult stays the same. A second example: Milites ducere possunt “The soldiers can lead,” versus Milites duci possunt “The soldiers can be led.” Again the governing verb possunt supplies the subject and tense, while the infinitive supplies the voice.
+Many verbs need an infinitive to complete their meaning, and an infinitive used this way is called a complementary infinitive. Possum, be able, is the commonest: nāvigāre possumus, we can sail. Others are dēbeō, dēbēre, ought or must; cupiō, cupere, desire; incipiō, incipere, begin; and Sallust's mālō, prefer. The complementary infinitive shares the subject of the main verb. If it is a form of be or seem with a describing word, that word agrees with the subject in the nominative. Bonus in Sallust's sentence is nominative because it describes Cato, the subject of mālēbat.
 
-A famous maxim from Publilius Syrus, a Roman writer of short sayings in the first century BCE, shows infinitives at work: Amare et sapere vix deo conceditur — “To love and to be wise is scarcely granted to a god.” Amare is the active infinitive “to love,” sapere the active infinitive “to be wise,” and conceditur is a passive finite verb “is granted.” The sentence shows how infinitives can serve as the subject of a passive verb, a construction we will meet again when we study the accusative-with-infinitive.
+Here is a worked case: both infinitives of one verb, then a pair of sentences. The verb is mittō, mittere, mīsī, missum, send.
 
-When you parse a Latin sentence, first locate the finite verb; then ask whether an infinitive follows a verb of willing, ability, or obligation. If it does, identify its voice by the ending. The active infinitives end in ARE, ERE with a long e, ERE with a short e, and IRE. The passive infinitives end in ARI, ERI, a long I, and IRI. These endings are your reliable signposts. Practice by turning active infinitives into passive ones and back again, and by spotting them in short passages from Caesar or Cicero.
+Step one, take the active infinitive from the second principal part. It is mittere, to send.
 
-Understanding these two infinitive forms prepares you for the next step: the accusative-with-infinitive construction, where a whole clause is reported indirectly. In that lesson we will see how the subject of the infinitive appears in the accusative case while the infinitive itself retains its voice and tense.
+Step two, classify the verb. Mittere has a short e before the r-e, so it is third conjugation.
+
+Step three, form the passive by the third conjugation rule. Drop e-r-e and add a long i: mittī, to be sent.
+
+Step four, use each with dēbent, they must. Mīlitēs epistulam mittere dēbent means the soldiers must send a letter, with epistulam as the object of mittere. Mīlitēs mittī dēbent means the soldiers must be sent. In the passive sentence the soldiers are the ones sent, and there is no object.
+
+Step five, check the subject. In both sentences the subject of dēbent, mīlitēs, is also the subject of the infinitive. That is what makes the infinitive complementary.
+
+Here is the usual mistake: forming the third conjugation passive by analogy with the others. Learners write regerī, mitterī or caperī, adding r-i after the stem as amārī does. Those forms do not exist. The third conjugation drops the e-r-e: regī, mittī, capī. Watch the vowel length too. Regī, with a short e, is to be ruled. Rēgī, with a long e, is to the king, the dative of rēx. In a text without macrons, the sentence must decide.
+
+Now a check. Give the present passive infinitive of dūcō, dūcere, lead; doceō, docēre, teach; and custōdiō, custōdīre, guard. Then translate an invented sentence, Puer laudārī cupit. Answer before going on.
+
+Dūcere is third conjugation, so it drops e-r-e and adds long i: dūcī, to be led. Docēre is second conjugation, so its final e becomes long i: docērī, to be taught. Custōdīre is fourth conjugation, so the same change gives custōdīrī, to be guarded. Puer laudārī cupit means the boy wants to be praised, with laudārī completing cupit and sharing its subject, the boy.
+
+You can now form the present active and passive infinitives of any regular verb and read them as complements of verbs such as possum, dēbeō and cupiō. The same infinitives, with a subject of their own in the accusative, are how Latin reports what someone says or thinks, the subject of the lesson The Accusative with Infinitive Construction.
 
 ## Key ideas
-- The present active infinitive ends in ARE, long ERE, short ERE, or IRE depending on the conjugation.
-- The present passive infinitive ends in ARI, ERI, a long I, or IRI and signals that the subject receives the action.
-- A complementary infinitive completes verbs of wanting, ability, or obligation such as volo, possum, and debeo.
-- The voice of an infinitive is identified solely by its ending; the governing verb supplies person, number, and tense.
-- Mastery of active and passive infinitives is essential for the accusative-with-infinitive construction that follows.
+
+- An active infinitive means to do and a passive infinitive means to be done to, as in laudāre, to praise, and laudārī, to be praised.
+- The present active infinitive is the second principal part, such as amāre, monēre, regere, capere and audīre.
+- The first, second and fourth conjugations form the present passive infinitive by changing the final e to long i, as in amārī, monērī and audīrī.
+- The third conjugation drops e-r-e and adds long i, so the passive infinitives of regō, capiō and mittō are regī, capī and mittī.
+- A complementary infinitive shares the subject of verbs such as possum, dēbeō and mālō, as in Sallust's esse quam vidērī bonus mālēbat about Cato.

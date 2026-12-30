@@ -11,7 +11,7 @@ for errors. Lesson ids, titles and the outline do not change.
 ## Progress
 
 <!-- progress:start -->
-2608 of 3558 written lessons meet standard 1. Cells are lessons at the standard / lessons written.
+2627 of 3558 written lessons meet standard 1. Cells are lessons at the standard / lessons written.
 
 | Subject | Entry level | Upper division | Master's | Recorded by Hadley from the new text |
 |---|---:|---:|---:|---:|
@@ -56,10 +56,10 @@ for errors. Lesson ids, titles and the outline do not change.
 | Biblical Hebrew | 62/62 | - | - | 0/62 |
 | Church History | 66/66 | 0/30 | - | 0/66 |
 | Christian Apologetics | 60/60 | - | - | 0/60 |
-| World Religions | 20/55 | - | - | 0/20 |
+| World Religions | 39/55 | - | - | 0/39 |
 | Engineering Basics | 0/60 | - | - | 0/0 |
 | Electronics | 60/60 | - | - | 0/60 |
-| **All** | **2608/2703** | **0/855** | **-** | **0/2608** |
+| **All** | **2627/2703** | **0/855** | **-** | **0/2627** |
 <!-- progress:end -->
 
 Refresh the table with `python3 -B tools/rewrite.py status --doc`. The record of truth is the `rewrite` entry

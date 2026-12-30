@@ -183,7 +183,7 @@ rules, each tied to the lesson's own wording, respell the suffixes am and an, th
 the preposition be, the pronoun at, me as a form of min, and more uses of the letter he; the English
 words be, an, at, hit, me and he stay English elsewhere. Checks as before: every other subject's
 `speech_segments` unchanged, the m05 to m08 changes read over word by word, and a test pins be, an,
-at, hit and me against their English uses. Modules 9 to 12 will add their forms the same way.
+at, hit and me against their English uses. Modules 9 to 12 (narrative verbs, word order, clauses, Genesis 1 and reading tools) added 189 more forms, among them the vayiqtol verbs such as vayavdel and vayiqra, and a few names from the grammars, Kautzsch as kowtch and Koehler as ker ler. Their context rules catch Hebrew words that are spelled like English ones only in the sentences that use them as Hebrew: the particle she, or as light in rau or gadol, even as stone, bar and var in Psalm 2:12, sham as there, yam, the vowel u, ba and lu. The English words she, or, even, bar and you stay English, and a test pins both. The same comparison of every lesson before and after found no change outside Biblical Hebrew. The tool that makes the first draft of each spelling is tools/hebrew_respell.py; every entry it makes is read by hand before it goes in.
 
 ## Licences (checked 2026-11-29 from the primary sources, by a researcher and an independent verifier)
 

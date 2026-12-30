@@ -54,6 +54,20 @@ class SubjectRespellingTests(unittest.TestCase):
         self.assertIn("I will hit the pause button and be ready at an inn with me.", spoken)
         self.assertEqual(tts.normalise(text, 2, "linguistics"), tts.normalise(text, 2))
 
+    def test_biblical_hebrew_narrative_words_keep_english_words(self):
+        # modules 9 to 12: Hebrew she, or, even, bar and u are read as Hebrew only in their own sentences
+        text = ("Twice the word is a short syllable, she, joined to a verb. The tav prefix marks she, and even, stone, "
+                "is feminine. Bereshit uvein haor. The noun bar sounds as var after a vowel. Ve, or u before the lip letters. "
+                "She said she would stop at the bar or even run, but you know.")
+        spoken = tts.normalise(text, 2, "biblical-hebrew")
+        self.assertIn("a short syllable, sheh, joined", spoken)
+        self.assertIn("marks she, and eh ven, stone,", spoken)
+        self.assertIn("beh reh sheet oo vayn hah ohr.", spoken)
+        self.assertIn("The noun bahr sounds as vahr after a vowel.", spoken)
+        self.assertIn("or oo before the lip letters.", spoken)
+        self.assertIn("She said she would stop at the bar or even run, but you know.", spoken)
+        self.assertEqual(tts.normalise(text, 2, "linguistics"), tts.normalise(text, 2))
+
     def test_other_subjects_and_profile_one_are_unchanged(self):
         plain = tts.normalise(GREEK, 2)
         for subject in (None, "philosophy", "biblical-studies", "no-such-subject"):

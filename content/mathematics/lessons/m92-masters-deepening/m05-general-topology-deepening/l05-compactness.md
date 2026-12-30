@@ -1,0 +1,22 @@
+# Compactness
+
+Compactness is the property that lets infinite arguments be finished finitely. A space $X$ is compact when every open cover has a finite subcover. Closed bounded intervals in $\mathbb{R}^n$ are compact by Heine-Borel; the circle and sphere are compact; open intervals and the whole line are not. This lesson develops compactness, its sequential characterization in metric spaces, and its consequences for continuous functions.
+
+The finite-subcover definition is the working form: for every family of open sets covering $X$, finitely many suffice. Equivalent formulations: every family of closed sets with the finite intersection property has nonempty total intersection; every ultrafilter converges. Closed subsets of compact spaces are compact, continuous images of compact spaces are compact, and arbitrary products of compact spaces are compact by Tychonoff — equivalent to the axiom of choice, and the reason functional analysis can form huge products of disks. Compact Hausdorff spaces are normal, a separation upgrade proved directly from the finite-subcover definition.
+
+In metric spaces, compactness equals sequential compactness: every sequence has a convergent subsequence. The real line case is Bolzano-Weierstrass from the analysis module. Total boundedness plus completeness characterizes compact metric spaces. Consequences for functions are the daily bread: continuous real functions on compact spaces are bounded and attains their bounds (the extreme value theorem generalized), uniformly continuous by Heine-Cantor generalized, and a continuous bijection from a compact space to a Hausdorff space is a homeomorphism, as used in the continuity lesson.
+
+One-point compactification adds a point at infinity to a locally compact noncompact space to make it compact: the sphere is the one-point compactification of the plane by stereographic projection, and the circle of the open interval. Stone-Cech compactification is the maximal Hausdorff compactification, every continuous map into a compact Hausdorff space extending uniquely; it is enormous and mostly a set-theoretic object. Compactness in function spaces: Arzelà-Ascoli characterizing relatively compact families of functions by pointwise boundedness and equicontinuity, the analytic engine behind existence proofs for differential equations and variational problems.
+
+Noncompact phenomena mark the boundary of the theory. $\mathbb{R}$ is not compact: covers by intervals $(-n, n)$ have no finite subcover. The open interval $(0,1)$ is not compact for the same reason at both ends. Properness — preimages of compact sets compact — is the useful weakening for maps between noncompact spaces, ensuring solutions do not escape to infinity.
+
+Compactness converts supremum arguments into attainment arguments throughout analysis. A continuous function on a compact space has bounded range by finite subcover of the preimages of a countable cover of the line by bounded intervals. Uniform continuity follows by Lebesgue's number lemma: for an open cover of a compact metric space there is a positive number such that every set of smaller diameter lies in some cover element, and continuity at each point supplies such a cover with oscillation control. These two corollaries — boundedness and uniform continuity — are the most-used compactness facts in applications. Closed subspaces inherit compactness, and compact subsets of Hausdorff spaces are automatically closed, which is why compactness arguments pair so naturally with separation hypotheses in existence proofs throughout analysis.
+
+For practice, students should prove $[0,1]$ is compact by the bisection argument: given an open cover, bisect and choose a half not finitely coverable, iterating to a point in no cover set, contradiction. They should show the circle is compact as a continuous image of $[0,1]$ under $t \mapsto e^{2\pi i t}$. Finally, they should prove a continuous real function on a compact space attains its supremum, using sequential compactness in metric spaces or finite subcovers in general.
+
+## Key ideas
+- Compact means every open cover has a finite subcover.
+- In metric spaces compactness is sequential compactness: bound plus completeness via total boundedness.
+- Continuous images and closed subsets of compact spaces are compact; products are compact (Tychonoff).
+- Continuous functions on compact spaces are bounded, attain extrema, and are uniformly continuous.
+- One-point compactification adjoins infinity; proper maps are the noncompact analogue.

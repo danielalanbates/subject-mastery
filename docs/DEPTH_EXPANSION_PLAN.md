@@ -1,7 +1,7 @@
 <!-- Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. help@batesai.org -->
 # Depth Expansion Plan: from survey catalog to full degree coverage
 
-Date: 2026-12-30. Status: pilot in progress (mathematics, measure theory).
+Date: 2026-12-30. Status: mathematics modules m01-m07 drafted, registered, and narrated (56 lessons); statistics and remaining mathematics modules next.
 
 ## Why
 

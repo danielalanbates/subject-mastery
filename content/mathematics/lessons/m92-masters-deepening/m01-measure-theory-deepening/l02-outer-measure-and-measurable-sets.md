@@ -18,7 +18,7 @@ Two computations fix the ideas. The middle-thirds Cantor set has outer measure z
 
 ## Key ideas
 - Outer measure is defined on all sets by interval covers; it is monotone and countably subadditive but not yet additive.
-- A set is measurable when it splits every test set without loss of outer measure: $\mu^*(A) = \mu^*(A \cap E) + \mu^*(A \cap E^c)$.
-- The measurable sets form a sigma-algebra on which outer measure is countably additive.
+- A set is measurable when splitting every test set along it causes no loss of outer measure.
+- The measurable sets form a sigma-algebra, and outer measure is countably additive on them.
 - Lebesgue measurable properly extends Borel measurable, and every subset of a null set is measurable with measure zero.
 - Countable sets and the Cantor set have measure zero; the irrationals in $[0,1]$ have measure one.

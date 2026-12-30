@@ -2,7 +2,7 @@
 
 Sculpture materials techniques bronze marble wood ivory clay casting carving modeling. Students should define sculptural processes subtractive additive techniques. Graduate sculptural technicians should master lost wax bronze casting. Techniques lessons should connect marble carving pointing machines clay modeling. Materials should be analyzed through patinas chiseling tool marks armatures foundries.
 
-Bronze casting lost wax cire perdue moulds cores. Students should trace foundries founders wax models chasing patinas. Students should examine marble quarrying Carrara blocks sawing roughing. Graduate founders should master castings bronzes marbles quarries. Sculpture lessons should close bronze before marble paragraphs treat marble following carving following pointing following following contexts following themes following module following sequence following technical following art following history following technical following art following history following practice following final lesson themes following sequence following.
+Bronze casting by the lost-wax process uses moulds and cores. Students should trace foundries founders wax models chasing patinas. Students should examine marble quarrying, blocks from Carrara, sawing, and roughing. Graduate founders should master castings, bronzes, marbles, and quarries. Sculpture lessons should close with bronze before marble, treating marble carving and pointing in technical art history practice through the final lesson themes and sequence.
 
 Marble carving pointing bozzetto models drilling polishing. Students should study wood carving polychromy gilding joinery panels. Students should analyze ivory bone carving materials handles. Graduate carvers should master carvings marbles woods ivories. Materials lessons students should close marble before woods paragraphs treat woods following polychromy following following contexts following themes following module following sequence following curatorial following museum following studies following next module themes following sequence following.
 
@@ -34,7 +34,7 @@ Students should also test patina samples chemically. Surface chemistry guides cl
 
 
 ## Key ideas
-- Lost wax bronze casting cire perdue moulds cores foundries chasing patinas finishing.
+- Lost-wax bronze casting uses molds and cores, with foundries chasing patinas in finishing.
 - Marble Carrara quarrying pointing bozzetto drilling polishing wood polychromy gilding joinery.
 - Ivory bone clay modeling armatures terracotta kilns firing tool marks surfaces.
 - Edition posthumous casts authorship ontology replication foundry visits studio knowledge.

@@ -14,7 +14,7 @@ For practice, students should define hermeneutic circles whole parts anticipatio
 
 They should analyze Heidegger fore structures understanding fore habe fore sight fore conception structures Dasein entity disclosures interpretations possibilities projections entities encounters structures fore understanding Dasein fore structures Heidegger analyses interpretations circles wholes parts texts anticipations projections completeness fore revisions anticipations cycles.
 
-Discussion should address Gadamer rehabilitation prejudices prejudgments validities historical consciousness enabling conditions understandings prejudices judgments provisional anticipations judgments fore prejudices types judgments prejudgments historically effected consciousnesses Bewusstsein wirkungsgeschichtliches judgments fore prejudices provisional biases.
+Discussion should address Gadamer's rehabilitation of prejudice and prejudgment, the validity of historical consciousness as enabling conditions of understanding, provisional anticipations of meaning, and historically effected consciousness.
 
 That exercise teaches philosophical hermeneutics Gadamerian dialogue analysis hands-on.
 

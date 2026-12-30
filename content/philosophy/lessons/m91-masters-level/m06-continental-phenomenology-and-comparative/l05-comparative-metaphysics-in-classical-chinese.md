@@ -14,7 +14,7 @@ For practice, students should define Dao Laozi chapters metaphysical sources gen
 
 They should analyze wu wei nonaction efforts naturalness spontaneity self so ziran skillful actions effortless actions rulership noninterferences counsels rulership nonintervention actions effortless skillful spontaneity naturalness wu wei efforts nonactions counsels governmental noninterference rulership.
 
-Discussion should address qi li metaphysical concepts Neo Confucian Zhu Xi principle mind natures li reason patterns qi material endowments temperaments natures humanities metaphysical systems dualisms li qi Zhu Xi Wang Yangming heart mind xin natures benevolence innateness moralities learnings sage metaphysical theories Confucian dualisms principle reason material temperaments qi li patterns substrates psychophysical forces energies vital qi concepts.
+Discussion should address qi and li as metaphysical concepts in Neo-Confucian systems: Zhu Xi grounds principle in reason patterns while qi supplies material endowments and temperaments, and Wang Yangming locates principle in heart-mind nature and innate benevolence.
 
 That exercise teaches comparative Chinese metaphysics analysis hands-on.
 
@@ -24,7 +24,7 @@ Students should also examine Chan Huayan Tiantai through sudden enlightenments B
 
 ## Key ideas
 - Comparative metaphysics Chinese classical concepts metaphysical Dao qi li taiji polarities yin yang correlative cosmologies traditions Confucian Daoist Buddhist syntheses metaphysics Chinese classical concepts.
-- Dao way metaphysical sources generative origins unnamed nameless mothers things ten thousand generated processes naturalness ziran spontaneity wu wei nonforcive actions de powers virtues concepts Dao Laozi.
+- Daoist metaphysics treats the Dao as a generative source, unnamed and nameless, mother of the ten thousand things, with naturalness and spontaneity, wu wei non-forcing action, and de as powers and virtues in Laozi's concepts.
 - Qi energies vital forces materials psychophysical substrates principles patterns li structures orders configurations humans earth heaven taiji ultimate supreme polarities yin yang complementarities correlative cosmologies concepts metaphysical qi li.
 - Confucian virtues ren benevolence yi righteousness li rituals roles relations hierarchies families states orders kingship benevolence humaneness propriety ritual relationships responsibilities hierarchies family states persons exemplary junzi sagehood cultivation virtues Confucian.
 - Buddhist Chinese syntheses Chan enlightenments sudden natures Buddha original purities interpenetration Huayan phenomena affairs principles li shi Tiantai classifications doctrines Lotus teachings expedient means upayas systems Mahayana Chinese metaphysics developments.

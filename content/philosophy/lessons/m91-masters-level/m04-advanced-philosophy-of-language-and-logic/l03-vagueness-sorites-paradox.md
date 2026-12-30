@@ -25,6 +25,6 @@ Students should also examine supervaluation admissibility through precisificatio
 ## Key ideas
 - Vagueness predicates vague borderline cases heaps bald tolerance principles sorites series removals grains paradoxes logical tolerance induction premises premises tolerance paradox sorites.
 - Sorites paradox arguments series tolerance premises heaps grains removals inductions inferences valid seeming tolerance principles predicates heapness preserves grains adding baldness hairs counts conclusions paradoxical heaps no bald nobody.
-- Supervaluationism Fine Van Fraassen semantics precisification admissible sharpenings precisifications extensions predicates vague complete supertruth sentences true all precisifications admissible false all superfalse otherwise indeterminate borderline cases.
+- Supervaluationism from Fine and van Fraassen gives semantics of admissible sharpenings and precisifications, with extensions where vague predicates are completely supertrue or superfalse and otherwise borderline.
 - Epistemicism Williamson thesis sharp boundaries predicates vague cutoffs unknown locations ignorance explanations margins error principles knowledge conditions safety thresholds sharp heaps bald heights cutoffs.
 - Fuzzy logics degree theories valued many systems logics degrees truth intervals [0,1] membership functions predicates vague baldness heights colors membership degrees functions predicates vague.

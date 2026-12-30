@@ -39,6 +39,6 @@ Students should also debate Pythagorean legend evidence seminar wise. Source ske
 ## Key ideas
 - Pythagorean monochord ratios octave fifth fourth Greek genera tetrachords systems.
 - Boethius quadrivium classifications musica mundana humana instrumentalis translations.
-- Guido staff notation lines spaces hexachord solmization ut re mi mutations hand.
+- Guido of Arezzo put staff notation on lines and spaces, with hexachord solmization singing ut, re, and mi through hand-guided mutations.
 - Myth evidence source criticism founder legends tuning intonation practical mathematics.
 - Islamic Al Farabi Ibn Sina transmissions chant neumes phrasing pedagogy lessons.

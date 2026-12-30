@@ -1,6 +1,6 @@
 # Rameau, Weber, and Functional Harmony
 
-Rameau Weber functional harmony fundamental bass thoroughbass corps sonore. Students should define Rameau fundamental basses corps sonore. Graduate historians should master Rameau Generation harmonique treatise. Harmony lessons should connect Weber Gottfried tonalities functions Umdeutungen. Functional should be analyzed through Riemann extensions Funktionsharmonie systems later.
+Functional harmony theory grounds harmony in the fundamental bass and thoroughbass, derived from the resonant body. Students should define the fundamental bass and the corps sonore tradition. Graduate historians should master the Generation harmonique treatise. Harmony lessons should connect Weber Gottfried tonalities functions Umdeutungen. Functional should be analyzed through Riemann extensions Funktionsharmonie systems later.
 
 Fundamental basses Rameau corps sonore resonating bodies harmonics. Students should examine thoroughbass continuo figured practices realizations. Students should trace Weber Tonsetzungen tonalities functions progressions. Graduate functionalists should master Rameaus Webers thoroughbasses functions. Rameau lessons should close Rameau before Weber paragraphs treat Weber following following contexts following themes following module following sequence following history following music following theory following historiography following riemann following schenker following german following tradition following next lesson themes following sequence following.
 

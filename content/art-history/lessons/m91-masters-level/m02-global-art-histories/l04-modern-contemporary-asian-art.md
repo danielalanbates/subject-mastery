@@ -30,7 +30,7 @@ Students should also read Asian art journals in translation. Regional scholarshi
 
 
 ## Key ideas
-- Meiji Nihonga Yokoyama Taikan ink revivals Gutai postwar avant gardes happenings Japan.
+- Meiji-era Nihonga ink revivals led by Yokoyama Taikan, and postwar Gutai avant-garde happenings in Japan.
 - Chinese avant gardes Stars Cultural Revolution scars installations cynical realism Pop.
 - India Bengal School Progressive Artists Indian modernisms Southeast Asian scenes.
 - Biennial circuits fairs markets collectors mobility Tokyo Paris New York networks.

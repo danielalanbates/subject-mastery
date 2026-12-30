@@ -175,7 +175,15 @@ profile pairs in other subjects unchanged (compared against the previous `tts.py
 `pipeline/tests/test_respell.py` pins the letter he against the pronoun. Not heard yet: no voice or
 speech recognition was available in the workspace, so render a few Hebrew pages and listen before the
 subject is re-narrated, above all for kh (the voice may say a plain k) and for the stress, which the
-respelling does not mark. Modules 5 to 12 will add their forms under their own dated comment.
+respelling does not mark. **Modules 5 to 8** (2026-12-30) added about 340 forms under their own dated
+comment: the stem names (qal "kahl", niphal "nif ahl", piel "pee ell", pual "poo ahl", hiphil "hif eel",
+hophal "hof ahl", hitpael "heet pah ell"), paradigm forms, pronoun and preposition suffixes, and the
+diphthongs ei "ay" (divrei "deev ray", beit "bayt") and ai "eye" (avotai "ah voh tie"). New context
+rules, each tied to the lesson's own wording, respell the suffixes am and an, the Hitpael syllable hit,
+the preposition be, the pronoun at, me as a form of min, and more uses of the letter he; the English
+words be, an, at, hit, me and he stay English elsewhere. Checks as before: every other subject's
+`speech_segments` unchanged, the m05 to m08 changes read over word by word, and a test pins be, an,
+at, hit and me against their English uses. Modules 9 to 12 will add their forms the same way.
 
 ## Licences (checked 2026-11-29 from the primary sources, by a researcher and an independent verifier)
 

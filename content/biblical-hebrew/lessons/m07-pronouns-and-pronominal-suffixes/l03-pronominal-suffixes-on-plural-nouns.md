@@ -1,23 +1,40 @@
 # Pronominal Suffixes on Plural Nouns
 
-Imagine you are holding a set of keys. In English, you would simply say "my keys." The word "keys" is plural, and the possessive "my" remains unchanged. In Biblical Hebrew, however, the structure is much more dynamic. When we attach a pronominal suffix to a noun, the noun itself undergoes a transformation. In our last lesson, we looked at how these suffixes attach to singular nouns. Today, we move to the plural, where the noun’s form shifts to accommodate the suffix, creating a distinct grammatical bridge between the noun and the owner.
+First Samuel chapter three, verse nineteen, sums up the young prophet's reputation. The King James Version reads, And Samuel grew, and the LORD was with him, and did let none of his words fall to the ground. His words is devarav. The previous lesson built devaro, his word, with the suffix o. Here the ending is av, written with a yod and a waw, and the yod is not pronounced at all. Why should a silent letter appear in his words, and what does it tell a reader?
 
-To understand how this works, we must first recognize that pronominal suffixes are attached to the construct form of the noun. In Hebrew, when a noun is in the status constructus, or the construct state, it is linked to what follows it—in this case, the suffix.
+The yod is the sign of a plural noun with a suffix. When a masculine plural noun such as devarim, words, takes a possessive suffix, its ending im drops away, and the suffixes attach through a vowel and a yod. That yod is a remnant of an old plural ending, ai, which still survives as the ei of the bound form divrei, words of, as the lesson The Absolute and Construct States explains. The result is a second set of suffixes, used on plural nouns.
 
-Take the masculine plural noun susim, meaning "horses." The ending "im" marks the plurality. If you want to say "my horses," you cannot simply tack the suffix onto the end of that "im." Instead, the Hebrew language requires the noun to drop its plural ending and replace it with the construct ending. For masculine plural nouns, this construct ending is a yod, pronounced with an "ay" or "ey" sound depending on the suffix. This yod acts as a structural anchor. It signals to the reader that the noun was originally plural, even though the "im" ending has vanished.
+Here they are on devarim. Devarai, my words, with ai. Devarekha, your words, speaking to one man, with ekha. Devarayikh, your words, speaking to one woman, with ayikh. Devarav, his words, with av. Devareha, her words, with eha. Then the plural owners. Devareinu, our words, with einu. Divreikhem, your words, speaking to men, and divreikhen, speaking to women. Divreihem, their words, of men, and divreihen, of women.
 
-Let’s look at the mechanics of this shift. If we take the word susim and want to attach the first-person singular suffix, we get the form susay. The "im" ending is removed, replaced by the construct yod, and the suffix is attached. This yod is a vital marker. With other suffixes the vowel before the yod changes, as in susekha, meaning your horses, but the yod remains.
+Hold onto the ten plural-type suffixes: ai, ekha, ayikh, av, eha, einu, eikhem, eikhen, eihem and eihen. Each one is written with a yod, and that yod marks the noun as plural even where it is silent. Each one also echoes its singular partner from the previous lesson: i becomes ai, kha becomes ekha, o becomes av, enu becomes einu, khem becomes eikhem, am becomes eihem. If you know one set, you can predict the other, because the plural set is broadly the singular set with a vowel and a yod placed in front, though a few vowels shift on the way, as ah becomes eha.
 
-Feminine plural nouns follow a different, though equally logical, path. Recall that feminine plurals typically end in "ot," as in the word susot, meaning "mares." When we add a suffix to a feminine plural, the "ot" ending is not replaced; it is kept. We append the suffix after the "ot," using the same yod-bearing endings that masculine plural nouns take. For example, if we want to say "my mares," we take susot and add the suffix, resulting in susotay. The "ot" remains visible, providing a clear marker that the noun is feminine and plural.
+Two details explain the vowels. First, the four heavy suffixes, eikhem, eikhen, eihem and eihen, attach to the bound form divrei, not to devar, so the noun shrinks further, from devarim to divrei. The same shrinking happens whenever a noun is bound to another, and the lesson Vowel Reduction in Construct Chains explains its rules. Second, feminine plural nouns keep their ot and then add the same plural-type suffixes. Mitsvah, commandment, has the plural mitsvot, and my commandments is mitsvotai, with ot and then ai.
 
-You might notice that the noun stem often changes when these suffixes are added. This is due to vowel reduction. When a suffix is added to a plural noun, the stress of the word shifts. Because the noun is no longer in its absolute form, the vowels within the stem often shorten or reduce to accommodate the new length of the word. For example, consider the word devarim, which means "words." When we add a third-person masculine singular suffix, the word becomes devarav. The original vowels of the stem adjust to the new rhythmic structure of the word. The yod remains the signature of the masculine plural construct state, while the suffix "av" tells you who the owner is.
+That second detail settles a question that might otherwise puzzle you. The suffix set follows the plural, not the gender. A masculine noun with a feminine-looking plural, such as av, father, whose plural is avot, takes the same pattern: avotai, my fathers. The lesson Singular, Plural, and Dual Forms warned that the plural ending does not settle the gender. It does, however, settle which suffixes come next. The same plural-type set also appears on a few prepositions, as the lesson Pronominal Suffixes on Prepositions shows with elav, to him, which looks like a plural noun but means nothing plural.
 
-As you encounter these in your reading, look for that telltale yod. It is the hallmark of a masculine plural noun in a possessive state. If you see an "ot" followed by a suffix, you are almost certainly looking at a feminine plural. While it takes time to memorize the specific vowel shifts for each person, the underlying logic remains constant. Once you master the way these suffixes sit upon the plural construct base, you will find that you can unlock the meaning of complex phrases with much greater speed and confidence.
+Here is a worked case from First Kings chapter nineteen, verse four. Elijah, fleeing into the wilderness, sits under a juniper tree and says, in the King James Version, O LORD, take away my life; for I am not better than my fathers. The Hebrew for than my fathers is meavotai.
 
-We have now seen how these suffixes interact with both singular and plural nouns. This foundation allows us to shift our focus from nouns to actions. In our next lesson, we will explore how these same pronominal suffixes attach directly to verbs to indicate the direct object of an action.
+Step one, remove the preposition. Me is min, from, joined to the word, and before the aleph it takes e, as the lesson Comparative and Superlative Formations showed with meari. That leaves avotai.
+
+Step two, find the suffix. The ending ai is the plural-type my.
+
+Step three, find the plural. Before the suffix stands ot, so the noun is a plural in ot.
+
+Step four, find the singular. Avot is the irregular plural of av, father.
+
+Step five, read the whole. Min after the adjective tov, good, makes a comparison, so lo tov anokhi meavotai is I am not better than my fathers.
+
+Here is the usual mistake: hearing a plural suffix as a singular one because the yod is silent. Devarav and devaro differ only in their last sound, av against o, and devarekha and devarkha only in the vowel before kha. Train the ear on the pairs, i against ai, o against av, kha against ekha, and a reader will not lose a whole plural.
+
+Now a check. Psalm ninety, verse twelve, begins in the King James Version, So teach us to number our days. Our days is yameinu. Is the noun singular or plural, and how do you know? Answer before going on.
+
+It is plural. The suffix is einu, the plural-type our, written with a yod, and the stem yam is the plural stem of yamim, days, which the lesson Irregular and Segholate Noun Formations listed as the plural of yom. Our day, singular, would be built on yom instead.
+
+You can now attach the plural-type suffixes to masculine and feminine plurals, explain the silent yod, and tell devaro from devarav by ear.
 
 ## Key ideas
-- Pronominal suffixes are added to the construct form of the noun, which often results in vowel reduction within the noun stem.
-- Masculine plural nouns drop their "im" ending and use a yod construct ending before adding a pronominal suffix.
-- Feminine plural nouns retain their "ot" ending when a pronominal suffix is attached.
-- The yod found in masculine plural construct forms functions as a structural marker to indicate that the noun is plural.
+- Plural nouns take a second set of suffixes, ai, ekha, ayikh, av, eha, einu, eikhem, eikhen, eihem and eihen, each written with a yod.
+- The yod is a remnant of an old plural ending ai, the same one seen in the bound plural divrei, words of.
+- The heavy suffixes join the bound form, so devarim gives divreikhem, your words, and divreihem, their words.
+- Feminine plurals keep their ot and add the same set, as mitsvot gives mitsvotai, and so does a masculine plural in ot, as avot gives avotai.
+- Devaro, his word, and devarav, his words, differ only in their last sound, so the ear must catch o against av.

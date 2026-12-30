@@ -1,25 +1,40 @@
 # Direct Object Suffixes on Verbs
 
-Imagine you are reading a story and you encounter a simple sentence. You see a verb, like "he kept," followed by a word that tells you exactly who was kept. In English, we use separate pronouns like "him" or "them" to make this clear. Hebrew, however, works differently. Instead of adding a separate word, the language acts like a magnet, pulling the pronoun directly into the body of the verb itself. This process creates a single, compact word that functions as both the action and the object receiving that action.
+In Genesis chapter four, verse fourteen, Cain, sent away after killing his brother, fears for his life. The King James Version gives his last words as, every one that findeth me shall slay me. Shall slay me is a single Hebrew word, yahargeni. The yod prefix and the root he, resh, gimel, to kill, make the imperfect, he will kill, as the lesson The Qal Imperfect Conjugation taught. The ending ni is me. On a noun the previous lessons heard my as i. Why does me on a verb need an n, and how do the other object pronouns attach?
 
-In our previous lesson, we looked at how pronominal suffixes attach to plural nouns to show possession. You learned how to turn the word for "words" into "my words" or "his words" by adding a specific ending. Today, we are applying that same logic to verbs. When we want to say "he kept me" or "she loved us," we take the conjugated verb and attach a direct object suffix to the end. This is a highly efficient way of speaking, and once you recognize the pattern of these suffixes, you will find that you can decode complex sentences much more quickly.
+A direct object suffix is a short pronoun attached to a verb to name the person or thing the action falls on. The set is close to the possessive set you already know, with one important difference. Here it is in order. Ni, me. Kha, you, speaking to one man. Ekh, you, speaking to one woman. Hu or o, him. Ha or ah, her. Nu, us. Khem and khen, you, to men and to women. Am or m, them, of men, and an or n, them, of women. The difference is the first person. My on a noun is i, but me on a verb is ni. Grammars explain the n as part of an older form of the pronoun, but the practical rule is simple: ni on a verb is me.
 
-Let us look at how this works with a simple transitive verb. Take the root that means to keep or guard, which is spelled with the consonants Shin, Mem, and Resh. If we want to say "he kept," we use the form "shamar." Now, suppose we want to say "he kept me." We take that "shamar" base and add a suffix that represents the first-person singular. The resulting word becomes "shemarani." Notice how the first vowel, the long ah sound, reduces to a short, barely audible vowel sound known as a shewa. The suffix "ni" is then fused to the end. The core meaning of the action remains, but the object is now built into the word itself.
+Put the set on the Qal perfect shamar, he kept. Shemarani, he kept me. Shemarkha, he kept you, speaking to one man. Shemaro, he kept him. Shemarah, he kept her. Shemaranu, he kept us. Shemaram, he kept them. Notice what happened to the verb. The suffix takes the stress, so the first a, now far from it, shrinks to a fleeting vowel, just as the heavy endings tem and ten shrank shemartem. A vowel often comes in to link the verb and the suffix, as the a of shemarani and shemaranu does. Hold onto shemarani, shemaro and shemaram.
 
-We also see this pattern in the imperfect conjugation, which often refers to ongoing or future actions. For example, the word "yishmereni" means "he will keep me." Here, the suffix attaches to the imperfect form of the verb. You will notice that the vowel patterns shift to accommodate the suffix, a common feature of Hebrew morphology.
+The imperfect takes the same suffixes, usually with a linking e. Yishmereni is he will keep me. Psalm forty-one, verse two in English Bibles, says that the LORD will preserve him, and preserve him is yishmerehu, with the linking e and hu. Some suffixes join the imperfect without a linking vowel, keeping more of the base, as the worked case shows.
 
-It is important to remember that these suffixes are not random additions. They follow consistent patterns that correspond to the person, gender, and number of the object. Because the Hebrew verb is already conjugated to show who performed the action, adding these suffixes creates a very precise statement. You are essentially packing a subject, an action, and an object into one single phonetic unit.
+There is a second way to say the same thing. Hebrew has a small word, et, that marks a definite direct object, and it too can carry a suffix. With a suffix its vowel becomes o: oti, me, oto, him, otah, her, otanu, us, otam, them. For you, speaking to men, it keeps e: etkhem. The verse the lesson The Qal Perfect Conjugation parsed, Joshua chapter twenty-two, verse two, continues all that Moses the servant of the LORD commanded you, and you there is etkhem. Shemaro and shamar oto both mean he kept him. Writers choose between them for rhythm and emphasis, and et with a suffix is common when the object is stressed or the verb already carries its own endings.
 
-There is also an alternative way to express a direct object in Hebrew. Instead of attaching a suffix to the verb, you can use the direct object marker "et" followed by a pronominal suffix. For instance, you might see the form "oti," which functions as "me" when it serves as the direct object of a verb. This particle acts as a bridge, allowing the speaker to keep the verb and the object separate while still maintaining clarity. Scholars often discuss whether the choice between a verbal suffix and the "et" particle carries subtle nuances in emphasis, but both are standard ways to express the same grammatical relationship.
+Here is a worked case from Psalm one hundred twenty-one, verse seven, which says in the King James Version, The LORD shall preserve thee from all evil. Shall preserve thee is yishmorkha.
 
-When you attach a suffix, the stress of the word might shift, or the vowels within the verb might shorten to accommodate the new length of the word. Think of it like adding a weight to one end of a balanced scale. The rest of the structure has to adjust its position to maintain balance. As you practice reading these forms aloud, pay close attention to where the accent falls.
+Step one, read the prefix. Yod with i marks the imperfect, third person masculine singular, he will.
 
-One challenge learners often face is distinguishing between a suffix that shows possession and one that shows a direct object. While the suffixes look very similar, the context of the sentence is your primary guide. If a suffix is attached to a noun, it is possessive. If that same suffix is attached to a verb, it is the object receiving the action. By asking this simple question, you can navigate these forms with confidence.
+Step two, find the root. Shin, mem, resh, to keep.
+
+Step three, find the ending. Kha is you, speaking to one man.
+
+Step four, decide what the suffix does. It stands on a verb, so it is the object, not a possessor: he will keep you.
+
+Step five, check the base. Before kha the verb keeps an o sound, yishmor and then kha, with no linking vowel, the form some suffixes take.
+
+Step six, place the subject. The LORD, named in the verse, is the subject, and the psalm addresses the listener one to one with thee.
+
+Here is the usual mistake: confusing shamerah with shemarah. Shamerah, with the stress on its ending and the vowel order a, e, a, is she kept, the perfect from module five. Shemarah, with e first, is he kept her, the bare verb with an object suffix. The difference is who acts. Listen to the first vowel. A first a and no object is the woman acting. A first fleeting e and a final ah is the woman acted upon. The final h of the object form is sounded and marked with a dot in the he, the same dot as in susah, her horse.
+
+Now a check. Psalm sixteen, verse one, opens in the King James Version, Preserve me, O God: for in thee do I put my trust. Preserve me is shomreni. What form of shamar carries the suffix, and what does the suffix mean? Answer before going on.
+
+The base is the imperative shemor, keep, from the lesson Imperative and Volitional Forms. With the suffix eni its first vowel becomes a short o and the second shrinks, giving shomreni. The ending ni is me, the object of the command: keep me.
+
+You can now attach object suffixes to a perfect and an imperfect, use et with a suffix as the other way to mark an object, and tell shamerah from shemarah.
 
 ## Key ideas
-
-- Direct object suffixes attach to verbs to indicate the person or thing receiving the action.
-- When suffixes are added to the perfect verb, internal vowels often undergo reduction, such as the change from a long vowel to a shewa.
-- Direct object pronouns can be expressed either by attaching a suffix to the verb or by using the direct object marker "et" with a suffix.
-- These suffixes appear in both the perfect and imperfect verb conjugations, allowing for precise expression of tense and agency.
-- Context is the most reliable tool for distinguishing whether a suffix indicates possession on a noun or an object on a verb.
+- Object suffixes on verbs are ni, kha, ekh, hu or o, ha or ah, nu, khem, khen, am and an, close to the possessive set except that me is ni, not i.
+- On the perfect shamar they give shemarani, he kept me, shemaro, he kept him, and shemaram, he kept them, with the first vowel shrunk before the suffix.
+- On the imperfect they often take a linking e, as in yishmereni, he will keep me, though yishmorkha, he shall preserve thee, joins directly.
+- The object marker et can carry the same suffixes, as oto, him, and etkhem, you, so shemaro and shamar oto both mean he kept him.
+- Shamerah means she kept, while shemarah means he kept her, so the first vowel shows whether the woman acts or is acted upon.

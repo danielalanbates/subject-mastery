@@ -1,27 +1,44 @@
 # Complex Multi-Noun Construct Chains
 
-Imagine you open a biblical narrative and meet the phrase the house of the king of Israel. In English each noun is linked by the little word of. In Biblical Hebrew the same idea is compressed into a single string of words, called a construct chain, or smikhut, where each noun leans on the next. In this lesson we will see how three, four, or more nouns bind together, how definiteness is expressed, and how adjectives, prepositions, and pronominal suffixes behave around the chain.
+The book English Bibles call Chronicles has a Hebrew name of two words, divrei hayamim, the words of the days, which means the events of the times. The English name goes back to Jerome, who suggested near the end of the fourth century CE that the book could be called a chronicle of the whole sacred history. First Kings chapter fourteen, verse nineteen, says that the acts of Jeroboam are written in the book of the chronicles of the kings of Israel, in the King James Version. The Hebrew is sefer divrei hayamim lemalkhei yisrael. That is five nouns with one small preposition among them. How does a reader know which noun belongs to which?
 
-In the previous lessons we learned that a construct chain makes the first noun depend on the second, and that the last noun stands in the absolute state. A longer chain simply repeats the pattern. Every noun except the last is in the construct state, and the last noun is absolute. The Hebrew for the house of the king of Israel is beit melekh Yisrael. Beit is a construct noun, melekh is a construct noun, and Yisrael, the proper name, is absolute.
+The answer is that a construct chain can be longer than two nouns, and the rules for a pair simply repeat. The lesson The Absolute and Construct States bound two nouns. The lesson Vowel Reduction in Construct Chains showed how the bound noun shrinks, and the lesson Definiteness Rules in Construct Relationship showed that the last noun decides the definiteness of the pair. A chain of three or four nouns follows the same three rules. Every noun except the last stands in the construct state. The last noun stands in the absolute state. And the last noun decides definiteness for every noun in the chain.
 
-The first rule of a chain is that it cannot be interrupted. Nothing can stand between a construct noun and the noun that follows it. No article, no adjective, no preposition, and no other word can be slipped into the middle. The members are bound together as one unit, and that is why the grammar of the chain is so regular.
+So sefer divrei hayamim reads link by link. Sefer, book, is a construct noun whose form does not change. Divrei, words of, is the construct of devarim. Hayamim, the days, is absolute and carries the article. Because the last noun is definite, the whole chain is definite: the book of the words of the days. Then the preposition le begins a new phrase, belonging to the kings of Israel, with malkhei, kings of, bound to yisrael. Hebrew often uses le in this way to attach another noun rather than make a chain longer still.
 
-The second rule concerns definiteness. A construct noun never takes the definite article. Instead, the definiteness of the last noun passes back through the whole chain. If the last noun is a proper name, such as Yisrael, it is definite by nature, so the entire chain is definite. That is why beit melekh Yisrael is normally translated the house of the king of Israel, with the in both places, even though no article appears in the Hebrew. English may sometimes need a different rendering when the context points to an unspecified king, but the Hebrew grammar treats the chain as definite. If the last noun is a common noun, the article goes on that last noun only. For example, beit melekh ha-ir means the house of the king of the city. Remove the article from the last noun, and the whole chain becomes indefinite: a house of a king of a city.
+Why does a chain hold together so tightly? Because each bound noun loses its own main stress and leans on the next, so the whole chain is spoken almost as one long word. That explains four practical rules.
 
-The third rule concerns adjectives. An adjective that describes one of the nouns cannot be placed in the middle of the chain. It comes after the last noun. This means a reader must decide which noun it describes, and agreement helps. The adjective matches its noun in gender, number, and definiteness, so a feminine adjective at the end of a chain of masculine nouns would belong to a feminine noun, if there is one. When several nouns match, the context decides. An adjective meaning great placed after beit melekh Yisrael could describe the house or the king, and only the context tells us which.
+First, nothing comes between the links. No article, no adjective and almost never any other word stands inside a chain.
 
-The fourth rule concerns prepositions. An inseparable preposition such as le, meaning to or for, attaches to the first noun of the chain. Levet melekh Yisrael means to the house of the king of Israel. The preposition does not break the chain; it simply prefixes the first construct noun, which remains in its reduced form.
+Second, a preposition or the conjunction waw attaches to the first noun, since it governs the whole chain. In al sefer divrei hayamim, upon the book of the chronicles, the preposition al stands before sefer.
 
-The fifth rule concerns pronominal suffixes. A noun that carries a possessive suffix is already definite and complete, so it cannot be in the construct state. That means a suffix closes a chain. It stands on the last noun, as in beit malki, the house of my king, where the suffix is attached to the final noun. You cannot put a suffix on a noun in the middle of a chain and then keep going.
+Third, an adjective must wait until the chain ends. It then agrees in gender, number and definiteness with the noun it describes, which may be any noun in the chain. In divrei hamelekh hatovim, the plural adjective hatovim, good, can only describe divrei, the words, so the phrase means the good words of the king.
 
-Longer chains work the same way. A familiar example is the Hebrew name of the book of Chronicles, Divrei ha-Yamim, which means the events of the days. A longer phrase, sefer divrei ha-yamim, means the book of the events of the days. There are three nouns here: sefer, divrei, and yamim. Sefer and divrei are in the construct state, and only the last noun, yamim, carries the article.
+Fourth, a pronoun suffix can attach only to the last noun. English puts my at the front of a phrase like my days of service, but Hebrew must put the suffix at the end, on the last noun.
 
-When you meet a long string of nouns, first find the final noun. It is the one that is absolute and that carries the article, the suffix, or the proper name. Then work backward, marking each earlier noun as construct. Look for adjectives at the end, and use agreement to decide which noun they describe. Remember that inseparable prepositions attach only to the first noun and do not interrupt the chain.
+Here is a worked case from Genesis chapter forty-seven, verse nine. Jacob tells Pharaoh that his own years are few and evil, and, in the words of the King James Version, have not attained unto the days of the years of the life of my fathers in the days of their pilgrimage. The Hebrew for the days of the years of the life of my fathers is yemei shenei chayei avotai.
 
-Mastering these principles lets you untangle dense phrases that appear throughout the Hebrew Bible, from legal formulas to narrative descriptions. In the next lesson we will turn to the mechanics of the waw-consecutive imperfect, the verbal form that drives narrative time forward. Understanding multi-noun construct chains will make those passages much clearer, because the nominal background will already be parsed.
+Step one, mark the construct forms. Yemei is the construct of yamim, days. Shenei is the construct of shanim, years. Chayei is the construct of chayim, life, a noun that is plural in form.
+
+Step two, find the end of the chain. Avotai, my fathers, is the last noun, and it carries the suffix ai, my. This is the only place a suffix can go.
+
+Step three, decide definiteness. A suffix makes a noun definite, so the whole chain of four nouns is definite.
+
+Step four, translate from the front, adding of between the links: the days of the years of the life of my fathers.
+
+Step five, notice the preposition. The verse ends bimei megureihem, in the days of their pilgrimage. The preposition be, here pronounced bi, attaches to yemei, the first noun, and the suffix hem, their, attaches to the last.
+
+Here is the usual mistake: placing the pronoun on the first noun because English puts my first. A learner who wants my days of life might write yamai chayim, but that breaks the chain. The bond requires the construct form on the first noun and the suffix on the last.
+
+Now a check. Psalm twenty-three, verse six, includes the words all the days of my life. The word kol means all, and it works as a construct noun, totality of. Yamim means days, and chayim means life. Using the suffix i for my, how do you say all the days of my life, and which word takes the suffix? Answer before going on.
+
+All the days of my life is kol yemei chayai. Kol is the first link, yemei is the construct of yamim, and chayai, my life, is the last noun with the suffix. The King James Version reads, Surely goodness and mercy shall follow me all the days of my life.
+
+You can now read a pair, follow its vowel changes, assign definiteness from the end and trace a chain of four nouns. These skills return in the lesson Navigating Root-Based Hebrew Lexicons, which has you strip away grammatical markers before looking a word up, so a construct form such as divrei must first be traced back to devarim.
 
 ## Key ideas
-- Every noun in a construct chain except the last is in the construct state, and nothing can interrupt the chain.
-- The construct noun never takes the article; the definiteness of the last noun, including a proper name, makes the whole chain definite.
-- Adjectives come after the last noun, and agreement and context show which noun they describe; a noun with a pronominal suffix closes a chain.
-- Inseparable prepositions attach to the first noun of the chain without breaking it.
+- A construct chain may hold three or more nouns, with every noun but the last in the construct state and the last in the absolute state.
+- The last noun decides definiteness for the whole chain, as hayamim makes sefer divrei hayamim the book of the chronicles.
+- Nothing stands inside a chain, a preposition attaches to its first noun, and an adjective follows the whole chain and agrees with the noun it describes.
+- A pronoun suffix attaches only to the last noun, as in yemei shenei chayei avotai, the days of the years of the life of my fathers.
+- To say all the days of my life, Hebrew writes kol yemei chayai, with the suffix on chayai, not on the first noun.

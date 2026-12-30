@@ -40,6 +40,20 @@ class SubjectRespellingTests(unittest.TestCase):
         self.assertEqual(tts.normalise(text, 1, "biblical-hebrew"), tts.normalise(text, 1))
         self.assertEqual(tts.normalise(text, 2, "linguistics"), tts.normalise(text, 2))
 
+    def test_biblical_hebrew_verbs_and_suffixes_keep_english_words(self):
+        # modules 5 to 8: stem names, suffixes and prepositions, beside the same letters as English words
+        text = ("The Hitpael adds the syllable hit. With be, in, or ke, like. Divrei ends in ei. "
+                "Suffixes khem, khen, am and an. The Hiphil's he in front of the root. "
+                "I will hit the pause button and be ready at an inn with me.")
+        spoken = tts.normalise(text, 2, "biblical-hebrew")
+        self.assertIn("The heet pah ell adds the syllable heet.", spoken)
+        self.assertIn("With beh, in, or keh, like.", spoken)
+        self.assertIn("deev ray ends in ay.", spoken)
+        self.assertIn("ahm and ahn.", spoken)
+        self.assertIn("The hif eel's hay in front of the root.", spoken)
+        self.assertIn("I will hit the pause button and be ready at an inn with me.", spoken)
+        self.assertEqual(tts.normalise(text, 2, "linguistics"), tts.normalise(text, 2))
+
     def test_other_subjects_and_profile_one_are_unchanged(self):
         plain = tts.normalise(GREEK, 2)
         for subject in (None, "philosophy", "biblical-studies", "no-such-subject"):

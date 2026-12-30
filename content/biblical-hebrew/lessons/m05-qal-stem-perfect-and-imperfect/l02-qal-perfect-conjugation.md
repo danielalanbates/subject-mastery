@@ -1,25 +1,42 @@
 # The Qal Perfect Conjugation
 
-Imagine you are looking at a photograph of a finished task, perhaps a house that has been built or a letter that has been sealed. The action is done. The result is settled. In English, we use the past tense to describe this, but the Hebrew verb system is debated. Scholars disagree about whether it marks tense, aspect, or a mixture of the two. Many introductory courses describe it by aspect, whether the action is viewed as complete or incomplete, and we will use that picture here. When we speak of the Qal Perfect conjugation, we are speaking about how Hebrew expresses a completed state or a finished event.
+In First Samuel chapter twenty-five, verse twenty-one, David, angry at a rich sheep owner named Nabal who has refused his men food, says in the King James Version: Surely in vain have I kept all that this fellow hath in the wilderness. English needs three words for the verb, have I kept. Hebrew needs one, shamarti, and it has no separate word for I. Where is the I, and how does one verb carry its own subject?
 
-In our previous lesson, we explored the idea of the triliteral root—those three core consonants that carry the basic meaning of a word—and the concept of verbal stems. The Qal stem is the simplest form of the Hebrew verb. It is the active, base voice. When we combine this base root with specific suffixes, we create the perfect conjugation. Think of these suffixes as small, identifying tags attached to the end of the root. These tags tell us exactly who performed the action and whether they were masculine or feminine, singular or plural.
+The answer is the Hebrew perfect, also called the suffix conjugation, because it adds endings, or suffixes, to a fixed base. In the Qal the base is the root with two a vowels, shamar. Shamar alone, with no ending, means he kept. That bare form, the third person masculine singular, is the one a dictionary prints, because it shows the root with nothing added.
 
-Let us look at the root kaf, tav, bet, which carries the basic meaning of writing. To say "I wrote," we take the root consonants and add a suffix that indicates the first-person singular. The resulting form is katavti. You can hear that "ti" at the end, which acts as the marker for "I." If we want to say "you wrote" to a masculine singular person, we add the "ta" suffix, resulting in katavta. For a feminine singular "you," we add just a tav with no vowel after it, resulting in katavt. The core meaning remains anchored to those three root consonants, while the suffix provides the necessary grammatical context.
+Every other form adds an ending that names the subject's person, number and gender. Shamar, he kept. Shamerah, she kept, with the ending a written qamets then he. Shamarta, you kept, speaking to one man, with the ending ta. Shamart, you kept, speaking to one woman, with a bare t. Shamarti, I kept, with ti. Then the plurals. Shameru, they kept, with u, one form for men and women alike. Shemartem, you kept, speaking to men, with tem. Shemarten, you kept, speaking to women, with ten. Shamarnu, we kept, with nu. Hold onto the endings: a, ta, t, ti, u, tem, ten and nu, with nothing at all for he.
 
-A crucial feature of the perfect conjugation is that the third-person masculine singular form—he wrote—is often the base form of the verb. In many lexicons, you will find the dictionary entry listed as this specific form, which is simply katav. Because it has no additional suffix, it serves as the most basic representation of the root in a verbal context. It is the blank canvas upon which the other suffixes are painted to show us who performed the action.
+Why these endings? Standard grammars, Gesenius among them, trace them to old personal pronouns that fused onto the verb. You can still hear the family likeness. The Hebrew words for you are atah to one man, atem to men and aten to women, and the endings ta, tem and ten carry the same t and the same final sounds. The word for we is anachnu, and the ending is nu. Pronouns that once followed the verb wore down into suffixes.
 
-The perfect is used for actions that are viewed as a whole. It is a common form for reporting completed events, although in a running narrative the main storyline is usually carried by the waw-consecutive form we will study later. When the Hebrew Bible tells us in Genesis one, verse one, that God created the heavens and the earth, the verb bara is in the perfect, and the act of creation is presented as a completed event. You will also find the perfect in background statements and in legal pronouncements where the emphasis is on the fact that an action has reached its conclusion.
+The vowels of the base move in two predictable ways, both caused by the stress moving onto the ending. First, an ending that begins with a vowel, a or u, takes the stress. The short a between the second and third root letters is left in an open syllable just before it, and in the verb that short a shrinks to a fleeting vowel. Shamar becomes shamerah and shameru. Second, the endings tem and ten are heavy and carry the stress themselves, so the first a, now two syllables before the stress, shrinks instead. That is the rule the lesson Word Stress and Accentuation Patterns gave for gadol and gedolim. Shamar becomes shemartem and shemarten.
 
-You might wonder how this relates to time. While the perfect aspect is most often translated into English as a past tense, it can occasionally convey a present state or even a prophetic certainty. Because the action is viewed as complete, if a prophet declares something in the perfect, it is as good as done. It is a linguistic way of saying that the event is so certain that it is already finished in the mind of the speaker. This is a subtle but powerful nuance that you will encounter frequently as you begin reading biblical texts.
+What does the perfect mean? It usually presents an action as a whole, complete, and English most often renders it with a past tense. But it is not simply a past. Verbs of knowing, loving and being often stand in the perfect for a present state. In Genesis chapter twenty-two, verse twelve, the angel says, for now I know that thou fearest God, and I know is yadati, a perfect. Scholars debate what the form basically marks. Some hold that the perfect and imperfect mark aspect, an action seen whole or seen under way, much as the Koine Greek lesson Verbal Aspect and Present Active Indicative describes for Greek. Others hold that they chiefly mark time, past against non-past, and many take a mixed view. A perfect joined to and in a sequence behaves differently again, as the lesson The Mechanics of Waw-Consecutive Perfect explains.
 
-Let us finish the paradigm. For the third person feminine singular, the ending is ah, giving katvah, she wrote. The first person plural ends in nu, katavnu, we wrote. The second person plural endings are tem for masculine and ten for feminine, giving ketavtem and ketavten, where the first vowel reduces to a shewa because these endings take the stress. The third person plural, they wrote, ends in an oo sound: katvu. Notice that endings beginning with a vowel make the vowel between the second and third root consonants drop out, as in katvah and katvu. When you meet a word you suspect is a verb, isolate the three root consonants first, then look at the very end of the word for these telltale endings.
+Here is a worked case from Joshua chapter twenty-two, verse two. Joshua tells the tribes settled east of the Jordan, in the King James Version, Ye have kept all that Moses the servant of the LORD commanded you. The Hebrew opens atem shemartem.
 
-Understanding how we signal that an action is finished is only half of the story. Once we have mastered these completed states, we must turn our attention to the opposite side of the spectrum. While the perfect conjugation captures the completed, the next logical step is to explore how Hebrew describes actions that are still in progress, ongoing, or yet to be finalized. We will move from the finished photograph of the perfect to the moving film of the imperfect conjugation.
+Step one, find the ending. Shemartem ends in tem.
+
+Step two, remove it and find the root. Shemar leaves shin, mem, resh, to keep.
+
+Step three, look at the front. There is no added letter before the root, so this is the Qal perfect.
+
+Step four, name the person. The ending tem means you, speaking to a group of men, or to a mixed group.
+
+Step five, check the vowels. The first a has shrunk because tem carries the stress.
+
+Step six, read the pronoun. Atem, you, stands before the verb although the verb already says you. The extra pronoun adds weight: you yourselves have kept it all.
+
+Here is the usual mistake: translating every perfect with an English past tense. Yadati in Genesis chapter twenty-two is I know, not I knew. Read the form first, then let the context and the kind of verb decide the English.
+
+Now a check. In Numbers chapter eleven, verse five, the Israelites in the desert complain, We remember the fish, which we did eat in Egypt freely. Remember is zakharnu, from the root zayin, kaf, resh. What person and number is it, how do you know, and why might the King James Version render it with a present tense? Answer before going on.
+
+Zakharnu ends in nu, so it is first person plural, we, and the base zakhar with no prefix marks the Qal perfect. The translators gave it a present, we remember, because remembering is a state of mind that holds now, the same use as yadati.
+
+You can now build the nine forms of the Qal perfect, explain its endings and its shrinking vowels, and parse a perfect by its ending.
 
 ## Key ideas
-
-- The Qal Perfect conjugation is used to describe actions that are viewed as completed, settled, or finished.
-- Suffixes are attached to the end of the three-letter verbal root to indicate the person, gender, and number of the subject.
-- The third-person masculine singular form acts as the base form of the verb and is typically used for dictionary entries.
-- While often translated as past tense in English, the perfect aspect can also express prophetic certainty or a fixed state.
-- Mastery of the perfect conjugation relies on identifying the triliteral root and recognizing the specific suffix patterns that follow it.
+- The Qal perfect adds endings to a fixed base, shamar, and the bare form shamar, he kept, is the form dictionaries list.
+- The endings are a for she, ta and t for you singular, ti for I, u for they, tem and ten for you plural, and nu for we.
+- Grammars trace the endings to old pronouns, as ta, tem and ten echo atah, atem and aten, and nu echoes anachnu.
+- A vowel-initial ending shrinks the second vowel, as in shamerah, and the heavy endings tem and ten shrink the first, as in shemartem.
+- The perfect usually presents an action as complete and often translates as a past, but verbs of state such as yadati, I know, take a present, and scholars debate whether the form marks aspect or time.

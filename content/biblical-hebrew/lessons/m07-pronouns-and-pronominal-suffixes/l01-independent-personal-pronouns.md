@@ -1,22 +1,40 @@
 # Independent Personal Pronouns
 
-Imagine you are reading a historical narrative in the Hebrew Bible. You encounter a sentence that describes a person performing an action, such as a king speaking or a prophet delivering a message. Often, the verb itself contains the subject information through its prefix or suffix. However, there are times when the writer wants to be emphatic or specific. In these moments, they use an independent personal pronoun. These are standalone words that function as the subject of a sentence, much like the words I, you, he, she, or they in English.
+In Genesis chapter three, verse twelve, the man answers God's question about the tree with an accusation. The King James Version reads, The woman whom thou gavest to be with me, she gave me of the tree, and I did eat. The verb natenah, she gave, already says she, with the ending a written qamets then he, as the lesson The Qal Perfect Conjugation taught. Yet the man adds the word hi, she, before it. Why say she twice? And there is a second puzzle. In the traditional Hebrew text of the five books of Moses, the word for she is usually written with the same three letters as hu, he: he, waw, aleph. Only the vowel points tell the reader to say hi. What are standalone pronouns for, if the verb carries its own subject?
 
-An independent personal pronoun is not attached to another word. It stands alone as a distinct unit of thought. You will find these pronouns appearing most frequently in nominal clauses, which are sentences that lack a formal verb. In such cases, the pronoun serves as the subject, linking the identity of the person to a noun or an adjective. Furthermore, authors use these pronouns in verbal clauses to provide emphasis or contrast, such as when a speaker highlights that they, specifically, will perform an action.
+An independent personal pronoun is a pronoun written as a separate word, as opposed to the endings and suffixes that attach to other words. Hebrew has a full set of them. The first person singular is ani or anokhi, I. The second person is atah, you, speaking to one man, and at, you, speaking to one woman. The third person is hu, he, and hi, she. In the plural, anachnu is we. Atem is you, speaking to men, and aten or atenah, you, speaking to women. Hem or hemah is they, of men, and hen or henah, they, of women. Hold onto ani, atah, hu, hi, anachnu, atem and hem, the forms you will meet most.
 
-Let us look at the first person. To say "I," a Hebrew speaker uses the word ani, spelled with the letters Aleph, Nun, and Yod. You might also encounter the form anochi, which is often used in more formal or poetic contexts. Both translate simply as "I." When you need the first person plural, meaning "we," you will use the word anachnu, spelled with Aleph, Nun, Chet, Nun, and Waw. You may also see the shorter form nachnu, which uses the same letters minus the initial Aleph.
+Some are familiar already. The lesson The Qal Perfect Conjugation traced the endings ta, tem, ten and nu to atah, atem, aten and anachnu. And hu, hi, hem and henah appeared in the lesson Demonstrative Pronouns and Adjectives, where with the article they mean that and those.
 
-The Hebrew language consistently distinguishes between gender and number in the second and third persons of the pronoun system. The first person forms serve both genders. To address a single male, you use the word atah, starting with an Aleph, followed by a Tav and a Hey. To address a single female, you use the word at, spelled with an Aleph and a Tav. When you move into the plural, the language maintains these gender distinctions. For a group of men, you use atem, and for a group of women, you use aten. Recognizing these distinctions is vital because they tell you exactly who is being addressed without needing to rely on the surrounding context of the verb.
+The spelling of she in the Torah needs explaining. Outside the five books of Moses, hi is written with a yod. Scholars explain the Torah's spelling differently, some as an old form shared by both genders, others as a scribal habit. Either way, the Masoretes did not change the consonants they had received. They pointed the letters with the vowel i, so the reader says hi. Grammars call such a fixed instruction a permanent qere, a standing note on how to read.
 
-Third person pronouns are equally important for clarity. To say "he," you use the word hu, spelled with a Hey, a Waw, and an Aleph. To say "she," you use the word hi, spelled with a Hey, a Yod, and an Aleph. These pronouns are essential when the text shifts focus between characters. In the plural, the third person masculine is hem, spelled with a Hey and a Mem. The third person feminine is hen, spelled with a Hey and a Nun. Both also have longer forms, hemmah for the masculine and hennah for the feminine, and you will meet these often in the text.
+What do independent pronouns do? Three things. First, they are the subject of verbless clauses, where there is no verb to carry the subject, as the lesson Predicate Adjectives and Implied Verbs explained. When Joseph reveals himself to his brothers in Genesis chapter forty-five, verse three, he says ani yosef, I am Joseph, and the pronoun is the subject because there is no verb. Second, beside a verb that already shows its subject, an added pronoun gives weight or contrast: I and not someone else, or she, as opposed to me. That is the man's she in Genesis chapter three. Third, in a verbless clause that names or identifies, a third person pronoun often stands between subject and predicate. When fire falls on Elijah's altar in First Kings chapter eighteen, verse thirty-nine, the people cry, The LORD, he is the God. Grammars debate whether such a hu has become a linking word, like English is, or is still a pronoun pointing back to the subject.
 
-You might wonder why these are called independent. The term is used to contrast these words with pronominal suffixes. While an independent pronoun stands alone, a pronominal suffix is a shortened form of a pronoun that is physically attached to the end of a noun, a verb, or a preposition. Think of the independent pronoun as a separate brick, while the suffix is like a decorative carving added to the surface of a larger structure. In this lesson, we are focusing only on those separate bricks. Mastering these independent forms is the necessary first step before we can begin to deconstruct how suffixes change the shape of the words they attach to.
+One thing independent pronouns almost never do is serve as the object of a verb. He kept him is not said with hu as the object. Objects are expressed by suffixes, on the verb or on the object marker et, which later lessons in this module build.
 
-When you encounter these in your reading, pay attention to the word order. While Hebrew often places the verb first in a sentence, sentences using independent pronouns often follow a subject-predicate structure. This is especially common in definitions or identifications. For example, if a text says "I am the Lord," it uses the independent pronoun followed by the divine name. The pronoun acts as a bridge, creating a strong, declarative statement of identity. By identifying these standalone subjects now, you are building the framework that will allow you to parse even the most complex sentences in the Hebrew Bible.
+Here is a worked case from Jonah chapter one, verse nine. The sailors ask Jonah who he is, and he answers, in the King James Version, I am an Hebrew; and I fear the LORD, the God of heaven. The Hebrew opens ivri anokhi, and I fear is ani yare.
+
+Step one, find the pronouns. Anokhi is I, and ani is I.
+
+Step two, look for a verb in the first clause. Ivri, a Hebrew, is a noun, and there is no verb, so this is a verbless clause and English supplies am.
+
+Step three, read the second clause. Yare, fearing, is a verbal adjective, the participle, which has no person of its own, so the pronoun ani supplies the subject.
+
+Step four, compare the two pronouns. One speaker uses both within one verse, so the choice does not change the meaning. Grammars note that the longer anokhi is more frequent in earlier books and that later books, Chronicles above all, strongly prefer ani.
+
+Step five, translate. I am a Hebrew, and I fear the LORD.
+
+Here is the usual mistake: ignoring a pronoun that stands beside a verb. When Hebrew adds one where the verb already shows its subject, ask what contrast it draws, and carry that weight into English, as the man's she shifts the blame.
+
+Now a check. In Joshua chapter twenty-four, verse twenty-two, Joshua tells the assembled people, in the King James Version, Ye are witnesses against yourselves. The Hebrew opens edim atem. What is atem, why is a pronoun needed here, and why is it masculine when the people include women? Answer before going on.
+
+Atem is you, second person masculine plural. The clause has no verb, witnesses you, so the pronoun is the subject of a verbless clause. Hebrew uses masculine plural forms for mixed groups, so the whole people is addressed with atem.
+
+You can now list the independent pronouns, explain the Torah's spelling of she, and tell a pronoun that is a subject from one that adds emphasis.
 
 ## Key ideas
-
-- Independent personal pronouns are standalone words used to identify the subject of a sentence, particularly in nominal clauses or for emphasis in verbal clauses.
-- Hebrew pronouns are gendered and numbered, requiring you to distinguish between masculine and feminine forms for both singular and plural subjects.
-- The first person plural is represented by the forms anachnu or nachnu.
-- These pronouns are distinct from pronominal suffixes, which are shortened forms that must be attached to the end of other words.
+- The independent pronouns are ani or anokhi, atah, at, hu and hi in the singular, and anachnu, atem, aten, hem and hen in the plural.
+- They serve as the subject of verbless clauses, as in edim atem, ye are witnesses, and add emphasis beside a verb that already shows its subject.
+- In the five books of Moses she is usually written with the letters of hu, he, waw, aleph, and the Masoretes pointed it to be read hi.
+- A third person pronoun can stand between subject and predicate, as in The LORD, he is the God, and grammars debate whether it acts as a linking word.
+- Independent pronouns are not used as objects, and anokhi and ani mean the same, though later books such as Chronicles prefer ani.

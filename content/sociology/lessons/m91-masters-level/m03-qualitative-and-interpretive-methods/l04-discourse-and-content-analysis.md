@@ -18,7 +18,7 @@ Students should also examine computational text through sampling frames codebook
 
 ## Key ideas
 - Foucault discourse statements knowledge power regimes truth formations archives archaeology genealogy texts practices identities subjectivities.
-- Fairclough CDA text discursive sociocultural practice van Leeuwen legitimation actors Wodak historical recontextualization topoi strategies.
+- Fairclough's critical discourse analysis links text, discursive practice, and sociocultural practice, while van Leeuwen examines legitimation and actors, and Wodak traces historical recontextualization, topoi, and strategies.
 - Conversation analysis turn taking repair adjacency pairs TRPs sequences membership categorization Jefferson transcripts interaction organization.
-- Quantitative content coding units sampling codebooks Krippendorff reliability manifest latent contents systematic replicable texts analyses.
+- Quantitative content analysis codes sampling units with codebooks, reports Krippendorff reliability, and distinguishes manifest from latent content for systematic, replicable text analysis.
 - Computational topic sentiment embeddings dictionaries transformers human validations platforms periods biases discourse content methods.

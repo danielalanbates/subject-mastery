@@ -19,6 +19,6 @@ Students should also examine remedies investments through Justice forty benefits
 ## Key ideas
 - Distributive procedural recognitional restorative justice burdens benefits participation recognition histories frontline communities environmental decisions.
 - EJSCREEN CEJST Justice forty screening tracts demographics exposures vulnerabilities percentiles cumulative impacts disadvantaged communities tools.
-- Clean Air Water RCRA CERCLA laws permits standards TSDF PRP NPDES BACT cumulative permitting enforcement regulations.
+- Clean Air and Clean Water Act laws set permits and standards through RCRA corrective action, CERCLA liability and potentially responsible parties, NPDES discharge limits, and BACT emission controls, with cumulative permitting enforcement shaping regulations.
 - Title VI civil rights disparate treatment impact executive policies enforcement environmental justice protections legal frameworks.
 - Participatory monitoring fenceline cumulative assessments community histories zoning redlining investments remedies equitable policies.

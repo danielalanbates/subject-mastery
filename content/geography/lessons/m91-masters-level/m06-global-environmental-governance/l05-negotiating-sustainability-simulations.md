@@ -23,6 +23,6 @@ Facilitators should also vary roles across rounds. Playing opposing actors build
 ## Key ideas
 - Roles countries firms NGOs communities experts rules packs position papers interests red lines opening statements simulations.
 - Plenary caucuses bracketed texts packages trades linkages sequencing deadlines mediators chairs final agreements negotiations.
-- BATNA options criteria commitments zones coalitions blocs North South AOSIS walkouts ratification agreements.
+- Best alternative to a negotiated agreement options, criteria, and commitment zones shape coalitions and blocs, with Alliance of Small Island States walkouts complicating ratification of agreements.
 - Policy briefs audiences purposes key messages context evidence options recommendations implementation costs risks visuals.
 - Debriefs reflections perspectives constraints emotions outcomes strategic interpersonal learnings brief evaluations.

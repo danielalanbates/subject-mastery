@@ -18,7 +18,7 @@ Students should also examine statistical biases through compositional closures r
 
 ## Key ideas
 - Sixteen S amplicon shotgun metagenomics extraction primer depth taxonomic strain functional viral fungal profiling community sequencing technologies.
-- Assembly binning MAGs dereplication annotation pathways CAZymes resistome plasmids phages strain SNV transmission metagenome analyses.
+- Assembly and binning into metagenome-assembled genomes, dereplication, annotation of pathways and CAZymes, resistome and plasmid and phage profiling, and strain single-nucleotide variant transmission define metagenome analyses.
 - Alpha beta diversity ordination PERMANOVA compositional CLR differential abundance absolute quantification batch contamination controls statistics.
 - Low biomass kitome host DNA index hopping mock communities sequencing biases extraction storage sample handling quality assurance.
 - Disease diet intervention associations causal fecal transplant germ free multiomics metabolite mechanisms microbiome interpretation evidence.

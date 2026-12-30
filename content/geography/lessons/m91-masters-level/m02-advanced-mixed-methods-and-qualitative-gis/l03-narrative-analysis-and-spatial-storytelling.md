@@ -19,8 +19,8 @@ Students should also examine mixed methods designs next lesson following themes 
 Students should also pilot story maps with intended audiences. Pilots reveal confusing sequences, inaccessible media, and places that need clearer context. Revisions strengthen comprehension without flattening narrators' voices or local place meanings.
 
 ## Key ideas
-- Labov Riessman Ricoeur narrative structures evaluation emplotment dialogic performative thematic structural identity analyses.
+- Labov, Riessman, and Ricoeur analyze narrative structures through evaluation, emplotment, and dialogic, performative, thematic, and structural identity analyses.
 - Spatial narratives place stories oral histories walking go alongs life histories settings plots morals belonging.
-- ArcGIS StoryMaps multimedia scrollytelling basemaps layers popups timelines captions routes arcs accessibility.
+- Multimedia story maps combine scroll-driven storytelling with basemaps, layers, pop-ups, timelines, captions, marked routes, and drawn arcs, designed for accessibility.
 - Counter narratives master histories testimonios monuments museums silences subaltern voices community archives memories.
 - Digital storytelling mobile bandwidth languages disabilities captions alt text audio descriptions accessible spatial narratives.

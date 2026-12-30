@@ -20,5 +20,5 @@ Students should also examine enforcement through supervisory authorities complai
 - GDPR scope controllers processors DPO records lawful bases consent contract obligation vital public legitimate interests balancing.
 - Principles accountability design default DPIAs consultations rights access rectification erasure portability restriction objection automated profiling.
 - Transfers adequacy SCC transfer impact assessments BCR certifications codes derogations Schrems cross border safeguards.
-- HIPAA GLBA COPPA sectoral CCPA CPRA state comprehensive rights deletion portability targeted advertising opt outs sensitive data.
+- HIPAA, GLBA, and COPPA form sectoral regimes, while CCPA and CPRA state laws grant comprehensive rights of deletion, portability, targeted advertising opt-outs, and sensitive data protections.
 - Breach notifications supervisory fines corrective powers compensation damages collective actions data protection enforcement regimes.

@@ -20,5 +20,5 @@ Students should also examine jurisdiction through compromissory clauses optional
 - ARSIWA wrongful attribution organs ultra vires private control tests breach obligations defenses countermeasures necessity wrongfulness.
 - Chorzów reparation restitution compensation satisfaction guarantees non repetition material moral damages invocation standing.
 - Charter peaceful negotiation inquiry mediation conciliation arbitration judicial regional agencies settlement means continuance threats.
-- Consent jurisdiction compromissory clauses optional declarations compromis forum prorogatum ICJ contentious bases courts.
+- Consent establishes jurisdiction through compromissory clauses, optional declarations, and special agreements, with forum prorogatum extending International Court of Justice contentious bases to other courts.
 - Countermeasures proportionality reversibility demand notification erga omnes serious breaches non recognition cooperation duties.

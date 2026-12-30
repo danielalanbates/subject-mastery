@@ -17,7 +17,7 @@ Students should also study NEPA through impact statements assessments categorica
 Students should also examine energy regulatory transition next lesson following themes following sequence following specialized regulatory practice following. Students should assess property rights takings wetlands navigable waters disputes federalism state programs. Financial services fintech following lesson themes following sequence following specialized regulatory practice following. Graduate policy lawyers should use environmental climate frameworks. Policy thus ecosystems generations justice law students enforce.
 
 ## Key ideas
-- CAA NAAQS SIPs NSPS PSD NSR HAPs Title IV acid rain allowances vehicle mobile stationary air pollution standards.
+- Clean Air Act programs set national ambient air quality standards with state implementation plans, new source performance standards, prevention of significant deterioration review, hazardous air pollutant standards, and Title IV acid rain allowances for vehicle, area, and stationary air pollution standards.
 - CWA NPDES effluent technology water quality wetlands four zero four WOTUS Sackett SDWA drinking underground injection.
 - CERCLA PRPs strict retroactive joint several response NRD brownfields RCRA hazardous manifest cradle grave permits.
 - Massachusetts EPA endangerment GHG vehicles stationary IRA tax credits clean power hydrogen capture methane fees.

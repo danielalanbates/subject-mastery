@@ -18,7 +18,7 @@ Students should also examine Anthropocene planetary boundaries next lesson follo
 
 ## Key ideas
 - Bennett vibrant matter thing power Barad intra actions agential realism phenomena agencies entangled material meanings.
-- Deleuze Guattari assemblages machinic collective enunciations components territories codes deterritorialization reterritorialization affects.
+- Deleuze and Guattari describe assemblages as machinic collectives of enunciation, with components, territories, and codes undergoing deterritorialization and reterritorialization through affects.
 - McFarlane assemblage urbanism informality infrastructures learning composite cities heterogeneous components becoming territories.
 - Latour ANT actants translations enrollment immutable mobiles black boxes Callon scallops networks associations tracing.
 - Relational flat ontologies power critiques capitalism race gender colonial asymmetries methods follow actors things controversies.

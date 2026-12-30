@@ -1043,6 +1043,62 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m92-masters-deepening",
+      "title": "Master's Deepening",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Mathematics at master's depth: survey topics expanded into full lesson sequences with proofs, computations, and notation.",
+      "modules": [
+        {
+          "id": "m01-measure-theory-deepening",
+          "title": "Measure Theory Deepening",
+          "summary": "Lebesgue measure and integration rebuilt at full depth, from sigma-algebras to Lp spaces and Fubini.",
+          "lessons": [
+            {
+              "id": "l01-sigma-algebras-and-measurable-spaces",
+              "title": "Sigma-Algebras and Measurable Spaces",
+              "summary": "Learners will define sigma-algebras and measurable spaces and explain why countable closure is the right axiom."
+            },
+            {
+              "id": "l02-outer-measure-and-measurable-sets",
+              "title": "Outer Measure and Measurable Sets",
+              "summary": "Learners will construct Lebesgue outer measure from interval covers and apply Carathéodory's measurability criterion."
+            },
+            {
+              "id": "l03-measurable-functions-simple-approximation",
+              "title": "Measurable Functions and Simple Approximation",
+              "summary": "Learners will test measurability of functions and approximate nonnegative measurable functions by simple functions."
+            },
+            {
+              "id": "l04-the-lebesgue-integral-construction",
+              "title": "The Lebesgue Integral Construction",
+              "summary": "Learners will build the Lebesgue integral from simple functions through nonnegative to signed integrable functions."
+            },
+            {
+              "id": "l05-monotone-fatou-and-dominated-convergence",
+              "title": "Monotone, Fatou, and Dominated Convergence",
+              "summary": "Learners will prove and apply the three convergence theorems for the Lebesgue integral."
+            },
+            {
+              "id": "l06-riemann-versus-lebesgue",
+              "title": "Riemann Versus Lebesgue",
+              "summary": "Learners will compare the Riemann and Lebesgue integrals through the Lebesgue criterion and the Dirichlet function."
+            },
+            {
+              "id": "l07-lp-spaces-holder-and-minkowski",
+              "title": "Lp Spaces, Hölder, and Minkowski",
+              "summary": "Learners will define Lp norms and prove Hölder, Minkowski, and completeness of Lp spaces."
+            },
+            {
+              "id": "l08-change-of-variables-and-fubini",
+              "title": "Change of Variables and Fubini",
+              "summary": "Learners will transform integrals by Jacobians and iterate integrals over product spaces under Tonelli and Fubini."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

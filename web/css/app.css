@@ -1260,3 +1260,7 @@ a.chip-link:hover { color: var(--text); border-color: var(--accent); background:
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }
+
+/* Plain-TeX fallback when KaTeX did not load: keep formula source readable. */
+.math { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .92em; }
+.katex-display { margin: .8em 0; overflow-x: auto; padding: .1em 0; }

@@ -58,6 +58,18 @@ test('code spans are escaped and not formatted', () => {
   assert.equal(renderInline('use `<b>**x**</b>`'), 'use <code>&lt;b&gt;**x**&lt;/b&gt;</code>');
 });
 
+test('math spans render as plain TeX when KaTeX is absent, never as markup', () => {
+  // Node has no window.katex, so the fallback span carries the TeX source.
+  assert.equal(renderInline('the set $A$ is measurable'), 'the set <span class="math">A</span> is measurable');
+  assert.equal(renderInline('$$\\int_0^1 f$$'), '<span class="math">\\int_0^1 f</span>');
+  assert.equal(renderInline('$x_n$ converges'), '<span class="math">x_n</span> converges');
+  assert.equal(renderInline('$<script>$'), '<span class="math">&lt;script&gt;</span>');
+});
+
+test('dollar amounts stay literal text', () => {
+  assert.equal(renderInline('costs $5 and $10 total'), 'costs $5 and $10 total');
+});
+
 test('bullet and numbered lists, with continuation lines', () => {
   const html = renderMarkdown('- one\n- two\n  continued\n\n1. first\n2. second');
   assert.equal(html, '<ul><li>one</li><li>two continued</li></ul>\n<ol><li>first</li><li>second</li></ol>');

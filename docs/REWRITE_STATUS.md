@@ -11,7 +11,7 @@ for errors. Lesson ids, titles and the outline do not change.
 ## Progress
 
 <!-- progress:start -->
-2548 of 3558 written lessons meet standard 1. Cells are lessons at the standard / lessons written.
+2568 of 3558 written lessons meet standard 1. Cells are lessons at the standard / lessons written.
 
 | Subject | Entry level | Upper division | Master's | Recorded by Hadley from the new text |
 |---|---:|---:|---:|---:|
@@ -55,11 +55,11 @@ for errors. Lesson ids, titles and the outline do not change.
 | Koine Greek | 60/60 | - | - | 0/60 |
 | Biblical Hebrew | 62/62 | - | - | 0/62 |
 | Church History | 66/66 | 0/30 | - | 0/66 |
-| Christian Apologetics | 20/60 | - | - | 0/20 |
+| Christian Apologetics | 40/60 | - | - | 0/40 |
 | World Religions | 0/55 | - | - | 0/0 |
 | Engineering Basics | 0/60 | - | - | 0/0 |
 | Electronics | 60/60 | - | - | 0/60 |
-| **All** | **2548/2703** | **0/855** | **-** | **0/2548** |
+| **All** | **2568/2703** | **0/855** | **-** | **0/2568** |
 <!-- progress:end -->
 
 Refresh the table with `python3 -B tools/rewrite.py status --doc`. The record of truth is the `rewrite` entry

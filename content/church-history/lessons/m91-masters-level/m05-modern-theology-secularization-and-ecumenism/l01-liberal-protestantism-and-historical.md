@@ -24,7 +24,7 @@ Students should also examine Harnack through his Essence of Christianity lecture
 
 ## Key ideas
 - Schleiermacher absolute dependence feeling theology Glaubenslehre doctrines relations God world church constitutions constructions system theology Christian Faith.
-- Wellhausen documentary hypothesis sources Pentateuch JEDP traditions redactors datings priestly late periods exilic compositions histories source.
-- Form criticism Gattungen Sitz im Leben settings community contexts traditions transmissions oral pericopes synoptic classifications functions forms stories pronouncement apophthegms.
+- Wellhausen's documentary hypothesis traces Pentateuch sources through J, E, D, and P traditions and redactors, dating priestly strata to late exilic compositions in source histories.
+- Form criticism classifies Gattungen, the forms of oral tradition, by their Sitz im Leben in community settings, tracing transmissions of pericopes and synoptic classifications including stories and pronouncement sayings such as apophthegms.
 - Schweitzer thoroughgoing eschatology apocalyptic prophet Jesus interim ethics kingdom imminence expectations missions disciples failures death.
 - Harnack essence Christianity lectures kernel husk distinctions Jesus teachings Christianity essence Berlin audiences lectures published editions popular.

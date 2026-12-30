@@ -8,7 +8,7 @@ Thanksgivings prayers eucharistic blessings cups breads texts chapters. Students
 
 Didache synthesis Two Ways prayers orders liturgies. Students should combine textual liturgical historical analyses Didache. Students should justify liturgical reconstructions alternatives prayers eucharistic. Graduate synthesizers should master combinations justifications reconstructions. Didache liturgical thus Two Ways thanksgivings eucharist prayers church orders Greek students read reconstruct communities early.
 
-Students should also distinguish layers Didache compilation sources traditions. Composite texts merge manuals sources Jewish Christian. Stratigraphy textual reveals community history Didache layers. Source analysis precedes liturgical reconstruction Didache.
+Students should also distinguish layers in the Didache compilation from sources and traditions. Composite texts merge manuals and sources, Jewish and Christian. Stratigraphy reveals community history in the layers of the Didache, and source analysis precedes liturgical reconstruction.
 
 Liturgists should also compare eucharistic prayers Didache Justin Martyr. Thanksgiving structures evolve centuries liturgical communities. Bread cup prayers precede institution narratives later. Development traces theology eucharistic sacramental.
 

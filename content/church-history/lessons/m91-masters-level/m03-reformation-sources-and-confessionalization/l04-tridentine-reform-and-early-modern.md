@@ -22,5 +22,5 @@ Students should also examine Roman reforms through catechism instruction parish 
 - Trent decrees justification sacraments scripture traditions definitions doctrinal practices including invocation saints purgatory images defined defended anathemas canons.
 - Seminaries mandated bishops institutions educations clergy recruits Latin grammar chant rhetoric ceremony catechism examinations orders ages requirements curricula statutes.
 - Borromeo Milan reforms archbishop visitations pastoral instructions examinations priests parish ignorance clergy complaints visitators documented reforms.
-- Vulgate authenticity decrees editions Sixtine Clementine revisions corrections Sixtus Clement pontificates variants texts standardization bibles Latin.
+- Tridentine decrees affirmed Vulgate authenticity, and the Sixtine and Clementine editions corrected texts under Pope Sixtus and Pope Clement, standardizing Latin Bibles amid variant readings.
 - Roman Catechism instruction clergy catechising children adults matters doubtful doctrines summaries simplified priests teach standardize Christian instruction populations.

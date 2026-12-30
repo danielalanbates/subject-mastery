@@ -28,7 +28,7 @@ Students should also chart eight cases functions semantic tables. Role maps clar
 
 ## Key ideas
 - Indo European eight cases nominative accusative genitive dative ablative locative instrumental vocative.
-- Latin six cases reductions syncretic mergers dative genitive plural ablative instrumental locative.
+- Latin's six cases underwent syncretic reductions and mergers, with dative and genitive plural forms merging and ablative absorbing instrumental and locative functions.
 - Syncretism homophony distinction systematic paradigm pressure accidental phonetic identity endings.
 - Case functions semantic roles subjects objects possessors recipients instruments charts relations.
 - Romance case loss prepositional replacement vocative survival typological merger hierarchies.

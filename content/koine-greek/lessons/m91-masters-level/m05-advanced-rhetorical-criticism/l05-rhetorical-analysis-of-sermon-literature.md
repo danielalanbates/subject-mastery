@@ -31,7 +31,7 @@ Students should also track second person congregational applications homilies ap
 Students should also situate homilies liturgical calendars feasts lectionary readings church year occasions govern sermon themes selections.
 
 ## Key ideas
-- Chrysostom John homilies Gregory Nazianzen orations Basil Caesarea Nyssa catechetical sermons Greek.
+- John Chrysostom's homilies, Gregory of Nazianzus's orations, and Basil of Caesarea and Gregory of Nyssa's catechetical sermons in Greek.
 - Expository verse by verse homily commentary forms late antique preaching sequential exposition.
 - Congregational second person application homiletic rhetoric text congregation pastoral bridges sermons.
 - Liturgical calendars feasts lectionaries occasions homily themes selections church year contexts.

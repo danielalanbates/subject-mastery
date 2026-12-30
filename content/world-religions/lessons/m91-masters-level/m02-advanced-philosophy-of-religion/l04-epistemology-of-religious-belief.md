@@ -49,6 +49,6 @@ Students should also review filed grades before final presentations. Reviewed gr
 ## Key ideas
 - Epistemology religious belief justification rational faith claims evidentialism Reformed epistemology Clifford ethics.
 - Clifford insufficient evidence wrong universally principle assessment ordinary practices plausibility empirical testing.
-- Plantinga sensus divinitatis properly basic warranted belief argument without production cognitive mechanism evaluation.
+- Plantinga argues that belief in God is properly basic through the sensus divinitatis, a warranted belief produced by a cognitive mechanism without argument.
 - Alston doxastic practices mystical perception parity sense perception socially established defense critical assessment.
 - Defeaters warrant cancellation justification evidence against handling practice humility epistemic skills building exercises.

@@ -49,4 +49,4 @@ Students should also file graded briefings with dated revision notes. Filed grad
 - Pacifism refusal killing altogether Anabaptist Quaker testimonies scripturally grounded ecclesiology peace church witness articulation.
 - Islamic fiqh jihad jurisprudence defensive expansionist categories legal distinction classical manuals respectful summary.
 - Buddhist ahimsa monks precept lay political ethics distinction monastic state application policy monolith prevention errors.
-- Dharma yuddha kshatriya duty righteous war caste obligations Mahabharata narrative sources summary grounding.
+- Dharma-yuddha frames righteous war as kshatriya duty and caste obligation, grounded in Mahabharata narrative sources.

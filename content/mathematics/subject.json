@@ -1943,6 +1943,241 @@
               "summary": "Coupling bounds convergence to stationarity by meeting times; conductance and spectral gaps quantify mixing times polynomially or exponentially."
             }
           ]
+        },
+        {
+          "id": "m20-differential-geometry-advanced",
+          "title": "Differential Geometry Advanced",
+          "summary": "Advanced differential geometry: manifolds, connections, Riemannian curvature, Lie groups, and comparison geometry.",
+          "lessons": [
+            {
+              "id": "l01-manifolds-and-tangent-spaces",
+              "title": "Manifolds and Tangent Spaces",
+              "summary": "A smooth manifold is a space locally Euclidean with smoothly compatible charts; its tangent spaces assemble into a vector bundle where calculus lives intrinsically."
+            },
+            {
+              "id": "l02-tensors-and-differential-forms",
+              "title": "Tensors and Differential Forms",
+              "summary": "Exterior algebra on cotangent spaces produces differential forms: alternating multilinear measurements that integrate over oriented manifolds and obey a calculus with exterior..."
+            },
+            {
+              "id": "l03-connections-and-covariant-derivative",
+              "title": "Connections and Covariant Derivative",
+              "summary": "Differentiating vector fields along curves requires a connection: a rule for comparing tangent spaces at nearby points, equivalently parallel transport."
+            },
+            {
+              "id": "l04-riemannian-metrics-and-geodesics",
+              "title": "Riemannian Metrics and Geodesics",
+              "summary": "A Riemannian metric is a smoothly varying inner product on tangent spaces; it defines lengths, angles, volumes, and distinguished curves called geodesics satisfying the..."
+            },
+            {
+              "id": "l05-curvature-tensors",
+              "title": "Curvature Tensors: Sectional, Ricci, and Scalar",
+              "summary": "Curvature tensors quantify how a Riemannian manifold deviates from flat space: sectional curvature on tangent planes, Ricci curvature averaged over directions, and scalar..."
+            },
+            {
+              "id": "l06-lie-groups-and-homogeneous-spaces",
+              "title": "Lie Groups and Homogeneous Spaces",
+              "summary": "Lie groups are smooth manifolds with group operations smooth; their tangent spaces at identity are Lie algebras with bracket from commutators of left-invariant fields."
+            },
+            {
+              "id": "l07-submanifolds-and-second-fundamental-form",
+              "title": "Submanifolds and the Second Fundamental Form",
+              "summary": "Submanifolds inherit metrics and connections from ambient spaces; the failure of induced parallel transport to stay tangent is measured by the second fundamental form."
+            },
+            {
+              "id": "l08-comparison-geometry-and-diameter-bounds",
+              "title": "Comparison Geometry and Diameter Bounds",
+              "summary": "Comparison theorems bound geometry by model space forms: sectional curvature bounds control Jacobi fields, volumes, and diameters locally and globally."
+            }
+          ]
+        },
+        {
+          "id": "m21-algebraic-geometry-intro",
+          "title": "Algebraic Geometry Intro",
+          "summary": "Algebraic geometry foundations: varieties, projective geometry, blowups, divisors, curves, and a schemes preview.",
+          "lessons": [
+            {
+              "id": "l01-affine-varieties-and-coordinate-rings",
+              "title": "Affine Varieties and Coordinate Rings",
+              "summary": "Affine varieties are zero sets of polynomials in affine space over an algebraically closed field; Hilbert's Nullstellenssatz makes algebra and geometry exact duals via ideals..."
+            },
+            {
+              "id": "l02-projective-varieties-and-homogeneous-ideals",
+              "title": "Projective Varieties and Homogeneous Ideals",
+              "summary": "Projective space compactifies affine space by adding points at infinity; homogeneous ideals define projective varieties, and the Hilbert polynomial encodes dimension and degree..."
+            },
+            {
+              "id": "l03-morphisms-rational-maps-and-blowups",
+              "title": "Morphisms, Rational Maps, and Blowups",
+              "summary": "Morphisms are polynomial or locally rational maps defined everywhere; rational maps are defined on dense opens, and blowups resolve indeterminacy by replacing points with..."
+            },
+            {
+              "id": "l04-smoothness-singularities-and-tangent-spaces",
+              "title": "Smoothness, Singularities, and Tangent Spaces",
+              "summary": "Smoothness is detected algebraically: a point is smooth when the Jacobian criterion holds, equivalently local ring is regular and tangent space dimension equals variety dimension."
+            },
+            {
+              "id": "l05-divisors-and-picard-group",
+              "title": "Divisors and the Picard Group",
+              "summary": "Divisors are formal sums of codimension-one subvarieties; on smooth varieties Cartier divisors are line bundles, and the Picard group classifies them."
+            },
+            {
+              "id": "l06-curves-genus-and-riemann-roch",
+              "title": "Curves, Genus, and Riemann-Roch",
+              "summary": "Smooth projective curves are classified by genus, and Riemann-Roch computes dimensions of function spaces $L(D)$ from degree and genus."
+            },
+            {
+              "id": "l07-intersection-theory-and-bezout",
+              "title": "Intersection Theory and Bezout's Theorem",
+              "summary": "Intersection numbers count shared zeros of subvarieties with multiplicities; Bezout's theorem says plane curves of degrees $d$ and $e$ meet in $de$ points counted properly."
+            },
+            {
+              "id": "l08-schemes-preview",
+              "title": "Schemes Preview: Spec, Structure Sheaves, and Relative Geometry",
+              "summary": "Schemes generalize varieties by letting rings be local but geometry global: the structure sheaf records functions locally, Spec constructs spaces from commutative rings, and..."
+            }
+          ]
+        },
+        {
+          "id": "m22-pdes-advanced",
+          "title": "Partial Differential Equations Advanced",
+          "summary": "Advanced PDE: Fourier and spectral methods, energy and maximum principles, weak solutions, and regularity.",
+          "lessons": [
+            {
+              "id": "l01-fourier-series-and-separation-of-variables",
+              "title": "Fourier Series and Separation of Variables",
+              "summary": "Classical PDE methods solve heat, wave, and Laplace equations on rectangles by expanding in eigenfunctions: separation of variables reduces PDEs to ODE eigenvalue problems, and..."
+            },
+            {
+              "id": "l02-energy-methods-and-uniqueness",
+              "title": "Energy Methods and Uniqueness",
+              "summary": "Energy identities multiply PDEs by solutions and integrate by parts, controlling norms and proving uniqueness and continuous dependence without explicit formulas."
+            },
+            {
+              "id": "l03-maximum-principles",
+              "title": "Maximum Principles for Elliptic and Parabolic Equations",
+              "summary": "Maximum principles bound solutions by boundary values: at interior maxima the gradient vanishes and Hessian is negative semidefinite, forcing elliptic operators nonnegative..."
+            },
+            {
+              "id": "l04-fundamental-solutions-and-convolution",
+              "title": "Fundamental Solutions and Convolution",
+              "summary": "Fundamental solutions solve $L E = \\delta$ distributionally, and convolution with data solves constant-coefficient equations on whole space: heat kernel, Poisson kernel, and..."
+            },
+            {
+              "id": "l05-eigenfunction-expansions",
+              "title": "Eigenfunction Expansions and Spectral Theory of Elliptic Operators",
+              "summary": "Elliptic operators on bounded domains have discrete spectra with complete orthonormal eigenfunctions by compact resolvent and spectral theorem: square-integrable solutions..."
+            },
+            {
+              "id": "l06-weak-solutions-and-variational-methods",
+              "title": "Weak Solutions and Variational Methods",
+              "summary": "Weak solutions satisfy PDEs after integration by parts against test functions, living in Sobolev spaces where Lax-Milgram and Galerkin methods give existence for rough data and..."
+            },
+            {
+              "id": "l07-hyperbolic-equations-and-waves",
+              "title": "Hyperbolic Equations and Wave Propagation",
+              "summary": "Hyperbolic equations propagate singularities at finite speed along characteristics: wave equation solutions depend on data in cones, energy travels, and geometric optics..."
+            },
+            {
+              "id": "l08-elliptic-regularity",
+              "title": "Elliptic Regularity: Interior Estimates and Schauder Theory",
+              "summary": "Weak solutions of elliptic equations are smoother than data suggests: interior regularity bootstraps Sobolev membership by differentiating equations, and Schauder estimates..."
+            }
+          ]
+        },
+        {
+          "id": "m23-dynamical-systems-advanced",
+          "title": "Dynamical Systems Advanced",
+          "summary": "Advanced dynamical systems: phase planes, stability, bifurcations, Hamiltonian chaos, attractors, and ergodicity.",
+          "lessons": [
+            {
+              "id": "l01-phase-plane-analysis-and-linearization",
+              "title": "Phase Plane Analysis and Linearization",
+              "summary": "Planar flows are read from nullclines and equilibria; linearization classifies hyperbolic equilibria by eigenvalues, and Hartman-Grobman says nonlinear flows are locally..."
+            },
+            {
+              "id": "l02-stability-lyapunov-and-center-manifolds",
+              "title": "Stability, Lyapunov Functions, and Center Manifolds",
+              "summary": "Stability is certified by Lyapunov functions decreasing along trajectories, and non-hyperbolic directions are reduced by center manifolds to finite-dimensional bifurcation..."
+            },
+            {
+              "id": "l03-poincare-maps-and-periodic-orbits",
+              "title": "Poincaré Maps and Periodic Orbits",
+              "summary": "Periodic orbits are fixed points of Poincaré return maps on transversals; Floquet multipliers decide their stability and bifurcations create and destroy cycles."
+            },
+            {
+              "id": "l04-bifurcation-theory",
+              "title": "Bifurcation Theory: Normal Forms and Codimension-One Events",
+              "summary": "Bifurcations occur when equilibria or cycles lose hyperbolicity under parameter variation; normal form theory classifies generic codimension-one events and their unfolding..."
+            },
+            {
+              "id": "l05-hamiltonian-systems-and-integrability",
+              "title": "Hamiltonian Systems and Integrability",
+              "summary": "Hamiltonian flows preserve symplectic form and energy: trajectories lie on energy shells, integrable systems foliate into invariant tori by action-angle variables, and..."
+            },
+            {
+              "id": "l06-chaos-in-maps-period-doubling",
+              "title": "Chaos in Maps: Period Doubling and Symbolic Dynamics",
+              "summary": "One-dimensional maps exhibit universal routes to chaos: period-doubling cascades with Feigenbaum constants, symbolic dynamics encoding orbits as sequences, and positive entropy..."
+            },
+            {
+              "id": "l07-strange-attractors-and-fractal-dimension",
+              "title": "Strange Attractors and Fractal Dimension",
+              "summary": "Strange attractors are compact invariant sets with fractal geometry attracting positive-measure basins: Lorenz and Rössler flows are canonical examples, with dimension theory..."
+            },
+            {
+              "id": "l08-ergodic-theory-intro",
+              "title": "Ergodic Theory Introduction",
+              "summary": "Ergodic theory asks when time averages equal space averages: Birkhoff's theorem gives pointwise convergence almost everywhere, ergodicity is indecomposability of invariant..."
+            }
+          ]
+        },
+        {
+          "id": "m24-mathematical-statistics-advanced",
+          "title": "Mathematical Statistics Advanced",
+          "summary": "Advanced mathematical statistics: decision theory, asymptotic theory, nonparametrics, bootstrap, and sequential inference.",
+          "lessons": [
+            {
+              "id": "l01-sufficiency-and-conditional-inference",
+              "title": "Sufficiency, Ancillarity, and Conditional Inference",
+              "summary": "Sufficiency compresses data without losing parameter information; ancillarity identifies statistics with parameter-free distributions; conditioning on ancillaries restores..."
+            },
+            {
+              "id": "l02-decision-theory-admissibility-and-minimax",
+              "title": "Decision Theory: Bayes, Admissibility, and Minimax",
+              "summary": "Decision theory formalizes estimation and testing as minimizing expected loss: Bayes rules minimize posterior loss, admissible rules cannot be uniformly beaten, minimax rules..."
+            },
+            {
+              "id": "l03-asymptotic-theory-lan-and-contiguity",
+              "title": "Asymptotic Theory: LAN, Contiguity, and Efficiency Bounds",
+              "summary": "Locally asymptotically normal experiments capture parametric asymptotics by Gaussian shift limits; contiguity transfers convergence between nearby sequences; convolution..."
+            },
+            {
+              "id": "l04-nonparametric-inference-empirical-processes",
+              "title": "Nonparametric Inference and Empirical Processes",
+              "summary": "Nonparametric inference makes no finite parametric family assumption: empirical distributions converge uniformly by Glivenko-Cantelli, fluctuate by Donsker's theorem to..."
+            },
+            {
+              "id": "l05-bootstrap-methods",
+              "title": "Bootstrap Methods: Resampling Inference",
+              "summary": "The bootstrap approximates sampling distributions by resampling from empirical distributions: Efron's nonparametric bootstrap, wild and residual variants, and BCa refined..."
+            },
+            {
+              "id": "l06-exponential-families-and-saddlepoint",
+              "title": "Exponential Families and Saddlepoint Approximations",
+              "summary": "Exponential families factor densities as $e^{\\theta^\\top T - \\kappa(\\theta)} h(x)$ with cumulant function $\\kappa$: sufficiency, conjugacy, and saddlepoint approximations all..."
+            },
+            {
+              "id": "l07-bayesian-asymptotics-and-mcmc-theory",
+              "title": "Bayesian Asymptotics and MCMC Theory",
+              "summary": "Bernstein-von Mises says posteriors become Gaussian centered at efficient estimators asymptotically; posterior consistency and contraction rates quantify Bayesian learning;..."
+            },
+            {
+              "id": "l08-sequential-inference-always-valid",
+              "title": "Sequential Inference and Always-Valid Methods",
+              "summary": "Sequential procedures inspect data as it arrives and stop adaptively; martingale methods give anytime-valid confidence sequences and $e$-values valid under optional..."
+            }
+          ]
         }
       ]
     }

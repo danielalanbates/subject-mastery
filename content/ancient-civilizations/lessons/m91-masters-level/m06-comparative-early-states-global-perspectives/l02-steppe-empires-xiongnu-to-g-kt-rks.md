@@ -16,7 +16,7 @@ Inscription specialists should also read Orkhon texts politically. Bilge Khagan 
 
 Archaeologists should also excavate mobile camps carefully. Ephemeral sites leave faint signatures. Survey methods must adjust for mobility. Absence of cities is not absence of states.
 
-For practice, students should trace Modus Xiongnu confederations Han wars heqin silks horses tributes. They should read Turkic Khaganates Bumins Istemis Orkhons Kutigin Bilges Tonyukuks. They should then model Uyghurs Manichaeisms cities Karabalghasuns religions settled. Discussion should address confederations redistributions rackets protections tributes trades. That exercise teaches steppe empires Xiongnu Turks analysis hands-on.
+For practice, students should trace steppe confederations and Han wars, with heqin marriages exchanging silks and horses for tributes. They should read Turkic Khaganates and their Orkhon inscriptions of royal and ministerial deeds. They should then model Uyghur Manichaeism, steppe cities, and settled religions. Discussion should address confederations redistributions rackets protections tributes trades. That exercise teaches steppe empires Xiongnu Turks analysis hands-on.
 
 Students should also study formations through charismas courts distributions. Students should evaluate cities oases agricultures sedentarizations adoptions. Rhetorics inscriptions propagandas legitimations texts monuments. Graduate steppe historians should use Xiongnu Turkic Mongol frameworks comparisons. Empires lessons students should practice inscription readings confederation maps.
 
@@ -27,8 +27,8 @@ Students should also compare steppe and agrarian state finances. Tribute and tra
 Historians should also read Chinese and Persian accounts symmetrically. Steppe voices survive mainly in inscriptions. Balance archives against archaeology carefully.
 
 ## Key ideas
-- Modu Xiongnu confederation Han wars heqin tribute silk horse divisions Xianbei successors.
-- Turkic Khaganates Bumin Istemi Orkhon inscriptions Kul Tigin Bilge Khagan Tonyukuk runic.
+- Steppe confederations fought Han wars over heqin tribute marriages, silk, and horses, before splitting into southern and northern divisions.
+- Turkic Khaganates left Orkhon inscriptions in runic script recording royal deeds and counsels.
 - Uyghur empire Manichaeism Karabalghasun settled cities religions steppe sedentarization adoptions.
 - Nomad courts redistribution tribute protection rackets charismatic state formation models theories.
 - Mongol comparisons climate grass horse metals trade routes mobile camps ephemeral signatures.

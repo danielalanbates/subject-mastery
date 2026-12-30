@@ -29,6 +29,6 @@ Researchers should also preserve bones for future methods. Sampling today should
 ## Key ideas
 - Osteoblast osteoclast remodeling bone biology inventories skull pelvis long bones elements completeness.
 - MNI minimum individuals pairs counts fragmentations sides skeletal assemblage quantification methods.
-- Epiphyseal fusion dental eruption wear pubic symphysis auricular surface age estimation phases.
+- Epiphyseal fusion, dental eruption and wear, pubic symphysis, and auricular surface phases estimate age.
 - Pelvis sciatic notch subpubic angle skull robusticity sex estimation probabilistic metrics methods.
 - Periostitis osteomyelitis tuberculosis trauma fractures osteoarthritis differential paleopathology diagnosis.

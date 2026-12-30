@@ -22,7 +22,7 @@ Students should also examine cognitive linguistics next module following themes 
 
 ## Key ideas
 - Brown Levinson face positive negative wants strategies bald positive negative off record weightiness power distance rank.
-- Japanese kenjougo sonkeigo teineigo Korean formal informal speech enders Javanese levels honorific registers systems.
+- Japanese kenjougo, sonkeigo, and teineigo, Korean formal and informal speech enders, and Javanese speech levels form honorific register systems.
 - RSA politeness speaker utilities informativity social costs hedges indirect requests mitigation probabilistic choices.
 - Requests refusals compliments apologies coded head acts supportive moves internal external mitigation politeness experiments.
 - Impoliteness sarcasm banter mock politeness solidarity contexts relationships social meanings universal critiques.

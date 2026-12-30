@@ -27,8 +27,8 @@ Students should also compare amphora counts with coin distributions. Independent
 Analysts should also date wrecks by multiple criteria. Cargo typologies, coins, and radiocarbon should converge. Single criteria dates deserve wider error ranges.
 
 ## Key ideas
-- Amphora typologies fabrics stamps capacities EVEs sherd counts vessel equivalents quantification.
+- Amphora typologies use fabrics, stamps, and capacities, with estimated vessel equivalents from sherd counts for quantification.
 - Parker shipwreck database cargoes chronologies destruction rates preservation discovery biases corrections.
 - Lead isotope provenancing ores mines ratios silver lead copper coins ingots mixing recycling.
-- Volumes routes sources wines oils garum distributions amphorae wrecks isotopes texts syntheses.
+- Volumes and routes, sources for wines, oils, and garum fish sauce distributions, amphorae and wrecks, and isotope and text syntheses map ancient trade.
 - Counting methods replication preservation bias confidence intervals false precision transparent estimates.

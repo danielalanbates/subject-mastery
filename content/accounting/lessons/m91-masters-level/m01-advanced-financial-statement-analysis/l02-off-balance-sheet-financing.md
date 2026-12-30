@@ -23,7 +23,7 @@ Students should also study adjustments through debts leases guarantees purchases
 Students should also examine credit risk assessment models next lesson following themes following sequence following advanced financial statement analysis following. Students should assess implicit recourse reputations sponsors rescues obligations. Hidden leverage obligations risks entities structures. Graduate forensic analysts should master OBS debts. Sheet thus reported leverage truths students uncover.
 
 ## Key ideas
-- SPEs QSPEs VIEs primary beneficiaries consolidations Enron structures hidden debts losses entities.
+- Special purpose entities, qualifying special purpose entities, and variable interest entities with primary beneficiaries drive consolidations, as Enron structures hid debts and losses off balance sheet.
 - ASC eight forty two operating finance leases right use assets liabilities discounts capitalization adjustments ratios.
 - Securitizations pools vehicles tranches retained interests servicing enhancements true sale derecognition isolation.
 - Guarantees commitments contingencies take pay synthetic leases joint ventures pensions purchase obligations adjustments.

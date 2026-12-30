@@ -27,7 +27,7 @@ Students should also excavate inland reservoirs and moats. Dvaravati waterworks 
 Researchers should also publish inscriptions with translations openly. Sanskrit and Mon texts anchor political claims. Accessible editions invite comparative use.
 
 ## Key ideas
-- Funan Mekong Delta Oc Eo canals ports Roman medallions beads Sanskrit inscriptions kingdoms.
+- Funan in the Mekong Delta built canals and ports at Oc Eo, traded Roman medallions and beads, and recorded Sanskrit inscriptions in its kingdoms.
 - Dvaravati Mon central Thailand Nakhon Pathom U Thong reservoirs Buddhism ceramics imports.
 - Wolters mandala overlapping spheres personalistic radiation centers political formations models.
 - Indianization Coedes localization selective adoption scripts gods ancestors spirits persistence.

@@ -27,6 +27,6 @@ Students should also stress barrier levels before trading. Small moves in knock 
 ## Key ideas
 - Barrier knock in knock out up down ins outs continuous discrete monitoring reflection formulas.
 - Asian arithmetic geometric averages fixed floating strikes Monte Carlo closed forms dampened volatility.
-- Lookback floating strike maximum minimum prices paths ratchet cliquet periodic lock in resets.
+- Lookback options float their strike between maximum and minimum prices along paths, while ratchet and cliquet designs lock in periodic resets.
 - Monte Carlo PDE binomial finite difference numerical methods variance reductions antithetic controls.
 - Monitoring conventions holidays sampling hedging discontinuities delta jumps static overlays sensitivities.

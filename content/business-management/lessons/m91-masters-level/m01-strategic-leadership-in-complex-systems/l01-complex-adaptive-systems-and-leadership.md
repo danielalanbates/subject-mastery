@@ -26,7 +26,7 @@ Students should also track fitness landscapes over time. Moves that once improve
 
 ## Key ideas
 - Agents interactions emergence self organization adaptation complex adaptive systems nonlinear fitness landscapes.
-- Cynefin simple complicated complex chaotic disorder Snowden sense making probing safe fail experiments.
+- Snowden's Cynefin framework distinguishes simple, complicated, complex, and chaotic disorder, guiding sense-making, probing, and safe-to-fail experiments.
 - Uhl Bien Marion complexity leadership administrative adaptive enabling functions adaptive spaces generative learning.
 - Feedback loops tipping path dependence attractors basins lock ins emergence micro macro patterns.
 - Agent maps diversities psychological safety containers constraints amplifying dampening adaptive interventions.

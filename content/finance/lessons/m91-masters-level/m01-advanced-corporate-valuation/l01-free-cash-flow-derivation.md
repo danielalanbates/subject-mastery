@@ -23,7 +23,7 @@ Students should also study forecasts through reinvestments returns terminals gro
 Students should also examine EVA framework next lesson following themes following sequence following advanced corporate valuation following. Students should assess articulation assets liabilities checks models. Cash available investors firms students value.
 
 ## Key ideas
-- FCFF EBIT one minus tax NOPAT depreciation capex working capital increases all investors cash flows.
+- Free cash flow to the firm starts from earnings before interest and taxes times one minus the tax rate to give net operating profit after tax, then adds depreciation, subtracts capital expenditures and working capital increases, yielding cash flows to all investors.
 - FCFE net income depreciation capex working capital net borrowing dividends debt equity reconciliation.
 - Operating leases R and D capitalizations invested capital assets liabilities amortizations adjustments.
 - WACC discount consistency FCFF FCFE nominal real currency inflation terminal growth reinvestment returns.

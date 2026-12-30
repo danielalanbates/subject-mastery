@@ -30,7 +30,7 @@ Students should also trace check-like payment orders in papyri. Instructions to 
 
 
 ## Key ideas
-- Lydian electrum Greek tetradrachms Roman denarii aurei coinage denominations weight fineness standards.
+- Lydian electrum, Greek tetradrachms, and Roman denarii and aurei coinage set denominations by weight and fineness standards.
 - Debasements Gresham effects hoards fiscal crises monetization small change transaction depths.
 - Loans interest collateral sureties bottomry maritime risks premiums contracts enforcement defaults.
 - Trapezitae argentarii bankers deposits exchanges payments temple treasuries sacred finance.

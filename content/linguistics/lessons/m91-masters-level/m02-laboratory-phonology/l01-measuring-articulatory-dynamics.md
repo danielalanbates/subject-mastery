@@ -23,6 +23,6 @@ Students should also examine perception categorical boundaries next lesson follo
 ## Key ideas
 - EMA sensors tongue lips jaw trajectories velocities accelerations gestures stiffness phasing articulatory dynamics measurements.
 - Ultrasound tongue imaging contours palate tracing probe stabilization splines normalization midsagittal coronal surfaces.
-- EPG contacts palates nasendoscopy nasalance velum aerodynamics pressures flows glottal respiratory speech physiology.
+- Electropalatography contacts on the palate, nasendoscopy and nasalance measures of the velum, and aerodynamic pressures and flows link glottal and respiratory speech physiology.
 - Articulatory Phonology Browman Goldstein gestures tract variables task dynamics coupling oscillators coordination modes.
 - rtMRI vocal tract movies fleshpoint synchronization acoustic signals head corrections three dimensional air tissue boundaries.

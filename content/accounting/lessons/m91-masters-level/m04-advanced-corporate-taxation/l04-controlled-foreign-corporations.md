@@ -25,6 +25,6 @@ Students should also examine tax shelters judicial doctrines next lesson followi
 ## Key ideas
 - CFC US shareholder ten percent control fifty percent vote value direct indirect constructive ownership thresholds.
 - Subpart F base company personal holding inclusions PTI earnings taxes high tax de minimis full exceptions.
-- GILTI tested income losses QBAI routine returns section two fifty deduction eighty percent foreign credits.
-- Check box entity classifications branches disregarded hybrids BEAT related payments section one sixty three j interest.
+- GILTI tested income and losses offset qualified business asset investment routine returns, with the section 250 deduction and eighty percent foreign tax credits.
+- Check-the-box entity classifications, foreign branches, disregarded entities and hybrids, base erosion anti-abuse tax on related payments, and section 163(j) interest limits.
 - Ownership tiers buyback crossings PTI basis accounts distributions credit limitations expense allocations.

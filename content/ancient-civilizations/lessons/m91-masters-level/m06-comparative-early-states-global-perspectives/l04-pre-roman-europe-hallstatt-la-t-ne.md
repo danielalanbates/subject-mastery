@@ -28,7 +28,7 @@ Researchers should also map oppidum territories and dependencies. Satellite sett
 
 ## Key ideas
 - Hallstatt Urnfield successors Hochdorf Glauberg Heuneburg princely burials fortified seats prestige.
-- La Tene Bibracte Alesia oppida brooches swords torcs art coins workshops sanctuaries markets.
-- Etruria twelve city league Veii Tarquinia Cerveteri Caere tombs bucchero mirrors metallurgy.
+- Late Iron Age culture in temperate Europe built fortified oppida such as Bibracte and Alesia, with brooches, swords, torcs, coinage, workshops, sanctuaries, and markets.
+- Etruria's twelve-city league built tombs at Veii, Tarquinia, and Cerveteri, producing bucchero ware, mirrors, and metallurgy.
 - Mediterranean wine bronze imports prestige exchange chiefdom city state trajectories comparisons.
 - Celtic label critiques language style ethnicity separation open area oppidum excavation interiors.

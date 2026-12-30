@@ -26,7 +26,7 @@ Students should also track whether anomalies survive transaction costs. Paper pr
 
 ## Key ideas
 - Kahneman Tversky prospect theory loss aversion reference dependence probability weighting framing heuristics biases.
-- Barberis Shleifer Vishny sentiment regime switching under overreaction noise traders resale risks limits.
+- Barberis, Shleifer, and Vishny model sentiment regime switching with under- and overreaction, noise traders, and resale risks limiting arbitrage.
 - Limits arbitrage short constraints funding liquidity idiosyncratic agency horizons correction mispricing mechanisms.
 - Sloan accrual conservatism growth glamour anomalies fixation extrapolations behavioral accounting explanations.
 - Baker Wurgler sentiment attention downloads media disclosure complexity bounded rationality design interventions.

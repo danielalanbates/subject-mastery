@@ -27,4 +27,4 @@ Archivists should also plan succession for repositories. Grants end, staff chang
 - Dublin Core elements OLAC language codes ISO CMDI components profiles CLARIN facets metadata schemas.
 - PARADISEC DELAMAN ELAR repositories bundles sessions deposits rights access conditions preservation migrations identifiers.
 - IMDI profiles endangered archives DOIs Handles persistent identifiers fixity audits formats emulations stewardship.
-- Controlled vocabularies Glottolog genres languages interoperability local terms standards ingest validation playback.
+- Controlled vocabularies such as Glottolog for genres and languages support interoperability, local term alignment, standards ingest, validation, and playback.

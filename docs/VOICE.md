@@ -131,7 +131,7 @@ ap, di, ti, the mi verbs, lepta duo). Each lowercase key now also matches its ca
 a sentence can open with a Greek word. `speech_segments` for all 2,643 lessons in other subjects is
 unchanged (checked by hash before and after). Not yet heard: render a few of these pages and listen
 before the subject is re-narrated; any word that sounds wrong is fixed here, not in the lesson.
-Rewrites of modules 5 to 12 will add more forms the same way.
+The rewrites of modules 5 to 12 added more forms the same way, as the next two paragraphs record.
 
 **2026-12-30, rewritten modules 5 to 8.** Modules 5 to 8 (third declension, pronouns and
 prepositions, middle and passive, participles) added about 230 forms under their own dated comment,
@@ -140,6 +140,17 @@ oss). New context rules cover Greek words that are also English words in the phr
 use: to, he, on, me, se, en, di, ton, ten, sun, pan, id, par and ago. Latin se is read as say, and
 the English "the sun" is left alone. The dictionary now holds 704 lowercase forms. `speech_segments`
 for the 2,643 lessons in other subjects is again unchanged, checked by hashing them before and after.
+
+**2026-12-30, rewritten modules 9 to 12.** Modules 9 to 12 (subjunctive, imperative and optative,
+relative clauses and advanced syntax, reading John, and the tools of study) added about 225 forms
+under their own dated comment, plus a few stems the lessons name on their own (phag, nomis, stal,
+ble, mein, thea, omai, menos, ete). New context rules read the Greek negative me as may (me
+genoito, ou me, hina me, ean me, "The me expects no") while English "me" (Touch me not, Abide in
+me) is left alone; the particle an as ahn after hos, heos, hosa, ho ti and ouk; the verb en as ayn
+in John 1:1 and in sentences that discuss it, while the preposition en stays en; and he, ten, ton,
+to, on, par, all, ti, te and ha in the Greek phrases these lessons quote. The dictionary now holds
+928 lowercase forms. Voice text for modules 1 to 8 is unchanged word for word, and `speech_segments`
+for the 2,643 lessons in other subjects is unchanged, checked by hashing before and after.
 
 ## Licences (checked 2026-11-29 from the primary sources, by a researcher and an independent verifier)
 

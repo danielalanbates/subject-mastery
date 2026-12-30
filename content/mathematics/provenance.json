@@ -3397,6 +3397,94 @@
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 117,
       "words": 1031
+    },
+    "mathematics/lessons/m92-masters-deepening/m01-measure-theory-deepening/l01-sigma-algebras-and-measurable-spaces": {
+      "date": "2026-12-30",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 805
+    },
+    "mathematics/lessons/m92-masters-deepening/m01-measure-theory-deepening/l02-outer-measure-and-measurable-sets": {
+      "date": "2026-12-30",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 744
+    },
+    "mathematics/lessons/m92-masters-deepening/m01-measure-theory-deepening/l03-measurable-functions-simple-approximation": {
+      "date": "2026-12-30",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 710
+    },
+    "mathematics/lessons/m92-masters-deepening/m01-measure-theory-deepening/l04-the-lebesgue-integral-construction": {
+      "date": "2026-12-30",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 773
+    },
+    "mathematics/lessons/m92-masters-deepening/m01-measure-theory-deepening/l05-monotone-fatou-and-dominated-convergence": {
+      "date": "2026-12-30",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 818
+    },
+    "mathematics/lessons/m92-masters-deepening/m01-measure-theory-deepening/l06-riemann-versus-lebesgue": {
+      "date": "2026-12-30",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 769
+    },
+    "mathematics/lessons/m92-masters-deepening/m01-measure-theory-deepening/l07-lp-spaces-holder-and-minkowski": {
+      "date": "2026-12-30",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 745
+    },
+    "mathematics/lessons/m92-masters-deepening/m01-measure-theory-deepening/l08-change-of-variables-and-fubini": {
+      "date": "2026-12-30",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 764
     }
   },
   "outline": {

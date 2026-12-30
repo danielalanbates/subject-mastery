@@ -67,3 +67,27 @@ While the masters drive is down (post-2026-12-25), local `SM_AUDIO_ROOT` holds o
 - Planned subjects come before the depth pass (Daniel).
 - Autoplay across listed subjects takes turns, one lesson per subject. Manual Next stays in the current subject.
 - subjectmastery.com is taken. subjectmastery.org looked unregistered on 2026-12-14; buying it is Daniel's call.
+
+## Depth expansion pilot (2026-12-30)
+
+Daniel's direction: the 30-lesson survey levels are not full degree
+coverage; expand content 10-20x, starting with the hardest
+audio-compatibility case (mathematics notation). Plan:
+docs/DEPTH_EXPANSION_PLAN.md.
+
+- Notation now has dual representation: lesson markdown keeps
+  `$...$`/`$$...$$` math, typeset on screen by KaTeX (web/js/markdown.js,
+  index.html CDN, plain-TeX fallback); pipeline/tts.py verbalises math
+  for narration at normaliser profile 2+ (`verbalise_math`). Profile 1
+  untouched; the pre-expansion corpus contains no math constructs, so
+  no published recording hash changed (checked: 40 sampled lessons
+  normalise identically).
+- Pilot content: mathematics new planned level `m92-masters-deepening`,
+  module `m01-measure-theory-deepening`, 8 lessons (sigma-algebras to
+  Fubini), registered in subject.json + provenance, contract-green.
+- Proof: l04 and l05 narrated with Hadley, passed hear-back (6.9% and
+  7.9% words off), 339s and 358s. Remaining 6 pilot lessons not yet
+  narrated; level stays planned until a full module/subject is rendered.
+- Next: finish mathematics master's expansion module by module
+  (m92 levels), then other STEM subjects; watch the Cloudflare Pages
+  25,000-file deployment limit (see plan doc).

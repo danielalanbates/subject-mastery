@@ -1379,6 +1379,335 @@
               "summary": "Learners will build Poisson processes from exponential clocks and solve renewal reward asymptotics."
             }
           ]
+        },
+        {
+          "id": "m08-mathematical-statistics-deepening",
+          "title": "Mathematical Statistics Deepening",
+          "summary": "Mathematical statistics at full depth: estimation, likelihood, Bayes, testing, regression, and nonparametric inference.",
+          "lessons": [
+            {
+              "id": "l01-sampling-and-point-estimation",
+              "title": "Sampling and Point Estimation",
+              "summary": "Learners will grade estimators by bias, variance, MSE, and consistency under random sampling."
+            },
+            {
+              "id": "l02-maximum-likelihood",
+              "title": "Maximum Likelihood Estimation",
+              "summary": "Learners will compute MLEs, apply invariance and Fisher information, and use asymptotic normality."
+            },
+            {
+              "id": "l03-bayesian-inference",
+              "title": "Bayesian Inference",
+              "summary": "Learners will update priors to posteriors with conjugate families and compute by MCMC."
+            },
+            {
+              "id": "l04-hypothesis-testing",
+              "title": "Hypothesis Testing",
+              "summary": "Learners will construct Neyman-Pearson and GLRT tests, read p-values, and plan power."
+            },
+            {
+              "id": "l05-confidence-intervals",
+              "title": "Confidence Intervals and Coverage",
+              "summary": "Learners will invert pivots for exact intervals and interpret coverage honestly."
+            },
+            {
+              "id": "l06-linear-regression",
+              "title": "Linear Regression",
+              "summary": "Learners will prove Gauss-Markov, fit OLS and GLMs, and repair assumption failures."
+            },
+            {
+              "id": "l07-nonparametric-inference",
+              "title": "Nonparametric Inference",
+              "summary": "Learners will use rank tests, KS statistics, and kernel estimation without distributional assumptions."
+            },
+            {
+              "id": "l08-sufficiency-and-exponential-families",
+              "title": "Sufficiency, Completeness, and Exponential Families",
+              "summary": "Learners will factorize densities, condition on sufficient statistics, and obtain UMVUEs via Lehmann-Scheffe."
+            }
+          ]
+        },
+        {
+          "id": "m09-differential-equations-deepening",
+          "title": "Differential Equations Deepening",
+          "summary": "Differential equations at full depth: existence theory, linear systems, stability, transforms, phase plane, and PDEs.",
+          "lessons": [
+            {
+              "id": "l01-first-order-equations",
+              "title": "First-Order Differential Equations",
+              "summary": "Learners will solve separable, linear, and exact equations and read direction fields."
+            },
+            {
+              "id": "l02-existence-uniqueness-and-gronwall",
+              "title": "Existence, Uniqueness, and Gronwall's Inequality",
+              "summary": "Learners will apply Picard-Lindelof theory and Gronwall bounds to initial value problems."
+            },
+            {
+              "id": "l03-linear-systems-and-matrix-exponential",
+              "title": "Linear Systems and the Matrix Exponential",
+              "summary": "Learners will propagate linear systems by eigendecomposition and variation of parameters."
+            },
+            {
+              "id": "l04-stability-and-lyapunov-theory",
+              "title": "Stability and Lyapunov Theory",
+              "summary": "Learners will certify stability by linearization, Lyapunov functions, and bifurcation analysis."
+            },
+            {
+              "id": "l05-second-order-linear-equations",
+              "title": "Second-Order Linear Equations",
+              "summary": "Learners will solve constant-coefficient equations by characteristic roots and treat resonance."
+            },
+            {
+              "id": "l06-laplace-transform-methods",
+              "title": "Laplace Transform Methods",
+              "summary": "Learners will transform, solve, and invert linear equations with impulses by Laplace methods."
+            },
+            {
+              "id": "l07-phase-plane-and-limit-cycles",
+              "title": "Phase Plane Analysis and Limit Cycles",
+              "summary": "Learners will draw phase portraits, find limit cycles, and apply Poincare-Bendixson theory."
+            },
+            {
+              "id": "l08-partial-differential-equations-introduction",
+              "title": "Partial Differential Equations: Heat, Wave, and Laplace",
+              "summary": "Learners will solve heat, wave, and Laplace equations by separation of variables."
+            }
+          ]
+        },
+        {
+          "id": "m10-numerical-analysis-deepening",
+          "title": "Numerical Analysis Deepening",
+          "summary": "Numerical analysis at full depth: conditioning, interpolation, quadrature, solvers, and eigenvalue algorithms.",
+          "lessons": [
+            {
+              "id": "l01-floating-point-and-error-analysis",
+              "title": "Floating-Point Arithmetic and Error Analysis",
+              "summary": "Learners will model rounding, condition numbers, and backward stability in floating point."
+            },
+            {
+              "id": "l02-interpolation-and-splines",
+              "title": "Interpolation and Splines",
+              "summary": "Learners will interpolate by Lagrange, Newton, Chebyshev, and spline methods with error bounds."
+            },
+            {
+              "id": "l03-numerical-quadrature",
+              "title": "Numerical Quadrature",
+              "summary": "Learners will integrate by Newton-Cotes, Gaussian, adaptive, and tanh-sinh rules with error control."
+            },
+            {
+              "id": "l04-linear-systems-solvers",
+              "title": "Solving Linear Systems",
+              "summary": "Learners will factor and iterate linear systems with pivoting, QR, Cholesky, and Krylov methods."
+            },
+            {
+              "id": "l05-nonlinear-equations",
+              "title": "Solving Nonlinear Equations",
+              "summary": "Learners will find roots by bisection, secant, Newton, and fixed-point iteration with globalization."
+            },
+            {
+              "id": "l06-ode-numerical-methods",
+              "title": "Numerical Methods for Ordinary Differential Equations",
+              "summary": "Learners will step ODEs by Runge-Kutta and implicit methods with stability regions and adaptivity."
+            },
+            {
+              "id": "l07-approximation-and-fft",
+              "title": "Approximation Theory and the FFT",
+              "summary": "Learners will approximate by orthogonal expansions and transform by Cooley-Tukey FFT algorithms."
+            },
+            {
+              "id": "l08-eigenvalue-algorithms",
+              "title": "Numerical Eigenvalue Algorithms",
+              "summary": "Learners will compute spectra by power iteration, QR, Lanczos, and shift-invert refinement."
+            }
+          ]
+        },
+        {
+          "id": "m11-advanced-linear-algebra-deepening",
+          "title": "Advanced Linear Algebra Deepening",
+          "summary": "Advanced linear algebra at full depth: operators, canonical forms, duality, tensors, and bilinear forms.",
+          "lessons": [
+            {
+              "id": "l01-vector-spaces-dimension-and-bases",
+              "title": "Vector Spaces, Dimension, and Bases",
+              "summary": "Learners will prove exchange lemmas, dimension invariance, and rank-nullity axiomatically."
+            },
+            {
+              "id": "l02-operators-and-jordan-form",
+              "title": "Linear Operators and Jordan Canonical Form",
+              "summary": "Learners will decompose operators by generalized eigenspaces into Jordan blocks."
+            },
+            {
+              "id": "l03-inner-product-spaces-and-spectral-theorem",
+              "title": "Inner Product Spaces and the Spectral Theorem",
+              "summary": "Learners will orthogonalize, project, and diagonalize self-adjoint operators in orthonormal bases."
+            },
+            {
+              "id": "l04-dual-spaces-and-tensor-products",
+              "title": "Dual Spaces and Tensor Products",
+              "summary": "Learners will dualize, transpose, wedge, and tensor spaces with universal properties."
+            },
+            {
+              "id": "l05-multilinear-algebra-and-determinants",
+              "title": "Multilinear Algebra and Determinants",
+              "summary": "Learners will characterize determinants as normalized alternating forms and use exterior algebra."
+            },
+            {
+              "id": "l06-canonical-forms-rational-and-smith",
+              "title": "Rational Canonical Form and Smith Normal Form",
+              "summary": "Learners will classify operators by invariant factors and matrices by Smith diagonalization over PIDs."
+            },
+            {
+              "id": "l07-modules-over-a-pid",
+              "title": "Modules over a PID",
+              "summary": "Learners will decompose finitely generated modules over principal ideal domains."
+            },
+            {
+              "id": "l08-bilinear-forms-and-classification",
+              "title": "Bilinear Forms and Their Classification",
+              "summary": "Learners will classify forms by signature, symplectic blocks, and Witt extension."
+            }
+          ]
+        },
+        {
+          "id": "m12-discrete-mathematics-deepening",
+          "title": "Discrete Mathematics Deepening",
+          "summary": "Discrete mathematics at full depth: logic, counting, graphs, trees, recurrences, and modular arithmetic.",
+          "lessons": [
+            {
+              "id": "l01-propositional-logic-and-proof",
+              "title": "Propositional Logic and Proof Methods",
+              "summary": "Learners will formalize connectives, truth tables, normal forms, and proof strategies."
+            },
+            {
+              "id": "l02-predicate-logic-and-induction",
+              "title": "Predicate Logic, Quantifiers, and Induction",
+              "summary": "Learners will manipulate quantifiers and prove by ordinary, strong, and structural induction."
+            },
+            {
+              "id": "l03-counting-and-binomial-coefficients",
+              "title": "Counting: Permutations, Combinations, and Generating Functions",
+              "summary": "Learners will count by principles, binomial coefficients, inclusion-exclusion, and generating functions."
+            },
+            {
+              "id": "l04-relations-and-functions",
+              "title": "Relations, Functions, and Equivalence",
+              "summary": "Learners will classify relations, partitions, orders, and cardinalities by diagonalization."
+            },
+            {
+              "id": "l05-graph-theory-basics",
+              "title": "Graph Theory Basics",
+              "summary": "Learners will traverse, color, and characterize graphs with Euler, bipartite, and planar theory."
+            },
+            {
+              "id": "l06-trees-and-spanning-trees",
+              "title": "Trees and Spanning Trees",
+              "summary": "Learners will characterize trees, compute spanning trees greedily, and count them by Kirchhoff."
+            },
+            {
+              "id": "l07-recurrences-and-generating-functions",
+              "title": "Recurrence Relations and Generating Functions",
+              "summary": "Learners will solve linear recurrences and divide-and-conquer costs by characteristic roots and master theorems."
+            },
+            {
+              "id": "l08-modular-arithmetic-and-number-theory",
+              "title": "Modular Arithmetic and Elementary Number Theory",
+              "summary": "Learners will compute with congruences, CRT, Euler's theorem, and primality testing."
+            }
+          ]
+        },
+        {
+          "id": "m13-measure-theory-advanced",
+          "title": "Measure Theory Advanced",
+          "summary": "Second-pass measure theory: Radon-Nikodym, differentiation, products and kernels, ergodic theory, and signed measures.",
+          "lessons": [
+            {
+              "id": "l01-radon-nikodym-and-absolute-continuity",
+              "title": "Radon-Nikodym and Absolute Continuity",
+              "summary": "Learners will decompose measures into absolutely continuous and singular parts and extract densities."
+            },
+            {
+              "id": "l02-differentiation-of-measures",
+              "title": "Differentiation of Measures and the Maximal Function",
+              "summary": "Learners will differentiate integrals and measures almost everywhere using Hardy-Littlewood maximal bounds."
+            },
+            {
+              "id": "l03-product-measures-and-fubini-deep",
+              "title": "Product Measures, Kernels, and Fubini in Depth",
+              "summary": "Learners will construct product measures and kernels and iterate integrals by Tonelli and Fubini."
+            },
+            {
+              "id": "l04-conditional-expectation-in-measure",
+              "title": "Conditional Expectation in Measure Form",
+              "summary": "Learners will define conditional expectation by Radon-Nikodym and use projection and tower properties."
+            },
+            {
+              "id": "l05-ergodic-theorem",
+              "title": "The Ergodic Theorem",
+              "summary": "Learners will prove Birkhoff and von Neumann ergodic theorems and characterize ergodic systems."
+            },
+            {
+              "id": "l06-integration-on-manifolds-and-coarea",
+              "title": "Integration on Manifolds and the Coarea Formula",
+              "summary": "Learners will integrate Lipschitz images and level sets by area and coarea formulas."
+            },
+            {
+              "id": "l07-signed-measures-and-hahn-decomposition",
+              "title": "Signed Measures, Hahn Decomposition, and Variation",
+              "summary": "Learners will split signed measures, form total variations, and dualize L1 functionals."
+            },
+            {
+              "id": "l08-fourier-transform-in-l1-l2",
+              "title": "The Fourier Transform in L1 and L2",
+              "summary": "Learners will prove Riemann-Lebesgue, inversion, and Plancherel for the Fourier transform."
+            }
+          ]
+        },
+        {
+          "id": "m14-real-analysis-advanced",
+          "title": "Real Analysis Advanced",
+          "summary": "Second-pass real analysis: Stieltjes integration, Fourier convergence, compactness, implicit functions, and integral theorems.",
+          "lessons": [
+            {
+              "id": "l01-riemann-stieltjes-integration",
+              "title": "Riemann-Stieltjes Integration",
+              "summary": "Learners will integrate against monotone integrators and connect to Lebesgue-Stieltjes measures."
+            },
+            {
+              "id": "l02-fourier-series-convergence",
+              "title": "Fourier Series Convergence",
+              "summary": "Learners will prove Fejer summability, Dirichlet-Jordan pointwise convergence, and L2 completeness."
+            },
+            {
+              "id": "l03-arzela-ascoli-compactness",
+              "title": "Arzela-Ascoli and Compactness in Function Spaces",
+              "summary": "Learners will characterize relative compactness by equicontinuity and apply it to existence proofs."
+            },
+            {
+              "id": "l04-implicit-and-inverse-function-theorems",
+              "title": "Implicit and Inverse Function Theorems",
+              "summary": "Learners will solve equations for functions locally by contraction and differentiate implicitly."
+            },
+            {
+              "id": "l05-multiple-integrals-and-iterated-integration",
+              "title": "Multiple Integrals and Iterated Integration",
+              "summary": "Learners will iterate multiple integrals, swap orders, and change variables with Jacobians."
+            },
+            {
+              "id": "l06-line-integrals-and-green-theorem",
+              "title": "Line Integrals and Green's Theorem",
+              "summary": "Learners will compute work and circulation integrals and convert boundaries to double integrals."
+            },
+            {
+              "id": "l07-surface-integrals-stokes-and-divergence",
+              "title": "Surface Integrals, Stokes' Theorem, and the Divergence Theorem",
+              "summary": "Learners will integrate fluxes and circulations in three dimensions via Stokes and divergence theorems."
+            },
+            {
+              "id": "l08-stone-weierstrass-and-approximation-algebras",
+              "title": "Stone-Weierstrass and Approximation Algebras",
+              "summary": "Learners will prove density of separating subalgebras and apply it to kernels and networks."
+            }
+          ]
         }
       ]
     }

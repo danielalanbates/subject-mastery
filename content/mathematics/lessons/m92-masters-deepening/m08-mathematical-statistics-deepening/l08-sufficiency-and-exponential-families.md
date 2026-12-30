@@ -1,0 +1,24 @@
+# Sufficiency, Completeness, and Exponential Families
+
+A sufficient statistic squeezes all information about a parameter out of the sample. Completeness says no nontrivial unbiased estimator of zero exists on the sufficiency. Together they force unique minimum-variance unbiased estimators. Exponential families are the models where sufficiency is finite-dimensional and everything computes. This lesson develops the theory that ties lessons one through seven together.
+
+$T(X)$ is sufficient for $\theta$ when the conditional distribution of $X$ given $T(X)$ does not depend on $\theta$. The factorization theorem characterizes sufficiency: density factors as $g(T(x), \theta) h(x)$ with the data through $T$ only. For normal samples, $(\bar{X}, S^2)$ is sufficient; for Bernoulli, the sum; for Poisson, the sum. The sample mean for normal data is sufficient because the factorization separates $\exp(-\sum (x_i - \mu)^2 / 2\sigma^2)$ into a part through $\bar{X}, S^2$ and a residual part through deviations. Basu's theorem: a complete sufficient statistic is independent of any ancillary statistic — the independence of $\bar{X}$ and $S^2$ in normal samples explained.
+
+Exponential families have densities $f_\theta(x) = h(x) \exp(\eta(\theta) \cdot T(x) - A(\theta))$. The sufficient statistic $T$ is the data's canonical summary; $\nabla A(\eta) = \mathbb{E}_\eta[T]$ matches observed means to expectations in MLE equations; $\nabla^2 A = \operatorname{Var}_\eta(T)$ is the Fisher information. Normal, Poisson, binomial, gamma, beta, and multinomial are all exponential families. Curved exponential families, where $\eta(\theta)$ traces a curve rather than filling space, break some niceties — dimension of sufficient statistic exceeds parameter dimension — and are flagged as exceptions.
+
+Completeness: $T$ is complete when $\mathbb{E}_\theta[g(T)] = 0$ for all $\theta$ implies $g(T) = 0$ almost surely. Lehmann-Scheffé: conditioning any unbiased estimator on a complete sufficient statistic yields the unique minimum-variance unbiased estimator. In exponential families minimal sufficiency plus full-rank parametrization gives completeness. Ancillarity completes the triangle: statistics whose distribution is parameter-free carry no information, and conditioning on them — conditional inference — refines unconditional procedures, as in Fisher's exact test conditioning on margins.
+
+Exponential family structure is also computational destiny. Sufficient statistics of fixed dimension make likelihoods tractable at any sample size; conjugate priors exist in closed form; saddlepoint approximations to densities and tail probabilities achieve relative-error accuracy far in the tails where normal approximations fail exponentially. Barndorff-Nielsen's modified profile likelihood refines inference for parameters of interest in the presence of nuisance parameters, Bartlett corrections improving chi-square calibrations to higher order. Information geometry reads Fisher information as a Riemannian metric on the parameter manifold, duality between affine connections organizing estimation theory geometrically. Sufficiency is where algebra, geometry, and computation meet in statistics.
+
+Exponential family summaries also standardize computation: sufficient statistics are the only functions of data any procedure needs, generalized linear models are exponential families with linear predictors linked to means, and saddlepoint density approximations achieve uniform relative accuracy. The factorization theorem is thus an algorithm: compress data to $T(X)$, then compute.
+
+Ancillarity deserves its conditional-inference sequel: conditioning on ancillary statistics — sample configurations' shapes, margins in contingency tables — removes irrelevant variation from reference distributions, Fisher's exact test being the celebrated instance. Conditionality, sufficiency, and completeness together explain why exact small-sample procedures condition on sufficient statistics for nuisance parameters while retaining parameter information in the conditioned model.
+
+For practice, students should verify sufficiency of the sample sum for Poisson samples by factorization, and of $(\bar{X}, S^2)$ for normal samples by completing the square in the exponent. They should apply Lehmann-Scheffé to obtain the UMVU estimator of $\sigma^2$ from normal samples. Finally, they should exhibit an ancillary statistic for normal samples and use Basu's theorem to conclude its independence from $\bar{X}$.
+
+## Key ideas
+- Sufficiency: conditional law given $T$ is parameter-free; factorization characterizes it.
+- Exponential families have finite-dimensional sufficient statistics with moment-matching MLEs.
+- Completeness plus Lehmann-Scheffé gives unique MVUEs by conditioning.
+- Basu: complete sufficient statistics are independent of ancillaries.
+- Curved families are the standing exception where sufficiency outruns parameter dimension.

@@ -1,0 +1,24 @@
+# Phase Plane Analysis and Limit Cycles
+
+Planar systems $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ visualize as phase portraits: trajectories in the plane, equilibria as stagnation points, index theory counting winding. Limit cycles — isolated closed orbits — are the planar form of sustained oscillation, from predator-prey cycles to heartbeat models. Poincaré-Bendixson theory restricts what bounded planar trajectories can do in the long run.
+
+Equilibria are zeros of $\mathbf{f}$; linearization classifies them generically as saddles, nodes, foci, or centers as in the linear systems lesson, with the trace-determinant plane as atlas. Index of an isolated equilibrium is the winding number of the vector field around it: $+1$ for nodes and foci, $-1$ for saddles. Poincaré-Hopf constrains sums of indices on compact surfaces. Separatrices — trajectories asymptotic to saddles — partition phase portraits into regions of qualitatively distinct fate.
+
+A limit cycle is a closed orbit isolated from neighboring closed orbits: trajectories spiral toward it from inside or outside, or away. Stable limit cycles are attractors — pacemakers. Van der Pol's equation $\ddot{x} - \mu(1 - x^2)\dot{x} + x = 0$ is the canonical relaxation oscillator: slow-fast dynamics on an L-shaped slow manifold, rapid jumps between branches, period growing like $\mu$ for large $\mu$. Hopf bifurcation births limit cycles when equilibria lose stability through imaginary eigenvalue crossings, amplitude growing like the square root of parameter excess — the normal form $\dot{r} = r(\mu - r^2)$ in polar coordinates after center-manifold reduction.
+
+Poincaré-Bendixson theorem: a nonempty compact omega-limit set of a planar trajectory containing no equilibria is a limit cycle. Bounded planar futures thus end at equilibria, cycles, or separatrix polygons connecting saddles. This rigidity is two-dimensional only: in three dimensions chaos lives — Lorenz system, Rössler attractor — because trajectories can wind around each other without intersecting, forbidden by uniqueness in the plane. Bendixson-Dulac criteria rule out cycles in regions with divergence of one sign under a multiplier function.
+
+Numerics and experiment meet here: predator-prey phase portraits with neutral cycles are structurally unstable, true Lotka-Volterra centers perturbed into spirals by any realism, while Van der Pol cycles persist. Modelers distinguish the two by robustness: limit cycles that survive perturbation are the ones nature can use.
+
+Relaxation oscillations and slow-fast systems deserve their asymptotic theory. Fenichel's geometric singular perturbation theory persists slow manifolds for small $\varepsilon$: trajectories track attracting sheets, jump at folds, and form relaxation cycles whose periods are computable from slow flow integrals. Canard explosions — cycles growing from Hopf to full relaxation shape within exponentially narrow parameter windows — are the delicate version, and mixed-mode oscillations in neuroscience models (bursting neurons) braid spikes and subthreshold oscillations on folded surfaces. FitzHugh-Nagumo and Hindmarsh-Rose models are Van der Pol's descendants in computational neuroscience.
+
+Global planar methods complete the toolkit. Dulac's criterion excludes cycles in simply connected regions by divergence sign after a multiplier. Bendixson-Dulac plus Poincaré-Bendixson plus trapping regions prove cycles in applied models from chemical oscillators to epidemic seasonality. Index theory constrains equilibria inside cycles: total index $+1$ inside any closed orbit, so a single unstable focus must sit inside a limit cycle — the trapping-region argument made topological. These are existence theorems with engineering content: pacemakers, circadian rhythms, and power-grid oscillations are designed or diagnosed through them.
+
+For practice, students should draw the phase portrait of the Lotka-Volterra system $\dot{x} = x(1 - y)$, $\dot{y} = y(x - 1)$, identifying the center at $(1, 1)$ and closed orbits by a conserved quantity. They should analyze Van der Pol for small $\mu$ by averaging or perturbation, describing near-harmonic oscillation, and contrast large $\mu$ relaxation jumps. Finally, they should apply Poincaré-Bendixson to a bounded planar system with a single unstable focus inside a trapping boundary annulus, concluding a limit cycle exists inside.
+
+## Key ideas
+- Phase portraits organize equilibria by linearization: saddles, nodes, foci, centers; index counts winding.
+- Limit cycles are isolated closed orbits; Van der Pol's relaxation oscillation is canonical.
+- Hopf bifurcation creates cycles with square-root amplitude scaling.
+- Poincaré-Bendixson restricts planar long-run behavior to equilibria, cycles, and separatrix polygons.
+- Planar rigidity fails in dimension three: chaos requires room to braid trajectories.

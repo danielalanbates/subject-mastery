@@ -1,0 +1,24 @@
+# Radon-Nikodym and Absolute Continuity
+
+When one measure $\nu$ is absolutely continuous with respect to another $\mu$ — $\mu$-null sets are $\nu$-null — there is a density $f \geq 0$ with $d\nu = f \, d\mu$. The Radon-Nikodym theorem is the deepest existence result in elementary measure theory and the source of densities, derivatives of measures, and conditional expectations. This lesson proves the $\sigma$-finite case idea and develops Lebesgue decomposition.
+
+Absolute continuity $\nu \ll \mu$ means $\mu(E) = 0$ implies $\nu(E) = 0$; singularity $\nu \perp \mu$ means some set carries all of $\nu$ and none of $\mu$'s complement... precisely, there is a partition of space into $A$ with $\mu(A) = 0$ and $\nu(A^c) = 0$. Lebesgue decomposition: every $\sigma$-finite $\nu$ splits uniquely as $\nu = \nu_{ac} + \nu_s$ with $\nu_{ac} \ll \mu$ and $\nu_s \perp \mu$. Radon-Nikodym: the absolutely continuous part has a density: $\nu_{ac}(E) = \int_E f \, d\mu$ for a measurable $f$ unique up to $\mu$-almost-everywhere equality.
+
+The proof for finite measures uses Hilbert space geometry from functional analysis: $L^2(\mu)$ projections of the functional $\varphi(g) = \int g \, d\nu$ yield $h \in L^2$ with $\nu(E) = \int_E h \, d\mu$ on sets where $h$ truncations control errors; monotone truncations $h \wedge n$ exhaust. Signed densities arise for signed $\nu$ by Jordan decomposition. Uniqueness: densities agree almost everywhere since their integrals over all measurable sets agree and $L^1$ functions are determined by integrals over sets.
+
+Applications are everywhere. Probability densities are Radon-Nikodym derivatives of laws with respect to Lebesgue measure. Conditional expectation $\mathbb{E}[X \mid \mathcal{G}]$ is a Radon-Nikodym derivative of the signed measure $A \mapsto \int_A X \, d\mathbb{P}$ with respect to $\mathbb{P}$ restricted to $\mathcal{G}$ — the martingale lesson's projection in measure form. Likelihood ratios in statistics are derivatives between parametric measures; Neyman-Pearson optimality rests on their existence for dominated families. Importance sampling reweights by derivatives.
+
+Singular parts carry the pathologies: Cantor measure on the middle-thirds set is singular with respect to Lebesgue — supported on a null set — with density zero almost everywhere and total mass one; point masses $\delta_a$ are singular too. Differentiation theory next lesson quantifies densities as limits of mass ratios, recovering $f$ pointwise almost everywhere from $\nu(B(x, r)) / \mu(B(x, r))$ as $r \to 0$.
+
+The Hilbert-space proof generalizes: for $\sigma$-finite $\mu$, truncating to sets of finite $\mu$ and finite $\nu$ exhausts the space, densities piece together by almost-everywhere uniqueness on overlaps. Signed measures reduce to positive parts by Jordan decomposition next lessons; complex measures split real and imaginary parts. The theorem's hypotheses are sharp: without $\sigma$-finiteness, absolutely continuous measures need not have densities — counting measure against itself on uncountable sets with $\nu$ assigning one to a Vitali-nonmeasurable selection is the standard obstruction, showing $\sigma$-finiteness is not a technicality but the theorem's boundary.
+
+Differentiation previews the next lesson: densities are limits of ratios. For $\nu \ll \mu$ on $\mathbb{R}^n$, $\frac{d\nu}{d\mu}(x) = \lim_{r \to 0} \frac{\nu(B(x, r))}{\mu(B(x, r))}$ almost everywhere where $\mu$ has density points — the Radon-Nikodym derivative is a pointwise limit, not merely an integral identity. This converts existence into computation: local mass ratios estimate densities, maximum likelihood ratios in statistics are finite-sample shadows. Conditional densities of distributions given subspaces, Jacobian determinants as change-of-variables derivatives, and Girsanov densities for Brownian motion under equivalent measures are all this one derivative in different uniforms.
+
+For practice, students should verify Lebesgue decomposition for $\nu = \delta_0 + \lambda$ on $[0,1]$ with $\lambda$ Lebesgue measure, identifying absolutely continuous and singular parts with respect to $\lambda$. They should prove uniqueness of densities up to almost-everywhere equality. Finally, they should exhibit the Radon-Nikodym derivative of the probability measure with density $2x$ on $[0,1]$ with respect to Lebesgue measure, and compute its distribution function.
+
+## Key ideas
+- Absolute continuity $\nu \ll \mu$ is null-set inclusion; singularity is supported null-set concentration.
+- Lebesgue decomposition splits any $\sigma$-finite measure into absolutely continuous plus singular parts.
+- Radon-Nikodym gives the density $f$ with $d\nu = f\,d\mu$, unique almost everywhere.
+- Densities, conditional expectations, and likelihood ratios are all Radon-Nikodym derivatives.
+- Singular measures like Cantor measure have no density: decomposition is genuinely two-part.

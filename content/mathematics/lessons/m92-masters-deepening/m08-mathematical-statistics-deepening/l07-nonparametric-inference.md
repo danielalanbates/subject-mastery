@@ -1,0 +1,24 @@
+# Nonparametric Inference
+
+Nonparametric methods make distributional assumptions minimal or zero. Rank tests compare two samples by ordering pooled observations; empirical processes quantify uniform estimation error; kernel smoothing estimates densities. This lesson develops the Wilcoxon-Mann-Whitney test, Kolmogorov-Smirnov statistics, and the Dvoretzky-Kiefer-Wolfowitz inequality.
+
+The Wilcoxon rank-sum statistic sums ranks of one sample in the pooled order. Under $H_0$ of identical distributions its null distribution is combinatorial and known exactly; normal approximation applies for moderate sizes. Mann-Whitney U counts pairwise wins $X_i > Y_j$ and estimates $\mathbb{P}(X > Y)$, testing stochastic dominance rather than mean shifts — robust to outliers and monotone transformations by construction, since ranks are invariant under increasing maps. The sign test and Wilcoxon signed-rank test handle paired data; Kruskal-Wallis extends rank tests to $k$ samples. Permutation tests generalize all of them: any test statistic with exchangeability under the null gets an exact reference distribution by relabeling, the computation being the only limit.
+
+Kolmogorov-Smirnov compares empirical and hypothesized distributions by $D_n = \sup_x |\hat{F}_n(x) - F_0(x)|$. Under $H_0$, $\sqrt{n} D_n$ converges to the Kolmogorov distribution, distribution-free by the probability integral transform. Two-sample KS tests equality of distributions. The DKW inequality $\mathbb{P}(D_n > \varepsilon) \leq 2 e^{-2 n \varepsilon^2}$ gives finite-sample uniform confidence bands for $F$ itself — estimation, not only testing — and Glivenko-Cantelli is its qualitative shadow.
+
+Kernel density estimation smooths the empirical distribution with bandwidth $h$: $\hat{f}_h(x) = \frac{1}{nh} \sum_i K((x - X_i)/h)$. Optimal bandwidth scales as $n^{-1/5}$ for twice-differentiable densities under MISE — slower than parametric $n^{-1/2}$ rates, the price of assumption-freeness. The curse of dimensionality bites densities hard while rank tests remain dimension-robust for their targeted hypotheses. Semiparametric methods split the difference: parametric rate for a finite-dimensional target with nonparametric nuisance flexibility.
+
+Smoothness-adaptive methods refine the kernel story. Local polynomial estimation removes boundary bias that kernel averaging suffers; $k$-nearest-neighbor regression adapts to density; series estimators project onto growing spline or Fourier bases with rates governed by smoothness classes. Shape-constrained estimation — monotone densities, convex regressions — recovers identifiability from qualitative information alone, unimodal and log-concave density estimation being the elegant cases with fast rates and no bandwidth. U-statistics generalize rank statistics: $\frac{1}{\binom{n}{2}} \sum_{i < j} h(X_i, X_j)$ estimates $\mathbb{E} h(X_1, X_2)$, Hoeffding decompositions giving their asymptotic normality. Permutation and bootstrap calibration supply finite-sample reference distributions throughout.
+
+Bandwidth selection is the kernel estimator's hypothesis test in miniature: cross-validation minimizes estimated risk directly, plug-in rules estimate optimal rates from pilot fits, and adaptive bandwidths widen in sparse regions. Confidence bands for densities and regression functions must account for smoothing bias, undersmoothing or bias-aware constructions being the honest options.
+
+Change-point and segmentation problems adapt rank and KS machinery to ordered data: CUSUM statistics detect level shifts, binary segmentation localizes multiple breaks. Survival analysis censors observations informatively by design: Kaplan-Meier curves, log-rank tests comparing hazard orderings, and Cox proportional hazards models semi-parametrically estimate covariate effects on hazard rates without specifying baseline hazards.
+
+For practice, students should compute the Wilcoxon rank-sum for two samples of sizes $4$ and $5$ with given values, and its exact null mean and variance formulas. They should compute the KS statistic for a small uniform sample against $F_0(x) = x$ on $[0,1]$. Finally, they should explain why rank tests lose little efficiency at the normal model — asymptotic relative efficiency $3/\pi \approx 0.955$ for Wilcoxon versus t — while gaining arbitrarily under heavy tails.
+
+## Key ideas
+- Rank tests use order only: distribution-free exact null laws, invariance under monotone transforms.
+- Mann-Whitney estimates $\mathbb{P}(X > Y)$; permutation tests exactify any exchangeable statistic.
+- Kolmogorov-Smirnov uses the supremum distance; DKW gives finite-sample uniform bands.
+- Kernel densities converge at $n^{-1/5}$-scale bandwidths; dimension curses densities, not ranks.
+- Wilcoxon keeps 95.5% efficiency at normality and wins unboundedly under heavy tails.

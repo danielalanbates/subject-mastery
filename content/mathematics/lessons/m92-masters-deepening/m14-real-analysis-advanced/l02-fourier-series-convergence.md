@@ -17,8 +17,8 @@ Gibbs phenomenon has engineering cures with theory behind them: Lanczos sigma fa
 For practice, students should compute Fourier coefficients of the square wave and verify $L^2$ Parseval numerically in the limit. They should prove Fejér convergence for trigonometric polynomials directly from kernel normalization. Finally, they should locate discontinuities and Gibbs overshoot intervals for the sawtooth function and estimate overshoot ratio.
 
 ## Key ideas
-- Fejér Cesàro means converge uniformly for continuous functions via positive kernels.
+- Cesaro means of the partial sums converge uniformly for continuous functions because their kernels are positive.
 - Dirichlet-Jordan gives pointwise convergence to midpoint values at jumps.
 - Gibbs overshoot persists at discontinuities at about 9% of jump size.
 - $L^2$ convergence is complete-basis orthogonal expansion; Carleson gives almost-everywhere pointwise for $L^2$.
-- Extensions encode boundary conditions: sine series for Dirichlet, cosine for Neumann problems.
+- Extensions encode boundary conditions: sine series fit fixed-endpoint problems, cosine series fit free-endpoint problems.

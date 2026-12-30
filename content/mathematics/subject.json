@@ -1708,6 +1708,241 @@
               "summary": "Learners will prove density of separating subalgebras and apply it to kernels and networks."
             }
           ]
+        },
+        {
+          "id": "m15-complex-analysis-advanced",
+          "title": "Complex Analysis Advanced",
+          "summary": "Second-pass complex analysis: analytic continuation, Riemann mapping, Picard theory, and univalent functions.",
+          "lessons": [
+            {
+              "id": "l01-analytic-continuation-and-riemann-surfaces",
+              "title": "Analytic Continuation and Riemann Surfaces",
+              "summary": "A holomorphic germ at a point — a power series with positive radius — continues along paths by overlapping disks, and monodromy around singularities can make continuation..."
+            },
+            {
+              "id": "l02-riemann-mapping-and-dirichlet-problem",
+              "title": "Riemann Mapping and the Dirichlet Problem",
+              "summary": "Every proper simply connected plane domain is conformally equivalent to the disk — Riemann's mapping theorem — and conformal maps transplant boundary value problems between..."
+            },
+            {
+              "id": "l03-harmonic-functions-advanced",
+              "title": "Harmonic Functions in Depth",
+              "summary": "Harmonic functions on plane domains are real parts of holomorphic functions locally, with global obstructions measured by periods."
+            },
+            {
+              "id": "l04-entire-functions-and-picard-theorems",
+              "title": "Entire Functions, Growth, and Picard's Theorems",
+              "summary": "Entire functions' growth at infinity governs their nature: polynomials are exactly the entire functions of polynomial growth, exponentials transcendental examples."
+            },
+            {
+              "id": "l05-mittag-leffler-and-weierstrass-products",
+              "title": "Mittag-Leffler and Weierstrass Factorization",
+              "summary": "Prescribing principal parts at poles and zeros constructively are the two great existence theorems for meromorphic and entire functions."
+            },
+            {
+              "id": "l06-gamma-and-zeta-functions",
+              "title": "The Gamma Function and Zeta Values",
+              "summary": "$\\Gamma(s) = \\int_0^\\infty t^{s - 1} e^{-t} dt$ extends factorials meromorphically, with poles at nonpositive integers and functional equations driving analytic number theory."
+            },
+            {
+              "id": "l07-conformal-maps-in-engineering",
+              "title": "Conformal Maps in Engineering",
+              "summary": "Joukowski's map turns circles into airfoil shapes and computes lift by residue circulation; Schwarz-Christoffel maps half-planes to polygons for electrostatics and fluid..."
+            },
+            {
+              "id": "l08-univalent-functions",
+              "title": "Univalent Functions and Geometric Function Theory",
+              "summary": "Univalent (injective holomorphic) functions on the disk with normalization $f(0) = 0$, $f'(0) = 1$ form class $\\mathcal{S}$: compact by Bloch-Montel, coefficients bounded,..."
+            }
+          ]
+        },
+        {
+          "id": "m16-abstract-algebra-advanced",
+          "title": "Abstract Algebra Advanced",
+          "summary": "Second-pass abstract algebra: Sylow theory, solvability, representation theory, and horizons toward class field theory.",
+          "lessons": [
+            {
+              "id": "l01-sylow-theorems",
+              "title": "Sylow Theorems in Depth",
+              "summary": "For prime $p$ dividing $|G| = p^a m$ with $p \\nmid m$, Sylow $p$-subgroups of order $p^a$ exist, are all conjugate, and number $n_p \\equiv 1 \\pmod p$ dividing $m$."
+            },
+            {
+              "id": "l02-solvable-groups-and-composition-series",
+              "title": "Solvable Groups and Composition Series",
+              "summary": "A group is solvable when its derived series reaches identity: $G \\triangleright G' \\triangleright G'' \\triangleright \\cdots \\triangleright \\{e\\}$."
+            },
+            {
+              "id": "l03-semisimple-modules-and-maschke",
+              "title": "Semisimple Modules and Maschke's Theorem",
+              "summary": "A module is semisimple when every submodule is a direct summand — equivalently every short exact sequence splits."
+            },
+            {
+              "id": "l04-representation-theory-characters",
+              "title": "Representation Theory and Characters",
+              "summary": "Characters — traces of group elements in representations — linearly encode decomposition: orthogonality relations count irreducibles and multiplicities by inner products over..."
+            },
+            {
+              "id": "l05-noetherian-rings-hilbert-basis",
+              "title": "Noetherian Rings and the Hilbert Basis Theorem",
+              "summary": "Noetherian modules satisfy ascending chain condition on submodules — finitely generated ideals — and Hilbert's basis theorem says polynomial rings over Noetherian rings are..."
+            },
+            {
+              "id": "l06-dedekind-domains",
+              "title": "Dedekind Domains and Ideal Factorization",
+              "summary": "Dedekind domains are one-dimensional Noetherian integrally closed domains where ideals factor uniquely into prime ideals — the algebraic number theory workhorse generalizing..."
+            },
+            {
+              "id": "l07-algebraic-number-theory-intro",
+              "title": "Algebraic Number Theory: Integers, Units, and Class Groups",
+              "summary": "Algebraic number theory studies rings of integers in number fields — Dedekind domains with finite class groups, Dirichlet units, and $L$-functions governing prime distribution."
+            },
+            {
+              "id": "l08-module-theory-and-projectives",
+              "title": "Module Theory: Projectives, Injectives, and Homological Algebra Intro",
+              "summary": "Homological algebra studies modules through projective/injective resolutions and derived functors $\\operatorname{Ext}$ and $\\operatorname{Tor}$ measuring extension obstructions."
+            }
+          ]
+        },
+        {
+          "id": "m17-topology-advanced",
+          "title": "Topology Advanced",
+          "summary": "Second-pass topology: dimension, compactness, covering spaces, homology, homotopy groups, and CW classification.",
+          "lessons": [
+            {
+              "id": "l01-dimension-theory-and-embeddings",
+              "title": "Dimension Theory and Embeddings",
+              "summary": "Topological dimension measures covering complexity: small inductive dimension, Lebesgue covering dimension, and large inductive dimension coincide for separable metric spaces —..."
+            },
+            {
+              "id": "l02-compactness-deep",
+              "title": "Compactness Deep: Tychonoff and Stone-Cech",
+              "summary": "Compactness powers modern topology and analysis: Tychonoff products, Alexander subbase reduction, one-point compactification, and the Stone-Cech compactification universal..."
+            },
+            {
+              "id": "l03-connectedness-and-path-components",
+              "title": "Connectedness and Path Components",
+              "summary": "Connectedness forbids separations; path connectedness demands paths — implications, local variants, and the topologist's sine curve separating them anchor intuition."
+            },
+            {
+              "id": "l04-fundamental-group-computations",
+              "title": "Fundamental Group Computations: Van Kampen and Presentations",
+              "summary": "The fundamental group $\\pi_1$ classifies loops up to homotopy; van Kampen's theorem computes it from open covers, turning spaces into group presentations."
+            },
+            {
+              "id": "l05-covering-spaces",
+              "title": "Covering Spaces and Classification",
+              "summary": "Covering spaces unwrap topology: evenly covered neighborhoods, lifting criteria in terms of fundamental group subgroups, deck transformation groups, and universal covers..."
+            },
+            {
+              "id": "l06-homology-intro",
+              "title": "Homology Introduction: Singular Chains and Mayer-Vietoris",
+              "summary": "Singular homology assigns abelian groups $H_n(X)$ measuring $n$-dimensional holes, functorial and homotopy invariant, computed by Mayer-Vietoris decomposition."
+            },
+            {
+              "id": "l07-homotopy-groups-and-fibrations",
+              "title": "Homotopy Groups and Fibration Sequences",
+              "summary": "Homotopy groups $\\pi_n(X)$ classify maps of $n$-spheres; fibrations yield long exact sequences connecting them — Hopf fibration $S^1 \\rightarrow S^3 \\rightarrow S^2$ computes..."
+            },
+            {
+              "id": "l08-cw-complexes-and-manifolds",
+              "title": "CW Complexes and Manifold Classification",
+              "summary": "CW complexes build spaces cell by cell with closure-finite weak topology; manifolds are locally Euclidean spaces classified in low dimensions by handle decompositions."
+            }
+          ]
+        },
+        {
+          "id": "m18-functional-analysis-advanced",
+          "title": "Functional Analysis Advanced",
+          "summary": "Second-pass functional analysis: weak topologies, Fredholm theory, unbounded operators, and operator algebras.",
+          "lessons": [
+            {
+              "id": "l01-weak-topologies-and-compactness",
+              "title": "Weak Topologies and Compactness",
+              "summary": "In infinite dimensions bounded sets fail norm compactness, but weak topologies restore compactness: Banach-Alaoglu unit balls weak-star compact, Eberlein-Smulian sequential..."
+            },
+            {
+              "id": "l02-compact-operators-deep",
+              "title": "Compact Operators Deep: Schauder and Spectral Theory",
+              "summary": "Compact operators map bounded sets to relatively compact sets; Riesz-Schauder theory gives Fredholm alternative for $I - T$, and self-adjoint compact operators have eigenvalues..."
+            },
+            {
+              "id": "l03-fredholm-operators-and-index",
+              "title": "Fredholm Operators and the Index",
+              "summary": "Fredholm operators have finite-dimensional kernels and cokernels; their index $\\dim\\ker - \\dim\\operatorname{coker}$ is integer stable under compact perturbations and continuous..."
+            },
+            {
+              "id": "l04-unbounded-operators-stone-theorem",
+              "title": "Unbounded Operators and Stone's Theorem",
+              "summary": "Quantum mechanics observables are unbounded self-adjoint operators; Stone's theorem equates self-adjoint generators with strongly continuous unitary groups $e^{itA}$."
+            },
+            {
+              "id": "l05-distributions-and-sobolev-spaces",
+              "title": "Distributions and Sobolev Spaces",
+              "summary": "Distributions generalize functions as continuous functionals on test functions, always differentiable; Sobolev spaces complete weak derivatives with embedding theorems..."
+            },
+            {
+              "id": "l06-cstar-algebras-intro",
+              "title": "C*-Algebras Introduction",
+              "summary": "C*-algebras are Banach *-algebras satisfying $\\|a^* a\\| = \\|a\\|^2$; commutative ones are continuous functions on spectrum by Gelfand theory, and Gelfand-Naimark embeds all in..."
+            },
+            {
+              "id": "l07-von-neumann-algebras",
+              "title": "Von Neumann Algebras and Factors",
+              "summary": "Von Neumann algebras are operator *-algebras closed in weak operator topology, equivalently equal bicommutants; factors have trivial center and type classification I, II, III..."
+            },
+            {
+              "id": "l08-spectral-measures-functional-calculus",
+              "title": "Spectral Measures and Borel Functional Calculus",
+              "summary": "Self-adjoint and normal operators admit projection-valued spectral measures; Borel functional calculus extends continuous calculus to indicators, spectral projections, and..."
+            }
+          ]
+        },
+        {
+          "id": "m19-probability-advanced",
+          "title": "Probability Advanced",
+          "summary": "Second-pass probability: conditional distributions, martingale limit theory, large deviations, and stochastic calculus.",
+          "lessons": [
+            {
+              "id": "l01-regular-conditional-probability",
+              "title": "Regular Conditional Probability and Disintegration",
+              "summary": "Conditional expectations are only defined almost surely; regular conditional distributions give genuine Markov kernels $\\kappa(y, dx)$ disintegrating joint laws."
+            },
+            {
+              "id": "l02-martingale-clt-and-wald-equations",
+              "title": "Martingale Central Limit Theorems and Wald Equations",
+              "summary": "Martingale difference arrays obey CLTs with conditional variance limits; Wald equations give moments of stopped sums via optional stopping."
+            },
+            {
+              "id": "l03-large-deviations",
+              "title": "Large Deviations: Cramer and Sanov Theorems",
+              "summary": "Large deviations estimate exponentially small probabilities: Cramer's theorem for sample means with Legendre rate, Sanov for empirical measures with relative entropy rate."
+            },
+            {
+              "id": "l04-brownian-motion-advanced",
+              "title": "Brownian Motion Advanced: Local Time and Reflection",
+              "summary": "Brownian scaling, support, reflection principles, and local times deepen Brownian theory: occupation densities, Tanaka formula, Skorokhod reflection, Donsker invariance bridges..."
+            },
+            {
+              "id": "l05-ito-integral",
+              "title": "The Ito Integral and Ito's Formula",
+              "summary": "The Ito integral anticipates non-anticipating integrands against Brownian motion; Ito isometry and Ito formula $df = f' dB + \\frac{1}{2} f'' dt$ distinguish stochastic calculus..."
+            },
+            {
+              "id": "l06-stochastic-differential-equations",
+              "title": "Stochastic Differential Equations: Existence and Girsanov",
+              "summary": "SDEs $dX_t = b(X_t) dt + \\sigma(X_t) dB_t$ admit strong solutions under Lipschitz coefficients via Picard iteration; Girsanov changes drift by likelihood martingales."
+            },
+            {
+              "id": "l07-levy-processes-and-feller-semigroups",
+              "title": "Levy Processes and Feller Semigroups",
+              "summary": "Levy processes have stationary independent increments characterized by Levy-Khintchine exponents; Feller processes possess generators on continuous functions vanishing at infinity."
+            },
+            {
+              "id": "l08-markov-chains-ergodicity-and-coupling",
+              "title": "Markov Chain Ergodicity and Coupling",
+              "summary": "Coupling bounds convergence to stationarity by meeting times; conductance and spectral gaps quantify mixing times polynomially or exponentially."
+            }
+          ]
         }
       ]
     }

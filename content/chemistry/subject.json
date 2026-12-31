@@ -1189,6 +1189,194 @@
               "summary": "Ultrafast spectroscopy femtosecond time resolved measurements molecular dynamics photochemical events real time observe."
             }
           ]
+        },
+        {
+          "id": "m09-organic-synthesis-strategy-deepening",
+          "title": "Organic Synthesis Strategy Deepening",
+          "summary": "Graduate organic synthesis strategy at full depth: Corey retrosynthetic analysis target disconnects strategic synthons ionic equivalents umpolung acyl anion dithiane carbonyl polarity reversals enamine homoenolate equivalents disconnection heuristics strategic ring heteroatom bond choices late stage convergent fragment couplings functional group interconversions oxidation state adjustments synthesis tree planning convergent linear route efficiencies step economy computer assisted retrosynthesis software database proposals machine learning route predictions, protecting group strategy criteria stability orthogonality independent cleavages matrices silyl ether TBS TBDMS primary secondary alcohol selectivities fluoride TBAF desilylations benzyl ether palladium hydrogenolysis ester silyl orthogonalities acetal ketal dioxolane carbonyl maskings aqueous acid hydrolyses amine Boc Cbz Fmoc carbamate orthogonalities peptide solid phase syntheses phenol methyl benzyl ether demethylation tribromide boron cleavages ester methyl ethyl tert butyl saponification transesterification thiol alkyne TMS acetylene protections global deprotection endgames natural product syntheses protecting group free step economy minimizations chemoselective traceless protections, carbon carbon bond formation organometallic additions Grignard organomagnesium carbonyl alcohol products organolithium halogen lithium exchanges stronger basicities tolerance limits enolate LDA alkylations kinetic thermodynamic regioselectivities geometry control aldol beta hydroxy carbonyl dehydrations crossed intramolecular cyclizations Michael conjugate 1,4 additions Robinson annulation tandem sequences cross coupling Suzuki Negishi palladium oxidative addition transmetallation reductive elimination biaryl constructions olefin metathesis Grubbs carbene ROMP RCM macrocyclizations Nozaki Hiyama Kishi chromium allylations Barbier zinc aqueous allyl additions, oxidation reduction methodology Jones chromic acid alcohol carboxylic overoxidations chromium toxicities manganese dioxide allylic benzylic selective oxidations Swern DMSO oxalyl chloride triethylamine low temperature aldehyde stops Dess Martin periodinane hypervalent iodine neutral mild oxidations PCC pyridinium chlorochromate aldehyde stops sodium borohydride chemoselective carbonyl reductions lithium aluminum hydride broad ester acid amide nitrile reductions transfer hydrogenation Noyori ruthenium diamine asymmetric ketone reductions formic acid donors Birch dissolving metal ammonia aromatic partial reductions cyclohexadiene regioselectivities, stereoselective synthesis chiral auxiliaries Evans oxazolidinone imide enolate alkylations hydrolysis removals recycling asymmetric catalysis BINOL phosphoric acid Bronsted enantioselective transformations rhodium diphosphine dehydroamino acid hydrogenations L DOPA industrial Sharpless titanium tartrate epoxidations allylic alcohols osmium dihydroxylations cinchona alkaloid ligands vicinal diols Felkin Anh carbonyl addition models diastereofacial trajectories Reformatsky zinc enolate additions Zimmerman Traxler chair aldol syn anti geometries proline enamine organocatalytic aldol reactions, multicomponent cascade synthesis Biginelli aldehyde urea beta ketoester dihydropyrimidinones Hantzsch pyridine dihydropyridine calcium channel blockers Ugi four component isocyanide peptoid products Petasis boronic acid alpha amino acids Passerini three component alpha acyloxy amides radical cascade polyene cyclizations steroid polycycles domino Michael aldol Robinson annulations anionic oxy Cope aldol cascades biomimetic cationic polyene terpene biosynthesis mimic cascades, flow chemistry continuous synthesis microreactor surface volume heat transfer exothermic runaway prevention residence time plug flow batch equivalences Taylor segmented gas liquid hydrogenations packed bed diazo hazardous intermediate in situ generations telescoping sequences in line scavenger purifications pharmaceutical continuous manufacturing numbering up parallel stacks photochemical thin channel photon penetration LED flow reactors, and total synthesis case studies Woodward quinine 1944 founding modern era Danishefsky Holton taxol race polycyclic diterpene Diels Alder ring constructions Baran ingenol two phase oxidation state phase oriented synthesis cortistatin steroidal alkaloid campaigns Corey prostaglandin lactone intermediates pharmaceutical manufacturing modern step redox atom economy efficiency philosophies protecting group minimizations.",
+          "lessons": [
+            {
+              "id": "l01-retrosynthetic-analysis-disconnection",
+              "title": "Retrosynthetic Analysis and Disconnection",
+              "summary": "Retrosynthetic analysis designs syntheses target molecules backwards starting materials disconnecting bonds strategic synthons transforms apply."
+            },
+            {
+              "id": "l02-protecting-group-strategy",
+              "title": "Protecting Group Strategy",
+              "summary": "Protecting groups mask reactive functional groups temporarily syntheses multi step chemoselective transformations enable."
+            },
+            {
+              "id": "l03-carbon-carbon-bond-formation",
+              "title": "Carbon Carbon Bond Formation Methods",
+              "summary": "Carbon carbon bond formation reactions construct molecular skeletons synthetic transformations fundamental bond constructions enable."
+            },
+            {
+              "id": "l04-oxidation-reduction-methodology",
+              "title": "Oxidation and Reduction Methodology",
+              "summary": "Oxidation reduction transformations adjust functional group oxidation states synthetic interconversions oxidation level manipulations enable."
+            },
+            {
+              "id": "l05-stereoselective-synthesis",
+              "title": "Stereoselective Synthesis",
+              "summary": "Stereoselective synthesis controls three dimensional molecular configurations stereocenter formations enantioselective diastereoselective methods achieve."
+            },
+            {
+              "id": "l06-multicomponent-cascades",
+              "title": "Multicomponent Reactions and Cascade Synthesis",
+              "summary": "Multicomponent reactions cascade syntheses multiple bond formations single operations step economy synthetic efficiency maximize."
+            },
+            {
+              "id": "l07-flow-chemistry-synthesis",
+              "title": "Flow Chemistry and Continuous Synthesis",
+              "summary": "Flow chemistry continuous synthesis reactor engineering reaction scale up safety efficiency continuous processing advantages provide."
+            },
+            {
+              "id": "l08-total-synthesis-case-studies",
+              "title": "Total Synthesis Case Studies",
+              "summary": "Total synthesis landmark achievements complex natural product target molecules synthetic strategy masterpieces showcase tactical brilliance."
+            }
+          ]
+        },
+        {
+          "id": "m10-supramolecular-chemistry-deepening",
+          "title": "Supramolecular Chemistry Deepening",
+          "summary": "Graduate supramolecular chemistry at full depth: host guest molecular recognition lock key shape size complementarity cavity guest fit binding thermodynamics association constants enthalpy entropy compensations picomolar affinities cooperative weak interaction sums Cram preorganization rigidity penalty minimizations macrocyclic ring size cavity cation selectivities induced fit flexible host conformational adaptations cooperativity allosteric sigmoid isotherms hydrogen ionic pi stacking hydrophobic van der Waals hierarchies solvent desolvation aqueous hydrophobic recognition, crown ether cryptand cation binding Pedersen 1967 dibenzo 18 crown 6 cavity potassium complementarity binding constants solvent effects Lehn cryptand 222 bicyclic cage cryptate encapsulations stability enhancements Cram spherand rigid preorganized hosts lariat ether side arm podand donors phase transfer anion activations biphasic catalysis valinomycin ionophore membrane transports, cyclodextrin inclusion complexes alpha beta gamma glucose torus truncated cone cavity hydrophobic interiors angstrom guest matchings hydrophilic rim hydroxyl exteriors pharmaceutical drug solubilizations bioavailability enhancements Higuchi Connors phase solubility AL AP AN profiles stoichiometries hydroxypropyl sulfobutyl ether modified derivatives parenteral formulations artificial enzyme inclusion catalysis chiral chromatographic electrophoretic enantiomer separations, self assembled monolayers thiol gold chemisorptions alkanethiolate linkages chain length van der Waals crystalline orderings adsorption nucleation island kinetics defect pinhole grain boundary densities STM imaging mixed binary thiol functional dilutions silane oxide trichlorosilane siloxane networks glass silicon functionalizations photolithography microcontact printing patternings biosensor antibody immobilizations corrosion barrier protections, molecular machines rotaxanes catenanes mechanically interlocked topological mechanical bonds stopper axle threading capping syntheses Sauvage copper phenanthroline templates interlocked ring closures hydrogen pi stacking template directed assemblies bistable shuttle station switching redox protonation light stimuli muscle like collective contractions macroscopic work rotary motors Feringa overcrowded alkene unidirectional Brownian ratchets Nobel recognition, dynamic covalent chemistry imine Schiff base reversible exchanges hydrazone oxime hydrolysis resistances bioconjugation ligations disulfide thiol interchange redox responsive combinatorial libraries boronic ester diol saccharide glucose sensing equilibria constitutional dynamic Lehn thermodynamic adaptive selections template amplifications self healing vitrimer associative exchange networks recyclable thermoset reprocessings covalent adaptable networks, crystal engineering intermolecular forces hydrogen bond synthons carboxylic dimers amide ladders Desiraju robust motifs graph set R C D notations network topologies halogen sigma hole iodine bromine donor nitrogen oxygen acceptor directional synthons pi stacking offset face face centroid aromatic packings charge transport polymorph screenings solvent temperature supersaturation monotropic enantiotropic stabilities pharmaceutical cocrystals coformer solubility property tunings intellectual property strategies, and supramolecular catalysis host guest transition state stabilizations enzyme mimics cyclodextrin ester hydrolysis artificial enzymes metal organic cage encapsulated substrates confined cavities coordination polyhedra palladium rhodium site isolations aperture size selectivities confinement effective molarity proximity accelerations Rebek cavitand capsule Diels Alder pocket enzyme mimics Ward artificial metalloenzymes biotin streptavidin protein metal hybrid enantioselective catalysis.",
+          "lessons": [
+            {
+              "id": "l01-host-guest-chemistry-principles",
+              "title": "Host Guest Chemistry Principles",
+              "summary": "Supramolecular host guest chemistry molecular recognition noncovalent binding interactions selective complex formations biological chemical recognition systems mimic."
+            },
+            {
+              "id": "l02-crown-ethers-cryptands-binding",
+              "title": "Crown Ethers and Cryptands",
+              "summary": "Crown ether cryptand cation binding alkali metal complexation phase transfer catalysis host guest chemistry foundational systems provide."
+            },
+            {
+              "id": "l03-cyclodextrin-inclusion-complexes",
+              "title": "Cyclodextrin Inclusion Complexes",
+              "summary": "Cyclodextrin inclusion complexes carbohydrate macrocycle host guest pharmaceutical formulations solubility enhancements enable."
+            },
+            {
+              "id": "l04-self-assembled-monolayers-surfaces",
+              "title": "Self Assembled Monolayers and Surfaces",
+              "summary": "Self assembled monolayers SAMs molecular films surfaces organized two dimensional structures surface chemistry functionalization enable."
+            },
+            {
+              "id": "l05-molecular-machines-rotaxanes",
+              "title": "Molecular Machines and Rotaxanes",
+              "summary": "Molecular machines mechanically interlocked molecules rotaxanes catenanes controlled motions nanoscale device functions achieve."
+            },
+            {
+              "id": "l06-dynamic-covalent-chemistry",
+              "title": "Dynamic Covalent Chemistry",
+              "summary": "Dynamic covalent chemistry reversible covalent bond exchanges adaptive molecular systems constitutional dynamic libraries enable."
+            },
+            {
+              "id": "l07-crystal-engineering-intermolecular",
+              "title": "Crystal Engineering and Intermolecular Forces",
+              "summary": "Crystal engineering molecular crystal packing designs intermolecular interaction synthons polymorph control pharmaceutical solid forms enable."
+            },
+            {
+              "id": "l08-supramolecular-catalysis",
+              "title": "Supramolecular Catalysis",
+              "summary": "Supramolecular catalysis host guest recognition reaction acceleration enzyme mimicking catalyst systems selectivity enhancements achieve."
+            }
+          ]
+        },
+        {
+          "id": "m11-green-sustainable-chemistry-deepening",
+          "title": "Green Sustainable Chemistry Deepening",
+          "summary": "Graduate green sustainable chemistry at full depth: Anastas Warner twelve principles waste prevention source reductions atom economy incorporations less hazardous syntheses toxic reagent replacements safer solvents auxiliaries energy efficiency ambient conditions catalysis stoichiometric replacements renewable biomass feedstocks derivatization minimizations degradable product designs real time pollution prevention monitoring, Trost atom economy theoretical percentages addition rearrangement hundred percent condensation leaving group penalties Sheldon E factor waste product ratios pharmaceutical fine bulk sector benchmarks process mass intensity PMI total input solvent water inclusions pharmaceutical reductions reaction mass efficiency yield corrected metrics route comparisons life cycle assessment cradle grave boundaries ISO categories Ecoinvent inventories carbon footprints Scope 1 2 3 emission accounting decarbonization targets, water supercritical solvents aqueous polarity dielectric hydrophobic Diels Alder accelerations nonflammability abundance micellar surfactant nanoreactors cross couplings room temperature TPPTS Rhone Poulenc Ruhrchemie hydroformylation industrial aqueous biphasic catalysis supercritical CO2 critical point tunable densities diffusivities solvating powers extraction decaffeination processes supercritical water biomass liquefaction hydrothermal waste oxidation fluorous biphasic catalyst recycling pharmaceutical solvent selection guides Pfizer GSK rankings hazard environmental criteria substitutions, biocatalysis enzymatic synthesis mild aqueous enantioselectivities ketoreductase KRED NADPH glucose dehydrogenase recycling chiral alcohol pharmaceutical manufacture transaminase PLP sitagliptin Merck enzymatic amination directed evolution award process lipase kinetic resolutions racemic esters directed evolution Arnold laboratory enzyme engineering mutation selection screenings fitness improvements Nobel prize immobilized enzyme packed bed continuous flow reactors recycling stabilities, renewable feedstocks biomass lignocellulose cellulose hemicellulose lignin fractions plant cell walls microfibrils agricultural residues enzymatic saccharifications glucose fermentations ethanol biobutanol platforms hemicellulose xylose furfural tetrahydrofurfuryl alcohol furan chemicals lignin depolymerization vanillin aromatic monomer valorization lignin first integrated biorefineries platform chemicals levulinic succinic itaconic acids biobased building blocks PLA lactide ring opening polymerizations compostable packaging biomedical sutures NatureWorks Ingeo industrial scale, carbon dioxide utilization CCU waste carbon feedstock recycling closed loops methanol synthesis CO2 hydrogenation Iceland Carbon Recycling International Olah methanol economy renewable hydrogen synthetic fuels Kolbe Schmitt phenoxide carboxylation salicylic acid aspirin industrial fixation historical scale cyclic carbonates epoxide cycloadditions Asahi Kasei polycarbonate copolymerizations battery electrolytes electrochemical CO2 reduction formate carbon monoxide copper hydrocarbon ethylene ethanol C2 products gas diffusion electrolyzers pilot plants commercialization pathways renewable hydrogen economics, energy efficient synthesis microwave dielectric heating polar ionic conduction solvent power absorptions cavity designs nonthermal effect controversies thermal consensus volumetric penetration scale limits continuous microwave flow reactors mechanochemistry ball milling solvent free cocrystal screenings twin screw extrusion continuous reactive productions pharmaceutical ultrasound cavitation bubble collapse hot spots sonocatalysis nanoparticle syntheses LED photoreactors narrow band photon penetration thin film flow photochemistry photon flux engineering room temperature thermal avoidance energy savings quantifications, and circular chemistry lifecycle thinking circular economy material loops linear take make waste replacements Ellen MacArthur foundation chemical sector transitions dissipative use limitations recycling barriers extended producer responsibility EPR takeback obligations producer lifecycle responsibilities chemical leasing UNIDO service based functional models volume decoupling provider efficiency incentives life cycle assessment comparisons Ecoinvent inventories impact categories decisions design guided iterations circular strategies evaluate.",
+          "lessons": [
+            {
+              "id": "l01-twelve-principles-green-chemistry",
+              "title": "The Twelve Principles of Green Chemistry",
+              "summary": "Green chemistry principles sustainable chemical design waste prevention hazard reductions atom efficient processes guide."
+            },
+            {
+              "id": "l02-atom-economy-e-factor-metrics",
+              "title": "Atom Economy, E-Factor, and Green Metrics",
+              "summary": "Green chemistry metrics atom economy E factor process mass intensity sustainability quantifications reaction process efficiencies measure."
+            },
+            {
+              "id": "l03-water-supercritical-solvents",
+              "title": "Water and Supercritical Solvents",
+              "summary": "Green solvents water supercritical fluids sustainable reaction media solvent replacements conventional organic solvents provide."
+            },
+            {
+              "id": "l04-biocatalysis-enzymatic-synthesis",
+              "title": "Biocatalysis and Enzymatic Synthesis",
+              "summary": "Biocatalysis enzymatic synthesis biological catalysts selective transformations sustainable chemical manufacturing industrial applications enable."
+            },
+            {
+              "id": "l05-renewable-feedstocks-biomass",
+              "title": "Renewable Feedstocks and Biomass",
+              "summary": "Renewable feedstocks biomass resources chemical industry fossil replacements sustainable carbon sources provide."
+            },
+            {
+              "id": "l06-co2-utilization-chemistry",
+              "title": "Carbon Dioxide Utilization Chemistry",
+              "summary": "Carbon dioxide utilization converts waste carbon into chemical feedstocks fuels materials carbon capture utilization technologies develop."
+            },
+            {
+              "id": "l07-energy-efficient-synthesis-methods",
+              "title": "Energy Efficient Synthesis Methods",
+              "summary": "Energy efficient synthesis methods reaction activation technologies heating microwave ultrasound mechanochemistry photochemistry energy consumptions reductions enable."
+            },
+            {
+              "id": "l08-circular-chemistry-lifecycle",
+              "title": "Circular Chemistry and Lifecycle Thinking",
+              "summary": "Circular chemistry lifecycle thinking chemical products material loops waste eliminations sustainability system designs guide."
+            }
+          ]
+        },
+        {
+          "id": "m12-analytical-separations-deepening",
+          "title": "Analytical Separations Deepening",
+          "summary": "Graduate analytical separations at full depth: chromatography plate theory theoretical plates HETP Gaussian variances retention factor k prime capacity adjusted dead time selectivity alpha adjacent peak ratios van Deemter A eddy B longitudinal C mass transfer optimum velocity minima resolution Rs selectivity efficiency retention three factor balances baseline 1.5 criteria stationary phase C18 phenyl HILIC scouting mobile phase pH buffers ion pair additives gradient isocratic method development QSRR modeling robustness validations, GC MS capillary fused silica columns film thicknesses temperature programming boiling ranges carrier helium hydrogen nitrogen linear velocity optima electron ionization 70 eV molecular fragments NIST library matching spectral searches alpha cleavage McLafferty rearrangement structural deductions selected ion monitoring SIM trace quantifications chemical ionization CI molecular weight confirmations residual solvent ICH pharmaceutical impurity profiling environmental forensic metabolomics volatile applications, HPLC reversed phase C18 hydrophobic retention solvent modifier methanol acetonitrile tetrahydrofuran strength selectivities pH ionization suppression neutral retention buffer formate acetate phosphate ranges gradient elution dwell volume slope profiles complex mixtures transfer modeling simulations retention predictions diode array fluorescence MS detectors LC MS bioanalytical drug quantifications metabolite identifications pharmacokinetics gold standard bioanalysis, capillary electrophoresis CZE electrophoretic mobilities charge size ratios electroosmotic flow silanol zeta pH dependence polyacrylamide coatings EOF suppressions conditioning reproducibility MEKC SDS micelle pseudostationary neutral separations chiral surfactant enantiomer resolutions protein charge variant monoclonal antibody biopharmaceutical characterizations nanoliter sample microvolume advantages plate counts hundreds thousands efficiencies, ion exchange size exclusion chromatography anion cation DEAE quaternary ammonium resins protein net charge pI titration binding salt gradient elutions polishing capture trains monoclonal antibody downstream manufacturing SEC gel filtration dextran agarose pore exclusion inclusion volumes hydrodynamic radii molar mass log calibration standards aggregate monomer analyses release testing critical quality attributes multimodal purification sequences, gel electrophoresis blotting SDS PAGE uniform charge mass acrylamide percentages pore ranges molecular weight ladders PVDF nitrocellulose electrotransfers Western chemiluminescent ECL HRP phospho specific antibody signaling analyses BSA blocking backgrounds agarose DNA percentages ethidium UV transilluminations fragment purifications Southern RFLP genomic hybridizations forensic fingerprinting Northern RNA transcript abundance quantifications gene expression measurements, sample preparation extraction liquid liquid partition distribution pH ionization dependent neutral extractions plasma urine bioanalysis solid phase extraction SPE sorbent reversed ion exchange polymeric conditioning loading washing elution environmental trace pollutant enrichments food pesticide cleanups 96 well plate high throughput automation QuEChERS acetonitrile salting out dispersive SPE multiresidue pesticide AOAC EN standardized global food safety monitoring protein precipitation acetonitrile plasma phospholipid ion suppression LC MS bioanalytical cleanups plate automation throughput, and hyphenated omics techniques LC MS untargeted metabolomics reversed phase HILIC complementary polar coverage electrospray accurate mass fragmentations database annotations isomer differentiations biomarker discovery GC MS volatile profiling proteomics bottom up shotgun tryptic digests nano LC MS/MS peptide b y ion sequencing database search peptide spectrum matches FDR statistical controls MIAPE ProteomeXchange reporting standards data dependent acquisition DDA precursor stochastic biases data independent DIA windowed comprehensive fragmentations quantitative reproducibility platforms.",
+          "lessons": [
+            {
+              "id": "l01-chromatography-theory-retention",
+              "title": "Chromatography Theory and Retention",
+              "summary": "Chromatography separates mixture components retention equilibria stationary mobile phase distributions interactions exploit."
+            },
+            {
+              "id": "l02-gas-chromatography-mass-spectrometry",
+              "title": "Gas Chromatography Mass Spectrometry",
+              "summary": "Gas chromatography mass spectrometry GC MS volatile compound separations identifications structural fragmentations analyses combine."
+            },
+            {
+              "id": "l03-high-performance-liquid-chromatography",
+              "title": "High Performance Liquid Chromatography",
+              "summary": "High performance liquid chromatography HPLC nonvolatile compound separations reversed phase normal phase ion pair methods pharmaceutical analyses dominate."
+            },
+            {
+              "id": "l04-capillary-electrophoresis-methods",
+              "title": "Capillary Electrophoresis Methods",
+              "summary": "Capillary electrophoresis CE electrokinetic separations charged analyte migrations electric field capillary separations high efficiencies achieve."
+            },
+            {
+              "id": "l05-ion-exchange-size-exclusion",
+              "title": "Ion Exchange and Size Exclusion Chromatography",
+              "summary": "Ion exchange size exclusion chromatography charge size based separations biomolecule purifications biopharmaceutical manufacturing enable."
+            },
+            {
+              "id": "l06-gel-electrophoresis-blotting",
+              "title": "Gel Electrophoresis and Blotting Methods",
+              "summary": "Gel electrophoresis blotting techniques biomolecule size charge separations membrane transfers immunodetections protein nucleic acid analyses provide."
+            },
+            {
+              "id": "l07-sample-preparation-extraction",
+              "title": "Sample Preparation and Extraction",
+              "summary": "Sample preparation extraction techniques analyte isolations matrix interferences removals analytical measurements accuracy precision enable."
+            },
+            {
+              "id": "l08-hyphenated-techniques-omics",
+              "title": "Hyphenated Techniques and Omics Separations",
+              "summary": "Hyphenated techniques omics separations chromatography mass spectrometry metabolomics proteomics analyses systems biology applications enable."
+            }
+          ]
         }
       ]
     }

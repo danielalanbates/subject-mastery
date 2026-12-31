@@ -2178,6 +2178,194 @@
               "summary": "Sequential procedures inspect data as it arrives and stop adaptively; martingale methods give anytime-valid confidence sequences and $e$-values valid under optional..."
             }
           ]
+        },
+        {
+          "id": "m25-numerical-analysis-advanced",
+          "title": "Numerical Analysis Advanced",
+          "summary": "Advanced numerical analysis: iterative solvers, eigenvalue algorithms, stiff ODEs, finite elements, and optimization.",
+          "lessons": [
+            {
+              "id": "l01-iterative-linear-solvers",
+              "title": "Iterative Linear Solvers and Preconditioning",
+              "summary": "Large sparse linear systems are solved iteratively: stationary iterations, Krylov subspace methods like conjugate gradient, and preconditioners that reshape spectra for fast..."
+            },
+            {
+              "id": "l02-eigenvalue-algorithms",
+              "title": "Eigenvalue Algorithms: QR, Lanczos, and SVD",
+              "summary": "Computing eigenvalues numerically uses orthogonal transformations: Hessenberg reduction then shifted QR iteration, Lanczos tridiagonalization for extremes, divide-and-conquer..."
+            },
+            {
+              "id": "l03-nonlinear-systems-and-optimization-numerics",
+              "title": "Nonlinear Systems: Newton Methods and Homotopy",
+              "summary": "Nonlinear equations $F(x) = 0$ are solved by Newton iteration with line searches and globalization, Broyden quasi-Newton updates, homotopy continuation tracking solution paths,..."
+            },
+            {
+              "id": "l04-numerical-ode-stiff-methods",
+              "title": "Numerical ODE: Stiff Methods and Adaptive Stepping",
+              "summary": "Explicit Runge-Kutta methods fail on stiff problems where fast decaying modes force tiny steps; implicit BDF and Radau methods with adaptive step control solve stiff systems..."
+            },
+            {
+              "id": "l05-finite-elements-advanced",
+              "title": "Finite Elements Advanced: Mixed Methods and Adaptivity",
+              "summary": "Finite element error analysis quantifies convergence in energy norms by interpolation theory; mixed methods handle constraints (incompressibility, saddle systems), and adaptive..."
+            },
+            {
+              "id": "l06-spectral-methods-and-collocation",
+              "title": "Spectral Methods and Collocation",
+              "summary": "Spectral methods expand solutions in global polynomials or trigonometric series, achieving exponential convergence for smooth problems; collocation and Galerkin formulations on..."
+            },
+            {
+              "id": "l07-numerical-integration-and-summation",
+              "title": "Numerical Integration: Quadrature, Extrapolation, and Monte Carlo",
+              "summary": "Integrals are computed by quadrature rules (Newton-Cotes, Gauss, tanh-sinh, adaptive panels), series extrapolation, and Monte Carlo sampling for high dimensions."
+            },
+            {
+              "id": "l08-numerical-optimization",
+              "title": "Numerical Optimization: Line Search, Quasi-Newton, and Constraints",
+              "summary": "Unconstrained minimization algorithms combine search directions with step-length rules: steepest descent, conjugate gradients for quadratics, BFGS quasi-Newton, and..."
+            }
+          ]
+        },
+        {
+          "id": "m26-advanced-linear-algebra-advanced",
+          "title": "Linear Algebra Advanced",
+          "summary": "Advanced linear algebra second pass: canonical forms, tensors, exterior algebra, spectral theory, and least squares.",
+          "lessons": [
+            {
+              "id": "l01-matrix-decompositions-canonical-forms",
+              "title": "Matrix Decompositions and Canonical Forms",
+              "summary": "Canonical decompositions classify matrices: Schur triangularization over complexes, Jordan form over algebraically closed fields, rational canonical form over arbitrary fields,..."
+            },
+            {
+              "id": "l02-tensor-products-and-kronecker",
+              "title": "Tensor Products and Kronecker Algebra",
+              "summary": "Tensor products of vector spaces satisfy a universal property for multilinear maps; Kronecker products of matrices implement them computationally, with eigenvalues, ranks, and..."
+            },
+            {
+              "id": "l03-exterior-algebra-and-wedge",
+              "title": "Exterior Algebra and the Wedge Product",
+              "summary": "Exterior algebra antisymmetrizes tensor products: wedge products of vectors span oriented volumes, determinants are top-degree evaluations, and contractions with vectors are..."
+            },
+            {
+              "id": "l04-spectral-theory-of-operators",
+              "title": "Spectral Theory of Operators: Functional Calculus",
+              "summary": "Functional calculus assigns $f(A)$ to matrices and operators: polynomials by algebra, holomorphic functions by contour integrals or power series, continuous functions for..."
+            },
+            {
+              "id": "l05-bilinear-and-quadratic-forms",
+              "title": "Bilinear and Quadratic Forms: Inertia and Symplectic Linear Algebra",
+              "summary": "Quadratic forms are classified by inertia under real congruence (Sylvester's law), bilinear forms govern duality and adjoints, and symplectic forms structure Hamiltonian linear..."
+            },
+            {
+              "id": "l06-multilinear-forms-and-tensor-rank",
+              "title": "Multilinear Forms and Tensor Rank",
+              "summary": "Multilinear forms generalize bilinear forms to several arguments; symmetric tensors govern polynomial identities, and tensor rank measures complexity of decompositions with..."
+            },
+            {
+              "id": "l07-matrix-analysis-inequalities",
+              "title": "Matrix Analysis: Norms, Perturbation, and Monotone Functions",
+              "summary": "Matrix analysis quantifies conditioning: norms and subordinate operators norms, eigenvalue perturbation bounds (Weyl, Bauer-Fike, Davis-Kahan), singular value interlacing, and..."
+            },
+            {
+              "id": "l08-least-squares-and-generalized-inverses",
+              "title": "Least Squares Theory and Generalized Inverses",
+              "summary": "Least squares projects onto column spaces: normal equations, QR-based computation, rank-deficient solutions via Moore-Penrose pseudoinverse, and estimability theory for linear..."
+            }
+          ]
+        },
+        {
+          "id": "m27-discrete-mathematics-advanced",
+          "title": "Discrete Mathematics Advanced",
+          "summary": "Advanced discrete mathematics: spectral graph theory, extremal combinatorics, matroids, designs, and Fourier analysis.",
+          "lessons": [
+            {
+              "id": "l01-graph-theory-spectral-and-expanders",
+              "title": "Spectral Graph Theory and Expanders",
+              "summary": "Adjacency spectra encode graph structure: eigenvalues bound expansion (conductance via Cheeger inequalities), Ramanujan graphs are optimal expanders, and signed Laplacians..."
+            },
+            {
+              "id": "l02-extremal-combinatorics-and-ramsey",
+              "title": "Extremal Combinatorics and Ramsey Theory",
+              "summary": "Extremal combinatorics bounds sizes of structures avoiding patterns: Turán densities, Ramsey numbers, shadows and isoperimetric inequalities, and stability phenomena."
+            },
+            {
+              "id": "l03-generating-functions-enumerative",
+              "title": "Enumerative Combinatorics: Generating Functions and Asymptotics",
+              "summary": "Generating functions convert counting recurrences into algebra: ordinary and exponential generating functions, Lagrange inversion for tree-like equations, singularity analysis..."
+            },
+            {
+              "id": "l04-posets-and-order-theory",
+              "title": "Partially Ordered Sets: Dilworth, Mirsky, and Sperner Theory",
+              "summary": "Posets organize comparability: chains and antichains dualize by Dilworth and Mirsky theorems, rank sizes peak in Sperner families, and normalized matching/LYM inequalities..."
+            },
+            {
+              "id": "l05-matroid-theory-intro",
+              "title": "Matroid Theory Introduction",
+              "summary": "Matroids axiomatize independence: sets satisfying augmentation and exchange properties abstracting linear independence and graph forests simultaneously. in combined constraint..."
+            },
+            {
+              "id": "l06-combinatorial-design-theory",
+              "title": "Combinatorial Design Theory: Block Designs and Finite Geometry",
+              "summary": "Block designs are incidence structures with uniform parameters: balanced incomplete block designs, finite projective planes, Steiner systems, and orthogonal arrays organize..."
+            },
+            {
+              "id": "l07-algebraic-combinatorics-polynomial-method",
+              "title": "Algebraic Combinatorics: Polynomial Method and Association Schemes",
+              "summary": "Algebra meets combinatorics through polynomial vanishing (Chevalley-Warning, Alon-Füredi, combinatorial Nullstellensatz), linear algebra bounds (Frankl-Wilson), and association..."
+            },
+            {
+              "id": "l08-discrete-fourier-analysis",
+              "title": "Discrete Fourier Analysis on Finite Abelian Groups",
+              "summary": "Harmonic analysis on finite abelian groups uses characters: orthogonal bases of exponentials diagonalize convolutions, Fourier inversion recovers functions, and uncertainty..."
+            }
+          ]
+        },
+        {
+          "id": "m28-ode-theory-advanced",
+          "title": "ODE Theory Advanced",
+          "summary": "Advanced ODE theory: linear systems, continuation, singular perturbation, boundary value problems, delays, and control.",
+          "lessons": [
+            {
+              "id": "l01-linear-systems-and-fundamental-matrices",
+              "title": "Linear Systems Theory: Fundamental Matrices and Dichotomy",
+              "summary": "Linear ODE systems $\\dot{x} = A(t)x$ are solved by fundamental matrices satisfying $\\dot{\\Phi} = A\\Phi$, $\\Phi(t_0) = I$; exponential dichotomy splits stable and unstable..."
+            },
+            {
+              "id": "l02-nonlinear-existence-and-continuation",
+              "title": "Nonlinear Existence: Continuation and Maximal Intervals",
+              "summary": "Local existence by Picard contraction extends to maximal intervals where either solutions continue globally or blow up in norm; continuation criteria by a priori bounds govern..."
+            },
+            {
+              "id": "l03-singular-perturbation-and-boundary-layers",
+              "title": "Singular Perturbation: Boundary Layers and Asymptotics",
+              "summary": "Singular perturbation problems have small parameters multiplying highest derivatives: solutions develop boundary layers where rapid transitions occur, and matched asymptotic..."
+            },
+            {
+              "id": "l04-boundary-value-problems-for-ode",
+              "title": "Boundary Value Problems for ODEs",
+              "summary": "Two-point boundary value problems determine solutions by conditions at both ends: linear problems solved by Green functions and shooting, nonlinear by continuation and degree..."
+            },
+            {
+              "id": "l05-asymptotic-methods-for-ode",
+              "title": "Asymptotic Methods: Averaging, WKB, and Multiple Scales",
+              "summary": "Asymptotic methods approximate ODE solutions in limiting regimes: averaging replaces fast oscillations by averaged drifts, WKB expands oscillatory solutions in frequency, and..."
+            },
+            {
+              "id": "l06-delay-differential-equations",
+              "title": "Delay Differential Equations: History Spaces and Stability Switches",
+              "summary": "Delay differential equations depend on history segments: solution spaces are function spaces, linear stability is decided by transcendental characteristic equations with..."
+            },
+            {
+              "id": "l07-linear-control-and-stabilization",
+              "title": "Linear Control: Controllability, Observability, and Stabilization",
+              "summary": "Linear control theory asks steering inputs driving states to targets (controllability Gramian, Kalman rank), reconstruction from outputs (observability duality), and feedback..."
+            },
+            {
+              "id": "l08-variational-methods-for-ode",
+              "title": "Variational Methods for ODEs: Euler-Lagrange and Hamilton-Jacobi",
+              "summary": "Variational formulations characterize trajectories as critical points of action integrals: Euler-Lagrange equations derive from variations, Legendre transform gives Hamiltonian..."
+            }
+          ]
         }
       ]
     }

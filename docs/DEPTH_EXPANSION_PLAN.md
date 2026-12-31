@@ -1,7 +1,7 @@
 <!-- Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. help@batesai.org -->
 # Depth Expansion Plan: from survey catalog to full degree coverage
 
-Date: 2026-12-30. Status: mathematics m92 modules m01-m24 drafted, registered, and narrated (192 lessons, Hadley voice, hear-back pass); level remains planned until the full master's depth target is met. Next: further third-pass modules (numerical analysis II, advanced linear algebra II, discrete II, ODE theory advanced) toward the 300-450 lesson target, then upper-division and entry-level deepening, then other STEM subjects.
+Date: 2026-12-30. Status: mathematics m92 modules m01-m28 drafted, registered, and narrated (224 lessons, Hadley voice, hear-back pass); level remains planned until the full master's depth target is met. Next: remaining targeted passes toward the 300-450 lesson target (subject gaps: statistics/probability/functional-analysis/topology third passes first), then upper-division and entry-level deepening, then other STEM subjects.
 
 ## Why
 

@@ -1,0 +1,29 @@
+# Metal Carbonyls and Clusters
+
+Carbonyl ligands pi backbonding metal carbonyl clusters electron counting bonding models structure fluxionality govern. This lesson develops Dewar Chatt Duncanson bonding, infrared carbonyl stretching diagnostics, cluster electron counts isolobal analogies, and bridging carbonyl structures. Students finish by interpreting carbonyl spectra bonding descriptions.
+
+Dewar Chatt Duncanson model sigma donation ligand pi antibonding metal d pi backdonation synergistic bonding alkenes carbonyls ligands metals bond synergistically both donation directions bonding strengthen. Carbonyl stretching frequencies infrared spectra backbonding degrees electron density metals measure lower frequencies greater backdonation electron rich metals report. Terminal bridging carbonyl ligands sites structures clusters surfaces bridging CO geometries metal metal bonds electron counts bridge ligands donate electrons differently terminal bridging counting methods distinguish bridging.
+
+Metal clusters polyhedral skeletal electron pair theory Wade rules borane metal cluster analogies isolobal electron count structures predict geometries Wade Mingos rules cluster skeletal electron pairs count polyhedra. Fluxionality carbonyl migrations bridge terminal exchange dynamics NMR coalescence temperature dependent spectra fluxional cluster molecules reveal. Catalysis carbonyl clusters hydroformylation Fischer Tropsch synthesis syngas hydrogenation carbon monoxide surface chemistry models clusters metal surfaces catalysis heterogeneous reactions connect homogeneous heterogeneous catalysis carbonyl chemistry bridges.
+
+Students should apply Dewar Chatt Duncanson bonding descriptions examples. Students should interpret carbonyl infrared frequencies backbonding electron density trends. Students should count Wade rules cluster skeletal electron pair geometries. Students should verify bridging terminal carbonyl electron count contributions distinctions.
+
+Students should check donations sigma antibonding pi ligand backdonation pi d metal synergistic alkenes carbonyls bonding ligands metals both directions strengthen bonding model Duncanson Chatt Dewar. Students should verify frequencies stretching carbonyl infrared spectra degrees backbonding densities electron metal measure frequencies lower backdonation greater metals rich electron report diagnostics. Students should confirm sites ligands carbonyl terminal bridging geometries structures clusters surfaces CO bridging bonds metal metal counts electron methods counting distinguish terminal bridging ligands bridge. Students should recheck rules Wade skeletal polyhedral pairs electron theory analogies borane cluster metal structures geometries predict rules Mingos Wade pairs electron skeletal cluster count polyhedra. Students should examine fluxionalities migrations carbonyl bridge terminal exchange dynamics NMR spectra temperature dependent coalescence molecules cluster fluxional reveal. Students should test catalyses clusters carbonyl hydroformylation Tropsch Fischer hydrogenation monoxide carbon synthesis syngas models chemistry surface reactions catalysis heterogeneous connect catalysis homogeneous heterogeneous bridges chemistry carbonyl. Students should sanity-check isolobals analogies counts electron cluster borane geometries polyhedral predictions rules Wade give.
+
+Students should recheck carbonyls through bonding frequency audits. Students should verify clusters through Wade electron count listings. Students should examine fluxionality through NMR coalescence listings. Students should sanity-check catalysis through surface cluster model connections.
+
+Surface carbonyl analogy bridges homogeneous heterogeneous catalysis worth emphasizing. CO adsorbed metal surfaces bridging terminal sites vibrational frequencies surface science infrared spectroscopy adsorption geometries CO surface structures molecular cluster analogies homogeneous heterogeneous catalysis connect bridging carbonyl models. Fischer Tropsch surface carbide mechanisms chain growth surface alkyls CO dissociation hydrogenation syngas hydrocarbon synthesis Fischer Tropsch surface mechanisms heterogeneous catalysis industrial fuels synthesis relates carbonyl cluster chemistry molecular. Cluster surface analogy isolobal metal cluster surface fragment electronic structure analogies heterogeneous catalyst active site models cluster carbonyl surfaces bridge. Students should compare molecular carbonyl cluster surface CO adsorption site structures in examples.
+
+Students should recheck DCD bonding through sigma donation pi backdonation listings. Students should verify stretching frequencies through electron richness backbonding listings. Students should examine Wade rules through skeletal electron pair polyhedral listings. Students should test bridging carbonyls through terminal site electron count listings. Students should confirm fluxionality through NMR coalescence dynamic exchange listings. Students should sanity-check Fischer Tropsch through surface carbide chain growth listings.
+
+Students should recheck carbonyls through bonding cluster audits. Students should verify surfaces through adsorption site frequency listings. Students should examine Fischer Tropsch through syngas surface mechanism readings. Students should sanity-check analogies through cluster surface fragment electronic structure listings.
+
+For practice, students should analyze bonding sample carbonyl complexes carefully. They should interpret infrared frequencies. Finally, they should apply Wade rules to a cluster.
+
+## Key ideas
+
+- Sigma donation and pi backbonding synergize bonding.
+- Carbonyl frequencies report metal electron richness.
+- Bridging carbonyls donate differently than terminal.
+- Wade rules predict cluster polyhedral geometries.
+- Carbonyl fluxionality averages sites dynamically.

@@ -1,0 +1,29 @@
+# Oxidative Addition and Reductive Elimination
+
+Organometallic catalytic cycles hinge oxidation state changes ligand coupling elementary steps. This lesson develops oxidative addition mechanisms concerted SN2 radical pathways, reductive elimination coupling requirements, ligand dissociation associations, and beta hydride elimination processes. Students finish by drawing catalytic cycles electron count oxidation tracked.
+
+Oxidative addition substrates bonds cleave metal centers insert oxidation states increase two units coordination numbers increase two. Concerted three center transition states cis additions hydrogen halogen carbon halogen bonds substrates proceed concertedly metal centers nucleophilic electron rich low valent metals favor additions. SN2 type nucleophilic metal attacks polar substrates methyl halide alkyl halide additions inversion configurations carbon at proceed. Radical pathways halogen atom abstraction radical pairs metal halogen bonds homolytically cleave radical cage recombination additions one electron steps proceed radical mechanisms.
+
+Reductive elimination reverse couplings ligands metal bonds form products release oxidation states decrease two coordination numbers decrease two cis ligand coplanar arrangements coupling geometry requirements cis ligands eliminate. Ligand dissociation association steps vacant sites create substrate binding coordination numbers change electron counts two units ligand losses gains steps cycle entries. Beta hydride elimination alkyl ligands hydrogen beta carbons metal hydride alkene products transfer syn coplanar arrangements vacant cis sites require beta hydride elimination mechanisms. Migratory insertion alkene carbonyl ligands alkyl groups migrate adjacent unsaturated ligands insertion products in chain growth polymerization carbonylations hydroformylation cycles key steps insertion migratory comprise.
+
+Students should draw oxidative addition mechanisms concerted SN2 radical classifications examples. Students should apply reductive elimination cis coupling geometry requirements. Students should track electron counts oxidation states ligand sphere changes cycles. Students should verify beta hydride syn coplanar vacant site requirements mechanisms.
+
+Students should check states oxidation increase two addition oxidative centers metal units coordination increase two numbers substrates bonds insert cleave. Students should verify states transition center three concerted cis additions bonds halogen hydrogen carbon halogen substrates proceed concertedly. Students should confirm attacks nucleophilic SN2 substrates halide polar methyl halide alkyl additions inversion at carbon configurations proceed type. Students should recheck abstractions atom halogen radical pathways pairs radical cage homolytic bonds metal halogen cleave recombination one electron additions steps proceed radical. Students should examine eliminations reductive reverse couplings ligands bonds metal form release products oxidation decrease states two numbers coordination decrease two arrangements coplanar cis geometry coupling requirements cis ligands eliminate. Students should test dissociations ligand associations sites vacant binding substrate numbers coordination change units two electron steps gains losses ligand entries cycle create. Students should sanity-check eliminations hydride beta alkyl hydrogen ligands beta carbons transfer hydride metal alkene products syn arrangements coplanar sites cis vacant require mechanisms elimination beta hydride.
+
+Students should recheck cycles through elementary step electron audits. Students should verify additions through mechanism classification listings. Students should examine eliminations through cis geometry requirement listings. Students should sanity-check counts through oxidation coordination change trackings.
+
+Reductive elimination selectivity has ligand bite angle effects worth quantifying. Wide bite angle diphosphines reductive elimination accelerate chelate angle strain relief transition state product release geometry bite angle ligand effects elimination rates tune. C N bond reductive elimination amido aryl coupling amine product formation Buchwald Hartwig cycle closing step challenging bonds nitrogen carbon eliminate. Beta hydride elimination suppression bulky ligands prevent unwanted hydride pathways polymerization selectivity insertion favor hydride suppression ligand sterics beta hydride elimination suppress. Students should optimize bite angle ligands reductive elimination acceleration examples in examples.
+
+Students should recheck concerted additions through three center transition state listings. Students should verify SN2 additions through nucleophilic attack inversion listings. Students should examine radical additions through halogen abstraction cage recombination listings. Students should test reductive eliminations through cis ligand geometry listings. Students should confirm beta hydride through syn coplanar vacant site listings. Students should sanity-check dissociations through ligand loss vacancy creation listings.
+
+Students should recheck elementary steps through addition elimination audits. Students should verify bite angles through elimination acceleration listings. Students should examine suppressions through bulky ligand beta hydride prevention readings. Students should sanity-check cycles through oxidation coordination tracking listings.
+
+For practice, students should draw oxidative addition mechanisms carefully. They should track electron counts through a catalytic cycle. Finally, they should predict reductive elimination feasibility geometrically.
+
+## Key ideas
+
+- Oxidative addition raises oxidation state by two.
+- Concerted SN2 radical pathways add substrates.
+- Reductive elimination couples cis ligands productively.
+- Beta hydride elimination needs syn vacant sites.
+- Ligand loss creates substrate binding vacancies.

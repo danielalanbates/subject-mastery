@@ -1,0 +1,29 @@
+# Migratory Insertion and Carbonylations
+
+Alkyl groups migrate onto coordinated carbon monoxide alkenes forming acyl alkyl chain growth products. This lesson develops migratory insertion mechanisms stereochemistry regiochemistry hydroformylation carbonylation cycles and polymerization propagation steps. Students finish by drawing insertion cycles predicting regioselectivity.
+
+Migratory insertion alkyl ligands unsaturated pi ligands coordinated cis adjacent groups migration bonds form new carbon carbon bonds alkyl migrates pi ligand carbon attacks alkyl carbon intramolecular nucleophilic attack mechanism resembles. Carbon monoxide insertions acyl complexes form metal acyl bonds carbon monoxide ligands insert alkyl migration carbon monoxide carbon uses? Acyl migration alkyl moves onto CO carbon generating acyl metal species en route carbonylation products hydrolysis alcoholysis releases acids esters.
+
+Hydroformylation alkene syngas carbon monoxide hydrogen additions aldehyde products linear branched regioselectivity ligand sterics electronic factors control phosphine ligand modifications industrial rhodium cobalt catalysts processes operate. Alkene insertions polymerization chain growth Cossee Arlman mechanisms ethylene propylene monomers insertion successive polyethylene polypropylene polymer chains grow catalysts Ziegler Natta metallocene single site catalysts properties tacticity stereoregularity control ligand symmetry catalyst structures dictate polymer microstructure tacticities.
+
+Students should draw migratory insertion arrow mechanisms examples. Students should predict hydroformylation linear branched regioselectivity factors. Students should trace carbonylation cycles acyl intermediate alcoholysis products release. Students should verify polymerization propagation stereoregularity catalyst symmetry tacticity relationships.
+
+Students should check migrations alkyl unsaturated pi ligands coordinated adjacent cis groups bonds carbon carbon new form migration bonds groups alkyl ligand pi migrates carbon alkyl onto attacks carbon ligand pi intramolecular mechanism attack nucleophilic resembles insertions migratory. Students should verify insertions carbon monoxide acyl complexes bonds acyl metal form carbon monoxide insert ligands alkyl migration carbon acyl species metal generating migration alkyl onto carbon CO products carbonylation en route. Students should confirm hydroformylation additions syngas hydrogen monoxide carbon alkene aldehyde products regioselectivity branched linear factors regioselectivity control sterics ligand electronic modifications phosphine processes industrial catalysts cobalt rhodium operate. Students should recheck polymerizations alkene insertions growth chain mechanisms Arlman Cossee monomers ethylene propylene insertions successive chains polymer grow Ziegler Natta catalysts metallocene site single properties catalysts tacticity stereoregularity control symmetry ligand structures dictate microstructures polymer tacticities. Students should examine stereochemistries insertion migrations transition states four center cis coplanar arrangements require migratory steps geometries. Students should test hydrolyses alcoholysis acyl cleavage ester acid products release steps cycle turnover complete. Students should sanity-check regiochemistries ligand bite angles phosphine electronic donor properties linear branched selectivities tune.
+
+Students should recheck insertions through migration regiochemistry audits. Students should verify carbonylations through acyl cycle product release listings. Students should examine polymerizations through propagation tacticity listings. Students should sanity-check hydroformylations through linear branched selectivity factor listings.
+
+Hydroformylation regioselectivity has ligand engineering worth optimizing. Phosphine phosphite ligand electronic steric modifications linear branched aldehyde ratios tune industrial rhodium Shell higher olefin process phosphine phosphite ligand design regioselectivity. Asymmetric hydroformylation chiral phosphine ligands enantioselective aldehyde synthesis chiral diphosphine ligand designs enantioselectivity hydroformylation achieve. Carbonylation acetic acid methanol Monsanto rhodium iodide promoter cycles industrial acetic acid production carbonylation methanol process catalyzes. Students should optimize phosphite ligand bite angle hydroformylation linear selectivity in examples.
+
+Students should recheck migrations through cis adjacent ligand geometry listings. Students should verify acyl formations through CO insertion alkyl migration listings. Students should examine hydroformylations through syngas addition linear branched listings. Students should test polymerizations through Cossee Arlman successive insertion listings. Students should confirm tacticities through catalyst symmetry ligand listings. Students should sanity-check regioselectivities through ligand steric electronic factor listings.
+
+Students should recheck insertions through migration acyl audits. Students should verify regioselectivity through ligand design industrial process listings. Students should examine asymmetric hydroformylation through chiral ligand enantioselectivity readings. Students should sanity-check carbonylation through Monsanto methanol acetic acid cycle industrial readings.
+
+For practice, students should draw migratory insertion mechanisms carefully. They should predict hydroformylation regioselectivity. Finally, they should trace a carbonylation catalytic cycle.
+
+## Key ideas
+
+- Alkyl groups migrate onto coordinated pi ligands.
+- Acyl formation drives carbonylation cycles.
+- Ligands control hydroformylation regioselectivity.
+- Successive insertions grow polymerization chains.
+- Catalyst symmetry dictates polymer tacticity.

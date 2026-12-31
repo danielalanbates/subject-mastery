@@ -306,6 +306,17 @@ docs/DEPTH_EXPANSION_PLAN.md.
   Next m83 waves: functions and graphing, polynomials and factoring,
   exponential/logarithmic, trigonometry foundations, sequences series
   and counting depth; then other STEM subjects.
+- Progress 2026-12-31 (later still): m83 wave 2 modules m05-m08
+  (functions/graphing, polynomials/factoring, exponential-logarithmic,
+  trigonometry foundations) drafted at full length, topped up to
+  contract prose counts, registered, and narrated with Hadley — 32
+  lessons, 303-358s each, hear-back pass first try on every lesson
+  (1.6-10.1% words off after retakes, zero hard failures), all in
+  ~/sm-audio under mathematics/m83-entry-level-deepening/.
+  Mathematics m83 stands at 64 narrated lessons across 8 modules;
+  level remains planned. Next m83 wave 3: systems and conics,
+  sequences series counting probability depth, proof reasoning,
+  and sets relations functions; then other STEM subjects.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

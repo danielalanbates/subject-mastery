@@ -4687,6 +4687,194 @@
               "summary": "Exponential growth multiplies quantities by constant factors per time unit, percent growth rates convert to multipliers through one plus rate, doubling times solve through..."
             }
           ]
+        },
+        {
+          "id": "m05-functions-graphing-deepening",
+          "title": "Functions and Graphing Deepening",
+          "summary": "Entry-level functions at full depth: function notation tables and graphs with representation switching, domain and range restrictions from denominators radicands and contexts, linear functions through slope-intercept form point-slope forms and parallel perpendicular relationships, piecewise and absolute value functions with transformations previewed, quadratic functions intro through parabolas vertices and symmetry, function operations and composition intro with domain intersections, inverse functions intro through one-to-one tests and reflection symmetry, and modeling with functions through form selection parameters residuals and prediction honesty.",
+          "lessons": [
+            {
+              "id": "l01-function-notation-tables-graphs",
+              "title": "Function Notation Tables and Graphs: Inputs Outputs and Representations",
+              "summary": "Functions assign each input exactly one output through rules tables graphs and equations, function notation f of x names outputs for inputs, tables list paired values revealing..."
+            },
+            {
+              "id": "l02-domain-range-restrictions",
+              "title": "Domain and Range: Allowed Inputs, Attained Outputs, and Restriction Rules",
+              "summary": "Domains collect inputs where function rules are defined without division by zero or negative radicands, ranges collect outputs actually attained over domains, graphical domains..."
+            },
+            {
+              "id": "l03-linear-functions-slope-intercept",
+              "title": "Linear Functions: Slope-Intercept Form, Rate Interpretations, and Parallel Perpendicular Lines",
+              "summary": "Linear functions graph as straight lines with constant rates of change called slopes, slope-intercept form y equals m x plus b encodes rate and starting value directly,..."
+            },
+            {
+              "id": "l04-piecewise-absolute-value-functions",
+              "title": "Piecewise and Absolute Value Functions: Interval Rules, Vertex Graphs, and Transformations Preview",
+              "summary": "Piecewise functions define different rules on different input intervals glued at boundaries, absolute value functions measure distances from zero with V-shaped graphs, step..."
+            },
+            {
+              "id": "l05-quadratic-functions-parabolas-intro",
+              "title": "Quadratic Functions Intro: Parabolas, Vertices, and Axis Symmetry",
+              "summary": "Quadratic functions graph as parabolas through squared input terms with opening directions from leading coefficients, vertices mark extreme points, axes of symmetry halve..."
+            },
+            {
+              "id": "l06-function-operations-composition-intro",
+              "title": "Function Operations Intro: Sums Products Quotients and Composition",
+              "summary": "Function operations add multiply and divide outputs at shared inputs constructing new functions, scalar multiples scale outputs uniformly, compositions feed outputs as inputs..."
+            },
+            {
+              "id": "l07-inverse-functions-intro",
+              "title": "Inverse Functions Intro: Undoing Rules, Reflection Symmetry, and One-to-One Conditions",
+              "summary": "Inverse functions undo original rules swapping inputs and outputs through reflection across diagonal lines, one-to-one conditions ensure undoability with unique preimages,..."
+            },
+            {
+              "id": "l08-modeling-with-functions",
+              "title": "Modeling with Functions: Choosing Forms, Fitting Contexts, and Prediction Limits",
+              "summary": "Models choose linear quadratic or exponential forms matching context patterns through tables and graphs, parameters interpret as rates initial values and growth factors..."
+            }
+          ]
+        },
+        {
+          "id": "m06-polynomials-factoring-deepening",
+          "title": "Polynomials and Factoring Deepening",
+          "summary": "Entry-level polynomials at full depth: polynomial arithmetic adding subtracting terms with degree rules, multiplying polynomials through distribution FOIL patterns and area models, factoring greatest common factors and grouping four-term splits, factoring quadratics through trinomial splits a c grouping difference of squares and perfect squares, solving quadratic equations by factoring through the zero product property, rational expressions simplifying through complete factoring with excluded values, polynomial long division with synthetic division preview and remainder interpretations, and graphing polynomials through end behavior intercepts multiplicities and turning points.",
+          "lessons": [
+            {
+              "id": "l01-polynomial-arithmetic-add-subtract",
+              "title": "Polynomial Arithmetic: Adding Subtracting Terms and Degree Rules",
+              "summary": "Polynomials add and subtract through like term combinations following degree and coefficient rules, negatives distribute through subtraction carefully flipping every term sign,..."
+            },
+            {
+              "id": "l02-multiplying-polynomials-foil",
+              "title": "Multiplying Polynomials: Distributive Products, FOIL Patterns, and Area Models",
+              "summary": "Multiplication distributes factors over every term recursively through the distributive property, FOIL patterns multiply first outer inner last pairs for binomial products,..."
+            },
+            {
+              "id": "l03-factoring-gcf-grouping",
+              "title": "Factoring GCF and Grouping: Common Factors, Four-Term Splits, and Reverse Distribution",
+              "summary": "Factoring reverses multiplication pulling greatest common factors from all terms, grouping splits four-term polynomials into pairs sharing factors then extracts common..."
+            },
+            {
+              "id": "l04-factoring-quadratics-trinomials",
+              "title": "Factoring Quadratics: Trinomial Splits, Trial Factors, and Difference of Squares",
+              "summary": "Trinomial factoring splits middle coefficients into factor pairs multiplying to constant terms, trial-and-error searches factor pairs fitting middle sums, difference of squares..."
+            },
+            {
+              "id": "l05-solving-quadratic-equations-factoring",
+              "title": "Solving Quadratics by Factoring: Zero Product Property and Equation Roots",
+              "summary": "Zero product property states products equal zero exactly when factors vanish individually, quadratic equations factor into linear factors whose zeros solve equations,..."
+            },
+            {
+              "id": "l06-rational-expressions-simplifying",
+              "title": "Rational Expressions: Simplifying Fractions of Polynomials and Excluded Values",
+              "summary": "Rational expressions are fractions with polynomial numerators denominators simplifying through common factor cancellations, excluded values from zero denominators restrict..."
+            },
+            {
+              "id": "l07-polynomial-division-long",
+              "title": "Polynomial Long Division: Synthetic Division Preview and Remainder Interpretations",
+              "summary": "Polynomial division divides dividends by divisors through leading term estimations subtracting multiples iteratively, synthetic division compresses monic linear divisors into..."
+            },
+            {
+              "id": "l08-graphing-polynomials-behavior",
+              "title": "Graphing Polynomials: End Behavior, Intercepts, and Shape Analysis",
+              "summary": "Polynomial graphs extend smoothly everywhere with end behavior governed by leading terms signs and degrees, intercepts locate axis crossings through zero substitutions and..."
+            }
+          ]
+        },
+        {
+          "id": "m07-exponential-logarithmic-deepening",
+          "title": "Exponential and Logarithmic Deepening",
+          "summary": "Entry-level exponentials and logarithms at full depth: exponential functions with growth decay bases asymptotes and doubling times, exponential equations through base matching and exponent rules, logarithm properties covering product quotient power rules and change of base, solving logarithmic equations through condensing exponentiating and extraneous checks, natural exponential and logarithm through base e continuous compounding, logarithmic scales including decibels pH Richter magnitudes and order-of-magnitude thinking, graphing exponentials and logarithms with asymptotes intercepts and transformations, and exponential logarithmic models through ratio diagnostics semi-log linearization and prediction honesty.",
+          "lessons": [
+            {
+              "id": "l01-exponential-functions-growth-decay",
+              "title": "Exponential Functions: Growth Decay Bases and Asymptotic Behavior",
+              "summary": "Exponential functions raise fixed bases to variable exponents producing rapid growth or decay, bases above one grow while bases between zero and one decay, initial values scale..."
+            },
+            {
+              "id": "l02-exponential-equations-properties",
+              "title": "Exponential Equations: Exponent Rules Solving and Base Matching",
+              "summary": "Exponential equations equate powers requiring exponent equalities when bases match, exponent rules simplify products powers and roots into single-base forms, logarithms preview..."
+            },
+            {
+              "id": "l03-logarithm-properties-rules",
+              "title": "Logarithm Properties: Product Quotient Power Rules and Change of Base",
+              "summary": "Logarithms are inverse exponents expressing powers needed to reach values, product rules add logarithms of factors, quotient rules subtract logarithms of ratios, power rules..."
+            },
+            {
+              "id": "l04-logarithmic-equations-solving",
+              "title": "Solving Logarithmic Equations: Condensing Arguments and Extraneous Solutions",
+              "summary": "Logarithmic equations condense multiple logarithms into single forms then exponentiate isolating arguments, domains restrict arguments positive excluding extraneous candidates,..."
+            },
+            {
+              "id": "l05-natural-exponential-logarithm",
+              "title": "Natural Exponential and Logarithm: Base e Compounding and Continuous Growth",
+              "summary": "Natural base e arises through continuous compounding limits where interest periods shrink infinitely, natural exponentials solve continuous growth decay differential..."
+            },
+            {
+              "id": "l06-logarithmic-scales-measurement",
+              "title": "Logarithmic Scales: Decibels pH Richter and Magnitude Thinking",
+              "summary": "Logarithmic scales compress enormous ranges into manageable numbers through base ten logarithms, decibels measure sound intensities through tenfold log formulas, pH measures..."
+            },
+            {
+              "id": "l07-graphing-exponentials-logs",
+              "title": "Graphing Exponentials and Logarithms: Asymptotes Intercepts and Transformations",
+              "summary": "Exponential graphs rise or decay with horizontal asymptotes and positive ranges, logarithmic graphs increase slowly with vertical asymptotes and all-real ranges,..."
+            },
+            {
+              "id": "l08-exp-log-models-applications",
+              "title": "Exponential Logarithmic Models: Fitting Growth Data and Prediction Honesty",
+              "summary": "Models fit exponentials to constant-ratio data and logarithms to inverse problems through linearization, growth data tables reveal ratios identifying exponential forms,..."
+            }
+          ]
+        },
+        {
+          "id": "m08-trigonometry-foundations-deepening",
+          "title": "Trigonometry Foundations Deepening",
+          "summary": "Entry-level trigonometry at full depth: trigonometric ratios sine cosine tangent in right triangles, special angles through thirty forty-five sixty triangles and unit circle preview, solving right triangles with elevation depression models, trigonometric functions on the unit circle with quadrants signs and reference angles, graphing sine and cosine through amplitude period phase shifts and midlines, radians arc length and sectors with degree conversions, law of sines and cosines intro through oblique triangles and ambiguous cases, and trigonometric identities intro covering Pythagorean reciprocal quotient relations and verification strategies.",
+          "lessons": [
+            {
+              "id": "l01-trig-ratios-right-triangles",
+              "title": "Trigonometric Ratios: Sine Cosine Tangent in Right Triangles",
+              "summary": "Trigonometric ratios relate acute angles to side proportions in right triangles with sine opposite over hypotenuse, cosine adjacent over hypotenuse, and tangent opposite over..."
+            },
+            {
+              "id": "l02-trig-table-special-angles",
+              "title": "Special Angles: 30 45 60 Degree Triangles and Unit Circle Preview",
+              "summary": "Special right triangles with thirty forty-five sixty degree angles have exact side ratios from halved equilateral and isosceles right constructions, memorized tables give exact..."
+            },
+            {
+              "id": "l03-solving-right-triangles",
+              "title": "Solving Right Triangles: Missing Sides Angles and Word Problem Models",
+              "summary": "Solving right triangles finds all sides angles from sufficient givens through ratios Pythagorean theorem and angle complements, elevation depression angles model heights..."
+            },
+            {
+              "id": "l04-trig-functions-unit-circle",
+              "title": "Trigonometric Functions on Unit Circle: Coordinates Signs and Reference Angles",
+              "summary": "Unit circle functions define sine cosine tangent for all angles through terminal point coordinates on radius one circles, quadrants determine signs through coordinate signs,..."
+            },
+            {
+              "id": "l05-trig-graphs-sine-cosine",
+              "title": "Graphing Sine and Cosine: Amplitude Period Phase Shifts and Midlines",
+              "summary": "Sine cosine graphs wave periodically between amplitude bounds with periods full cycles, phase shifts slide waves horizontally through input additions, vertical shifts move..."
+            },
+            {
+              "id": "l06-radians-arc-length-sector",
+              "title": "Radians Arc Length and Sectors: Angle Units Through Arc Radii Proportions",
+              "summary": "Radians measure angles through arc lengths swept on circles with full rotations equaling two pi radians, degree conversions multiply through pi over one eighty fractions, arc..."
+            },
+            {
+              "id": "l07-law-sines-cosines-intro",
+              "title": "Law of Sines and Cosines Intro: Oblique Triangles and Ambiguous Cases",
+              "summary": "Law of sines relates triangle sides to sines of opposite angles proportionally through diameter equalities, law of cosines generalizes Pythagorean theorem to all triangles..."
+            },
+            {
+              "id": "l08-trig-identities-intro",
+              "title": "Trigonometric Identities Intro: Pythagorean Reciprocal Quotient Relations and Verification",
+              "summary": "Pythagorean identities relate squared sines cosines summing to one from unit circle coordinates, reciprocal identities invert ratios through secant cosecant cotangent..."
+            }
+          ]
         }
       ]
     }

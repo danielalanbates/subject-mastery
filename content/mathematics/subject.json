@@ -2366,6 +2366,194 @@
               "summary": "Variational formulations characterize trajectories as critical points of action integrals: Euler-Lagrange equations derive from variations, Legendre transform gives Hamiltonian..."
             }
           ]
+        },
+        {
+          "id": "m29-mathematical-statistics-iii",
+          "title": "Mathematical Statistics III",
+          "summary": "Third-pass mathematical statistics: multivariate normal theory, experimental design, survival analysis, causal inference, Bayesian nonparametrics, time series, categorical data, and survey sampling.",
+          "lessons": [
+            {
+              "id": "l01-multivariate-normal-theory",
+              "title": "Multivariate Normal Theory: Wishart, MANOVA, and Canonical Correlation",
+              "summary": "Multivariate normal models extend univariate theory to vector data: Wishart distributions govern sample covariances, MANOVA tests mean differences across groups, and canonical..."
+            },
+            {
+              "id": "l02-experimental-design-theory",
+              "title": "Experimental Design Theory: Factorial Designs and Optimality",
+              "summary": "Designed experiments allocate treatments to units for efficient estimation: factorial structures estimate interactions, fractional replicates economize runs by aliasing, and..."
+            },
+            {
+              "id": "l03-survival-analysis-theory",
+              "title": "Survival Analysis: Kaplan-Meier, Cox Models, and Competing Risks",
+              "summary": "Survival data feature censored times: Kaplan-Meier estimates survival curves nonparametrically, Cox proportional hazards regress hazards semiparametrically, and competing risks..."
+            },
+            {
+              "id": "l04-causal-inference-foundations",
+              "title": "Causal Inference Foundations: Propensity, Instruments, and Doubly Robust Estimation",
+              "summary": "Causal inference estimates intervention effects from observational data: potential outcomes define estimands, propensity scores adjust confounding, instrumental variables..."
+            },
+            {
+              "id": "l05-bayesian-nonparametrics",
+              "title": "Bayesian Nonparametrics: Dirichlet Processes and Posterior Contraction",
+              "summary": "Bayesian nonparametrics place priors on infinite-dimensional parameter spaces: Dirichlet processes generate random discrete distributions, Pitman-Yor processes power-law..."
+            },
+            {
+              "id": "l06-time-series-frequentist-theory",
+              "title": "Time Series Theory: State Space, Spectra, and Unit Roots",
+              "summary": "Time series inference models temporal dependence: ARMA spectra characterize stationary processes, state-space/Kalman forms give likelihoods and forecasts, and unit root tests..."
+            },
+            {
+              "id": "l07-categorical-data-and-latent-models",
+              "title": "Categorical Data: Log-Linear Models and Latent Structure",
+              "summary": "Categorical data analysis models contingency tables by log-linear interactions, latent class models uncover unobserved heterogeneity, and item response theory measures latent..."
+            },
+            {
+              "id": "l08-survey-sampling-theory",
+              "title": "Survey Sampling: Design-Based Inference and Calibration",
+              "summary": "Survey inference is design-based: probability samples from finite populations with known inclusion probabilities yield unbiased Horvitz-Thompson estimators, calibrated weights..."
+            }
+          ]
+        },
+        {
+          "id": "m30-probability-iii",
+          "title": "Probability Theory III",
+          "summary": "Third-pass probability: branching processes, queueing theory, random matrix theory, percolation, advanced information theory, stochastic geometry, extreme values, and concentration phenomena.",
+          "lessons": [
+            {
+              "id": "l01-branching-processes",
+              "title": "Branching Processes: Galton-Watson Extinction and Universality",
+              "summary": "Branching processes model reproducing populations: offspring generating functions decide extinction by fixed points, martingale limits normalize total progeny, and..."
+            },
+            {
+              "id": "l02-queueing-theory",
+              "title": "Queueing Theory: Birth-Death Systems, Networks, and Heavy Traffic",
+              "summary": "Queueing models service systems by birth-death processes: M/M/1 and M/M/c stations, Jackson networks with product-form equilibria, and heavy-traffic diffusions approximating..."
+            },
+            {
+              "id": "l03-random-matrix-theory-intro",
+              "title": "Random Matrix Theory Introduction: Semicircle, Marchenko-Pastur, and Edge Fluctuations",
+              "summary": "Random matrices exhibit universal spectral statistics: Wigner semicircle bulk laws, Marchenko-Pastur covariance spectra, Tracy-Widom edge fluctuations, and sine processes in..."
+            },
+            {
+              "id": "l04-percolation-intro",
+              "title": "Percolation Introduction: Critical Probability and Phase Transition",
+              "summary": "Percolation models random media connectivity: site/bond occupation with probability $p$ percolates through infinite clusters above critical $p_c$, with sharp phase transitions..."
+            },
+            {
+              "id": "l05-information-theory-advanced",
+              "title": "Information Theory Advanced: Channel Coding, Rate-Distortion, and Entropy Rates",
+              "summary": "Advanced information theory proves coding theorems bounding reliable communication and compression: Shannon channel capacity by random coding/packing bounds, rate-distortion..."
+            },
+            {
+              "id": "l06-stochastic-geometry-point-processes",
+              "title": "Stochastic Geometry: Poisson Point Processes and Boolean Models",
+              "summary": "Stochastic geometry studies random sets in space: Poisson point processes scatter points with complete independence, Boolean models grow grains around points creating random..."
+            },
+            {
+              "id": "l07-extreme-value-theory",
+              "title": "Extreme Value Theory: Domains of Attraction and Tail Estimation",
+              "summary": "Extreme value theory classifies maxima limits: normalized maximums converge only to generalized extreme value distributions with shape parameter governing tail types,..."
+            },
+            {
+              "id": "l08-concentration-phenomena",
+              "title": "Concentration Phenomena: Talagrand Inequalities and Generic Chaining",
+              "summary": "Concentration inequalities bound fluctuations of functions of many independent variables: bounded differences and Efron-Stein variances lead to Talagrand convex distance and..."
+            }
+          ]
+        },
+        {
+          "id": "m31-functional-analysis-iii",
+          "title": "Functional Analysis III",
+          "summary": "Third-pass functional analysis: Calderón-Zygmund theory, Littlewood-Paley theory, Fourier restriction, interpolation theory, almost periodic functions, ergodic theorems in Banach spaces, Paley-Wiener theory, and harmonic analysis on groups.",
+          "lessons": [
+            {
+              "id": "l01-calderon-zygmund-theory",
+              "title": "Calderón-Zygmund Theory: Singular Integrals and the T1 Theorem",
+              "summary": "Singular integrals with cancellation kernels are bounded on $L^p$ for $1 < p < \\infty$: Calderón-Zygmund decomposition reduces weak-type estimates to size/cancellation..."
+            },
+            {
+              "id": "l02-littlewood-paley-theory",
+              "title": "Littlewood-Paley Theory: Dyadic Decomposition and Square Functions",
+              "summary": "Littlewood-Paley theory decomposes functions by dyadic frequency bands: square functions measure local $L^p$ norms frequency-by-frequency, Besov and Triebel-Lizorkin scales..."
+            },
+            {
+              "id": "l03-fourier-restriction-and-strichartz",
+              "title": "Fourier Restriction and Strichartz Estimates",
+              "summary": "Restriction theory bounds Fourier transforms restricted to curves/surfaces (convolution with surface measures) by $L^p \\rightarrow L^2$ estimates with curvature/decoupling..."
+            },
+            {
+              "id": "l04-interpolation-theory",
+              "title": "Interpolation Theory: Marcinkiewicz, Riesz-Thorin, and Complex Methods",
+              "summary": "Interpolation derives $L^p$ bounds between endpoint estimates: Marcinkiewicz real interpolation by distribution functions, Riesz-Thorin complex interpolation by analytic..."
+            },
+            {
+              "id": "l05-almost-periodic-functions",
+              "title": "Almost Periodic Functions and Bochner's Criterion",
+              "summary": "Almost periodic functions generalize periodic functions of several incommensurable frequencies: Bohr compactness theory gives mean values and Fourier series over discrete..."
+            },
+            {
+              "id": "l06-ergodic-theorems-in-banach-spaces",
+              "title": "Ergodic Theorems in Banach Spaces: Mean Ergodic and Maximal Inequalities",
+              "summary": "Ergodic theorems extend from measure-preserving dynamics to operators on Banach spaces: mean ergodic theorem by reflexivity decompositions, Hopf maximal ergodic lemma by..."
+            },
+            {
+              "id": "l07-paley-wiener-and-spectral-synthesis",
+              "title": "Paley-Wiener Theory and Spectral Synthesis",
+              "summary": "Paley-Wiener theorems characterize bandlimited functions by exponential type growth in complex planes, linking Fourier support to analyticity and sampling; spectral synthesis..."
+            },
+            {
+              "id": "l08-harmonic-analysis-on-groups",
+              "title": "Harmonic Analysis on Groups: Amenability and Peter-Weyl",
+              "summary": "Harmonic analysis generalizes Fourier series to locally compact groups: unitarizable representations decompose regular representations, amenability characterizes invariant..."
+            }
+          ]
+        },
+        {
+          "id": "m32-topology-iii",
+          "title": "Topology III",
+          "summary": "Third-pass topology: transversality, cobordism theory, characteristic classes, immersions and Whitney theorems, h-cobordism, surgery theory, foliations, and four-manifold differential topology.",
+          "lessons": [
+            {
+              "id": "l01-transversality-and-regular-values",
+              "title": "Transversality, Regular Values, and Sard's Theorem",
+              "summary": "Transversality makes intersections clean: maps can be perturbed to intersect submanifolds transversely, regular values pull back to submanifolds, and Sard's theorem guarantees..."
+            },
+            {
+              "id": "l02-cobordism-theory",
+              "title": "Cobordism Theory: Boundaries, Equivalence, and Characteristic Numbers",
+              "summary": "Cobordism declares manifolds equivalent when they bound together: unoriented/oriented bordism groups classify manifolds up to bounding, characteristic numbers detect bordism..."
+            },
+            {
+              "id": "l03-characteristic-classes-intro",
+              "title": "Characteristic Classes Introduction: Stiefel-Whitney, Euler, and Chern",
+              "summary": "Characteristic classes are natural cohomology invariants of vector bundles: Stiefel-Whitney mod-2 classes obstruct sections, Euler class measures zero counts, Pontryagin..."
+            },
+            {
+              "id": "l04-immersions-embeddings-and-whitney",
+              "title": "Immersions, Embeddings, and Whitney Theorems",
+              "summary": "Whitney embedding theorems place manifolds in Euclidean space by generic maps: every smooth $n$-manifold immerses in $\\mathbb{R}^{2n-1}$ and embeds in $\\mathbb{R}^{2n}$, with..."
+            },
+            {
+              "id": "l05-h-cobordism-and-s-cobordism",
+              "title": "The h-Cobordism Theorem and s-Cobordism",
+              "summary": "h-Cobordisms between simply connected manifolds of dimension at least five are products: inclusions homotopy equivalences force diffeomorphism, proving generalized Poincaré..."
+            },
+            {
+              "id": "l06-surgery-theory-intro",
+              "title": "Surgery Theory Introduction: Normal Invariants and L-Groups",
+              "summary": "Surgery theory classifies manifolds by modifying homotopy equivalences along embedded spheres: normal invariants in generalized cohomology of classifying spaces measure bundle..."
+            },
+            {
+              "id": "l07-foliations-and-reeb-stability",
+              "title": "Foliations: Integrable Distributions, Leaves, and Reeb Stability",
+              "summary": "Foliations partition manifolds into immersed leaves tangent to integrable distributions: Frobenius integrability characterizes foliations, holonomy governs leaf topology,..."
+            },
+            {
+              "id": "l08-four-manifolds-and-exotic-r4",
+              "title": "Four-Manifolds: Freedman Classification, Donaldson Invariants, and Exotic R4",
+              "summary": "Dimension four topology splits categories: Freedman classifies simply connected topological 4-manifolds by intersection forms and Kirby-Siebenmann, Donaldson gauge theory..."
+            }
+          ]
         }
       ]
     }

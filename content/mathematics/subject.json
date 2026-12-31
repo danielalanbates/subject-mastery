@@ -4492,6 +4492,203 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m83-entry-level-deepening",
+      "title": "Entry Level Deepening",
+      "level": "intro",
+      "status": "planned",
+      "summary": "Mathematics at entry-level depth: survey topics expanded into full lesson sequences with computations, reasoning, and applications.",
+      "modules": [
+        {
+          "id": "m01-arithmetic-number-sense-deepening",
+          "title": "Arithmetic and Number Sense Deepening",
+          "summary": "Entry-level arithmetic at full depth: place value and whole number operations, fractions with equivalence and operations, decimals and percents with conversions, ratios rates and proportions, integers and negative numbers, exponents roots and scientific notation, factors multiples and divisibility, and estimation with number sense strategies.",
+          "lessons": [
+            {
+              "id": "l01-place-value-whole-number-operations",
+              "title": "Place Value and Whole Number Operations: Addition Subtraction Multiplication Division",
+              "summary": "Place value organizes digits by powers of ten determining magnitude and rounding, whole number addition and subtraction follow regrouping algorithms from unit composition,..."
+            },
+            {
+              "id": "l02-fractions-equivalence-operations",
+              "title": "Fractions: Equivalence, Comparison, and Adding Subtracting Multiplying Dividing",
+              "summary": "Fractions represent parts of wholes through numerator denominator pairs, equivalent fractions scale numerator and denominator together, comparisons use common denominators or..."
+            },
+            {
+              "id": "l03-decimals-percents-conversions",
+              "title": "Decimals and Percents: Place Value, Conversion, and Percent Problems",
+              "summary": "Decimals extend place value into tenths hundredths and beyond with alignment rules for operations, percents are hundredths ratios converting among fractions and decimals,..."
+            },
+            {
+              "id": "l04-ratios-rates-proportional-reasoning",
+              "title": "Ratios Rates and Proportions: Unit Rates, Scales, and Proportional Equations",
+              "summary": "Ratios compare two quantities through simplified proportions, unit rates normalize comparisons per single unit, proportions equate ratios solving unknown values through cross..."
+            },
+            {
+              "id": "l05-integers-negative-numbers-operations",
+              "title": "Integers and Negative Numbers: Number Line Operations and Absolute Value",
+              "summary": "Integers extend wholes with negatives below zero on number lines, absolute values measure distances from zero, addition of negatives moves left through signed magnitudes, and..."
+            },
+            {
+              "id": "l06-exponents-roots-scientific-notation",
+              "title": "Exponents Roots and Scientific Notation: Power Rules and Order of Magnitude",
+              "summary": "Exponents count repeated multiplication compressing long products, exponent rules add multiply and power through grouping laws, square roots invert squaring with principal..."
+            },
+            {
+              "id": "l07-factors-multiples-divisibility",
+              "title": "Factors Multiples and Divisibility: Greatest Common Factors and Least Common Multiples",
+              "summary": "Factors divide numbers exactly listing divisor pairs from multiplication, multiples scale numbers by whole multipliers, divisibility tests shortcut division checks through..."
+            },
+            {
+              "id": "l08-estimation-number-sense-strategies",
+              "title": "Estimation and Number Sense: Mental Strategies, Rounding, and Reasonableness Checks",
+              "summary": "Estimation rounds numbers strategically judging answer sizes before exact methods, number sense flexibly moves between representations comparing magnitudes, mental strategies..."
+            }
+          ]
+        },
+        {
+          "id": "m02-algebra-foundations-deepening",
+          "title": "Algebra Foundations Deepening",
+          "summary": "Entry-level algebra foundations at full depth: variables expressions and evaluation, like terms and the distributive property, one-step equations with inverse operations, two-step equations undone in reverse order, inequalities with number lines and sign flips, graphing linear equations through slope and intercepts, systems of two variables by substitution elimination and graphing, and polynomials with functions basics.",
+          "lessons": [
+            {
+              "id": "l01-variables-expressions-evaluation",
+              "title": "Variables and Expressions: Evaluating, Translating, and Building Formulas",
+              "summary": "Variables stand for numbers in expressions and formulas, evaluation substitutes values following order of operations, verbal phrases translate into symbolic expressions word by..."
+            },
+            {
+              "id": "l02-like-terms-distributive-property",
+              "title": "Like Terms and the Distributive Property: Simplifying Algebraic Expressions",
+              "summary": "Like terms share identical variable parts combining through coefficient arithmetic, unlike terms stay separate in simplified forms, the distributive property spreads..."
+            },
+            {
+              "id": "l03-one-step-equations-inverse-operations",
+              "title": "One-Step Equations: Inverse Operations and Equation Balance",
+              "summary": "Equations state two expressions are equal with solutions balancing both sides, inverse operations undo additions multiplications and powers isolating variables, balance..."
+            },
+            {
+              "id": "l04-two-step-equations",
+              "title": "Two-Step Equations: Undoing in Reverse Order and Multi-Step Problems",
+              "summary": "Two-step equations combine multiplication and addition requiring undoing operations in reverse order of evaluation, multi-step equations simplify terms before isolating..."
+            },
+            {
+              "id": "l05-inequalities-number-lines",
+              "title": "Inequalities: Solution Sets, Sign Flips, and Compound Inequalities",
+              "summary": "Inequalities compare quantities with greater less and at-least-or-at-most relations, solution sets are intervals graphed on number lines, multiplication by negatives flips..."
+            },
+            {
+              "id": "l06-graphing-linear-equations",
+              "title": "Graphing Linear Equations: Slope Intercept Form and Tables of Values",
+              "summary": "Linear equations graph as straight lines through coordinate planes with intercepts where lines cross axes, tables of values plot solution points guiding line drawing, slope..."
+            },
+            {
+              "id": "l07-systems-two-variables-intro",
+              "title": "Systems of Two Equations: Substitution Elimination and Graphical Solutions",
+              "summary": "Systems couple two equations in two unknowns whose simultaneous solutions satisfy both, graphical solutions are line intersections, substitution expresses one variable into the..."
+            },
+            {
+              "id": "l08-polynomials-functions-basics",
+              "title": "Polynomials and Functions Basics: Degrees Terms Evaluation and Function Notation",
+              "summary": "Polynomials are sums of power terms with degrees naming highest exponents, function notation f of x packages input-output rules, domains collect allowable inputs, ranges..."
+            }
+          ]
+        },
+        {
+          "id": "m03-geometry-foundations-deepening",
+          "title": "Geometry Foundations Deepening",
+          "summary": "Entry-level geometry at full depth: points lines angles and complementary supplementary pairs, triangles classified by sides and angles with angle sums, quadrilaterals from parallelograms to kites, circles with arcs chords central and inscribed angles, perimeter and area of polygons with composites, surface area and volume of solids, the Pythagorean theorem with distances and triples, and congruence similarity with rigid transformations and dilations.",
+          "lessons": [
+            {
+              "id": "l01-points-lines-angles",
+              "title": "Points Lines and Angles: Measuring Turns, Complementary Supplementary Pairs, and Angle Vocabulary",
+              "summary": "Points locate positions without size, lines extend infinitely in both directions through points, segments connect endpoints with measurable lengths, angles measure turns..."
+            },
+            {
+              "id": "l02-triangles-classification-angle-sums",
+              "title": "Triangles: Classification by Sides and Angles, Angle Sums, and Triangle Inequality",
+              "summary": "Triangles are three-sided polygons classified equilateral isosceles and scalene by sides and acute right and obtuse by angles, interior angles always sum to one hundred eighty..."
+            },
+            {
+              "id": "l03-quadrilaterals-parallelograms",
+              "title": "Quadrilaterals: Parallelograms Rectangles Squares Trapezoids and Kites",
+              "summary": "Quadrilaterals are four-sided polygons classified by parallel sides with parallelograms having opposite sides parallel and congruent, rectangles adding right angles, rhombi..."
+            },
+            {
+              "id": "l04-circles-arcs-chords",
+              "title": "Circles: Radius Diameter Chords Arcs Central Angles and Inscribed Angles",
+              "summary": "Circles are sets of points equidistant from centers with radii and diameters measuring spreads, chords connect circle points with diameters longest, arcs measure curved..."
+            },
+            {
+              "id": "l05-perimeter-area-polygons",
+              "title": "Perimeter and Area: Polygons, Composite Figures, and Unit Conversions",
+              "summary": "Perimeter measures boundary lengths summing side measures around polygons, area measures covered two-dimensional regions through square units, rectangle and triangle formulas..."
+            },
+            {
+              "id": "l06-surface-area-volume-solids",
+              "title": "Surface Area and Volume: Prisms Cylinders Pyramids Cones and Spheres",
+              "summary": "Volume measures occupied three-dimensional space through cubic units, prism and cylinder volumes multiply base areas by heights, pyramid and cone volumes take one-third of..."
+            },
+            {
+              "id": "l07-pythagorean-theorem-applications",
+              "title": "Pythagorean Theorem: Right Triangle Sides, Distance, and Converse Tests",
+              "summary": "Pythagorean theorem states hypotenuse squared equals sum of leg squares in right triangles, converse tests identify right triangles through side equalities, distance formulas..."
+            },
+            {
+              "id": "l08-congruence-similarity-transformations",
+              "title": "Congruence Similarity and Transformations: Translations Rotations Reflections and Scale Factors",
+              "summary": "Congruent figures match exactly through rigid transformations preserving distances and angles, similar figures match shapes through dilations scaling lengths proportionally,..."
+            }
+          ]
+        },
+        {
+          "id": "m04-data-probability-foundations-deepening",
+          "title": "Data and Probability Foundations Deepening",
+          "summary": "Entry-level data and probability at full depth: mean median mode and range with outlier awareness, tables and bar graphs with honest scales, line graphs and scatter plots with associations and trends, probability basics with sample spaces and theoretical probability, counting outcomes through tree diagrams and the multiplication principle, sets and Venn diagrams with inclusion-exclusion, sequences and arithmetic patterns, and exponential growth models with doubling and decay.",
+          "lessons": [
+            {
+              "id": "l01-mean-median-mode-range",
+              "title": "Mean Median Mode and Range: Centers and Spreads of Data Sets",
+              "summary": "Mean averages data values through totals divided by counts, median orders values finding middle positions, mode counts most frequent values, range spreads extremes through..."
+            },
+            {
+              "id": "l02-tables-bar-graphs",
+              "title": "Tables and Bar Graphs: Frequencies, Scales, and Reading Categories",
+              "summary": "Tables organize counts categories and values into rows and columns for reference, bar graphs display category frequencies through rectangular heights, pictographs scale icons..."
+            },
+            {
+              "id": "l03-line-graphs-scatter-plots",
+              "title": "Line Graphs and Scatter Plots: Trends, Associations, and Coordinate Reading",
+              "summary": "Line graphs connect time-ordered points showing change trends through slopes, scatter plots display paired variable relationships through point clouds, positive and negative..."
+            },
+            {
+              "id": "l04-probability-basics-outcomes",
+              "title": "Probability Basics: Sample Spaces, Events, and Theoretical Probability",
+              "summary": "Probability measures likelihoods from zero impossible through one certain, sample spaces list all possible outcomes, events are outcome subsets with probabilities as favorable..."
+            },
+            {
+              "id": "l05-counting-outcomes-tree-diagrams",
+              "title": "Counting Outcomes: Tree Diagrams, Multiplication Principle, and Systematic Lists",
+              "summary": "Counting outcomes systematically through tree diagrams branches stages into combined possibilities, the multiplication principle multiplies choices at independent stages,..."
+            },
+            {
+              "id": "l06-sets-venn-diagrams-logic",
+              "title": "Sets and Venn Diagrams: Unions Intersections Complements and Counting Regions",
+              "summary": "Sets collect distinct elements through roster or rule descriptions, unions join elements from either set, intersections share elements in both sets, complements exclude set..."
+            },
+            {
+              "id": "l07-sequences-patterns-arithmetic",
+              "title": "Sequences and Patterns: Arithmetic Sequences, Explicit Rules, and Recursive Definitions",
+              "summary": "Sequences order terms through position rules with arithmetic sequences adding constant differences, explicit formulas compute terms directly from positions, recursive..."
+            },
+            {
+              "id": "l08-exponential-growth-models-intro",
+              "title": "Exponential Growth Models: Doubling, Percent Growth, and Decay Connections",
+              "summary": "Exponential growth multiplies quantities by constant factors per time unit, percent growth rates convert to multipliers through one plus rate, doubling times solve through..."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -292,6 +292,20 @@ docs/DEPTH_EXPANSION_PLAN.md.
   level remains planned. Next: entry-level deepening (m83), then
   other STEM subjects. Publish rule unchanged: planned nodes stay
   hidden until 100% narration for the level.
+- Progress 2026-12-31 (later still): entry-level deepening opened
+  as planned node m83-entry-level-deepening (level "intro"). Wave 1
+  modules m01-m04 (arithmetic and number sense, algebra foundations,
+  geometry foundations, data and probability foundations) drafted at
+  full length, topped up to contract prose counts, registered, and
+  narrated with Hadley — 32 lessons, 303-339s each, hear-back pass
+  first try on every lesson (1.1-6.1% words off after retakes, zero
+  hard failures; plain entry prose narrates far cleaner than dense
+  graduate prose), all in ~/sm-audio under
+  mathematics/m83-entry-level-deepening/. Mathematics m83 stands at
+  32 narrated lessons across 4 modules; level remains planned.
+  Next m83 waves: functions and graphing, polynomials and factoring,
+  exponential/logarithmic, trigonometry foundations, sequences series
+  and counting depth; then other STEM subjects.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

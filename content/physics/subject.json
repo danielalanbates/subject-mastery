@@ -781,6 +781,203 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m92-masters-deepening",
+      "title": "Master's Deepening",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Physics at master's depth: survey topics expanded into full lesson sequences with derivations, computations, and physical interpretation.",
+      "modules": [
+        {
+          "id": "m01-lagrangian-hamiltonian-mechanics-deepening",
+          "title": "Lagrangian Hamiltonian Mechanics Deepening",
+          "summary": "Graduate classical mechanics at full depth: variational principles Euler Lagrange through stationary action generalized coordinates cyclic momenta Noether symmetries optics geodesics and field action previews, Hamiltonian phase space symplectic through Legendre transforms Hamilton equations Liouville volume preservation generating functions Hamilton Jacobi separations and adiabatic invariants, canonical transformations Poisson brackets through bracket algebra preservation checks generating function constructions action angle pendulum topology elliptic periods and quantum commutator analogies, central force orbits Kepler through effective potentials centrifugal barriers conic classifications Runge Lenz orientation vectors scattering deflections slingshot trajectories and binary orbital elements, rigid body dynamics through inertia tensors principal axes Euler body frame equations torque free cone precessions intermediate axis flips Euler angle singularities quaternion representations sleeping top stabilities and gyroscope torque balance rates, noninertial frames fictitious forces through translational centrifugal Coriolis Euler force derivations Earth rotation meteorology ocean deflectons Foucault pendulum latitude precessions centrifuge sedimentations Sagnac interferometry rotation detections equivalence principle tidal distinctions and Mach bucket absoluteness debates, perturbation celestial mechanics through Kepler element slow variables disturbing potential expansions secular averaging fast phase eliminations resonance commensurability amplifications Lagrange planetary equations three body chaos restricted Lagrange point stabilities KAM torus persistence theorems lunar theory histories satellite drag secular decays relativistic perihelion precessions and exoplanet resonant chain architectures, and chaos Lyapunov dynamics through sensitive dependence exponential divergence rates Lyapunov exponent spectra strange attractor stretching folding bifurcation parameter diagrams period doubling Feigenbaum universality constants logistic map routes homoclinic horseshoe symbolic encodings Lorenz convection models butterfly lobes double pendulum demonstrations fractal basin boundaries box counting dimensions multifractal spectra time series embeddings and predictability horizon computations.",
+          "lessons": [
+            {
+              "id": "l01-variational-principles-euler-lagrange",
+              "title": "Variational Principles and Euler Lagrange Equations",
+              "summary": "Classical mechanics reformulates Newton laws through variational principles minimizing action functionals over paths."
+            },
+            {
+              "id": "l02-hamiltonian-phase-space-symplectic",
+              "title": "Hamiltonian Mechanics Phase Space and Symplectic Structure",
+              "summary": "Hamiltonian formulation trades second order equations for first order flows on phase space."
+            },
+            {
+              "id": "l03-canonical-transformations-poisson-brackets",
+              "title": "Canonical Transformations and Poisson Brackets",
+              "summary": "Canonical transformations change phase variables preserving Hamilton structure and Poisson bracket algebra."
+            },
+            {
+              "id": "l04-central-force-orbits-kepler",
+              "title": "Central Force Orbits and Kepler Problem",
+              "summary": "Central force motion reduces to radial effective potentials governing orbit shapes."
+            },
+            {
+              "id": "l05-rigid-body-dynamics",
+              "title": "Rigid Body Dynamics Euler Equations",
+              "summary": "Rigid bodies rotate through inertia tensors coupling angular velocity components nonlinearly."
+            },
+            {
+              "id": "l06-noninertial-frames-fictitious-forces",
+              "title": "Noninertial Frames and Fictitious Forces",
+              "summary": "Accelerating reference frames introduce fictitious forces restoring Newton form equations."
+            },
+            {
+              "id": "l07-perturbation-celestial-mechanics",
+              "title": "Perturbation Methods in Celestial Mechanics",
+              "summary": "Nearly integrable gravitational systems perturb Kepler orbits through averaged and resonant effects."
+            },
+            {
+              "id": "l08-chaos-lyapunov-dynamics",
+              "title": "Chaos Lyapunov Exponents and Nonlinear Dynamics",
+              "summary": "Chaotic systems show sensitive dependence where nearby trajectories diverge exponentially despite determinism."
+            }
+          ]
+        },
+        {
+          "id": "m02-graduate-electromagnetism-deepening",
+          "title": "Graduate Electromagnetism Deepening",
+          "summary": "Graduate electromagnetism at full depth: multipole expansions dielectrics through monopole dipole quadrupole far field orders moment tensor computations polarization bound charge sources displacement free charge Gauss laws Clausius Mossotti local fields spherical Legendre expansions image half space methods ferroelectric hysteresis previews and electrostriction couplings, magnetostatics vector potential currents through Biot Savart integrations Ampere circulation symmetries Poisson vector potential solutions magnetic dipole inverse cube fields torque alignments inductance flux linkage energies magnetic circuit reluctance analogies hysteresis losses eddy current laminations Meissner superconducting expulsions and parallel current force attractions, Maxwell boundary conditions interfaces through differential integral equation forms material constitutive relations pillbox loop derivations normal tangential jump conditions perfect conductor expulsions dielectric refractions surface current sheets Poynting energy flux continuity skin depth attenuations Fresnel reflection formulas waveguide plasmon surface wave previews and dispersion mode velocities, electromagnetic waves radiation fields through Maxwell curl wave derivations light speed vacuum propagations plane wave transversality polarization ellipse tracings accelerating charge far zone inverse distance radiations electric dipole donut patterns magnetic quadrupole multipole families radiation reaction dampings antenna directivity gains Friis link budgets array phased beam steering radar cross section characterizations near induction Fresnel Fraunhofer zone distinctions and aperture Fourier far field spectra, potentials gauge freedom through scalar vector potential field representations gradient gauge transformation invariances Lorenz wave decoupling conditions Coulomb instantaneous longitudinal separations transverse projector decompositions retarded Lienard Wiechert moving charge potentials Aharonov Bohm quantum phase topologies superconducting flux quantization Berry phase accumulations Wilson loop gauge invariant measurements and local symmetry particle physics generalizations, relativistic electrodynamics field tensors through four potential transformations antisymmetric tensor component encodings Lorentz boost electric magnetic mixing velocity dependencies frame independent invariants stress energy tensor covariant flux densities continuity covariant divergence forms charge four current transformations pair creation threshold kinematics synchrotron radiation beaming losses null pure field invariant classifications hypothetical magnetic monopole source descriptions and covariant four force charge dynamics, plasma electromagnetism intro through collective ionized gas responses Debye exponential screening lengths plasma frequency electron density oscillations quasineutrality bulk balance Langmuir longitudinal waves magnetohydrodynamic frozen flux conducting motions Alfven tension inertia wave speeds diamagnetic pressure equilibrium balances beta containment ratios mirror loss cone particle escapes neoclassical toroidal transport drifts microinstability turbulence degradations Lawson triple product fusion ignition criteria tokamak stellarator confinement geometries inertial laser pellet compressions and Saha ionization equilibrium fractions, and electromagnetic stress energy momentum conservation through Poynting theorem energy balance derivations Maxwell stress tensor surface force integrals radiation pressure photon momentum transfers absorber reflector momentum doublings optical gradient scattering trap forces laser tweezer manipulations beam angular momentum spin orbital helicity components Abraham Minkowski dielectric momentum historical controversies quantum photon momentum classical limit recoveries and solar sail photon thrust millinewton acceleration estimations.",
+          "lessons": [
+            {
+              "id": "l01-multipole-expansions-dielectrics",
+              "title": "Multipole Expansions and Dielectrics",
+              "summary": "Charge distributions generate potentials expandable in multipole series ordered by distance falloff."
+            },
+            {
+              "id": "l02-magnetostatics-vector-potential-currents",
+              "title": "Magnetostatics Vector Potential and Currents",
+              "summary": "Steady currents generate magnetic fields derivable from vector potentials analogous to electrostatics."
+            },
+            {
+              "id": "l03-maxwell-boundary-conditions-interfaces",
+              "title": "Maxwell Equations Boundary Conditions and Interfaces",
+              "summary": "Maxwell equations govern all classical electromagnetism locally, with boundary conditions connecting fields across material interfaces."
+            },
+            {
+              "id": "l04-em-waves-radiation-fields",
+              "title": "Electromagnetic Waves and Radiation Fields",
+              "summary": "Time varying fields propagate as waves radiation carrying energy momentum to distant observers."
+            },
+            {
+              "id": "l05-potentials-gauge-electromagnetism",
+              "title": "Potentials Gauge Freedom in Electromagnetism",
+              "summary": "Scalar and vector potentials represent fields with gauge redundancy freedom choosing equivalent descriptions."
+            },
+            {
+              "id": "l06-relativistic-electrodynamics-tensors",
+              "title": "Relativistic Electrodynamics and Field Tensors",
+              "summary": "Special relativity unifies electric magnetic fields covariant tensor descriptions."
+            },
+            {
+              "id": "l07-plasma-electromagnetism-intro",
+              "title": "Plasma Electromagnetism Intro",
+              "summary": "Plasmas are ionized gases whose collective charged particle motions govern fields self consistently."
+            },
+            {
+              "id": "l08-em-stress-energy-momentum-conservation",
+              "title": "Electromagnetic Stress Energy and Momentum Conservation",
+              "summary": "Electromagnetic fields carry energy momentum angular momentum described by stress tensors."
+            }
+          ]
+        },
+        {
+          "id": "m03-statistical-mechanics-graduate-deepening",
+          "title": "Statistical Mechanics Graduate Deepening",
+          "summary": "Graduate statistical mechanics at full depth: microcanonical ensembles density states through equal probability isolated postulates entropy logarithmic counting extensivity temperature entropy energy derivative inversions heat capacity differentiations ideal gas phase volume Sackur Tetrode formulas indistinguishability Gibbs corrections density of states power law dimensional scalings blackbody photon Planck derivations Debye phonon heat capacity low temperature laws adiabatic invariant ensemble equivalence thermodynamic limit fluctuation suppressions and chemical potential entropy derivative identities, canonical ensemble partition functions through thermal bath Boltzmann exponential weights normalization sums Helmholtz free energy log partition relations internal energy log derivative generations heat capacity fluctuation variance equivalences two level Schottky saturation anomalies harmonic oscillator Planck quantum derivations classical equipartition high temperature recoveries negative temperature bounded spectrum population inversions semiclassical phase cell Planck corrections Gibbs paradox mixing resolutions Einstein solid exponential heat capacity drops Legendre potential variable transformation meanings Maxwell relation cross derivative identities phase coexistence potential minima equalities and Gibbs free energy pressure ensemble switches, grand canonical fluctuations through particle reservoir temperature chemical potential fixing fugacity exponential exchange encodings grand partition energy minus mu N weightings mean number chemical derivative generations number variance compressibility thermodynamic connections Bose Einstein Fermi Dirac occupation denominator sign statistics dilute classical Maxwell Boltzmann recoveries photon zero chemical potential unconserved numbers Bose condensation macroscopic ground occupation thresholds critical temperature determinations Fermi surface zero temperature step occupations Fermi energy density state geometries polylogarithm Fermi integral degeneracy pressure white dwarf star support estimations adsorption isotherm lattice gas surface models and mass action chemical equilibrium potential minimization expressions, phase transitions Landau theory through order parameter symmetry breaking measures disordered ordered phase growths invariant polynomial expansion symmetry term constraints quartic potential bifurcating minima continuous transitions cubic term discontinuous first order latent heat jumps degenerate orientation domain selections critical exponent power law reduced temperature approaches mean field universality class approximations fluctuation correction critical region dominances tricritical multicritical competing order meeting points Ginzburg criterion validity delimitations inhomogeneous Ginzburg Landau spatial profile equations domain wall soliton boundary tensions gradient term spatial variation costs correlation length quadratic gradient ratio settings nucleation barrier metastable droplet initiation processes spinodal decomposition unstable mixture wavelength pattern amplifications and tanh profile wall solution computations, critical phenomena universality scaling through correlation length divergence power laws susceptibility heat capacity order parameter exponent identifications scaling hypothesis single length thermodynamic governance exponent identity reduction relations renormalization group coarse graining block spin recursion fixed point universality explanations relevant irrelevant operator perturbation stability classifications universality class symmetry dimension interaction range determinations Ising liquid gas ferromagnet shared exponent experimental confirmations epsilon expansion dimensional correction systematic improvements finite size scaling small system critical rounding Binder cumulant crossing critical temperature simulation estimations dynamic critical relaxation slowing time universality extensions percolation geometric connectivity threshold transitions and log plot power law linearity fit validations, transport Boltzmann equation through phase space distribution function densities streaming force collision integral balance gains losses relaxation time local equilibrium decay approximations electrical conductivity carrier density scattering time velocity squared product formulas thermal conductivity energy current temperature gradient Fourier fluxes Wiedemann Franz charge heat ratio metallic links Sommerfeld constant comparisons viscosity momentum transport shear stress fluid rates diffusion Fick concentration gradient particle flux laws Chapman Enskog hydrodynamic moment expansion Euler Navier Stokes macroscopic derivations thermal creep rarefied gradient gas flow surfaces phonon Umklapp resistive scattering crystal thermal mechanisms electron phonon resistivity temperature power law impurity phonon regime distinctions Hall effect magnetic carrier sign density measurement revelations and kinetic mean free path viscosity formula derivations, fluctuation dissipation theorems through Johnson Nyquist resistor thermal noise voltage spectrum temperature resistance bandwidth proportionalities Einstein diffusion mobility thermal energy ratio relations sedimentation equilibrium profile derivations linear response small perturbation susceptibility correlation function Kubo formula microscopic expressions detailed balance equilibrium transition forward reverse rate ratio constraints Brownian motion drag friction fluctuation balance original derivations quantum symmetrized spectrum vacuum zero temperature noise persistences Green Kubo correlation integral conductivity transport coefficient equilibrium fluctuation expressions spectral density response pair sum rule integral constraints microwave amplifier quantum noise temperature approach limits aging far equilibrium fluctuation relation violations Jarzynski work distribution free energy exponential average equalities and Brownian ratchet motor rectified fluctuation directed motion extractions, and nonequilibrium entropy production through irreversible flow thermodynamic force conjugate pair products positive definite second law guarantees near equilibrium linear flux force transport matrix Onsager reciprocity symmetry coefficients thermoelectric coupled heat charge cross effect measurements steady state stationary entropy production constrained extremum variation principles far equilibrium nonlinear dissipative structure self organizations Benard convection roll Rayleigh critical gradient thresholds chemical Belousov oscillator concentration periodic reactions laser population inversion coherent threshold order crossings ecosystem energy flow entropy export radiative weather maintains climate planetary balance accounts life low internal entropy waste heat environmental export continuous maintenances Turing reaction diffusion spot stripe pattern length ratio selections Benard roll wavelength depth geometric selections and laser mode competition winner take all coherence selections.",
+          "lessons": [
+            {
+              "id": "l01-microcanonical-ensembles-density-states",
+              "title": "Microcanonical Ensembles and Density of States",
+              "summary": "Statistical mechanics derives thermodynamics from microscopic state counting."
+            },
+            {
+              "id": "l02-canonical-ensemble-partition-functions",
+              "title": "Canonical Ensemble and Partition Functions",
+              "summary": "Systems in thermal contact follow canonical distributions weighted by Boltzmann factors."
+            },
+            {
+              "id": "l03-grand-canonical-fluctuations",
+              "title": "Grand Canonical Ensemble and Fluctuations",
+              "summary": "Open systems exchange particles energy with reservoirs described by chemical potentials."
+            },
+            {
+              "id": "l04-phase-transitions-landau-theory",
+              "title": "Phase Transitions and Landau Theory",
+              "summary": "Phase transitions reorganize macroscopic order through symmetry breaking free energy landscapes."
+            },
+            {
+              "id": "l05-critical-phenomena-universality-scaling",
+              "title": "Critical Phenomena Universality and Scaling",
+              "summary": "Near critical points macroscopic quantities obey power laws universal across microscopic details."
+            },
+            {
+              "id": "l06-transport-boltzmann-equation",
+              "title": "Transport Theory and Boltzmann Equation",
+              "summary": "Transport coefficients describe relaxation flows energy momentum particles through material media."
+            },
+            {
+              "id": "l07-fluctuation-dissipation-theorems",
+              "title": "Fluctuation Dissipation Theorems",
+              "summary": "Equilibrium fluctuations and dissipative responses share underlying microscopic dynamics linked quantitatively."
+            },
+            {
+              "id": "l08-nonequilibrium-entropy-production",
+              "title": "Nonequilibrium Thermodynamics and Entropy Production",
+              "summary": "Systems far from equilibrium produce entropy through irreversible flows gradients drive."
+            }
+          ]
+        },
+        {
+          "id": "m04-quantum-mechanics-graduate-deepening",
+          "title": "Quantum Mechanics Graduate Deepening",
+          "summary": "Graduate quantum mechanics at full depth: Hilbert space formalism operators through Dirac notation state vector expansions Hermitian operator spectral real eigenvalue completeness orthonormal eigenvector bases expectation linear sandwich computations commutator incompatibility uncertainty product bounds unitary norm preserving evolutions projector subspace measurement components density matrix mixed ensemble purity idempotence von Neumann entropy information quantifications decoherence environmental off diagonal suppression entanglement losses Bell inequality nonlocality correlation violations POVM generalized effect operator measurements weak value amplification pre post selection ensembles quantum trajectory conditional stochastic evolutions and tensor product composite entanglement encodings, angular momentum addition coupling through ladder operator raising lowering magnetic quantum number shifts commutation algebra square projection eigenstate labels two angular momentum total range coupling multiplet pathways Clebsch Gordan coefficient table amplitude basis transformation orthogonality unitarity checks exchange symmetry sign rules Racah recoupling three momentum unitary relation matrices tensor operator spherical Wigner Eckart reduced matrix element factorization theorems hyperfine nuclear electron splitting Landé interval multiplet pattern rules spin half singlet antisymmetric triplet symmetric polarization correlation states orbital spherical harmonic angular eigenfunction solutions dipole selection radiation transition angular parity change restrictions vector model semiclassical precession coupling pictures and pendulum action angle libration rotation separatrix region topologies elliptic period amplitude correction integrals, time independent perturbation theory through nearly solvable Hamiltonian eigenstate correction small interaction expansions nondegenerate matrix element squared energy denominator intermediate sum formulas first order expectation shift energies second order mixing contributions degenerate subspace perturbation matrix diagonalization secular determinant root solutions Stark electric field atomic level linear quadratic splitting dipole polarizability shift computations Zeeman magnetic moment level splitting patterns perturbation validity matrix element level spacing smallness criteria Brillouin Wigner energy dependent denominator formulations Rayleigh Schrödinger standard series expansions intermediate normalization phase convention fixings quasi degenerate effective Hamiltonian block diagonalization folding models Stark field ionization resonance tunneling width lifetime connections asymptotic series divergence optimal truncation order existence proximity resonance denominator blowup failures and variational trial wavefunction ground energy upper bound principles Hylleraas orthogonality constrained excited optimization functionals, time dependent perturbation transitions through interaction picture oscillating phase integral amplitudes first order resonance energy difference driving frequency matching enhancements Fermi golden rule final density state coupling squared rate products harmonic perturbation frequency component selection rules spontaneous emission vacuum fluctuation decay processes Einstein absorption stimulated spontaneous coefficient emission balance relations linewidth lifetime Fourier reciprocal energy time uncertainty associations Rabi coherent population oscillation drive strength cycling reversibility pulse area pi inversion population tuned manipulations Ramsey separated field fringe phase frequency precision measurement atomic clock coherence interrogation exploitations Lorentzian natural lineshape exponential decay profiles adiabatic theorem slow eigenstate following gap suppressed transition conditions Berry phase parameter loop geometric accumulations Landau Zener diabatic crossing probability exponential gap sweep rate formulas stimulated Raman adiabatic dark state population passage transfers and rotating interaction picture resonance simplification frame applications, scattering theory Born approximation through asymptotic incoming plane outgoing spherical distorted wave boundary conditions scattering amplitude angular distribution differential cross section definitions partial wave angular momentum channel phase shift independent interaction encodings optical theorem forward imaginary amplitude total cross section linkages Born first order weak potential Fourier transform amplitude approximations short range scattering validity unitarity exact probability conservation amplitude constraints resonance rapid phase energy variation Breit Wigner form descriptions inverse scattering potential data phase reconstruction ambiguities Levinson bound state count zero energy phase shift relation theorems Jost function analytic pole bound resonance encodings partial wave unitarity channel maximum cross section contribution bounds eikonal high energy semiclassical phase straight line trajectory exponentiations impact parameter phase shift elastic amplitude constructions Glauber multiple composite target shadowing computations Regge complex angular momentum pole trajectory resonance organization patterns and Gel'fand Levitan inverse potential reconstruction integral equation ambitions, identical particles symmetrization through permutation physical state invariance indistinguishability observable requirements symmetric bosonic unlimited occupation multiplicity allowances antisymmetric fermionic Slater determinant nodal vanishing coincident position constructions spin statistics theorem relativistic locality Lorentz covariance half integer antisymmetry integer symmetry connections Fock space creation annihilation operator occupation number basis labelings second quantization field operator particle creation destruction algebra manipulations Pauli exclusion atomic shell periodic chemistry electron configuration capacity fillings exchange effective magnetic interaction force potentials emerging Hartree Fock self consistent antisymmetrized trial determinant variational energy minimizations average field electron motions direct Coulomb exchange integral energy splitting contributions beyond mean field correlation fluctuation energy remains density functional Hohenberg Kohn exact ground density theorem elevations exchange hole Coulomb correlation electron avoidance physical pictures and bosonic fermionic commutation anticommutation operator algebra distinctions number conservative Hamiltonian field polynomial operator expressions, WKB semiclassical approximation through slowly varying potential local momentum wavelength smallness ansatz exponential phase integral amplitude solutions potential variation assumptions turning point oscillatory exponential branch connection Airy transitional matching functions Bohr Sommerfeld phase integral integer pi multiple bound spectrum quantization conditions Maslov index half offset caustic focal phase loss quarter cycle shift counts uniform approximation turning singularity neighborhood repair methods tunneling forbidden barrier action integral exponential transmission suppression probabilities alpha decay nuclear barrier penetration lifetime quantitative explanations scanning tunneling microscopy current barrier distance atomic measurement sensitivities Goos Haenchen semiclassical reflection phase shift accompaniments Stokes complex turning trajectory branch matching phenomena complications instanton Euclidean action saddle point tunneling path dominance vacuum decay false bubble nucleation rate cosmological computations semiclassical Van Vleck propagator amplitude trajectory sum path integral connections Gutzwiller periodic orbit trace formula chaotic spectrum semiclassical quantization explanations double well instanton tunnel splitting barrier integral contributions and quantum chaos periodic orbit spectral semiclassical theory applications, and Dirac equation relativistic quantum intro through first order time derivative relativistic covariance requirements squaring operator Klein Gordon dispersion energy reproduction gamma matrix anticommutation Clifford algebra trace identity audits four component spinor particle antiparticle spin projection encodings negative energy antiparticle hole sea positron reinterpretation pictures probability current density positive definite continuity gamma bilinear conservation forms intrinsic spin angular momentum matrix half unit eigenvalues electron magnetic moment g factor approximately two predictions Pauli anomalous correction term preview extensions Foldy Wouthuysen nonrelativistic particle antiparticle sector decoupling transformation reductions pair creation annihilation rest energy threshold mass energy conversion kinematics Klein paradox strong potential barrier particle creation leakage phenomena charge conjugation spinor antiparticle transformation mappings Feynman propagator forward particle backward antiparticle time interpretation unifications zitterbewegung trembling position operator fluctuation motions Compton Klein Nishina relativistic photon electron scattering kinematics cross section previews and Dirac hole theory filled sea vacancy positron appearance visualizations.",
+          "lessons": [
+            {
+              "id": "l01-hilbert-space-formalism-operators",
+              "title": "Hilbert Space Formalism and Operators",
+              "summary": "Graduate quantum mechanics formulates states as Hilbert space vectors and observables as Hermitian operators."
+            },
+            {
+              "id": "l02-angular-momentum-addition",
+              "title": "Angular Momentum Addition and Coupling",
+              "summary": "Composite quantum systems add angular momenta through Clebsch Gordan coupling coefficients."
+            },
+            {
+              "id": "l03-time-independent-perturbation-theory",
+              "title": "Time Independent Perturbation Theory",
+              "summary": "Nearly solvable Hamiltonians admit perturbative eigenstate corrections in small interaction strengths."
+            },
+            {
+              "id": "l04-time-dependent-perturbation-transitions",
+              "title": "Time Dependent Perturbation Theory and Transitions",
+              "summary": "Time varying perturbations induce transitions between states with rates governed by Fermi golden rule."
+            },
+            {
+              "id": "l05-scattering-theory-born-approximation",
+              "title": "Scattering Theory and Born Approximation",
+              "summary": "Scattering experiments probe potentials through asymptotic wave amplitudes outgoing fluxes."
+            },
+            {
+              "id": "l06-identical-particles-symmetrization",
+              "title": "Identical Particles and Symmetrization",
+              "summary": "Quantum identical particles impose symmetrization postulates determining statistics correlations."
+            },
+            {
+              "id": "l07-wkb-semiclassical-approximation",
+              "title": "WKB Approximation and Semiclassical Methods",
+              "summary": "Semiclassical WKB methods approximate wavefunctions in slowly varying potentials through phase amplitude functions."
+            },
+            {
+              "id": "l08-dirac-equation-relativistic-quantum-intro",
+              "title": "Dirac Equation Relativistic Quantum Intro",
+              "summary": "Relativistic quantum mechanics requires first order wave equations accommodating spin negative energies."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

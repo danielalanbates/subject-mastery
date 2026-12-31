@@ -363,6 +363,19 @@ docs/DEPTH_EXPANSION_PLAN.md.
   Next: other STEM subjects deepening at all three levels per
   DEPTH_EXPANSION_PLAN.md (physics, chemistry, biology, computer
   science, statistics, economics), master's level first per subject.
+- Progress 2026-12-31 (later still): physics master's deepening
+  opened as planned node m92-masters-deepening (level "masters");
+  wave 1 modules m01-m04 (Lagrangian/Hamiltonian mechanics, graduate
+  electromagnetism, statistical mechanics, quantum mechanics) drafted
+  at full length, topped up to contract prose counts, registered,
+  and narrated with Hadley -- 32 lessons, hear-back pass first try
+  on every lesson, zero hard failures, all in ~/sm-audio under
+  physics/m92-masters-deepening/. Physics m92 stands at 32 narrated
+  lessons across 4 modules; level remains planned. Next physics
+  waves: quantum field theory, general relativity, condensed matter,
+  nonlinear dynamics/chaos, quantum information, particle physics
+  and cosmology; then chemistry, biology, computer science,
+  statistics, economics at master's level.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

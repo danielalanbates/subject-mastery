@@ -1,0 +1,22 @@
+# Algebraic Number Theory: Integers, Units, and Class Groups
+
+Algebraic number theory studies rings of integers in number fields — Dedekind domains with finite class groups, Dirichlet units, and $L$-functions governing prime distribution. This lesson builds the theory from quadratic fields to general machinery, with unique factorization problems as motivation.
+
+For quadratic fields $\mathbb{Q}(\sqrt_d)$, ring of integers $\mathbb{Z}[\sqrt{d}]$ when $d \equiv 2, 3 \bmod 4$ and $\mathbb{Z}[(1 + \sqrt{d})/2]$ when $d \equiv 1 \bmod 4$, integral basis. Norm $N(a + b\sqrt{d}) = a^2 - bd^2$ multiplicative, units of norm $\pm 1$. Class numbers sequence growth $\approx \sqrt{|d|}$ by analytic class number formula $h(-d) \sim \sqrt{d} L(1, \chi)$ — Heegner numbers $d = -1, -2, -3, -7, -11, -19, -43, -67, -163$ with class number one, and the largest $163$ is tied to the Ramanujan constant $e^{\pi \sqrt{163}}$, a near-integer explained by singular moduli of the modular $j$-function.
+
+General number fields: primitive element, trace/norm embeddings into $\mathbb{C}^{r_1 + 2r_2}$ Minkowski space, canonical embedding lattice of covolume $\sqrt{|d_K|}/2^{r_2}$. Discriminant ideal measures ramification and lattice volume. Cyclotomic fields $\mathbb{Q}(\zeta_n)$ class numbers, Fermat's last theorem regular primes criteria using class group and Kummer congruences — historical pathway to Wiles (modularity module beyond scope).
+
+$L$-functions: Dirichlet $L(s, \chi)$ for ray class characters, Dedekind zeta $\zeta_K(s) = \zeta(s) L(s, \chi_d)$ quadratic fields, analytic continuation and residue at $s = 1$ equals class number formula $2\pi h R / w \sqrt{|d|}$ pieces: class number, regulator, roots of unity, discriminant. Prime ideal counting $a_{\mathfrak{p}} = N\mathfrak{p}^{-s}$ Euler products. Chebotarev density theorem: Frobenius conjugacy classes equidistribute in Galois group — splitting primes by Galois theory (degree module).
+
+Explicit class number determination is a computational industry: imaginary quadratic fields $\mathbb{Q}(\sqrt{-d})$ have class numbers computed for $|d|$ into the billions by reduced binary quadratic forms and by analytic methods using $L(1, \chi)$ values, with odd class number conjecturally finite (Weber problem) and even class numbers governed by genus theory counting prime discriminants. Cohen-Lenstra heuristics predict frequencies of odd parts of class groups of imaginary quadratic fields as random finite abelian groups weighted by $1/|Aut|$, confirmed in ranges and guiding the Manjul Bhargava counting theorems for cubic and quartic fields by discriminant. Odlyzko's discriminant bounds from explicit formulas limit how small discriminants can be, certifying completeness of class number one lists. These results blend the analytic formula with enumeration algorithms descending from Minkowski bounds in the Dedekind lesson.
+
+Iwasawa theory studies class groups in $p$-extensions towers such as cyclotomic $\mathbb{Z}_p$-extensions: inverse limits of $p$-parts of class groups form modules over $\mathbb{Z}_p[[T]]$, and the main conjecture (proved via Euler systems) equates characteristic ideals with $p$-adic $L$-functions, generalizing the analytic class number formula to towers. Stark conjectures predict units in abelian extensions from $L$-values at $s = 0$, framing explicit class field theory beyond roots of unity. The contrast with explicit constructions — cyclotomic fields via roots of unity, elliptic units via torsion points — drives current arithmetic geometry: CM elliptic curves generate abelian extensions of imaginary quadratic fields as rigorously as roots of unity do for $\mathbb{Q}$.
+
+For practice, students should compute ring of integers and units for $\mathbb{Q}(\sqrt{5})$: integral basis $\{1, (1 + \sqrt{5})/2\}$, fundamental unit norm $-1$, all units $\pm \phi^n$. They should factor ideal $(2)$ in $\mathbb{Z}[i]$: $(2) = (1 + i)^2$ ramified prime above 2. Finally, they should use class number formula for $\mathbb{Q}(i)$: $h = 1$, $w = 4$, $R = 1$, discriminant $-4$ checking residue $\pi / 4$.
+
+## Key ideas
+- Rings of integers in quadratic fields depend on $d \bmod 4$.
+- Class numbers grow like $\sqrt{|d|}$; Heegner discriminants have class number one.
+- Minkowski embedding, discriminant, and regulator feed the analytic class number formula.
+- Dedekind zeta residues encode class number, units, and roots of unity.
+- Chebotarev density ties prime splitting to Galois groups.

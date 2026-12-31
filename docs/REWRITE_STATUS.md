@@ -11,55 +11,55 @@ for errors. Lesson ids, titles and the outline do not change.
 ## Progress
 
 <!-- progress:start -->
-2703 of 3558 written lessons meet standard 1. Cells are lessons at the standard / lessons written.
+2703 of 5535 written lessons meet standard 1. Cells are lessons at the standard / lessons written.
 
 | Subject | Entry level | Upper division | Master's | Recorded by Hadley from the new text |
 |---|---:|---:|---:|---:|
-| Economics | 61/61 | 0/30 | - | 0/61 |
-| Biology | 61/61 | 0/30 | - | 0/61 |
-| World History | 63/63 | 0/30 | - | 0/63 |
-| Biblical Studies & Theology | 65/65 | 0/30 | - | 0/65 |
-| Mathematics | 102/102 | 0/30 | - | 0/102 |
-| Calculus | 59/59 | 0/30 | - | 0/59 |
-| Statistics | 60/60 | 0/30 | - | 0/60 |
-| Logic | 60/60 | 0/30 | - | 0/60 |
-| Computer Science | 60/60 | 0/30 | - | 0/60 |
-| Artificial Intelligence | 60/60 | 0/30 | - | 0/60 |
-| Physics | 58/58 | 0/30 | - | 0/58 |
-| Chemistry | 63/63 | 0/30 | - | 0/63 |
-| Astronomy | 60/60 | 0/30 | - | 0/60 |
-| Geology | 60/60 | 0/30 | - | 0/60 |
-| Environmental Science | 60/60 | 0/30 | - | 0/60 |
-| Anatomy & Physiology | 60/60 | 0/30 | - | 0/60 |
-| Medicine Basics | 59/59 | 0/30 | - | 0/59 |
-| Nutrition | 60/60 | 0/30 | - | 0/60 |
-| Public Health | 60/60 | 0/30 | - | 0/60 |
-| Psychology | 68/68 | 0/30 | - | 0/68 |
-| Sociology | 61/61 | 0/30 | - | 0/61 |
-| Political Science | 57/57 | 0/30 | - | 0/57 |
-| Law Basics | 60/60 | 0/30 | - | 0/60 |
-| Geography | 60/60 | 0/30 | - | 0/60 |
-| Linguistics | 59/59 | 0/30 | - | 0/59 |
-| Accounting | 60/60 | 0/15 | - | 0/60 |
-| Finance | 60/60 | - | - | 0/60 |
-| Business Management | 61/61 | - | - | 0/61 |
-| US History | 66/66 | 0/30 | - | 0/66 |
-| Ancient Civilizations | 60/60 | - | - | 0/60 |
-| Philosophy | 60/60 | 0/30 | - | 0/60 |
-| Ethics | 60/60 | - | - | 0/60 |
-| Literature | 60/60 | - | - | 0/60 |
-| Art History | 59/59 | - | - | 0/59 |
-| Music Theory | 59/59 | - | - | 0/59 |
-| Rhetoric & Writing | 59/59 | - | - | 0/59 |
-| Latin | 60/60 | - | - | 0/60 |
-| Koine Greek | 60/60 | - | - | 0/60 |
-| Biblical Hebrew | 62/62 | - | - | 0/62 |
-| Church History | 66/66 | 0/30 | - | 0/66 |
-| Christian Apologetics | 60/60 | - | - | 0/60 |
-| World Religions | 55/55 | - | - | 0/55 |
-| Engineering Basics | 60/60 | - | - | 0/60 |
-| Electronics | 60/60 | - | - | 0/60 |
-| **All** | **2703/2703** | **0/855** | **-** | **0/2703** |
+| Economics | 61/61 | 0/30 | 0/30 | 0/61 |
+| Biology | 61/61 | 0/30 | 0/30 | 0/61 |
+| World History | 63/63 | 0/30 | 0/30 | 0/63 |
+| Biblical Studies & Theology | 65/65 | 0/30 | 0/30 | 0/65 |
+| Mathematics | 102/102 | 0/30 | 0/222 | 0/102 |
+| Calculus | 59/59 | 0/30 | 0/30 | 0/59 |
+| Statistics | 60/60 | 0/30 | 0/30 | 0/60 |
+| Logic | 60/60 | 0/30 | 0/30 | 0/60 |
+| Computer Science | 60/60 | 0/30 | 0/30 | 0/60 |
+| Artificial Intelligence | 60/60 | 0/30 | 0/30 | 0/60 |
+| Physics | 58/58 | 0/30 | 0/30 | 0/58 |
+| Chemistry | 63/63 | 0/30 | 0/30 | 0/63 |
+| Astronomy | 60/60 | 0/30 | 0/30 | 0/60 |
+| Geology | 60/60 | 0/30 | 0/30 | 0/60 |
+| Environmental Science | 60/60 | 0/30 | 0/30 | 0/60 |
+| Anatomy & Physiology | 60/60 | 0/30 | 0/30 | 0/60 |
+| Medicine Basics | 59/59 | 0/30 | 0/30 | 0/59 |
+| Nutrition | 60/60 | 0/30 | 0/30 | 0/60 |
+| Public Health | 60/60 | 0/30 | 0/30 | 0/60 |
+| Psychology | 68/68 | 0/30 | 0/30 | 0/68 |
+| Sociology | 61/61 | 0/30 | 0/30 | 0/61 |
+| Political Science | 57/57 | 0/30 | 0/30 | 0/57 |
+| Law Basics | 60/60 | 0/30 | 0/30 | 0/60 |
+| Geography | 60/60 | 0/30 | 0/30 | 0/60 |
+| Linguistics | 59/59 | 0/30 | 0/30 | 0/59 |
+| Accounting | 60/60 | 0/30 | 0/30 | 0/60 |
+| Finance | 60/60 | 0/30 | 0/30 | 0/60 |
+| Business Management | 61/61 | 0/30 | 0/30 | 0/61 |
+| US History | 66/66 | 0/30 | 0/30 | 0/66 |
+| Ancient Civilizations | 60/60 | 0/30 | 0/30 | 0/60 |
+| Philosophy | 60/60 | 0/30 | 0/30 | 0/60 |
+| Ethics | 60/60 | 0/30 | 0/30 | 0/60 |
+| Literature | 60/60 | 0/30 | 0/30 | 0/60 |
+| Art History | 59/59 | 0/30 | 0/30 | 0/59 |
+| Music Theory | 59/59 | 0/30 | 0/30 | 0/59 |
+| Rhetoric & Writing | 59/59 | 0/30 | 0/30 | 0/59 |
+| Latin | 60/60 | 0/30 | 0/30 | 0/60 |
+| Koine Greek | 60/60 | 0/30 | 0/30 | 0/60 |
+| Biblical Hebrew | 62/62 | 0/30 | 0/30 | 0/62 |
+| Church History | 66/66 | 0/30 | 0/30 | 0/66 |
+| Christian Apologetics | 60/60 | 0/30 | 0/30 | 0/60 |
+| World Religions | 55/55 | 0/30 | 0/30 | 0/55 |
+| Engineering Basics | 60/60 | 0/30 | 0/30 | 0/60 |
+| Electronics | 60/60 | 0/30 | 0/30 | 0/60 |
+| **All** | **2703/2703** | **0/1320** | **0/1512** | **0/2703** |
 <!-- progress:end -->
 
 Refresh the table with `python3 -B tools/rewrite.py status --doc`. The record of truth is the `rewrite` entry

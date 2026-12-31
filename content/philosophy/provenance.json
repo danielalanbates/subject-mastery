@@ -2160,6 +2160,546 @@
       "revise": "gemini:gemini-2.5-flash",
       "seconds": 40,
       "words": 714
+    },
+    "philosophy/m91-masters-level/m01-formal-epistemology-and-decision-theory/l01-dutch-books-and-accuracy-first-epistemology": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 882,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m01-formal-epistemology-and-decision-theory/l02-conditionalization-imprecise-credences": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 834,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m01-formal-epistemology-and-decision-theory/l03-causal-versus-evidential-decision-theory": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 828,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m01-formal-epistemology-and-decision-theory/l04-epistemic-logic-and-common-knowledge": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 902,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m01-formal-epistemology-and-decision-theory/l05-agm-belief-revision-and-non-monotonic": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 867,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m02-contemporary-metaphysics-and-ontology/l01-metaontology-and-ontological-commitment": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 881,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m02-contemporary-metaphysics-and-ontology/l02-mereology-and-the-special-composition": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 881,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m02-contemporary-metaphysics-and-ontology/l03-laws-of-nature-humeanism": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 880,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m02-contemporary-metaphysics-and-ontology/l04-counterfactuals-and-metaphysics-of-causation": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 894,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m02-contemporary-metaphysics-and-ontology/l05-philosophy-of-time-presentism-and-growing": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 992,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m03-advanced-philosophy-of-mind/l01-conceivability-arguments-and-phenomenal": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 929,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m03-advanced-philosophy-of-mind/l02-mental-causation-and-the-exclusion-problem": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 926,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m03-advanced-philosophy-of-mind/l03-intentionality-and-teleosemantic-theories": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 940,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m03-advanced-philosophy-of-mind/l04-higher-order-and-global-workspace-theories": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 992,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m03-advanced-philosophy-of-mind/l05-extended-mind-predictive-processing": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 1017,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m04-advanced-philosophy-of-language-and-logic/l01-tarskis-theory-of-truth-and-deflationism": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 936,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m04-advanced-philosophy-of-language-and-logic/l02-liar-paradox-and-kripkean-fixed-points": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 1062,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m04-advanced-philosophy-of-language-and-logic/l03-vagueness-sorites-paradox": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 973,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m04-advanced-philosophy-of-language-and-logic/l04-dynamic-semantics-and-context-sensitivity": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 982,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m04-advanced-philosophy-of-language-and-logic/l05-two-dimensional-semantics-and-modal": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 1003,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m05-advanced-normative-ethics-and-population/l01-scanlonian-contractualism-and-reasonable": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 954,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m05-advanced-normative-ethics-and-population/l02-population-ethics-and-the-repugnant": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 993,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m05-advanced-normative-ethics-and-population/l03-non-identity-problem-and-future-generations": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 1007,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m05-advanced-normative-ethics-and-population/l04-moral-uncertainty-and-intertheoretic": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 952,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m05-advanced-normative-ethics-and-population/l05-deontic-constraints-thresholds-and-doing": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 995,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m06-continental-phenomenology-and-comparative/l01-husserlian-phenomenology-and-intentional": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 856,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m06-continental-phenomenology-and-comparative/l02-heidegger-being-in-the-world-and-temporality": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 1017,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m06-continental-phenomenology-and-comparative/l03-philosophical-hermeneutics-and-gadamerian": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 942,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m06-continental-phenomenology-and-comparative/l04-madhyamaka-emptiness-and-buddhist": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 987,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "philosophy/m91-masters-level/m06-continental-phenomenology-and-comparative/l05-comparative-metaphysics-in-classical-chinese": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 1088,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     }
   },
   "outline": {

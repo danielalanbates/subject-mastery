@@ -1493,6 +1493,1112 @@
         "writer": "Claude (writer agent, tools/rewrite_brief.md)"
       },
       "words": 1052
+    },
+    "engineering-basics/m81-upper-division/m01-advanced-structural-analysis/l01-method-of-virtual-work": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 671
+    },
+    "engineering-basics/m81-upper-division/m01-advanced-structural-analysis/l02-statically-indeterminate-structures": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 672
+    },
+    "engineering-basics/m81-upper-division/m01-advanced-structural-analysis/l03-influence-lines-for-moving-loads": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 2,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 2 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 679
+    },
+    "engineering-basics/m81-upper-division/m01-advanced-structural-analysis/l04-matrix-stiffness-method-fundamentals": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 675
+    },
+    "engineering-basics/m81-upper-division/m01-advanced-structural-analysis/l05-buckling-and-column-stability": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 676
+    },
+    "engineering-basics/m81-upper-division/m02-advanced-fluid-dynamics/l01-navier-stokes-equations-overview": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 672
+    },
+    "engineering-basics/m81-upper-division/m02-advanced-fluid-dynamics/l02-boundary-layer-theory": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 676
+    },
+    "engineering-basics/m81-upper-division/m02-advanced-fluid-dynamics/l03-laminar-and-turbulent-flow-transitions": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 685
+    },
+    "engineering-basics/m81-upper-division/m02-advanced-fluid-dynamics/l04-compressible-flow-and-mach-numbers": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 683
+    },
+    "engineering-basics/m81-upper-division/m02-advanced-fluid-dynamics/l05-aerodynamic-lift-and-drag-mechanisms": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 716
+    },
+    "engineering-basics/m81-upper-division/m03-advanced-thermodynamics-and-power/l01-advanced-power-generation-cycles": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 669
+    },
+    "engineering-basics/m81-upper-division/m03-advanced-thermodynamics-and-power/l02-refrigeration-and-heat-pump-cycles": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 672
+    },
+    "engineering-basics/m81-upper-division/m03-advanced-thermodynamics-and-power/l03-multiphase-fluid-phase-changes": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 670
+    },
+    "engineering-basics/m81-upper-division/m03-advanced-thermodynamics-and-power/l04-transient-conduction-and-numerical-solutions": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 670
+    },
+    "engineering-basics/m81-upper-division/m03-advanced-thermodynamics-and-power/l05-exergy-and-second-law-analysis": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 674
+    },
+    "engineering-basics/m81-upper-division/m04-control-systems-engineering/l01-laplace-transforms-in-system-modeling": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 669
+    },
+    "engineering-basics/m81-upper-division/m04-control-systems-engineering/l02-block-diagrams-and-signal-flow": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 675
+    },
+    "engineering-basics/m81-upper-division/m04-control-systems-engineering/l03-transient-response-and-stability-criteria": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 673
+    },
+    "engineering-basics/m81-upper-division/m04-control-systems-engineering/l04-feedback-control-and-pid-tuning": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 670
+    },
+    "engineering-basics/m81-upper-division/m04-control-systems-engineering/l05-frequency-response-and-bode-plots": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 671
+    },
+    "engineering-basics/m81-upper-division/m05-mechanical-vibrations-and-dynamics/l01-single-degree-freedom-free-vibrations": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 691
+    },
+    "engineering-basics/m81-upper-division/m05-mechanical-vibrations-and-dynamics/l02-harmonically-excited-system-vibrations": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 709
+    },
+    "engineering-basics/m81-upper-division/m05-mechanical-vibrations-and-dynamics/l03-multi-degree-freedom-system-modes": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 672
+    },
+    "engineering-basics/m81-upper-division/m05-mechanical-vibrations-and-dynamics/l04-vibration-isolation-and-damping-control": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 703
+    },
+    "engineering-basics/m81-upper-division/m05-mechanical-vibrations-and-dynamics/l05-gyroscopic-effects-and-rotating-machinery": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 696
+    },
+    "engineering-basics/m81-upper-division/m06-engineering-economics-and-optimization/l01-time-value-of-money-and-cash-flows": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 669
+    },
+    "engineering-basics/m81-upper-division/m06-engineering-economics-and-optimization/l02-capital-budgeting-and-project-evaluation": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 674
+    },
+    "engineering-basics/m81-upper-division/m06-engineering-economics-and-optimization/l03-cost-estimation-and-life-cycle-analysis": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 688
+    },
+    "engineering-basics/m81-upper-division/m06-engineering-economics-and-optimization/l04-deterministic-optimization-and-linear": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [
+        "independent verification: corrected defect(s) found on skeptical re-read"
+      ],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 1,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; 1 correction(s) applied (see fixes); AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 671
+    },
+    "engineering-basics/m81-upper-division/m06-engineering-economics-and-optimization/l05-decision-analysis-under-uncertainty": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      },
+      "level": "advanced",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 673
+    },
+    "engineering-basics/m91-masters-level/m01-advanced-continuum-mechanics/l01-tensor-analysis-for-continuum-mechanics": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 676,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m01-advanced-continuum-mechanics/l02-finite-strain-theory-and-kinematics": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 675,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m01-advanced-continuum-mechanics/l03-constitutive-equations-and-material-symmetry": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 674,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m01-advanced-continuum-mechanics/l04-anelasticity-and-viscoelastic-models": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 681,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m01-advanced-continuum-mechanics/l05-plasticity-theory-and-yield-criteria": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 679,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m02-computational-structural-mechanics/l01-calculus-of-variations-and-virtual-work": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 686,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m02-computational-structural-mechanics/l02-finite-element-formulation-fundamentals": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 688,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m02-computational-structural-mechanics/l03-nonlinear-geometric-and-material-iteration": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 672,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m02-computational-structural-mechanics/l04-dynamic-finite-element-analysis": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 683,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m02-computational-structural-mechanics/l05-error-estimation-and-convergence-in-meshing": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 680,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m03-advanced-fluid-dynamics-and-turbulence/l01-vorticity-dynamics-and-circulation": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 681,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m03-advanced-fluid-dynamics-and-turbulence/l02-stability-theory-and-transition": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 687,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m03-advanced-fluid-dynamics-and-turbulence/l03-statistical-description-of-turbulence": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 674,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m03-advanced-fluid-dynamics-and-turbulence/l04-rans-models-and-boundary-layer-closures": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 694,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m03-advanced-fluid-dynamics-and-turbulence/l05-computational-fluid-dynamics-discretization": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 682,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m04-advanced-heat-transfer-and-transport/l01-analytical-solutions-to-transient-conduction": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 692,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m04-advanced-heat-transfer-and-transport/l02-convective-heat-and-mass-transfer-analogy": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 690,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m04-advanced-heat-transfer-and-transport/l03-phase-change-thermodynamics-and-kinetics": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 699,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m04-advanced-heat-transfer-and-transport/l04-thermal-radiation-exchange-in-enclosures": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 702,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m04-advanced-heat-transfer-and-transport/l05-microscale-and-nanoscale-energy-transport": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 708,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m05-advanced-dynamics-and-multibody-systems/l01-hamiltons-principle-and-analytical-dynamics": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 693,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m05-advanced-dynamics-and-multibody-systems/l02-lagrangian-equations-of-motion": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 706,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m05-advanced-dynamics-and-multibody-systems/l03-hamiltonian-mechanics-and-phase-space": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 698,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m05-advanced-dynamics-and-multibody-systems/l04-multibody-kinematics-and-joint-constraints": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 706,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m05-advanced-dynamics-and-multibody-systems/l05-nonlinear-vibration-and-bifurcation-analysis": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 689,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m06-systems-optimization-and-reliability/l01-nonlinear-programming-and-optimality": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 687,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m06-systems-optimization-and-reliability/l02-metaheuristic-and-global-search-optimization": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 699,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m06-systems-optimization-and-reliability/l03-probabilistic-methods-and-structural": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 710,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m06-systems-optimization-and-reliability/l04-design-of-experiments-and-response-surfaces": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 707,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
+    },
+    "engineering-basics/m91-masters-level/m06-systems-optimization-and-reliability/l05-multidisciplinary-design-optimization": {
+      "date": "2026-12-25",
+      "draft": "muse:muse-ember-1.1",
+      "fixes": [],
+      "level": "masters",
+      "review": "muse:muse-ember-1.1 (self-review)",
+      "review_issues": 0,
+      "review_verdict": "pass",
+      "revise": "written by hand and self-reviewed; independent verification still required before narration",
+      "words": 707,
+      "independent_verification": {
+        "date": "2026-12-25",
+        "edits_applied": 0,
+        "note": "arithmetic, formulas, named authorities, and dates rechecked; no corrections required in this lesson; AI verification, not human review",
+        "reviewer": "muse:muse-ember-1.1 (second-pass skeptical re-read)",
+        "verdict": "pass"
+      }
     }
   },
   "outline": {

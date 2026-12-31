@@ -1,0 +1,30 @@
+# Credit Risk Assessment Models
+
+Credit risk assessment models estimate default probabilities losses ratings borrower firms financial distress predictors. Students should define credit risk default loss given default LGD exposure at default EAD. Graduate credit models should master Altman Z score bankruptcy prediction discriminant variables. Models lessons should connect logit probit hazard models duration default timing. Assessment should be analyzed through Merton distance to default structural models KMV Moody equity volatility leverage.
+
+Credit risk components probability default PD loss given default LGD exposure at default EAD expected losses provisions reserves. Students should measure borrower financial ratios leverage liquidity profitability coverage cash flows market values. Students should segment retail corporate sovereign municipal exposures heterogeneous pools. Graduate credit risk officers should master components expected losses segmentation. Models lessons should close components before Altman paragraphs treat Altman following Z following score following discriminant following bankruptcy following following contexts following themes following module following sequence following advanced following financial following statement following analysis following.
+
+Altman Z score bankruptcy prediction nineteen sixty eight discriminant working capital assets retained earnings EBIT earnings before interest taxes market equity liabilities sales assets five variables. Students should apply Z prime private firms Z double prime nonmanufacturers emerging markets revisions. Students should evaluate classification accuracies type one type two errors cutoffs grey zones. Graduate bankruptcy predictors should master Altman scores revisions errors. Assessment lessons students should close Altman before logit paragraphs treat logit following probit following hazard following duration following survival following following contexts following themes following module following sequence following sustainable following growth following rate following analytics following next lesson themes following sequence following.
+
+Logit probit models binary default outcomes coefficients odds ratios marginal effects probabilities. Students should fit hazard duration models time varying covariates survival baseline hazards censoring competing risks. Students should validate discrimination AUC ROC curves calibration Hosmer Lemeshow Brier scores. Graduate statisticians should master logit hazard validations calibrations. Models lessons students should close logit hazard before structural paragraphs treat Merton following distance following default following KMV following equity following volatility following following contexts following themes following module following sequence following.
+
+Structural credit models Merton nineteen seventy four firm equity call option assets liabilities default distance volatility. Students should apply Moody KMV EDF expected default frequencies empirical calibrations asset volatility. Students should compare reduced form intensity models accounting market predictors ratings migrations. Graduate quantitative credit analysts should master structural reduced form models comparisons. Credit assessment thus default probabilities losses discriminants hazards structural models borrowers students price provision.
+
+Students should also backtest ratings against realized defaults. Migration matrices reveal systematic optimism or pessimism. Calibration should be checked by grade, industry, and vintage. Poor calibration undermines pricing even when rankings look good.
+
+Lenders should also stress cash flows under adverse scenarios. Interest coverage can collapse when revenues fall. Covenant headroom and liquidity reserves matter beside ratios. Scenario analysis turns static scores into forward risk views.
+
+Regulators should also examine model governance and overrides. Expert adjustments can improve or bias predictions. Documentation lets validators challenge assumptions independently. Champion challenger comparisons keep models honest.
+
+For practice, students should estimate PD LGD EAD expected losses provisions segmentation retail corporate sovereign municipal borrowers. They should compute Altman Z scores variables cutoffs grey zones Z prime double prime revisions errors. They should then fit logit probit hazard duration survival competing risks AUC ROC calibration Brier validations. Discussion should address Merton structural equity options distance default KMV EDF volatility calibrations. That exercise teaches credit risk assessment models analysis hands-on.
+
+Students should also study reduced form models through intensity hazards accounting market predictors ratings migrations. Students should evaluate backtests migrations grades industries vintages calibrations. Stress tests cash flows coverages covenants liquidity scenarios. Graduate credit officers analysts should use discriminant hazard structural frameworks. Models lessons students should practice Z scores hazard fits.
+
+Students should also examine sustainable growth rate analytics next lesson following themes following sequence following advanced financial statement analysis following. Students should assess governance overrides documentation validations challengers. Ratings predictions defaults losses borrowers. Graduate risk modelers should master credit assessments. Assessment thus default risks firms lenders investors students quantify.
+
+## Key ideas
+- PD LGD EAD expected losses provisions credit risk components retail corporate sovereign segmentations.
+- Altman Z scores working capital retained earnings EBIT market equity sales discriminant bankruptcy cutoffs revisions.
+- Logit probit binary defaults odds ratios hazard duration survival censoring competing risks models.
+- Merton KMV structural distance default equity options volatility EDF calibrations reduced form intensities.
+- ROC AUC calibration Brier backtests migrations stress coverage liquidity governance overrides validations.

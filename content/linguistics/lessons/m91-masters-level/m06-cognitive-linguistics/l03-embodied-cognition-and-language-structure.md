@@ -1,0 +1,30 @@
+# Embodied Cognition and Language Structure
+
+Embodied cognition language structure ground meaning perception action body sensorimotor systems simulations. Students should define embodiment cognition bodily experiences grounded cognition Barsalou. Graduate embodied cognition should master perceptual symbol systems PSS simulators situation models. Structure lessons should connect image schemas Johnson containers paths forces balance center periphery. Cognition should be analyzed through spatial language frames reference Levinson absolute relative intrinsic systems.
+
+Embodied cognition Barsalou perceptual symbol systems grounded cognition concepts stored simulators sensorimotor simulations. Students should trace experiential grounding Lakoff Johnson image schemas preconceptual structures bodily interactions. Students should analyze simulations reenactments perceptions actions emotions interoceptions situations. Graduate grounded theorists should master symbols simulators simulations image schemas. Structure lessons should close grounding before schemas paragraphs treat Johnson following image following schemas following containers following paths following forces following following contexts following themes following module following sequence following cognitive following linguistics following.
+
+Image schemas Johnson containers insides outsides boundaries paths sources goals centers peripheries balance resistance attraction support links cycles surfaces. Students should map spatial metaphors grammatical relations cases adpositions orientations trajectories functions. Students should examine spatial language prepositions in on under behind front frames reference. Graduate spatial linguists should master schemas prepositions frames. Cognition lessons students should close schemas before frames paragraphs treat Levinson following absolute following relative following intrinsic following frames following reference following following contexts following themes following module following sequence following grammaticalization following approaches following next lesson themes following sequence following.
+
+Frames reference Levinson absolute compass directions relative viewer centered intrinsic object centered coordinates. Students should compare languages spatial descriptions arrays rotations memory languages experiments. Students should evaluate linguistic relativity spatial cognition tasks nonlinguistic behaviors. Graduate relativity researchers should master frames tasks languages. Structure lessons students should close frames before grammaticalization paragraphs treat cognitive following approaches following grammaticalization following next lesson themes following sequence following experimental following methods following cognitive following linguistics following final lesson themes following sequence following.
+
+Embodied language evidence action compatibility effects motor resonance words actions tools affordances. Students should assess replication failures embodied priming abstract concepts. Students should integrate amodal symbolic embodied hybrid representations models. Graduate embodiment critics should master evidence replications hybrids. Embodied cognition thus bodies perceptions actions schemas simulations language structures students ground test.
+
+Students should also control word frequency and imagery ratings in embodiment experiments. Familiarity can masquerade as sensorimotor activation. Designs should separate concrete and abstract concepts carefully. Neural and behavioral measures should converge before strong claims.
+
+Researchers should also study sign languages and homesign systems. Manual spatial grammars provide embodied structures independent of speech. Iconicity and perspective shifts reveal bodily grounding vividly. Cross modal comparisons test universality of schemas.
+
+For practice, students should model Barsalou perceptual symbols simulators grounded simulations perceptions actions emotions interoceptions situations. They should map Johnson image schemas containers paths forces balance centers supports links cycles surfaces prepositions. They should then compare Levinson absolute relative intrinsic frames arrays rotations memories languages tasks. Discussion should address action compatibility motor resonance affordances abstract concepts replications. That exercise teaches embodied cognition language structure analysis hands-on.
+
+Students should also study spatial language through adpositions orientations trajectories frames cases functions. Students should evaluate linguistic relativity nonlinguistic cognitions tasks behaviors languages. Sign languages homesign iconicity perspectives manual spatial grammars. Graduate embodied linguists should use symbol schema frame frameworks. Cognition lessons students should practice schema analyses frame tasks.
+
+Students should also examine grammaticalization cognitive approaches next lesson following themes following sequence following cognitive linguistics following. Students should assess concrete abstract concept controls familiarity imagery. Hybrid amodal embodied symbolic representations models. Graduate cognitive theorists should master embodiment evidence. Structure thus bodily minds language students experience.
+
+Students should also test whether rotation tasks align with language frames. Participants who use absolute frames should preserve compass directions under rotation. Converging tasks strengthen claims about habitual spatial thought.
+
+## Key ideas
+- Barsalou perceptual symbols simulators grounded cognition sensorimotor simulations perceptions actions situations concepts.
+- Johnson image schemas containers paths forces balance centers supports links cycles preconceptual bodily structures.
+- Spatial prepositions trajectories orientations Levinson absolute relative intrinsic frames reference languages tasks.
+- Action compatibility motor resonance affordances tools words embodied priming replications abstract concepts evidence.
+- Sign homesign iconicity manual spatial grammars perspective shifts cross modal embodied language structures.

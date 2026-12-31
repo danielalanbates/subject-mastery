@@ -1,0 +1,22 @@
+# Markov Chains
+
+A Markov chain is a process whose future depends on the past only through the present. Transition matrices govern discrete-time chains; generators govern continuous-time ones. Ergodic theory asks where chains spend their time in the long run. This lesson develops classification of states, stationary distributions, and the ergodic theorem.
+
+A discrete-time Markov chain on a countable state space has transition probabilities $p_{ij} = \mathbb{P}(X_{n+1} = j \mid X_n = i)$ independent of $n$ and the past — the Markov property. The matrix $P$ with entries $p_{ij}$ is stochastic: nonnegative rows summing to one. Chapman-Kolmogorov says $n$-step transitions are matrix powers: $p_{ij}^{(n)} = (P^n)_{ij}$. Communicating states reach each other with positive probability; communicating classes partitions the space. A state is recurrent when return probability is one, transient when visits are finite almost surely; periods measure return-time gcds, with period one called aperiodic.
+
+Stationary distributions $\pi = \pi P$ are invariant laws: starting from $\pi$, every marginal is $\pi$. Finite irreducible aperiodic chains have a unique stationary distribution and converge to it geometrically: $P^n \to \mathbf{1} \pi$ in total variation. The ergodic theorem states $\frac{1}{n} \sum_{k=0}^{n-1} f(X_k) \to \sum_i \pi_i f(i)$ almost surely and in $L^1$: time averages equal space averages. Detailed balance $\pi_i p_{ij} = \pi_j p_{ji}$ gives reversibility, sufficient for stationarity and the basis of Metropolis-Hastings sampling: MCMC algorithms run reversible chains whose stationary law is the target posterior, ergodic theorem guaranteeing sample averages converge to posterior expectations.
+
+Continuous-time chains have generator $Q$ with $q_{ij} \geq 0$ for $i \neq j$, rows summing to zero, and transition semigroup $P_t = e^{tQ}$. Jump rates are $-q_{ii}$, holding times exponential. Birth-death processes, queueing networks ($M/M/1$ and Jackson networks), and chemical reaction systems are modeled this way; stationary distributions from global balance $\pi Q = 0$ give mean queue lengths and throughputs. Embedded discrete chains convert continuous questions to matrix questions and back.
+
+Reversibility and spectral theory connect back to functional analysis. Reversible chains are self-adjoint on $L^2(\pi)$; the spectral gap controls mixing time, with Cheeger inequalities relating conductance to gap. Nonreversible chains can mix faster, an active research direction. Random walks on graphs are Markov chains whose stationary law is proportional to degree: PageRank is the stationary distribution of a damped random walk on the web graph, the most commercially deployed Markov chain in history.
+
+Mixing times quantify convergence speed. The total variation distance to stationarity after $t$ steps decays exponentially at rate governed by the spectral gap for reversible chains. Coupling arguments bound mixing times without spectral theory: two copies driven by shared randomness meet by time $t$ with high probability, and meeting bounds distance. Card shuffling is the flagship computation: the Bayer-Diaconis analysis shows the riffle shuffle mixes in about (3/2) log base two of n shuffles, a cutoff phenomenon where distance stays near one then plunges to near zero in a narrow window. Cutoff is generic behavior for many chains.
+
+For practice, students should compute the stationary distribution of the two-state chain with transition matrix rows $(0.9, 0.1)$ and $(0.3, 0.7)$, verifying $\pi = \pi P$ directly. They should classify states of a birth-death chain on the nonnegative integers with birth rate $\lambda$ and death rate $\mu$ per capita... with constant rates, and find the stationary law when $\lambda < \mu$. Finally, they should run detailed balance for a Metropolis chain targeting a discrete distribution on three states and verify reversibility of the acceptance rule.
+
+## Key ideas
+- Markov property: the present screens off the past; transitions are matrix powers.
+- Recurrent and transient states, communicating classes, and periods classify long-run behavior.
+- Stationary distributions satisfy $\pi = \pi P$; finite irreducible aperiodic chains converge geometrically.
+- Ergodic theorem: time averages converge almost surely to stationary expectations.
+- Reversible chains are self-adjoint on $L^2(\pi)$; MCMC and PageRank are applied instances.

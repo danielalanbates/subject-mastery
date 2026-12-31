@@ -1,0 +1,90 @@
+<!-- Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. help@batesai.org -->
+# Depth Expansion Plan: from survey catalog to full degree coverage
+
+Date: 2026-12-30. Status: mathematics m92 modules m01-m24 drafted, registered, and narrated (192 lessons, Hadley voice, hear-back pass); level remains planned until the full master's depth target is met. Next: further third-pass modules (numerical analysis II, advanced linear algebra II, discrete II, ODE theory advanced) toward the 300-450 lesson target, then upper-division and entry-level deepening, then other STEM subjects.
+
+## Why
+
+The published catalog (v0.29.0) has 44 subjects x 3 levels x 30 lessons.
+Thirty 10-minute lessons per subject-level is a survey, not a degree: a
+master's degree is roughly 450 contact hours, the current master's level
+delivers about 4-5 audio hours. The end goal is every lesson needed to
+learn every degree's content. Daniel's sizing: 10-20x the current lesson
+count.
+
+## Targets
+
+| Level | Now | Target | New lessons (44 subjects) |
+|---|---|---|---|
+| Master's (m9x) | 30/subject | 300-450/subject | 11,900-18,500 |
+| Upper-division (u9x) | 30/subject | 200-300/subject | 7,500-11,900 |
+| Entry (e9x) | 30/subject | 120-200/subject | 4,000-7,500 |
+| Total | 3,960 | | ~23,400-37,900 |
+
+At roughly 150-180 finished narrations per day (render + repair), the
+master's tier alone is 70-120 days of continuous rendering. This is a
+long-running program, published wave by wave; each wave is independently
+useful and reversible.
+
+## Lesson-size and structure rules (unchanged contract)
+
+- 600-1000 prose words per lesson (about 10 minutes of audio at 1x);
+  Key ideas: 3-6 bullets. Lesson IDs are permanent once created.
+- Depth comes from more lessons, not longer ones: each current survey
+  lesson and each module topic splits into a sequence of lessons that
+  each teach one idea completely (definitions, then proofs/examples,
+  then applications, then consolidation).
+- New depth levels are new planned level nodes (m92, u92, e92, ...),
+  one per subject expansion wave. A level flips to available only when
+  every lesson in it has a current narration (existing 30/30 rule,
+  applied per level).
+
+## Notation: display math + spoken math
+
+Math and symbol-heavy subjects were written without notation because
+the narration pipeline stripped it. That ends with dual representation:
+
+- Lesson markdown keeps real math: `$...$` inline, `$$...$$` display.
+  The web player renders it with KaTeX (web/js/markdown.js).
+- The narration normaliser (pipeline/tts.py, profile 2+) verbalises
+  math before synthesis: fractions become "a over b", integrals become
+  "the integral from zero to one of f of x d x", Greek letters and
+  operators get spoken words. Rules fire only on math constructs, so
+  no existing recording's text hash changes.
+- Authors still write for the ear around the math: every formula is
+  introduced and explained in prose, so audio alone remains coherent
+  and the screen shows what the voice is saying.
+
+## Hosting limits
+
+- Cloudflare Pages allows 25,000 files per deployment. The two audio
+  projects currently hold 9,192 files. Master's expansion at 10x adds
+  ~12,000 files; the full program exceeds the Pages file limit.
+- Plan: split audio hosting by level (more *-audio projects) before
+  the limit binds, or migrate audio objects to Cloudflare R2 with the
+  player resolving URLs from the catalog. Decide at master's wave 3,
+  when projections are exact. (Audio size is not the constraint:
+  20,000 lessons x ~2.7 MB = ~54 GB, well within either service.)
+
+## Wave order
+
+1. Mathematics master's pilot (this plan): measure-theory deepening
+   module, 8 lessons, notation support proven end to end.
+2. Mathematics master's full expansion (hardest subject first; its
+   conventions become the template for physics, chemistry, economics).
+3. Other STEM master's levels (physics, chemistry, biology, computer
+   science, statistics...), then humanities/social sciences, then
+   professional subjects (business, education, nursing...).
+4. Upper-division, then entry, same order.
+5. Degree-program mapping pass: once depth exists, map lesson
+   sequences to named degree requirements (MBA, MSN, MSW, MS in CS,
+   etc.) so "every master's degree" becomes checkable.
+
+## Quality gates per wave (unchanged)
+
+- tools/verify.sh green (contract, provenance, privacy scan).
+- Every lesson narrated, duration at most 600 s, ASR check passed.
+- Publish flips only at 100% narration for the level.
+- Independent re-read of new lesson text before narration (the thin
+  keyword-prose style of the survey catalog must not repeat: full
+  sentences, worked examples, real proofs/explanations).

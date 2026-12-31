@@ -1,0 +1,24 @@
+# Arzelà-Ascoli and Compactness in Function Spaces
+
+Which families of continuous functions have convergent subsequences in the supremum norm? Arzelà-Ascoli answers: pointwise relative compactness plus equicontinuity. This lesson proves the theorem outline and applies it to differential equations, variational existence, and compact operators.
+
+A family $\mathcal{F} \subseteq C([a, b])$ is equicontinuous when for every $\varepsilon > 0$ there is $\delta > 0$ such that $|x - y| < \delta$ implies $|f(x) - f(y)| < \varepsilon$ for all $f \in \mathcal{F}$ simultaneously — uniform continuity uniform over the family. Arzelà-Ascoli: $\mathcal{F}$ is relatively compact in $C([a,b])$ with sup norm iff it is pointwise relatively compact (for equispaced criteria, bounded at each point — in $\mathbb{R}$, bounded sets are relatively compact) and equicontinuous. Proof: diagonalize over rationals for pointwise convergence on a dense set, extend by equicontinuity to uniform convergence everywhere, upgrade subsequence Cauchy in sup norm. Continuity of limit by uniform convergence.
+
+Applications are the existence engine of analysis. Peano existence for ODEs extracts limits of Euler polygons via Arzelà-Ascoli compactness in the Picard lesson's background. Schauder fixed point theorem — compact operators on Banach spaces have fixed points — runs on relative compactness of operator images. Calculus of variations direct method: minimizing sequences with equi-Hölder bounds (from energy estimates) converge uniformly to minimizers; Sobolev embeddings compactify below critical exponents likewise. Integral operators with continuous kernels are compact operators on $C([a,b])$ and $L^2$ by Arzelà-Ascoli criteria on their images.
+
+Sequential compactness in metric spaces (topology module) is the ambient principle; Arzelà-Ascoli identifies it concretely for function spaces. Generalized versions cover compactness in $L^p$ by the Kolmogorov-Riesz criterion of boundedness plus uniform translation continuity, compensated compactness for partial differential equations, and compact embeddings of Hölder spaces into slightly rougher Hölder spaces.
+
+Compactness criteria branch by topology. In $C^k$ norms, bounded sets in $C^{k+1}$ are relatively compact in $C^k$ — derivative uniform boundedness feeds equicontinuity of derivatives — the bootstrap behind Schauder estimates for PDEs. In Sobolev spaces, Rellich-Kondrachov compact embeddings $W^{1,p} \Subset L^q$ below critical exponents supply minimizing sequence convergence for variational problems, concentration-compactness (Lions) diagnosing the critical-exponent losses as bubbles. Probabilistic equicontinuity — tightness of measures on path space — is Arzelà-Ascoli in distribution: Prokhorov's theorem plus modulus-of-continuity tightness criteria prove Donsker invariance and existence of weak solutions to SPDEs.
+
+Montel's theorem in complex analysis is the holomorphic Arzelà-Ascoli: locally bounded families of holomorphic functions are normal — every sequence has locally uniformly convergent subsequence — with Vitali-Porter convergence theorem refining to pointwise convergence on sets with limit points. Normal families return in dynamics as Fatou-Julia theory, uniformization, and the Picard theorems. The pattern is universal: equi-regularity plus pointwise compactness yields subsequential limits.
+
+Equicontinuity failures have names in applications: boundary layers in singular perturbation problems are families losing equicontinuity at layers, and blow-up analysis extracts profiles by rescaling around concentration points. Profile decompositions in critical PDEs are Arzelà-Ascoli with defects catalogued — bubbles, vanishing, dichotomy — Lions' concentration-compactness being the trichotomy that replaces naive compactness at critical exponents.  Schauder's theorem itself iterates compactness: approximate a compact operator uniformly by finite-rank ones, fixed points of approximations converge by relative compactness.
+
+For practice, students should prove equicontinuity of $\{f_n\}$ with $|f_n'| \leq M$ uniformly, and extract a uniformly convergent subsequence on $[0, 1]$ by diagonalization. They should show $\{x^n\}$ on $[0,1]$ is not equicontinuous at $1$ and has no uniformly convergent subsequence, while on $[0, a]$, $a < 1$, it is relatively compact. Finally, they should apply Arzelà-Ascoli to Euler polygons for $y' = y^2$ on $[0, 1/2]$ to extract a solution limit.
+
+## Key ideas
+- Equicontinuity plus pointwise relative compactness characterizes relative compactness in $C([a,b])$.
+- Diagonal extraction on dense sets, equicontinuity upgrades to uniform convergence.
+- Peano existence, Schauder fixed points, and variational direct methods run on it.
+- Kolmogorov-Riesz gives $L^p$ compactness by translation continuity.
+- Hölder embeddings compactify below critical smoothness exponents.

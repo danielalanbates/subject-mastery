@@ -1,0 +1,22 @@
+# Laws of Large Numbers
+
+Averages of many independent contributions stabilize. The weak law says sample means converge in probability to the mean; the strong law says they converge almost surely. These are the theorems that make statistics, simulation, and insurance mathematics possible. This lesson proves the weak law by Chebyshev, states the strong law with its moment conditions, and develops the modes of convergence they rest on.
+
+Convergence modes form a hierarchy. Almost sure convergence $\mathbb{P}(X_n \to X) = 1$ is strongest for our purposes here. Convergence in probability, $\mathbb{P}(|X_n - X| > \varepsilon) \to 0$ for every $\varepsilon > 0$, is weaker. $L^p$ convergence, $d_p(X_n, X) = \mathbb{E}|X_n - X|^p \to 0$, is incomparable with almost sure in general but implies convergence in probability by Markov's inequality. Convergence in distribution, $\mathbb{E}[h(X_n)] \to \mathbb{E}[h(X)]$ for bounded continuous $h$, is the topology of weak convergence of laws. Implications: almost sure implies in probability; $L^p$ implies in probability; in probability implies in distribution. None reverse without extra structure.
+
+The weak law of large numbers: for independent identically distributed $X_i$ with mean $\mu$ and finite variance $\sigma^2$, the sample mean $\bar{X}_n \to \mu$ in probability. The proof is Chebyshev applied to $\bar{X}_n$: its variance is $\sigma^2 / n$, so $\mathbb{P}(|\bar{X}_n - \mu| \geq \varepsilon) \leq \sigma^2 / (n \varepsilon^2) \to 0$. Finite second moment can be weakened to finite first moment by truncation arguments. The strong law upgrades the mode: for independent identically distributed $X_i$ with $\mathbb{E}|X_1| < \infty$, $\bar{X}_n \to \mu$ almost surely — Kolmogorov's strong law, proved via truncation and exponential maximal inequalities, or via martingale methods in modern treatments. The sample mean is a martingale transform story: $S_n - n\mu$ is a martingale, and martingale convergence theory gives the strong law as a corollary.
+
+Almost sure convergence has the frequency interpretation: with probability one, the empirical frequencies of an event converge to its probability along the sequence of trials. Monte Carlo estimation error decays as $\sigma / \sqrt{n}$ by the weak law plus Chebyshev-based confidence statements, and central limit refinements next lesson quantify the $\sqrt{n}$ scaling exactly. Insurance pooling, polling averages, and A/B testing all cite these theorems whether or not they name them.
+
+Failure modes are instructive. Heavy tails without finite mean break the weak law's statement — Cauchy samples have sample means with the same Cauchy law at every $n$, no concentration at all. Dependence changes rates and can destroy convergence: perfectly correlated copies average to themselves. Non-identical distributions need Lindeberg-type conditions to prevent a single dominant summand. The theorems' hypotheses are the checklist for when averaging works.
+
+Rates of convergence separate the laws from their refinements. The weak law via Chebyshev gives polynomial probability bounds; exponential inequalities — Hoeffding's for bounded summands — give $\mathbb{P}(|\bar{X}_n - \mu| \geq \varepsilon) \leq 2 e^{-2 n \varepsilon^2 / (\text{range})^2}$, the sample complexity behind PAC learning bounds in machine learning. Almost sure rates are governed by the law of the iterated logarithm: fluctuations of $\bar{X}_n - \mu$ reach $\sqrt{2 \sigma^2 \log \log n / n}$ infinitely often, a sharp boundary between typical and extreme deviations, proved by martingale methods of the next lessons.
+
+For practice, students should prove the weak law for Bernoulli trials from Chebyshev, computing $\operatorname{Var}(\bar{X}_n) = p(1-p)/n$ explicitly. They should show almost sure convergence implies convergence in probability, and give a counterexample to the converse using events of probability $1/n$ rotating so each point is hit infinitely often. Finally, they should estimate how many samples Monte Carlo needs for standard error $0.01$ when $\sigma = 2$, using the $\sigma^2 / n$ variance formula.
+
+## Key ideas
+- Modes of convergence: almost sure, in probability, in $L^p$, in distribution, with stated implications.
+- Weak law: sample means converge in probability at rate $\sigma^2/n$ by Chebyshev.
+- Strong law: almost sure convergence under a finite first moment (Kolmogorov).
+- Heavy tails and strong dependence are the standard failure modes of averaging.
+- Martingale structure underlies modern strong-law proofs.

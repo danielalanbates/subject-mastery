@@ -20,7 +20,8 @@ function emitter() {
     on(evt, fn) {
       if (!map.has(evt)) map.set(evt, new Set());
       map.get(evt).add(fn);
-      return () => map.get(evt).delete(fn);
+      // After clear() (destroy) the set is gone; unsubscribing then must stay silent.
+      return () => { const s = map.get(evt); if (s) s.delete(fn); };
     },
     emit(evt, arg) {
       for (const fn of [...(map.get(evt) || [])]) {

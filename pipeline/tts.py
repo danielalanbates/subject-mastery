@@ -973,11 +973,262 @@ def spell_numbers(t):
     return re.sub(r"\s{2,}", " ", t).strip()
 
 
+# --- Spoken mathematics (profile 2+, depth-expansion lessons) -------------------------------
+# Display math in lesson markdown ($...$ inline, $$...$$ display) is typeset on screen by KaTeX
+# (web/js/markdown.js); for narration it is verbalised here first: \frac{a}{b} reads "a over b",
+# \int_0^1 f(x)\,dx reads "the integral from 0 to 1 of f of x d x". Every construct below is absent
+# from the pre-expansion corpus (no $ spans, TeX commands, or non-ASCII math symbols in any lesson),
+# so no published recording's normalised text - and therefore no text hash - changes. Profile 1
+# never calls this: John's recordings keep their frozen text byte for byte.
+_MATH_CMD_WORDS = {
+    "alpha": "alpha", "beta": "beta", "gamma": "gamma", "delta": "delta", "epsilon": "epsilon",
+    "zeta": "zeta", "eta": "eta", "theta": "theta", "iota": "iota", "kappa": "kappa",
+    "lambda": "lambda", "mu": "mu", "nu": "nu", "xi": "xi", "rho": "rho", "sigma": "sigma",
+    "tau": "tau", "phi": "phi", "chi": "chi", "psi": "psi", "omega": "omega",
+    "Gamma": "capital gamma", "varepsilon": "epsilon", "vartheta": "theta",
+    "varphi": "phi", "varrho": "rho", "varsigma": "sigma", "varpi": "pi", "Delta": "capital delta", "Theta": "capital theta",
+    "Lambda": "capital lambda", "Xi": "capital xi", "Pi": "capital pi", "Sigma": "capital sigma",
+    "Phi": "capital phi", "Psi": "capital psi", "Omega": "capital omega",
+    "le": "less than or equal to", "leq": "less than or equal to", "ge": "greater than or equal to",
+    "geq": "greater than or equal to", "ne": "not equal to", "neq": "not equal to",
+    "approx": "approximately", "infty": "infinity", "in": "in", "notin": "not in",
+    "subset": "subset", "subseteq": "subset of", "supset": "superset", "cup": "union",
+    "cap": "intersect", "emptyset": "the empty set", "partial": "partial", "nabla": "del",
+    "forall": "for all", "exists": "there exists", "Rightarrow": "implies", "to": "to",
+    "mapsto": "maps to", "iff": "if and only if", "neg": "not", "equiv": "is equivalent to",
+    "wedge": "and", "vee": "or", "land": "and", "lor": "or", "lnot": "not",
+    "rightarrow": "to", "leftarrow": "from", "times": "times", "cdot": "times",
+    "div": "divided by", "pm": "plus or minus", "mp": "minus or plus", "propto": "proportional to",
+    "sim": "is similar to", "cong": "is congruent to", "perp": "perpendicular to",
+    "parallel": "parallel to", "angle": "angle", "degree": "degrees",
+    "sin": "sine", "cos": "cosine", "tan": "tangent", "sec": "secant", "csc": "cosecant",
+    "cot": "cotangent", "sinh": "hyperbolic sine", "cosh": "hyperbolic cosine",
+    "log": "log", "ln": "natural log", "exp": "exponential", "lim": "the limit",
+    "min": "minimum", "max": "maximum", "sup": "supremum", "inf": "infimum",
+    "det": "determinant", "dim": "dimension", "ker": "kernel", "span": "span",
+    "gcd": "gcd", "Pr": "probability", "E": "expected value",
+}
+_MATH_BLACKBOARD = {
+    "R": "the real numbers", "Q": "the rational numbers", "Z": "the integers",
+    "N": "the natural numbers", "C": "the complex numbers", "P": "probability space",
+}
+_MATH_UNI = {}
+for _ch, _w in [
+    ("\u222b", "integral"), ("\u2211", "sum"), ("\u220f", "product"), ("\u221a", "square root of"),
+    ("\u221e", "infinity"), ("\u2264", "less than or equal to"), ("\u2265", "greater than or equal to"),
+    ("\u2260", "not equal to"), ("\u2248", "approximately"), ("\u2208", "in"), ("\u2209", "not in"),
+    ("\u2282", "subset of"), ("\u2286", "subset of"), ("\u222a", "union"), ("\u2229", "intersect"),
+    ("\u2205", "the empty set"), ("\u2202", "partial"), ("\u2207", "del"), ("\u2200", "for all"),
+    ("\u2203", "there exists"), ("\u21d2", "implies"), ("\u2192", "to"), ("\u2190", "from"),
+    ("\u00b7", "times"), ("\u00d7", "times"), ("\u00f7", "divided by"), ("\u00b1", "plus or minus"),
+    ("\u2213", "minus or plus"), ("\u221d", "proportional to"), ("\u223c", "is similar to"),
+    ("\u03b1", "alpha"), ("\u03b2", "beta"), ("\u03b3", "gamma"), ("\u03b4", "delta"),
+    ("\u03b5", "epsilon"), ("\u03b8", "theta"), ("\u03bb", "lambda"), ("\u03bc", "mu"),
+    ("\u03c0", "pi"), ("\u03c1", "rho"), ("\u03c3", "sigma"), ("\u03c4", "tau"),
+    ("\u03c6", "phi"), ("\u03c8", "psi"), ("\u03c9", "omega"), ("\u0394", "capital delta"),
+    ("\u03a9", "capital omega"), ("\u03a3", "capital sigma"), ("\u03a0", "capital pi"),
+    ("\u00b2", "squared"), ("\u00b3", "cubed"), ("\u00b9", "to the power 1"),
+]:
+    _MATH_UNI[_ch] = _w
+
+
+def _tex_arg(s, i):
+    """Parse one TeX argument at s[i]: a braced group or a single token. Returns (content, next_i)."""
+    while i < len(s) and s[i] == " ":
+        i += 1
+    if i < len(s) and s[i] == "{":
+        depth, j = 0, i
+        while j < len(s):
+            if s[j] == "{":
+                depth += 1
+            elif s[j] == "}":
+                depth -= 1
+                if depth == 0:
+                    return s[i + 1:j], j + 1
+            j += 1
+        return s[i + 1:], len(s)
+    if i < len(s) and s[i] == "\\":
+        m = re.match(r"\\[A-Za-z]+", s[i:])
+        if m:
+            return m.group(0), i + m.end()
+    return (s[i] if i < len(s) else ""), min(i + 1, len(s))
+
+
+def _verbalise_tex(tex):
+    """One TeX math span -> spoken words, reading left to right."""
+    out, i, n = [], 0, len(tex)
+    while i < n:
+        ch = tex[i]
+        if ch == "\\":
+            m = re.match(r"\\([A-Za-z]+)", tex[i:])
+            if not m:  # \, \; \{ \} \\ spacing/escapes: say nothing
+                i += 2
+                continue
+            cmd, i = m.group(1), i + m.end()
+            if cmd in ("frac", "dfrac", "tfrac"):
+                a, i = _tex_arg(tex, i)
+                b, i = _tex_arg(tex, i)
+                out.append(f"{_verbalise_tex(a)} over {_verbalise_tex(b)}")
+            elif cmd == "sqrt":
+                if i < n and tex[i] == "[":
+                    j = tex.find("]", i)
+                    root = _verbalise_tex(tex[i + 1:j]) if j > 0 else ""
+                    a, i = _tex_arg(tex, j + 1 if j > 0 else i)
+                    out.append(f"the {root} root of {_verbalise_tex(a)}")
+                else:
+                    a, i = _tex_arg(tex, i)
+                    out.append(f"the square root of {_verbalise_tex(a)}")
+            elif cmd in ("int", "sum", "prod", "lim"):
+                word = {"int": "the integral", "sum": "the sum", "prod": "the product",
+                        "lim": "the limit"}[cmd]
+                lo = hi = None
+                for _ in range(2):
+                    if i < n and tex[i] == "_":
+                        arg, i = _tex_arg(tex, i + 1)
+                        lo = _verbalise_tex(arg)
+                    elif i < n and tex[i] == "^":
+                        arg, i = _tex_arg(tex, i + 1)
+                        hi = _verbalise_tex(arg)
+                    else:
+                        break
+                seg = word
+                if cmd == "lim":
+                    if lo:
+                        seg += " as " + re.sub(r"\bto\b", "approaches", lo, count=1)
+                else:
+                    if lo:
+                        seg += " from " + lo
+                    if hi:
+                        seg += " to " + hi
+                out.append(seg)
+            elif cmd == "mathbb":
+                a, i = _tex_arg(tex, i)
+                out.append(_MATH_BLACKBOARD.get(a.strip(), _verbalise_tex(a)))
+            elif cmd in ("mathbf", "mathrm", "mathit", "mathcal", "mathscr", "mathfrak", "text", "operatorname"):
+                a, i = _tex_arg(tex, i)
+                # Plain words inside \text{...} stay whole words; letter-by-letter spacing
+                # would make the voice spell them out.
+                word = a if re.fullmatch(r"[A-Za-z ]+", a) else _verbalise_tex(a)
+                if cmd == "operatorname" and i < n and tex[i] == "(":
+                    j = tex.find(")", i)
+                    if j > 0:  # Gal(E/F) -> "Gal of E over F", never "Gal times ..."
+                        word = f"{word} of {_verbalise_tex(tex[i + 1:j])}"
+                        i = j + 1
+                out.append(word)
+            elif cmd in ("overline", "bar"):
+                a, i = _tex_arg(tex, i)
+                out.append(f"{_verbalise_tex(a)} bar")
+            elif cmd == "hat":
+                a, i = _tex_arg(tex, i)
+                out.append(f"{_verbalise_tex(a)} hat")
+            elif cmd == "tilde":
+                a, i = _tex_arg(tex, i)
+                out.append(f"{_verbalise_tex(a)} tilde")
+            elif cmd == "vec":
+                a, i = _tex_arg(tex, i)
+                out.append(f"vector {_verbalise_tex(a)}")
+            elif cmd in ("left", "right", "big", "Big", "bigg", "Bigg"):
+                _a, i = _tex_arg(tex, i)  # bracket size word: drop it, keep following text
+            elif cmd in _MATH_CMD_WORDS:
+                word = _MATH_CMD_WORDS[cmd]
+                if cmd in ("det", "dim", "ker", "gcd", "Pr") and i < n and tex[i] == "(":
+                    j = tex.find(")", i)
+                    if j > 0:  # det(A) -> "determinant of A", never "determinant times A"
+                        word = f"{word} of {_verbalise_tex(tex[i + 1:j])}"
+                        i = j + 1
+                out.append(word)
+            else:
+                out.append(cmd)  # unknown command: the bare word is read acceptably
+            continue
+        if ch in "^_":
+            arg, i = _tex_arg(tex, i + 1)
+            v = _verbalise_tex(arg)
+            if ch == "^":
+                out.append(" squared" if v == "2" else " cubed" if v == "3" else f" to the power {v}")
+            else:
+                out.append(f" sub {v}")
+            continue
+        if ch == "{" or ch == "}":
+            i += 1
+            continue
+        if ch in _MATH_UNI:
+            out.append(_MATH_UNI[ch])
+            i += 1
+            continue
+        if ch == "<":
+            out.append(" less than ")
+            i += 1
+            continue
+        if ch == ">":
+            out.append(" greater than ")
+            i += 1
+            continue
+        if ch == "|":  # absolute-value bars: prose around the span carries the meaning
+            i += 1
+            continue
+        if ch == "-":
+            out.append("minus")
+            i += 1
+            continue
+        out.append(ch)
+        i += 1
+    # Join with spaces: consecutive verbalised pieces (\cos then \theta, d then \nu) must not
+    # glue into one unreadable token. Punctuationspacing is repaired below and in the base rules.
+    s = " ".join(out)
+    s = re.sub(r"(\d)\s*\.\s*(\d)", r"\1.\2", s)
+    s = re.sub(r"(\d)\s*,\s*(\d)", r"\1, \2", s)
+    # Function application speaks as "f of x"; other parentheses are dropped (they would
+    # otherwise become stray commas in the shared base normaliser).
+    s = re.sub(r"([fghFGH])\s*\(\s*([^()]*?)\s*\)", r"\1 of \2", s)
+    s = re.sub(r"\b((?:sine|cosine|tangent|secant|cosecant|cotangent|log|natural log|exponential))\s*\(\s*([^()]*?)\s*\)",
+               r"\1 of \2", s)
+    # Implicit product n(n+1) -> "times"; two-argument application R(x, y) -> "of".
+    def _app(m):
+        inner = m.group(2).strip()
+        if "," in inner or re.fullmatch(r"[A-Za-z](?: (?:squared|cubed|sub [A-Za-z0-9]+|to the power [A-Za-z0-9]+))?", inner):
+            return f"{m.group(1)} of {inner}"  # application R(x, y), phi(x), f(x squared)
+        return f"{m.group(1)} times {inner}"    # implicit product n(n+1)
+    s = re.sub(r"([A-Za-z])\s*\(([^()]*)\)", _app, s)
+    s = s.replace("(", " ").replace(")", " ")
+    s = re.sub(r"\s+", " ", s)
+    s = re.sub(r"(?<![A-Za-z])dx\b", "d x", s)                  # the differential
+    s = re.sub(r"(?<![A-Za-z])d([A-Za-z])\b", r"d \1", s)
+    s = re.sub(r"\b([A-Za-z])d([A-Za-z])\b", r"\1 d \2", s)  # glued differential: xdx -> x d x
+    s = re.sub(r"\s+([,.;:])", r"\1", s)
+    s = re.sub(r",\s*,", ",", s)
+    return s.strip()
+
+
+def verbalise_math(text):
+    """Spoken-math pass, profile 2 only (see the block comment above). $...$ and $$...$$ spans are
+    verbalised as units; bare non-ASCII math symbols (integral sign, pi, less-than-or-equal, ...)
+    are mapped wherever they occur. Text with neither is returned unchanged."""
+    if "$" not in text and "\\" not in text and not any(c in text for c in _MATH_UNI):
+        return text
+
+    def span(m):
+        return " " + _verbalise_tex(m.group(1)) + " "
+
+    t = re.sub(r"\$\$(.+?)\$\$", span, text, flags=re.S)
+    t = re.sub(r"(?<![\w$])\$([^\s$\n][^$\n]*?)\$(?![\w$])", span, t)
+    for ch, word in _MATH_UNI.items():
+        if ch in t:
+            t = t.replace(ch, f" {word} ")
+    # Sub/superscript digit runs outside spans: x\u2082 -> x sub 2, x\u00b2 handled in _MATH_UNI.
+    t = re.sub("([\u2080-\u2089]+)", lambda m: " sub " + "".join(
+        str("\u2080\u2081\u2082\u2083\u2084\u2085\u2086\u2087\u2088\u2089".index(c)) for c in m.group(1)), t)
+    t = re.sub(r"\s{2,}", " ", t)
+    t = re.sub(r"\s+([.?!;:])", r"\1", t)
+    return t
+
+
 def normalise(text, profile=1, subject=None):
     """Lesson prose -> text a speech engine reads correctly. Profile 1 is frozen (John's recordings
     depend on it byte for byte); profile 2 adds spell_numbers, the regnal-name guard and RESPELL.
     `subject` (a subject id) adds that subject's RESPELL_SUBJECT rules; None or a subject without
     rules gives exactly the text it gave before subject rules existed."""
+    if profile >= 2:
+        text = verbalise_math(text)
     t = _normalise_base(text, profile)
     if profile >= 2:
         t = spell_numbers(t)
@@ -1034,6 +1285,7 @@ def _normalise_base(text, profile=1):
     t = re.sub(r",\s*,", ",", t)
     t = re.sub(r",\s*([.?!;:])", r"\1", t)
     t = re.sub(r"\s{2,}", " ", t)
+    t = re.sub(r"\s+([.?!;:])", r"\1", t)
     return t.strip()
 
 

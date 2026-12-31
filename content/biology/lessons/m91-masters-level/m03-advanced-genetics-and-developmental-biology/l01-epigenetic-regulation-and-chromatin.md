@@ -1,0 +1,30 @@
+# Epigenetic Regulation and Chromatin Dynamics
+
+Epigenetic regulation controls gene expression through heritable chromatin states without altering DNA sequences. Histone modifications including acetylation, methylation, and phosphorylation tune chromatin accessibility dynamically. Acetyltransferases generally open chromatin promoting transcription while deacetylases compact regulatory regions. Methylation marks encode activating or repressive signals depending on residue and degree contextually. Reader proteins interpret marks recruiting effector complexes executing regulatory programs. Students should map mark combinations rather than single modifications when inferring regulatory states.
+
+Chromatin remodelers reposition nucleosomes ATP-dependently exposing or occluding regulatory sites. SWI/SNF complexes slide nucleosomes enabling transcription factor access during activation. ISWI and CHD families space nucleosomes setting promoter architecture precisely. Remodeler mutations characterize developmental disorders and cancers through misregulated accessibility. ATAC-seq assays accessibility genome-wide nominating regulatory elements functionally. Students should integrate accessibility with expression changes before assigning enhancer activity.
+
+DNA methylation establishes stable silencing patterns maintained through replication by DNMT1 maintenance enzymes. De novo methyltransferases establish patterns during development under sequence-specific guidance. Methyl-CpG binding proteins recruit repressive complexes interpreting methylation signals. Demethylation through TET oxidation initiates active erasure pathways dynamically. Imprinting control regions preserve parent-of-origin methylation through fertilization reprogramming exceptions. Students should distinguish methylation causality from correlative marker status experimentally.
+
+Three-dimensional genome organization compartmentalizes chromosomes into loops, domains, and compartments. CTCF binding insulates topologically associating domains constraining enhancer-promoter contacts. Cohesin loop extrusion creates domain structures dynamic through cell cycles. Hi-C mapping reveals contact frequencies organizing nuclear architecture globally. Structural variants disrupting boundaries rewire enhancer contacts causing pathogenic misexpression. Students should interpret contact maps jointly with inscription and expression data.
+
+Epigenetic inheritance transmits states through mitosis robustly and meiosis exceptionally. Paramutation phenomena in plants demonstrate transgenerational epigenetic inheritance mechanisms. Mammalian reprogramming erases most marks resetting totipotency each generation developmentally. Environmental exposures perturb epigenetic states with potential intergenerational consequences debated. Students should demand mechanistic evidence before claiming transgenerational epigenetic inheritance in mammals. Mitotic stability alone does not imply germline transmission.
+
+For practice, students should integrate ATAC-seq, ChIP-seq, and RNA-seq data for a differentiation time course. They should identify enhancers gaining accessibility preceding target gene activation temporally. They should then test candidate enhancers by CRISPR interference perturbation experimentally. Discussion should address correlation-versus-causation limits of integrative genomics. That exercise teaches epigenomic inference responsibly.
+
+Students should also study epigenetic drugs targeting chromatin regulators in cancer therapeutics during translational reading. Histone deacetylase inhibitors and EZH2 inhibitors entered clinical practice for selected malignancies. Bromodomain inhibitors remain investigational with resistance mechanisms emerging. Biomarker stratification by chromatin states guides patient selection increasingly. Students should evaluate epigenetic therapies by durability beyond initial responses. Resistance through bypass signaling limits single-agent epigenetic strategies.
+
+Students should also examine single-cell epigenomics resolving chromatin heterogeneity within populations during advanced methods study. Single-cell ATAC profiles sparse accessible sites requiring aggregation strategies. Joint single-cell RNA and ATAC assays link states within individual cells directly. Memory and lineage priming appear as accessible-but-silent regulatory elements. Students should interpret priming as developmental potential rather than current activity.
+
+Students should also study chromatin fiber folding beyond nucleosome arrays during advanced structural reading. Forty-nanometer fiber models remain debated against disordered nucleosome organizations in vivo. Cryo-electron tomography now visualizes native chromatin textures at nanometer scales directly. Students should interpret fiber models against in situ imaging evidence cautiously. Higher-order folding constraints complement loop-domain organization functionally.
+
+
+Students should also explore chromatin accessibility dynamics during replication stress and repair during genome maintenance study. Remodelers expose damaged sites facilitating repair factor access transiently. Histone chaperones restore chromatin behind replication forks maintaining epigenetic states. Students should connect accessibility changes to repair pathway choices mechanistically. Genome maintenance integrates chromatin dynamics beyond transcriptional regulation.
+
+
+## Key ideas
+- Histone modifications tune accessibility through writer, eraser, and reader proteins acting combinatorially on chromatin states.
+- ATP-dependent remodelers position nucleosomes controlling regulatory access assayed genome-wide by accessibility profiling methods.
+- DNA methylation patterns established de novo and maintained faithfully encode stable silencing erased selectively by oxidation pathways.
+- Three-dimensional organization through loops, domains, and compartments constrains enhancer-promoter contacts functionally.
+- Epigenetic inheritance, therapeutics, and single-cell multi-omics extend chromatin biology toward medicine and lineage mechanisms.

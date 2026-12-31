@@ -1,0 +1,24 @@
+# Implicit and Inverse Function Theorems
+
+When a smooth equation $F(x, y) = 0$ has nonzero partial derivative in $y$, solutions locally form a function $y = g(x)$. Multivariable inverse function theorem: $C^1$ maps with invertible Jacobian are local diffeomorphisms. These are the workhorses converting equations into functions throughout analysis, geometry, and economics. This lesson proves them by contraction mapping.
+
+Inverse function theorem: $F : U \subseteq \mathbb{R}^n \to \mathbb{R}^n$ continuously differentiable with $DF(x_0)$ invertible implies $F$ is a local diffeomorphism near $x_0$: neighborhoods $U_0, V_0$ with $F : U_0 \to V_0$ bijective and smooth inverse. Proof rewrites $F(x) = 0$... fixed point form: set $G(x) = x - DF(x_0)^{-1} F(x)$; $DG(x_0) = 0$ so $G$ is a contraction nearby, Banach fixed point gives unique zero of $F - y$ for $y$ near $F(x_0)$, varying $y$ gives the inverse; differentiability of inverse by implicit differentiation. Global injectivity fails generally — $e^x$ on $\mathbb{C}$ style covering phenomena have real analogues with properness criteria rescuing global results (Hadamard).
+
+Implicit function theorem: $F(x, y) = 0$ with $F : \mathbb{R}^n \times \mathbb{R}^m \to \mathbb{R}^m$, $D_y F$ invertible at a zero, gives locally $y = g(x)$ smooth solving $F(x, g(x)) = 0$, derivative $Dg = -[D_y F]^{-1} D_x F$. Level sets of smooth functions are manifolds where gradients don't vanish — regular value theorem: preimages $F^{-1}(0)$ are submanifolds of codimension $m$ near regular points, Sard guaranteeing most values regular. Lagrange multipliers in optimization are this theorem applied to constraint gradients: extrema occur where gradient is a combination of constraint gradients because the feasible set is locally a graph.
+
+Applications saturate practice: defining functions from equations in thermodynamics (state surfaces), solvability of nonlinear PDE boundary systems, bifurcation diagrams where invertibility fails and branches cross, comparative statics in economics (implicit differentiation of equilibrium conditions). The contraction proof structure — linearize, invert the derivative, iterate — recurs in Newton methods from the numerical module, differentiable programming, and normal form theory in dynamics.
+
+Quantitative forms matter in applications: Newton-Kantorovich theorems give explicit radii of uniqueness from Lipschitz constants of derivatives, semi-local convergence replacing pointwise hypotheses with checkable bounds — the numerical module's Newton globalization made rigorous. Inverse function theorem with $C^1$ regularity promoting to $C^k$ and analytic versions serves differential geometry's chart transitions: manifolds are defined so transition maps satisfy exactly these hypotheses. Sard's theorem itself is proved from quantitative Taylor estimates in this family.
+
+Constrained optimization is implicit differentiation industrialized: Lagrange multipliers, KKT conditions for inequalities, envelope theorems differentiating value functions without differentiating optimizers — $dV/dp = \partial \mathcal{L} / \partial p$ at optima by implicit differentiation through first-order conditions. Sensitivity analysis in engineering and comparative statics in economics are the same computation. Bifurcation theory begins exactly where invertibility fails: folds and branches are implicit function theorem boundaries, normal forms describing what replaces graphs at singular points.
+
+Regularity questions close the lesson: $C^k$ hypotheses propagate to solutions with same $k$, analytic hypotheses to analytic solutions by majorant series. Nonsmooth versions — Lipschitz implicit functions, Clarke generalized Jacobians in nonsmooth optimization — extend reach to max-type equations and variational inequalities, contraction proofs surviving with Lipschitz estimates in place of derivative invertibility.
+
+For practice, students should prove the one-dimensional inverse theorem shape via monotonicity from nonzero derivative, then outline the contraction proof in $\mathbb{R}^n$. They should apply the implicit theorem to $x^2 + y^2 = 1$ near $(1, 0)$... choosing partial derivative nonzero, solving $y = \sqrt{1 - x^2}$ locally and computing $dy/dx$ by implicit differentiation. Finally, they should derive Lagrange conditions for maximizing $f$ subject to $g = c$ from the implicit function description of the constraint curve.
+
+## Key ideas
+- Inverse theorem: invertible Jacobian gives local diffeomorphisms, proved by contraction.
+- Implicit theorem: nonzero partials solve equations for functions locally; derivatives by implicit differentiation.
+- Regular values give smooth level-set manifolds; Sard says most values are regular.
+- Lagrange multipliers are implicit functions in optimization dress.
+- Linearize-invert-iterate is the universal proof pattern, shared with Newton methods.

@@ -1,0 +1,22 @@
+# Weak Topologies and Weak Convergence
+
+Norm topologies on infinite-dimensional spaces are often too strong for compactness arguments: bounded sequences need not have norm-convergent subsequences. Weak topologies repair this. The weak topology on a Banach space $X$ is the coarsest making all dual functionals continuous; the weak-star topology on $X^*$ is induced by elements of $X$. This lesson develops weak convergence, the Banach-Alaoglu theorem, and reflexivity consequences.
+
+A sequence $x_n$ converges weakly to $x$, written $x_n \rightharpoonup x$, when $f(x_n) \to f(x)$ for every continuous linear functional $f$. Weak limits respect linear combinations and bounded operators. Norm convergence implies weak convergence, not conversely: the standard basis sequence in $\ell^2$ converges weakly to zero since coordinates tend to zero and Bessel controls tails. Uniform boundedness says weakly convergent sequences are norm bounded — the dual pairing makes this a one-line application of uniform boundedness in the bidual. Weak convergence is not sequential-continuous enough for all purposes; nets repair the gaps, and on separable spaces bounded sets in duals are weak-star metrizable, so sequences suffice there.
+
+Banach-Alaoglu states that the closed unit ball of $X^*$ is weak-star compact. The proof embeds it in a product of disks $\prod_{\| x \| \leq 1} [-1, 1]$ over the unit ball of $X$, compact by Tychonoff, and shows the image closes to the dual ball using linearity and Hahn-Banach separation. Consequences: every bounded sequence in a dual has a weak-star convergent subnet; extremal points, Krein-Milman, and Choquet theory live on these compact convex sets. Applied analysis uses Alaoglu for existence of weak-star limits of approximating functionals and measures.
+
+Reflexive spaces are where weak and weak-star coincide usefully. In reflexive Banach spaces, bounded sequences have weakly convergent subsequences (Eberlein-Smulian), unit balls are weakly compact — the variational method's license: minimizing sequences for coercive functionals have weakly convergent subsequences, and lower semicontinuity passes to limits. Hilbert spaces and $\ell^p$ for $1 < p < \infty$ are reflexive; $C([0,1])$ and $\ell^1$ are not, and $L^1$ minimizing sequences characteristically escape to measures, the founding observation of Young measures and gradient-flow compactness theory in the calculus of variations.
+
+Weak operator and strong operator topologies on $\mathcal{L}(X)$ interpolate: strong convergence requires $T_n x \to Tx$ for each $x$; weak operator convergence requires $\langle T_n x, y \rangle \to \langle Tx, y \rangle$ for all $x, y$. Unit balls are compact in the weak operator topology on Hilbert space by similar product arguments, underpinning von Neumann algebras. Mackey topologies, locally convex refinements between weak and norm, govern duality pairings where continuity of derivatives matters, as in distribution theory.
+
+Weak convergence interacts with convexity through Mazur's theorem: if $x_n ightharpoonup x$ weakly, some convex combinations of tail terms converge to $x$ in norm. Convexity thus bridges weak and strong sequential phenomena — the reason convex variational problems have minimizers where nonconvex ones fail. Majorization and Cesaro means are finite-dimensional shadows: averaging improves convergence. Weak lower semicontinuity of convex norm-continuous functionals follows: convex sets are weakly closed, since closed convex sets equal their weak closures by separation. These two facts, Mazur and convex weak-closedness, are the working pair for existence theory.
+
+For practice, students should prove the unit basis sequence $e_n$ in $\ell^2$ converges weakly to zero but $\| e_n \| = 1$ for all $n$, so no subsequence converges in norm. They should deduce from uniform boundedness that weakly convergent sequences are bounded. Finally, they should outline Banach-Alaoglu for $\ell^\infty = (\ell^1)^*$ identifying weak-star convergence with coordinatewise convergence on bounded sets.
+
+## Key ideas
+- Weak topology: continuous functionals are the coordinates; weak convergence is pointwise convergence on the dual.
+- Weakly convergent sequences are norm bounded, by uniform boundedness.
+- Banach-Alaoglu: dual unit balls are weak-star compact.
+- Reflexive spaces have weakly compact unit balls and weakly convergent subsequences of bounded sequences.
+- Weak operator topologies underpin von Neumann algebras and variational compactness arguments.

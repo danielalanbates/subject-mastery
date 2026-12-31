@@ -1,0 +1,30 @@
+# Strategic Costing and Value Chains
+
+Strategic costing value chains analyze costs activities competitors customers suppliers positioning advantage choices. Students should define strategic cost management SCM Shank Govindarajan value chain analysis. Graduate strategic costing should master Porter value chains five forces competitive advantage cost leadership differentiation. Costing lessons should connect activity based costing ABC activity cost drivers linkages. Chains should be analyzed through cost drivers structural execution scale learning experience capacity utilization linkages.
+
+Strategic cost management Shank Govindarajan combining value chain positioning cost drivers strategic choices. Students should map firm value chains inbound operations outbound marketing service support activities margins. Students should extend industry value chains suppliers channels customers competitors alliances networks. Graduate strategists should master value chain maps linkages margins. Costing lessons should close firm chains before positioning paragraphs treat Porter following five following forces following cost following leadership following differentiation following following contexts following themes following module following sequence following strategic following cost following management following.
+
+Value chain positioning Porter generic strategies cost leadership differentiation focus. Students should relate cost positions price quality features reliability delivery brand. Students should analyze five forces industry rivalry buyer supplier power substitutes entrants. Graduate competitive strategists should master positioning five forces tradeoffs. Chains lessons students should close positioning before drivers paragraphs treat structural following execution following drivers following scale following learning following experience following capacity following utilization following following contexts following themes following module following sequence following target following costing following life following cycle following next lesson themes following sequence following.
+
+Cost drivers structural scale scope experience technology complexity. Students should manage execution drivers workforce involvement total quality assurance capacity utilization plant layout product design linkages across activities. Students should exploit linkages coordinating activities suppliers customers reduce costs increase differentiation. Graduate cost managers should master driver categories linkages executions. Costing lessons students should close drivers before ABC paragraphs treat activity following based following costing following drivers following pools following following contexts following themes following module following sequence following.
+
+Activity based costing ABC activity cost pools drivers transactions duration intensity product customer costs. Students should trace resources activities products services customers profitability distortions traditional volume overhead. Students should align ABC strategic value chain activities improvements. Graduate ABC analysts should master pools drivers traces profitability. Strategic costing thus chains positions drivers activities competitive advantage firms students map manage.
+
+Students should also benchmark activity costs against competitors. Gap analysis reveals where structure or execution lags. Benchmarks should compare like activities, not just total overhead. Capability differences often explain persistent cost gaps.
+
+Managers should also make or buy activities strategically. Outsourcing shifts costs but can weaken control and learning. Supplier linkages affect quality, speed, and innovation. Total chain costs should guide sourcing decisions.
+
+Designers should also cost quality failures across activities. Scrap, rework, and warranty costs belong to originating processes. Value chain maps expose hidden downstream burdens. Prevention investments often beat inspection spending.
+
+For practice, students should map firm industry value chains inbound operations outbound marketing service supports suppliers channels customers competitors margins. They should position Porter cost leadership differentiation focus five forces rivalry powers substitutes entrants. They should then analyze structural execution drivers scale scopes experiences technologies complexities linkages utilizations. Discussion should address ABC pools drivers transactions durations intensities distortions profitability customers products. That exercise teaches strategic costing value chains analysis hands-on.
+
+Students should also study linkages through coordinating activities suppliers customers costs differentiations. Students should benchmark competitors activities capabilities gaps structures executions. Make buy outsourcing controls learnings innovations sourcing decisions. Graduate strategic cost managers should use chain driver frameworks. Costing lessons students should practice value chain maps driver analyses.
+
+Students should also examine target costing life cycle next lesson following themes following sequence following strategic cost management following. Students should assess quality failures scrap rework warranties prevention inspections. Competitive advantage positions prices qualities features deliveries. Graduate strategists should master strategic costing. Chains thus activities competitive systems students optimize.
+
+## Key ideas
+- Shank Govindarajan SCM firm industry value chains activities suppliers channels customers competitors margins maps.
+- Porter cost leadership differentiation focus five forces rivalry buyer supplier substitutes entrants positioning.
+- Structural drivers scale scope experience technology complexity execution drivers quality involvement utilization linkages.
+- ABC cost pools drivers transactions durations intensities products customers traditional overhead distortions profitability.
+- Benchmark gaps capabilities make buy sourcing quality failures prevention chain costs competitive advantage.

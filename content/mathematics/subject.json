@@ -847,7 +847,7 @@
       "id": "m91-masters-level",
       "title": "Master's Level",
       "level": "masters",
-      "status": "planned",
+      "status": "available",
       "summary": "Mathematics at the level of the core and common elective courses of a master's degree.",
       "modules": [
         {
@@ -1039,6 +1039,1143 @@
               "id": "l05-dual-spaces-and-weak-topologies",
               "title": "Dual Spaces and Weak Topologies",
               "summary": "Learners will analyze continuous dual spaces, weak convergence, and weak star topologies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m92-masters-deepening",
+      "title": "Master's Deepening",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Mathematics at master's depth: survey topics expanded into full lesson sequences with proofs, computations, and notation.",
+      "modules": [
+        {
+          "id": "m01-measure-theory-deepening",
+          "title": "Measure Theory Deepening",
+          "summary": "Lebesgue measure and integration rebuilt at full depth, from sigma-algebras to Lp spaces and Fubini.",
+          "lessons": [
+            {
+              "id": "l01-sigma-algebras-and-measurable-spaces",
+              "title": "Sigma-Algebras and Measurable Spaces",
+              "summary": "Learners will define sigma-algebras and measurable spaces and explain why countable closure is the right axiom."
+            },
+            {
+              "id": "l02-outer-measure-and-measurable-sets",
+              "title": "Outer Measure and Measurable Sets",
+              "summary": "Learners will construct Lebesgue outer measure from interval covers and apply Carathéodory's measurability criterion."
+            },
+            {
+              "id": "l03-measurable-functions-simple-approximation",
+              "title": "Measurable Functions and Simple Approximation",
+              "summary": "Learners will test measurability of functions and approximate nonnegative measurable functions by simple functions."
+            },
+            {
+              "id": "l04-the-lebesgue-integral-construction",
+              "title": "The Lebesgue Integral Construction",
+              "summary": "Learners will build the Lebesgue integral from simple functions through nonnegative to signed integrable functions."
+            },
+            {
+              "id": "l05-monotone-fatou-and-dominated-convergence",
+              "title": "Monotone, Fatou, and Dominated Convergence",
+              "summary": "Learners will prove and apply the three convergence theorems for the Lebesgue integral."
+            },
+            {
+              "id": "l06-riemann-versus-lebesgue",
+              "title": "Riemann Versus Lebesgue",
+              "summary": "Learners will compare the Riemann and Lebesgue integrals through the Lebesgue criterion and the Dirichlet function."
+            },
+            {
+              "id": "l07-lp-spaces-holder-and-minkowski",
+              "title": "Lp Spaces, Hölder, and Minkowski",
+              "summary": "Learners will define Lp norms and prove Hölder, Minkowski, and completeness of Lp spaces."
+            },
+            {
+              "id": "l08-change-of-variables-and-fubini",
+              "title": "Change of Variables and Fubini",
+              "summary": "Learners will transform integrals by Jacobians and iterate integrals over product spaces under Tonelli and Fubini."
+            }
+          ]
+        },
+        {
+          "id": "m02-advanced-real-analysis-deepening",
+          "title": "Advanced Real Analysis Deepening",
+          "summary": "Real analysis rebuilt at full depth: completeness, continuity, Riemann integration, and uniform convergence.",
+          "lessons": [
+            {
+              "id": "l01-completeness-suprema-and-cauchy-sequences",
+              "title": "Completeness, Suprema, and Cauchy Sequences",
+              "summary": "Learners will build real analysis on completeness: suprema, Cauchy sequences, and equivalent convergence criteria."
+            },
+            {
+              "id": "l02-limits-and-continuity",
+              "title": "Limits and Continuity",
+              "summary": "Learners will define continuity in epsilon-delta and sequential forms and apply the extreme value theorem."
+            },
+            {
+              "id": "l03-uniform-continuity-and-compactness",
+              "title": "Uniform Continuity and Compactness",
+              "summary": "Learners will distinguish uniform from pointwise continuity, prove Heine-Cantor, and use compactness and uniform limits."
+            },
+            {
+              "id": "l04-derivatives-and-the-mean-value-theorem",
+              "title": "Derivatives and the Mean Value Theorem",
+              "summary": "Learners will compute derivatives by the limit definition and rules, and prove and apply the mean value theorem."
+            },
+            {
+              "id": "l05-the-riemann-integral",
+              "title": "The Riemann Integral",
+              "summary": "Learners will construct the Riemann integral from partitions and characterize integrability by the Lebesgue criterion."
+            },
+            {
+              "id": "l06-fundamental-theorem-of-calculus",
+              "title": "The Fundamental Theorem of Calculus",
+              "summary": "Learners will prove both parts of the fundamental theorem and derive substitution and integration by parts."
+            },
+            {
+              "id": "l07-uniform-convergence-and-series-of-functions",
+              "title": "Uniform Convergence and Series of Functions",
+              "summary": "Learners will prove preservation theorems for uniform convergence and apply the M-test and power series theory."
+            },
+            {
+              "id": "l08-improper-integrals-and-convergence-tests",
+              "title": "Improper Integrals and Convergence Tests",
+              "summary": "Learners will define improper integrals and decide convergence with comparison, p-integral, and Dirichlet tests."
+            }
+          ]
+        },
+        {
+          "id": "m03-complex-analysis-deepening",
+          "title": "Complex Analysis Deepening",
+          "summary": "Complex analysis at full depth: holomorphic functions, contour integrals, residues, and conformal maps.",
+          "lessons": [
+            {
+              "id": "l01-complex-numbers-and-elementary-functions",
+              "title": "Complex Numbers and Elementary Functions",
+              "summary": "Learners will extend exponentials, trigonometry, and logarithms to the complex plane and handle branches."
+            },
+            {
+              "id": "l02-holomorphic-functions-and-cauchy-riemann",
+              "title": "Holomorphic Functions and Cauchy-Riemann Equations",
+              "summary": "Learners will characterize complex differentiability by the Cauchy-Riemann equations and classify singularities."
+            },
+            {
+              "id": "l03-contour-integrals-and-cauchy-theorem",
+              "title": "Contour Integrals and Cauchy's Theorem",
+              "summary": "Learners will integrate along contours and prove path independence from Cauchy's theorem."
+            },
+            {
+              "id": "l04-cauchy-integral-formula",
+              "title": "The Cauchy Integral Formula",
+              "summary": "Learners will derive analyticity, maximum modulus, and Liouville's theorem from the integral formula."
+            },
+            {
+              "id": "l05-power-series-and-laurent-expansions",
+              "title": "Power Series and Laurent Expansions",
+              "summary": "Learners will expand holomorphic functions in Taylor and Laurent series and read singularities from principal parts."
+            },
+            {
+              "id": "l06-residues-and-residue-theorem",
+              "title": "Residues and the Residue Theorem",
+              "summary": "Learners will evaluate contour and real integrals by residues, including keyhole contours."
+            },
+            {
+              "id": "l07-mobius-transformations-and-conformal-maps",
+              "title": "Mobius Transformations and Conformal Maps",
+              "summary": "Learners will use Mobius transformations and the Riemann mapping theorem to transplant boundary problems."
+            },
+            {
+              "id": "l08-harmonic-functions-and-schwarz-lemma",
+              "title": "Harmonic Functions and the Schwarz Lemma",
+              "summary": "Learners will solve Laplace's equation via holomorphic functions and prove the Schwarz lemma."
+            }
+          ]
+        },
+        {
+          "id": "m04-advanced-abstract-algebra-deepening",
+          "title": "Advanced Abstract Algebra Deepening",
+          "summary": "Abstract algebra at full depth: groups, rings, fields, and Galois theory.",
+          "lessons": [
+            {
+              "id": "l01-groups-and-examples",
+              "title": "Groups and Examples",
+              "summary": "Learners will master group axioms through symmetric, dihedral, cyclic, and matrix examples."
+            },
+            {
+              "id": "l02-subgroups-cosets-and-lagrange",
+              "title": "Subgroups, Cosets, and Lagrange's Theorem",
+              "summary": "Learners will partition groups into cosets, prove Lagrange's theorem, and count with orbit-stabilizer and Burnside."
+            },
+            {
+              "id": "l03-homomorphisms-and-isomorphism-theorems",
+              "title": "Homomorphisms and the Isomorphism Theorems",
+              "summary": "Learners will use kernels, images, and the three isomorphism theorems to relate groups and quotients."
+            },
+            {
+              "id": "l04-quotient-groups",
+              "title": "Quotient Groups",
+              "summary": "Learners will form quotient groups by normal subgroups, meet simple groups, and stack extensions."
+            },
+            {
+              "id": "l05-rings-and-ideals",
+              "title": "Rings and Ideals",
+              "summary": "Learners will develop rings, ideals, quotient rings, and unique factorization in Z and F[x]."
+            },
+            {
+              "id": "l06-field-extensions",
+              "title": "Field Extensions",
+              "summary": "Learners will adjoin roots, compute extension degrees by the tower law, and build splitting fields."
+            },
+            {
+              "id": "l07-galois-theory-foundations",
+              "title": "Galois Theory: Foundations",
+              "summary": "Learners will establish the Galois correspondence between subgroups and intermediate fields."
+            },
+            {
+              "id": "l08-galois-theory-applications",
+              "title": "Galois Theory: Applications",
+              "summary": "Learners will decide constructibility, regular polygons, and radical solvability by Galois groups."
+            }
+          ]
+        },
+        {
+          "id": "m05-general-topology-deepening",
+          "title": "General Topology Deepening",
+          "summary": "General topology at full depth: bases, products, continuity, connectedness, compactness, and homotopy.",
+          "lessons": [
+            {
+              "id": "l01-topological-spaces-and-open-sets",
+              "title": "Topological Spaces and Open Sets",
+              "summary": "Learners will axiomatize openness, build interiors and closures, and grade spaces by separation axioms."
+            },
+            {
+              "id": "l02-bases-product-and-countability",
+              "title": "Bases, Products, and Countability",
+              "summary": "Learners will specify topologies by bases and subbases, form product and quotient topologies, and use countability properties."
+            },
+            {
+              "id": "l03-continuity-and-homeomorphisms",
+              "title": "Continuity and Homeomorphisms",
+              "summary": "Learners will characterize continuity by preimages and closures, and distinguish homeomorphisms from continuous bijections."
+            },
+            {
+              "id": "l04-connectedness",
+              "title": "Connectedness",
+              "summary": "Learners will separate connectedness from path-connectedness and apply connectedness to intermediate value arguments."
+            },
+            {
+              "id": "l05-compactness",
+              "title": "Compactness",
+              "summary": "Learners will prove finite-subcover compactness results and derive boundedness, attainment, and uniform continuity."
+            },
+            {
+              "id": "l06-complete-metric-spaces-and-baire-category",
+              "title": "Complete Metric Spaces and Baire Category",
+              "summary": "Learners will complete metric spaces and apply Baire category to genericity and existence proofs."
+            },
+            {
+              "id": "l07-separation-and-metrization",
+              "title": "Separation Axioms and Metrization",
+              "summary": "Learners will climb the separation ladder, prove Urysohn's lemma ideas, and apply metrization theorems."
+            },
+            {
+              "id": "l08-homotopy-and-fundamental-group",
+              "title": "Homotopy and the Fundamental Group",
+              "summary": "Learners will deform maps, compute fundamental groups of circles and spheres, and lift maps to coverings."
+            }
+          ]
+        },
+        {
+          "id": "m06-functional-analysis-deepening",
+          "title": "Functional Analysis Deepening",
+          "summary": "Functional analysis at full depth: Banach and Hilbert spaces, operators, spectral theory, and weak topologies.",
+          "lessons": [
+            {
+              "id": "l01-normed-and-banach-spaces",
+              "title": "Normed and Banach Spaces",
+              "summary": "Learners will build normed spaces, operator norms, duals, and the standing Banach examples."
+            },
+            {
+              "id": "l02-inner-product-and-hilbert-spaces",
+              "title": "Inner Product and Hilbert Spaces",
+              "summary": "Learners will use orthogonal projection, orthonormal bases, and Riesz representation in Hilbert spaces."
+            },
+            {
+              "id": "l03-bounded-operators-and-adjoints",
+              "title": "Bounded Operators and Adjoints",
+              "summary": "Learners will compose bounded operators, form adjoints, and meet spectrum and compact operator theory."
+            },
+            {
+              "id": "l04-hahn-banach-theorem",
+              "title": "The Hahn-Banach Theorem",
+              "summary": "Learners will extend dominated functionals and separate convex sets by continuous linear functionals."
+            },
+            {
+              "id": "l05-baire-consequences-uniform-boundedness",
+              "title": "Baire Consequences: Uniform Boundedness and Open Mapping",
+              "summary": "Learners will apply Baire category to uniform boundedness, open mapping, and closed graph theorems."
+            },
+            {
+              "id": "l06-spectral-theorem-self-adjoint",
+              "title": "Spectral Theory for Self-Adjoint Operators",
+              "summary": "Learners will build the functional calculus and diagonalize self-adjoint and compact operators."
+            },
+            {
+              "id": "l07-weak-topologies",
+              "title": "Weak Topologies and Weak Convergence",
+              "summary": "Learners will converge weakly, compactify dual balls by Banach-Alaoglu, and use reflexivity."
+            },
+            {
+              "id": "l08-fourier-transform-on-hilbert-space",
+              "title": "The Fourier Transform on Hilbert Space",
+              "summary": "Learners will extend the Fourier transform to a unitary on L2 and solve equations by multipliers."
+            }
+          ]
+        },
+        {
+          "id": "m07-probability-theory-deepening",
+          "title": "Probability Theory Deepening",
+          "summary": "Probability at full depth: sample spaces, limit theorems, martingales, Markov chains, and Brownian motion.",
+          "lessons": [
+            {
+              "id": "l01-probability-spaces-and-random-variables",
+              "title": "Probability Spaces and Random Variables",
+              "summary": "Learners will build probability from Kolmogorov axioms and push measures forward to laws of random variables."
+            },
+            {
+              "id": "l02-expectation-variance-and-independence",
+              "title": "Expectation, Variance, and Independence",
+              "summary": "Learners will compute expectations, covariances, and conditional expectations and use generating functions."
+            },
+            {
+              "id": "l03-laws-of-large-numbers",
+              "title": "Laws of Large Numbers",
+              "summary": "Learners will distinguish modes of convergence and prove weak and strong laws of large numbers."
+            },
+            {
+              "id": "l04-central-limit-theorem",
+              "title": "The Central Limit Theorem",
+              "summary": "Learners will prove Gaussian limits by characteristic functions and quantify errors by Berry-Esseen and Edgeworth."
+            },
+            {
+              "id": "l05-martingales",
+              "title": "Martingales",
+              "summary": "Learners will use Doob convergence, decomposition, and optional stopping for fair processes."
+            },
+            {
+              "id": "l06-markov-chains",
+              "title": "Markov Chains",
+              "summary": "Learners will classify states, find stationary distributions, and apply the ergodic theorem and reversibility."
+            },
+            {
+              "id": "l07-brownian-motion",
+              "title": "Brownian Motion",
+              "summary": "Learners will construct Wiener processes, apply reflection and quadratic variation, and meet Ito calculus."
+            },
+            {
+              "id": "l08-poisson-processes-and-renewal-theory",
+              "title": "Poisson Processes and Renewal Theory",
+              "summary": "Learners will build Poisson processes from exponential clocks and solve renewal reward asymptotics."
+            }
+          ]
+        },
+        {
+          "id": "m08-mathematical-statistics-deepening",
+          "title": "Mathematical Statistics Deepening",
+          "summary": "Mathematical statistics at full depth: estimation, likelihood, Bayes, testing, regression, and nonparametric inference.",
+          "lessons": [
+            {
+              "id": "l01-sampling-and-point-estimation",
+              "title": "Sampling and Point Estimation",
+              "summary": "Learners will grade estimators by bias, variance, MSE, and consistency under random sampling."
+            },
+            {
+              "id": "l02-maximum-likelihood",
+              "title": "Maximum Likelihood Estimation",
+              "summary": "Learners will compute MLEs, apply invariance and Fisher information, and use asymptotic normality."
+            },
+            {
+              "id": "l03-bayesian-inference",
+              "title": "Bayesian Inference",
+              "summary": "Learners will update priors to posteriors with conjugate families and compute by MCMC."
+            },
+            {
+              "id": "l04-hypothesis-testing",
+              "title": "Hypothesis Testing",
+              "summary": "Learners will construct Neyman-Pearson and GLRT tests, read p-values, and plan power."
+            },
+            {
+              "id": "l05-confidence-intervals",
+              "title": "Confidence Intervals and Coverage",
+              "summary": "Learners will invert pivots for exact intervals and interpret coverage honestly."
+            },
+            {
+              "id": "l06-linear-regression",
+              "title": "Linear Regression",
+              "summary": "Learners will prove Gauss-Markov, fit OLS and GLMs, and repair assumption failures."
+            },
+            {
+              "id": "l07-nonparametric-inference",
+              "title": "Nonparametric Inference",
+              "summary": "Learners will use rank tests, KS statistics, and kernel estimation without distributional assumptions."
+            },
+            {
+              "id": "l08-sufficiency-and-exponential-families",
+              "title": "Sufficiency, Completeness, and Exponential Families",
+              "summary": "Learners will factorize densities, condition on sufficient statistics, and obtain UMVUEs via Lehmann-Scheffe."
+            }
+          ]
+        },
+        {
+          "id": "m09-differential-equations-deepening",
+          "title": "Differential Equations Deepening",
+          "summary": "Differential equations at full depth: existence theory, linear systems, stability, transforms, phase plane, and PDEs.",
+          "lessons": [
+            {
+              "id": "l01-first-order-equations",
+              "title": "First-Order Differential Equations",
+              "summary": "Learners will solve separable, linear, and exact equations and read direction fields."
+            },
+            {
+              "id": "l02-existence-uniqueness-and-gronwall",
+              "title": "Existence, Uniqueness, and Gronwall's Inequality",
+              "summary": "Learners will apply Picard-Lindelof theory and Gronwall bounds to initial value problems."
+            },
+            {
+              "id": "l03-linear-systems-and-matrix-exponential",
+              "title": "Linear Systems and the Matrix Exponential",
+              "summary": "Learners will propagate linear systems by eigendecomposition and variation of parameters."
+            },
+            {
+              "id": "l04-stability-and-lyapunov-theory",
+              "title": "Stability and Lyapunov Theory",
+              "summary": "Learners will certify stability by linearization, Lyapunov functions, and bifurcation analysis."
+            },
+            {
+              "id": "l05-second-order-linear-equations",
+              "title": "Second-Order Linear Equations",
+              "summary": "Learners will solve constant-coefficient equations by characteristic roots and treat resonance."
+            },
+            {
+              "id": "l06-laplace-transform-methods",
+              "title": "Laplace Transform Methods",
+              "summary": "Learners will transform, solve, and invert linear equations with impulses by Laplace methods."
+            },
+            {
+              "id": "l07-phase-plane-and-limit-cycles",
+              "title": "Phase Plane Analysis and Limit Cycles",
+              "summary": "Learners will draw phase portraits, find limit cycles, and apply Poincare-Bendixson theory."
+            },
+            {
+              "id": "l08-partial-differential-equations-introduction",
+              "title": "Partial Differential Equations: Heat, Wave, and Laplace",
+              "summary": "Learners will solve heat, wave, and Laplace equations by separation of variables."
+            }
+          ]
+        },
+        {
+          "id": "m10-numerical-analysis-deepening",
+          "title": "Numerical Analysis Deepening",
+          "summary": "Numerical analysis at full depth: conditioning, interpolation, quadrature, solvers, and eigenvalue algorithms.",
+          "lessons": [
+            {
+              "id": "l01-floating-point-and-error-analysis",
+              "title": "Floating-Point Arithmetic and Error Analysis",
+              "summary": "Learners will model rounding, condition numbers, and backward stability in floating point."
+            },
+            {
+              "id": "l02-interpolation-and-splines",
+              "title": "Interpolation and Splines",
+              "summary": "Learners will interpolate by Lagrange, Newton, Chebyshev, and spline methods with error bounds."
+            },
+            {
+              "id": "l03-numerical-quadrature",
+              "title": "Numerical Quadrature",
+              "summary": "Learners will integrate by Newton-Cotes, Gaussian, adaptive, and tanh-sinh rules with error control."
+            },
+            {
+              "id": "l04-linear-systems-solvers",
+              "title": "Solving Linear Systems",
+              "summary": "Learners will factor and iterate linear systems with pivoting, QR, Cholesky, and Krylov methods."
+            },
+            {
+              "id": "l05-nonlinear-equations",
+              "title": "Solving Nonlinear Equations",
+              "summary": "Learners will find roots by bisection, secant, Newton, and fixed-point iteration with globalization."
+            },
+            {
+              "id": "l06-ode-numerical-methods",
+              "title": "Numerical Methods for Ordinary Differential Equations",
+              "summary": "Learners will step ODEs by Runge-Kutta and implicit methods with stability regions and adaptivity."
+            },
+            {
+              "id": "l07-approximation-and-fft",
+              "title": "Approximation Theory and the FFT",
+              "summary": "Learners will approximate by orthogonal expansions and transform by Cooley-Tukey FFT algorithms."
+            },
+            {
+              "id": "l08-eigenvalue-algorithms",
+              "title": "Numerical Eigenvalue Algorithms",
+              "summary": "Learners will compute spectra by power iteration, QR, Lanczos, and shift-invert refinement."
+            }
+          ]
+        },
+        {
+          "id": "m11-advanced-linear-algebra-deepening",
+          "title": "Advanced Linear Algebra Deepening",
+          "summary": "Advanced linear algebra at full depth: operators, canonical forms, duality, tensors, and bilinear forms.",
+          "lessons": [
+            {
+              "id": "l01-vector-spaces-dimension-and-bases",
+              "title": "Vector Spaces, Dimension, and Bases",
+              "summary": "Learners will prove exchange lemmas, dimension invariance, and rank-nullity axiomatically."
+            },
+            {
+              "id": "l02-operators-and-jordan-form",
+              "title": "Linear Operators and Jordan Canonical Form",
+              "summary": "Learners will decompose operators by generalized eigenspaces into Jordan blocks."
+            },
+            {
+              "id": "l03-inner-product-spaces-and-spectral-theorem",
+              "title": "Inner Product Spaces and the Spectral Theorem",
+              "summary": "Learners will orthogonalize, project, and diagonalize self-adjoint operators in orthonormal bases."
+            },
+            {
+              "id": "l04-dual-spaces-and-tensor-products",
+              "title": "Dual Spaces and Tensor Products",
+              "summary": "Learners will dualize, transpose, wedge, and tensor spaces with universal properties."
+            },
+            {
+              "id": "l05-multilinear-algebra-and-determinants",
+              "title": "Multilinear Algebra and Determinants",
+              "summary": "Learners will characterize determinants as normalized alternating forms and use exterior algebra."
+            },
+            {
+              "id": "l06-canonical-forms-rational-and-smith",
+              "title": "Rational Canonical Form and Smith Normal Form",
+              "summary": "Learners will classify operators by invariant factors and matrices by Smith diagonalization over PIDs."
+            },
+            {
+              "id": "l07-modules-over-a-pid",
+              "title": "Modules over a PID",
+              "summary": "Learners will decompose finitely generated modules over principal ideal domains."
+            },
+            {
+              "id": "l08-bilinear-forms-and-classification",
+              "title": "Bilinear Forms and Their Classification",
+              "summary": "Learners will classify forms by signature, symplectic blocks, and Witt extension."
+            }
+          ]
+        },
+        {
+          "id": "m12-discrete-mathematics-deepening",
+          "title": "Discrete Mathematics Deepening",
+          "summary": "Discrete mathematics at full depth: logic, counting, graphs, trees, recurrences, and modular arithmetic.",
+          "lessons": [
+            {
+              "id": "l01-propositional-logic-and-proof",
+              "title": "Propositional Logic and Proof Methods",
+              "summary": "Learners will formalize connectives, truth tables, normal forms, and proof strategies."
+            },
+            {
+              "id": "l02-predicate-logic-and-induction",
+              "title": "Predicate Logic, Quantifiers, and Induction",
+              "summary": "Learners will manipulate quantifiers and prove by ordinary, strong, and structural induction."
+            },
+            {
+              "id": "l03-counting-and-binomial-coefficients",
+              "title": "Counting: Permutations, Combinations, and Generating Functions",
+              "summary": "Learners will count by principles, binomial coefficients, inclusion-exclusion, and generating functions."
+            },
+            {
+              "id": "l04-relations-and-functions",
+              "title": "Relations, Functions, and Equivalence",
+              "summary": "Learners will classify relations, partitions, orders, and cardinalities by diagonalization."
+            },
+            {
+              "id": "l05-graph-theory-basics",
+              "title": "Graph Theory Basics",
+              "summary": "Learners will traverse, color, and characterize graphs with Euler, bipartite, and planar theory."
+            },
+            {
+              "id": "l06-trees-and-spanning-trees",
+              "title": "Trees and Spanning Trees",
+              "summary": "Learners will characterize trees, compute spanning trees greedily, and count them by Kirchhoff."
+            },
+            {
+              "id": "l07-recurrences-and-generating-functions",
+              "title": "Recurrence Relations and Generating Functions",
+              "summary": "Learners will solve linear recurrences and divide-and-conquer costs by characteristic roots and master theorems."
+            },
+            {
+              "id": "l08-modular-arithmetic-and-number-theory",
+              "title": "Modular Arithmetic and Elementary Number Theory",
+              "summary": "Learners will compute with congruences, CRT, Euler's theorem, and primality testing."
+            }
+          ]
+        },
+        {
+          "id": "m13-measure-theory-advanced",
+          "title": "Measure Theory Advanced",
+          "summary": "Second-pass measure theory: Radon-Nikodym, differentiation, products and kernels, ergodic theory, and signed measures.",
+          "lessons": [
+            {
+              "id": "l01-radon-nikodym-and-absolute-continuity",
+              "title": "Radon-Nikodym and Absolute Continuity",
+              "summary": "Learners will decompose measures into absolutely continuous and singular parts and extract densities."
+            },
+            {
+              "id": "l02-differentiation-of-measures",
+              "title": "Differentiation of Measures and the Maximal Function",
+              "summary": "Learners will differentiate integrals and measures almost everywhere using Hardy-Littlewood maximal bounds."
+            },
+            {
+              "id": "l03-product-measures-and-fubini-deep",
+              "title": "Product Measures, Kernels, and Fubini in Depth",
+              "summary": "Learners will construct product measures and kernels and iterate integrals by Tonelli and Fubini."
+            },
+            {
+              "id": "l04-conditional-expectation-in-measure",
+              "title": "Conditional Expectation in Measure Form",
+              "summary": "Learners will define conditional expectation by Radon-Nikodym and use projection and tower properties."
+            },
+            {
+              "id": "l05-ergodic-theorem",
+              "title": "The Ergodic Theorem",
+              "summary": "Learners will prove Birkhoff and von Neumann ergodic theorems and characterize ergodic systems."
+            },
+            {
+              "id": "l06-integration-on-manifolds-and-coarea",
+              "title": "Integration on Manifolds and the Coarea Formula",
+              "summary": "Learners will integrate Lipschitz images and level sets by area and coarea formulas."
+            },
+            {
+              "id": "l07-signed-measures-and-hahn-decomposition",
+              "title": "Signed Measures, Hahn Decomposition, and Variation",
+              "summary": "Learners will split signed measures, form total variations, and dualize L1 functionals."
+            },
+            {
+              "id": "l08-fourier-transform-in-l1-l2",
+              "title": "The Fourier Transform in L1 and L2",
+              "summary": "Learners will prove Riemann-Lebesgue, inversion, and Plancherel for the Fourier transform."
+            }
+          ]
+        },
+        {
+          "id": "m14-real-analysis-advanced",
+          "title": "Real Analysis Advanced",
+          "summary": "Second-pass real analysis: Stieltjes integration, Fourier convergence, compactness, implicit functions, and integral theorems.",
+          "lessons": [
+            {
+              "id": "l01-riemann-stieltjes-integration",
+              "title": "Riemann-Stieltjes Integration",
+              "summary": "Learners will integrate against monotone integrators and connect to Lebesgue-Stieltjes measures."
+            },
+            {
+              "id": "l02-fourier-series-convergence",
+              "title": "Fourier Series Convergence",
+              "summary": "Learners will prove Fejer summability, Dirichlet-Jordan pointwise convergence, and L2 completeness."
+            },
+            {
+              "id": "l03-arzela-ascoli-compactness",
+              "title": "Arzela-Ascoli and Compactness in Function Spaces",
+              "summary": "Learners will characterize relative compactness by equicontinuity and apply it to existence proofs."
+            },
+            {
+              "id": "l04-implicit-and-inverse-function-theorems",
+              "title": "Implicit and Inverse Function Theorems",
+              "summary": "Learners will solve equations for functions locally by contraction and differentiate implicitly."
+            },
+            {
+              "id": "l05-multiple-integrals-and-iterated-integration",
+              "title": "Multiple Integrals and Iterated Integration",
+              "summary": "Learners will iterate multiple integrals, swap orders, and change variables with Jacobians."
+            },
+            {
+              "id": "l06-line-integrals-and-green-theorem",
+              "title": "Line Integrals and Green's Theorem",
+              "summary": "Learners will compute work and circulation integrals and convert boundaries to double integrals."
+            },
+            {
+              "id": "l07-surface-integrals-stokes-and-divergence",
+              "title": "Surface Integrals, Stokes' Theorem, and the Divergence Theorem",
+              "summary": "Learners will integrate fluxes and circulations in three dimensions via Stokes and divergence theorems."
+            },
+            {
+              "id": "l08-stone-weierstrass-and-approximation-algebras",
+              "title": "Stone-Weierstrass and Approximation Algebras",
+              "summary": "Learners will prove density of separating subalgebras and apply it to kernels and networks."
+            }
+          ]
+        },
+        {
+          "id": "m15-complex-analysis-advanced",
+          "title": "Complex Analysis Advanced",
+          "summary": "Second-pass complex analysis: analytic continuation, Riemann mapping, Picard theory, and univalent functions.",
+          "lessons": [
+            {
+              "id": "l01-analytic-continuation-and-riemann-surfaces",
+              "title": "Analytic Continuation and Riemann Surfaces",
+              "summary": "A holomorphic germ at a point — a power series with positive radius — continues along paths by overlapping disks, and monodromy around singularities can make continuation..."
+            },
+            {
+              "id": "l02-riemann-mapping-and-dirichlet-problem",
+              "title": "Riemann Mapping and the Dirichlet Problem",
+              "summary": "Every proper simply connected plane domain is conformally equivalent to the disk — Riemann's mapping theorem — and conformal maps transplant boundary value problems between..."
+            },
+            {
+              "id": "l03-harmonic-functions-advanced",
+              "title": "Harmonic Functions in Depth",
+              "summary": "Harmonic functions on plane domains are real parts of holomorphic functions locally, with global obstructions measured by periods."
+            },
+            {
+              "id": "l04-entire-functions-and-picard-theorems",
+              "title": "Entire Functions, Growth, and Picard's Theorems",
+              "summary": "Entire functions' growth at infinity governs their nature: polynomials are exactly the entire functions of polynomial growth, exponentials transcendental examples."
+            },
+            {
+              "id": "l05-mittag-leffler-and-weierstrass-products",
+              "title": "Mittag-Leffler and Weierstrass Factorization",
+              "summary": "Prescribing principal parts at poles and zeros constructively are the two great existence theorems for meromorphic and entire functions."
+            },
+            {
+              "id": "l06-gamma-and-zeta-functions",
+              "title": "The Gamma Function and Zeta Values",
+              "summary": "$\\Gamma(s) = \\int_0^\\infty t^{s - 1} e^{-t} dt$ extends factorials meromorphically, with poles at nonpositive integers and functional equations driving analytic number theory."
+            },
+            {
+              "id": "l07-conformal-maps-in-engineering",
+              "title": "Conformal Maps in Engineering",
+              "summary": "Joukowski's map turns circles into airfoil shapes and computes lift by residue circulation; Schwarz-Christoffel maps half-planes to polygons for electrostatics and fluid..."
+            },
+            {
+              "id": "l08-univalent-functions",
+              "title": "Univalent Functions and Geometric Function Theory",
+              "summary": "Univalent (injective holomorphic) functions on the disk with normalization $f(0) = 0$, $f'(0) = 1$ form class $\\mathcal{S}$: compact by Bloch-Montel, coefficients bounded,..."
+            }
+          ]
+        },
+        {
+          "id": "m16-abstract-algebra-advanced",
+          "title": "Abstract Algebra Advanced",
+          "summary": "Second-pass abstract algebra: Sylow theory, solvability, representation theory, and horizons toward class field theory.",
+          "lessons": [
+            {
+              "id": "l01-sylow-theorems",
+              "title": "Sylow Theorems in Depth",
+              "summary": "For prime $p$ dividing $|G| = p^a m$ with $p \\nmid m$, Sylow $p$-subgroups of order $p^a$ exist, are all conjugate, and number $n_p \\equiv 1 \\pmod p$ dividing $m$."
+            },
+            {
+              "id": "l02-solvable-groups-and-composition-series",
+              "title": "Solvable Groups and Composition Series",
+              "summary": "A group is solvable when its derived series reaches identity: $G \\triangleright G' \\triangleright G'' \\triangleright \\cdots \\triangleright \\{e\\}$."
+            },
+            {
+              "id": "l03-semisimple-modules-and-maschke",
+              "title": "Semisimple Modules and Maschke's Theorem",
+              "summary": "A module is semisimple when every submodule is a direct summand — equivalently every short exact sequence splits."
+            },
+            {
+              "id": "l04-representation-theory-characters",
+              "title": "Representation Theory and Characters",
+              "summary": "Characters — traces of group elements in representations — linearly encode decomposition: orthogonality relations count irreducibles and multiplicities by inner products over..."
+            },
+            {
+              "id": "l05-noetherian-rings-hilbert-basis",
+              "title": "Noetherian Rings and the Hilbert Basis Theorem",
+              "summary": "Noetherian modules satisfy ascending chain condition on submodules — finitely generated ideals — and Hilbert's basis theorem says polynomial rings over Noetherian rings are..."
+            },
+            {
+              "id": "l06-dedekind-domains",
+              "title": "Dedekind Domains and Ideal Factorization",
+              "summary": "Dedekind domains are one-dimensional Noetherian integrally closed domains where ideals factor uniquely into prime ideals — the algebraic number theory workhorse generalizing..."
+            },
+            {
+              "id": "l07-algebraic-number-theory-intro",
+              "title": "Algebraic Number Theory: Integers, Units, and Class Groups",
+              "summary": "Algebraic number theory studies rings of integers in number fields — Dedekind domains with finite class groups, Dirichlet units, and $L$-functions governing prime distribution."
+            },
+            {
+              "id": "l08-module-theory-and-projectives",
+              "title": "Module Theory: Projectives, Injectives, and Homological Algebra Intro",
+              "summary": "Homological algebra studies modules through projective/injective resolutions and derived functors $\\operatorname{Ext}$ and $\\operatorname{Tor}$ measuring extension obstructions."
+            }
+          ]
+        },
+        {
+          "id": "m17-topology-advanced",
+          "title": "Topology Advanced",
+          "summary": "Second-pass topology: dimension, compactness, covering spaces, homology, homotopy groups, and CW classification.",
+          "lessons": [
+            {
+              "id": "l01-dimension-theory-and-embeddings",
+              "title": "Dimension Theory and Embeddings",
+              "summary": "Topological dimension measures covering complexity: small inductive dimension, Lebesgue covering dimension, and large inductive dimension coincide for separable metric spaces —..."
+            },
+            {
+              "id": "l02-compactness-deep",
+              "title": "Compactness Deep: Tychonoff and Stone-Cech",
+              "summary": "Compactness powers modern topology and analysis: Tychonoff products, Alexander subbase reduction, one-point compactification, and the Stone-Cech compactification universal..."
+            },
+            {
+              "id": "l03-connectedness-and-path-components",
+              "title": "Connectedness and Path Components",
+              "summary": "Connectedness forbids separations; path connectedness demands paths — implications, local variants, and the topologist's sine curve separating them anchor intuition."
+            },
+            {
+              "id": "l04-fundamental-group-computations",
+              "title": "Fundamental Group Computations: Van Kampen and Presentations",
+              "summary": "The fundamental group $\\pi_1$ classifies loops up to homotopy; van Kampen's theorem computes it from open covers, turning spaces into group presentations."
+            },
+            {
+              "id": "l05-covering-spaces",
+              "title": "Covering Spaces and Classification",
+              "summary": "Covering spaces unwrap topology: evenly covered neighborhoods, lifting criteria in terms of fundamental group subgroups, deck transformation groups, and universal covers..."
+            },
+            {
+              "id": "l06-homology-intro",
+              "title": "Homology Introduction: Singular Chains and Mayer-Vietoris",
+              "summary": "Singular homology assigns abelian groups $H_n(X)$ measuring $n$-dimensional holes, functorial and homotopy invariant, computed by Mayer-Vietoris decomposition."
+            },
+            {
+              "id": "l07-homotopy-groups-and-fibrations",
+              "title": "Homotopy Groups and Fibration Sequences",
+              "summary": "Homotopy groups $\\pi_n(X)$ classify maps of $n$-spheres; fibrations yield long exact sequences connecting them — Hopf fibration $S^1 \\rightarrow S^3 \\rightarrow S^2$ computes..."
+            },
+            {
+              "id": "l08-cw-complexes-and-manifolds",
+              "title": "CW Complexes and Manifold Classification",
+              "summary": "CW complexes build spaces cell by cell with closure-finite weak topology; manifolds are locally Euclidean spaces classified in low dimensions by handle decompositions."
+            }
+          ]
+        },
+        {
+          "id": "m18-functional-analysis-advanced",
+          "title": "Functional Analysis Advanced",
+          "summary": "Second-pass functional analysis: weak topologies, Fredholm theory, unbounded operators, and operator algebras.",
+          "lessons": [
+            {
+              "id": "l01-weak-topologies-and-compactness",
+              "title": "Weak Topologies and Compactness",
+              "summary": "In infinite dimensions bounded sets fail norm compactness, but weak topologies restore compactness: Banach-Alaoglu unit balls weak-star compact, Eberlein-Smulian sequential..."
+            },
+            {
+              "id": "l02-compact-operators-deep",
+              "title": "Compact Operators Deep: Schauder and Spectral Theory",
+              "summary": "Compact operators map bounded sets to relatively compact sets; Riesz-Schauder theory gives Fredholm alternative for $I - T$, and self-adjoint compact operators have eigenvalues..."
+            },
+            {
+              "id": "l03-fredholm-operators-and-index",
+              "title": "Fredholm Operators and the Index",
+              "summary": "Fredholm operators have finite-dimensional kernels and cokernels; their index $\\dim\\ker - \\dim\\operatorname{coker}$ is integer stable under compact perturbations and continuous..."
+            },
+            {
+              "id": "l04-unbounded-operators-stone-theorem",
+              "title": "Unbounded Operators and Stone's Theorem",
+              "summary": "Quantum mechanics observables are unbounded self-adjoint operators; Stone's theorem equates self-adjoint generators with strongly continuous unitary groups $e^{itA}$."
+            },
+            {
+              "id": "l05-distributions-and-sobolev-spaces",
+              "title": "Distributions and Sobolev Spaces",
+              "summary": "Distributions generalize functions as continuous functionals on test functions, always differentiable; Sobolev spaces complete weak derivatives with embedding theorems..."
+            },
+            {
+              "id": "l06-cstar-algebras-intro",
+              "title": "C*-Algebras Introduction",
+              "summary": "C*-algebras are Banach *-algebras satisfying $\\|a^* a\\| = \\|a\\|^2$; commutative ones are continuous functions on spectrum by Gelfand theory, and Gelfand-Naimark embeds all in..."
+            },
+            {
+              "id": "l07-von-neumann-algebras",
+              "title": "Von Neumann Algebras and Factors",
+              "summary": "Von Neumann algebras are operator *-algebras closed in weak operator topology, equivalently equal bicommutants; factors have trivial center and type classification I, II, III..."
+            },
+            {
+              "id": "l08-spectral-measures-functional-calculus",
+              "title": "Spectral Measures and Borel Functional Calculus",
+              "summary": "Self-adjoint and normal operators admit projection-valued spectral measures; Borel functional calculus extends continuous calculus to indicators, spectral projections, and..."
+            }
+          ]
+        },
+        {
+          "id": "m19-probability-advanced",
+          "title": "Probability Advanced",
+          "summary": "Second-pass probability: conditional distributions, martingale limit theory, large deviations, and stochastic calculus.",
+          "lessons": [
+            {
+              "id": "l01-regular-conditional-probability",
+              "title": "Regular Conditional Probability and Disintegration",
+              "summary": "Conditional expectations are only defined almost surely; regular conditional distributions give genuine Markov kernels $\\kappa(y, dx)$ disintegrating joint laws."
+            },
+            {
+              "id": "l02-martingale-clt-and-wald-equations",
+              "title": "Martingale Central Limit Theorems and Wald Equations",
+              "summary": "Martingale difference arrays obey CLTs with conditional variance limits; Wald equations give moments of stopped sums via optional stopping."
+            },
+            {
+              "id": "l03-large-deviations",
+              "title": "Large Deviations: Cramer and Sanov Theorems",
+              "summary": "Large deviations estimate exponentially small probabilities: Cramer's theorem for sample means with Legendre rate, Sanov for empirical measures with relative entropy rate."
+            },
+            {
+              "id": "l04-brownian-motion-advanced",
+              "title": "Brownian Motion Advanced: Local Time and Reflection",
+              "summary": "Brownian scaling, support, reflection principles, and local times deepen Brownian theory: occupation densities, Tanaka formula, Skorokhod reflection, Donsker invariance bridges..."
+            },
+            {
+              "id": "l05-ito-integral",
+              "title": "The Ito Integral and Ito's Formula",
+              "summary": "The Ito integral anticipates non-anticipating integrands against Brownian motion; Ito isometry and Ito formula $df = f' dB + \\frac{1}{2} f'' dt$ distinguish stochastic calculus..."
+            },
+            {
+              "id": "l06-stochastic-differential-equations",
+              "title": "Stochastic Differential Equations: Existence and Girsanov",
+              "summary": "SDEs $dX_t = b(X_t) dt + \\sigma(X_t) dB_t$ admit strong solutions under Lipschitz coefficients via Picard iteration; Girsanov changes drift by likelihood martingales."
+            },
+            {
+              "id": "l07-levy-processes-and-feller-semigroups",
+              "title": "Levy Processes and Feller Semigroups",
+              "summary": "Levy processes have stationary independent increments characterized by Levy-Khintchine exponents; Feller processes possess generators on continuous functions vanishing at infinity."
+            },
+            {
+              "id": "l08-markov-chains-ergodicity-and-coupling",
+              "title": "Markov Chain Ergodicity and Coupling",
+              "summary": "Coupling bounds convergence to stationarity by meeting times; conductance and spectral gaps quantify mixing times polynomially or exponentially."
+            }
+          ]
+        },
+        {
+          "id": "m20-differential-geometry-advanced",
+          "title": "Differential Geometry Advanced",
+          "summary": "Advanced differential geometry: manifolds, connections, Riemannian curvature, Lie groups, and comparison geometry.",
+          "lessons": [
+            {
+              "id": "l01-manifolds-and-tangent-spaces",
+              "title": "Manifolds and Tangent Spaces",
+              "summary": "A smooth manifold is a space locally Euclidean with smoothly compatible charts; its tangent spaces assemble into a vector bundle where calculus lives intrinsically."
+            },
+            {
+              "id": "l02-tensors-and-differential-forms",
+              "title": "Tensors and Differential Forms",
+              "summary": "Exterior algebra on cotangent spaces produces differential forms: alternating multilinear measurements that integrate over oriented manifolds and obey a calculus with exterior..."
+            },
+            {
+              "id": "l03-connections-and-covariant-derivative",
+              "title": "Connections and Covariant Derivative",
+              "summary": "Differentiating vector fields along curves requires a connection: a rule for comparing tangent spaces at nearby points, equivalently parallel transport."
+            },
+            {
+              "id": "l04-riemannian-metrics-and-geodesics",
+              "title": "Riemannian Metrics and Geodesics",
+              "summary": "A Riemannian metric is a smoothly varying inner product on tangent spaces; it defines lengths, angles, volumes, and distinguished curves called geodesics satisfying the..."
+            },
+            {
+              "id": "l05-curvature-tensors",
+              "title": "Curvature Tensors: Sectional, Ricci, and Scalar",
+              "summary": "Curvature tensors quantify how a Riemannian manifold deviates from flat space: sectional curvature on tangent planes, Ricci curvature averaged over directions, and scalar..."
+            },
+            {
+              "id": "l06-lie-groups-and-homogeneous-spaces",
+              "title": "Lie Groups and Homogeneous Spaces",
+              "summary": "Lie groups are smooth manifolds with group operations smooth; their tangent spaces at identity are Lie algebras with bracket from commutators of left-invariant fields."
+            },
+            {
+              "id": "l07-submanifolds-and-second-fundamental-form",
+              "title": "Submanifolds and the Second Fundamental Form",
+              "summary": "Submanifolds inherit metrics and connections from ambient spaces; the failure of induced parallel transport to stay tangent is measured by the second fundamental form."
+            },
+            {
+              "id": "l08-comparison-geometry-and-diameter-bounds",
+              "title": "Comparison Geometry and Diameter Bounds",
+              "summary": "Comparison theorems bound geometry by model space forms: sectional curvature bounds control Jacobi fields, volumes, and diameters locally and globally."
+            }
+          ]
+        },
+        {
+          "id": "m21-algebraic-geometry-intro",
+          "title": "Algebraic Geometry Intro",
+          "summary": "Algebraic geometry foundations: varieties, projective geometry, blowups, divisors, curves, and a schemes preview.",
+          "lessons": [
+            {
+              "id": "l01-affine-varieties-and-coordinate-rings",
+              "title": "Affine Varieties and Coordinate Rings",
+              "summary": "Affine varieties are zero sets of polynomials in affine space over an algebraically closed field; Hilbert's Nullstellenssatz makes algebra and geometry exact duals via ideals..."
+            },
+            {
+              "id": "l02-projective-varieties-and-homogeneous-ideals",
+              "title": "Projective Varieties and Homogeneous Ideals",
+              "summary": "Projective space compactifies affine space by adding points at infinity; homogeneous ideals define projective varieties, and the Hilbert polynomial encodes dimension and degree..."
+            },
+            {
+              "id": "l03-morphisms-rational-maps-and-blowups",
+              "title": "Morphisms, Rational Maps, and Blowups",
+              "summary": "Morphisms are polynomial or locally rational maps defined everywhere; rational maps are defined on dense opens, and blowups resolve indeterminacy by replacing points with..."
+            },
+            {
+              "id": "l04-smoothness-singularities-and-tangent-spaces",
+              "title": "Smoothness, Singularities, and Tangent Spaces",
+              "summary": "Smoothness is detected algebraically: a point is smooth when the Jacobian criterion holds, equivalently local ring is regular and tangent space dimension equals variety dimension."
+            },
+            {
+              "id": "l05-divisors-and-picard-group",
+              "title": "Divisors and the Picard Group",
+              "summary": "Divisors are formal sums of codimension-one subvarieties; on smooth varieties Cartier divisors are line bundles, and the Picard group classifies them."
+            },
+            {
+              "id": "l06-curves-genus-and-riemann-roch",
+              "title": "Curves, Genus, and Riemann-Roch",
+              "summary": "Smooth projective curves are classified by genus, and Riemann-Roch computes dimensions of function spaces $L(D)$ from degree and genus."
+            },
+            {
+              "id": "l07-intersection-theory-and-bezout",
+              "title": "Intersection Theory and Bezout's Theorem",
+              "summary": "Intersection numbers count shared zeros of subvarieties with multiplicities; Bezout's theorem says plane curves of degrees $d$ and $e$ meet in $de$ points counted properly."
+            },
+            {
+              "id": "l08-schemes-preview",
+              "title": "Schemes Preview: Spec, Structure Sheaves, and Relative Geometry",
+              "summary": "Schemes generalize varieties by letting rings be local but geometry global: the structure sheaf records functions locally, Spec constructs spaces from commutative rings, and..."
+            }
+          ]
+        },
+        {
+          "id": "m22-pdes-advanced",
+          "title": "Partial Differential Equations Advanced",
+          "summary": "Advanced PDE: Fourier and spectral methods, energy and maximum principles, weak solutions, and regularity.",
+          "lessons": [
+            {
+              "id": "l01-fourier-series-and-separation-of-variables",
+              "title": "Fourier Series and Separation of Variables",
+              "summary": "Classical PDE methods solve heat, wave, and Laplace equations on rectangles by expanding in eigenfunctions: separation of variables reduces PDEs to ODE eigenvalue problems, and..."
+            },
+            {
+              "id": "l02-energy-methods-and-uniqueness",
+              "title": "Energy Methods and Uniqueness",
+              "summary": "Energy identities multiply PDEs by solutions and integrate by parts, controlling norms and proving uniqueness and continuous dependence without explicit formulas."
+            },
+            {
+              "id": "l03-maximum-principles",
+              "title": "Maximum Principles for Elliptic and Parabolic Equations",
+              "summary": "Maximum principles bound solutions by boundary values: at interior maxima the gradient vanishes and Hessian is negative semidefinite, forcing elliptic operators nonnegative..."
+            },
+            {
+              "id": "l04-fundamental-solutions-and-convolution",
+              "title": "Fundamental Solutions and Convolution",
+              "summary": "Fundamental solutions solve $L E = \\delta$ distributionally, and convolution with data solves constant-coefficient equations on whole space: heat kernel, Poisson kernel, and..."
+            },
+            {
+              "id": "l05-eigenfunction-expansions",
+              "title": "Eigenfunction Expansions and Spectral Theory of Elliptic Operators",
+              "summary": "Elliptic operators on bounded domains have discrete spectra with complete orthonormal eigenfunctions by compact resolvent and spectral theorem: square-integrable solutions..."
+            },
+            {
+              "id": "l06-weak-solutions-and-variational-methods",
+              "title": "Weak Solutions and Variational Methods",
+              "summary": "Weak solutions satisfy PDEs after integration by parts against test functions, living in Sobolev spaces where Lax-Milgram and Galerkin methods give existence for rough data and..."
+            },
+            {
+              "id": "l07-hyperbolic-equations-and-waves",
+              "title": "Hyperbolic Equations and Wave Propagation",
+              "summary": "Hyperbolic equations propagate singularities at finite speed along characteristics: wave equation solutions depend on data in cones, energy travels, and geometric optics..."
+            },
+            {
+              "id": "l08-elliptic-regularity",
+              "title": "Elliptic Regularity: Interior Estimates and Schauder Theory",
+              "summary": "Weak solutions of elliptic equations are smoother than data suggests: interior regularity bootstraps Sobolev membership by differentiating equations, and Schauder estimates..."
+            }
+          ]
+        },
+        {
+          "id": "m23-dynamical-systems-advanced",
+          "title": "Dynamical Systems Advanced",
+          "summary": "Advanced dynamical systems: phase planes, stability, bifurcations, Hamiltonian chaos, attractors, and ergodicity.",
+          "lessons": [
+            {
+              "id": "l01-phase-plane-analysis-and-linearization",
+              "title": "Phase Plane Analysis and Linearization",
+              "summary": "Planar flows are read from nullclines and equilibria; linearization classifies hyperbolic equilibria by eigenvalues, and Hartman-Grobman says nonlinear flows are locally..."
+            },
+            {
+              "id": "l02-stability-lyapunov-and-center-manifolds",
+              "title": "Stability, Lyapunov Functions, and Center Manifolds",
+              "summary": "Stability is certified by Lyapunov functions decreasing along trajectories, and non-hyperbolic directions are reduced by center manifolds to finite-dimensional bifurcation..."
+            },
+            {
+              "id": "l03-poincare-maps-and-periodic-orbits",
+              "title": "Poincaré Maps and Periodic Orbits",
+              "summary": "Periodic orbits are fixed points of Poincaré return maps on transversals; Floquet multipliers decide their stability and bifurcations create and destroy cycles."
+            },
+            {
+              "id": "l04-bifurcation-theory",
+              "title": "Bifurcation Theory: Normal Forms and Codimension-One Events",
+              "summary": "Bifurcations occur when equilibria or cycles lose hyperbolicity under parameter variation; normal form theory classifies generic codimension-one events and their unfolding..."
+            },
+            {
+              "id": "l05-hamiltonian-systems-and-integrability",
+              "title": "Hamiltonian Systems and Integrability",
+              "summary": "Hamiltonian flows preserve symplectic form and energy: trajectories lie on energy shells, integrable systems foliate into invariant tori by action-angle variables, and..."
+            },
+            {
+              "id": "l06-chaos-in-maps-period-doubling",
+              "title": "Chaos in Maps: Period Doubling and Symbolic Dynamics",
+              "summary": "One-dimensional maps exhibit universal routes to chaos: period-doubling cascades with Feigenbaum constants, symbolic dynamics encoding orbits as sequences, and positive entropy..."
+            },
+            {
+              "id": "l07-strange-attractors-and-fractal-dimension",
+              "title": "Strange Attractors and Fractal Dimension",
+              "summary": "Strange attractors are compact invariant sets with fractal geometry attracting positive-measure basins: Lorenz and Rössler flows are canonical examples, with dimension theory..."
+            },
+            {
+              "id": "l08-ergodic-theory-intro",
+              "title": "Ergodic Theory Introduction",
+              "summary": "Ergodic theory asks when time averages equal space averages: Birkhoff's theorem gives pointwise convergence almost everywhere, ergodicity is indecomposability of invariant..."
+            }
+          ]
+        },
+        {
+          "id": "m24-mathematical-statistics-advanced",
+          "title": "Mathematical Statistics Advanced",
+          "summary": "Advanced mathematical statistics: decision theory, asymptotic theory, nonparametrics, bootstrap, and sequential inference.",
+          "lessons": [
+            {
+              "id": "l01-sufficiency-and-conditional-inference",
+              "title": "Sufficiency, Ancillarity, and Conditional Inference",
+              "summary": "Sufficiency compresses data without losing parameter information; ancillarity identifies statistics with parameter-free distributions; conditioning on ancillaries restores..."
+            },
+            {
+              "id": "l02-decision-theory-admissibility-and-minimax",
+              "title": "Decision Theory: Bayes, Admissibility, and Minimax",
+              "summary": "Decision theory formalizes estimation and testing as minimizing expected loss: Bayes rules minimize posterior loss, admissible rules cannot be uniformly beaten, minimax rules..."
+            },
+            {
+              "id": "l03-asymptotic-theory-lan-and-contiguity",
+              "title": "Asymptotic Theory: LAN, Contiguity, and Efficiency Bounds",
+              "summary": "Locally asymptotically normal experiments capture parametric asymptotics by Gaussian shift limits; contiguity transfers convergence between nearby sequences; convolution..."
+            },
+            {
+              "id": "l04-nonparametric-inference-empirical-processes",
+              "title": "Nonparametric Inference and Empirical Processes",
+              "summary": "Nonparametric inference makes no finite parametric family assumption: empirical distributions converge uniformly by Glivenko-Cantelli, fluctuate by Donsker's theorem to..."
+            },
+            {
+              "id": "l05-bootstrap-methods",
+              "title": "Bootstrap Methods: Resampling Inference",
+              "summary": "The bootstrap approximates sampling distributions by resampling from empirical distributions: Efron's nonparametric bootstrap, wild and residual variants, and BCa refined..."
+            },
+            {
+              "id": "l06-exponential-families-and-saddlepoint",
+              "title": "Exponential Families and Saddlepoint Approximations",
+              "summary": "Exponential families factor densities as $e^{\\theta^\\top T - \\kappa(\\theta)} h(x)$ with cumulant function $\\kappa$: sufficiency, conjugacy, and saddlepoint approximations all..."
+            },
+            {
+              "id": "l07-bayesian-asymptotics-and-mcmc-theory",
+              "title": "Bayesian Asymptotics and MCMC Theory",
+              "summary": "Bernstein-von Mises says posteriors become Gaussian centered at efficient estimators asymptotically; posterior consistency and contraction rates quantify Bayesian learning;..."
+            },
+            {
+              "id": "l08-sequential-inference-always-valid",
+              "title": "Sequential Inference and Always-Valid Methods",
+              "summary": "Sequential procedures inspect data as it arrives and stop adaptively; martingale methods give anytime-valid confidence sequences and $e$-values valid under optional..."
             }
           ]
         }

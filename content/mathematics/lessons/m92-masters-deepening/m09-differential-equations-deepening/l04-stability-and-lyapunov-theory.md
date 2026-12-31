@@ -1,0 +1,24 @@
+# Stability and Lyapunov Theory
+
+Stability asks whether solutions stay near an equilibrium, return to it, or flee. Linearization settles hyperbolic cases; Lyapunov's direct method settles the rest by finding an energy-like certificate. This lesson develops stability definitions, Hartman-Grobman linearization, and Lyapunov functions.
+
+An equilibrium $\mathbf{x}^*$ of $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ is stable when solutions starting nearby stay nearby for all forward time; asymptotically stable when they additionally converge to $\mathbf{x}^*$; exponentially stable with rate $e^{-\alpha t}$. The origin of $\mathbf{x}' = A \mathbf{x}$ is asymptotically stable iff all eigenvalues have negative real part. Hartman-Grobman extends this nonlinearly: near a hyperbolic equilibrium — Jacobian with no purely imaginary eigenvalues — the nonlinear flow is topologically conjugate to its linearization. Saddles have stable and unstable manifolds tangent to spectral subspaces; hyperbolic persistence makes these manifolds robust under perturbation.
+
+Lyapunov's theorem: if a continuously differentiable $V$ with $V(\mathbf{x}^*) = 0$, $V > 0$ elsewhere near $\mathbf{x}^*$, and $\dot{V} = \nabla V \cdot \mathbf{f} \leq 0$ along solutions, the equilibrium is stable; strict decrease $\dot{V} < 0$ gives asymptotic stability. $V$ need not be energy; any certificate works. Converse theorems say such $V$ exist near asymptotically stable equilibria, so the method is complete in principle. Quadratic Lyapunov functions $V = \mathbf{x}^\top P \mathbf{x}$ with $P$ solving the Lyapunov equation $A^\top P + P A = -Q$ certify linear stability constructively — control theory's home territory, since $P$ also gives optimal feedback gains in LQR design.
+
+Global stability needs radial unboundedness: $V \to \infty$ as $\| \mathbf{x} \| \to \infty$ plus $\dot{V} < 0$ off the equilibrium gives global asymptotic stability. LaSalle's invariance principle relaxes strictness: $\dot{V} \leq 0$ with largest invariant set inside $\{\dot{V} = 0\}$ a single point still gives attraction. Input-to-state stability extends the theory to driven systems, the modern control-theoretic standard certifying robustness to disturbances with gain bounds.
+
+Bifurcation theory studies stability loss as parameters vary: saddle-node (equilibria collide and vanish), transcritical and pitchfork (equilibria exchange stability), Hopf (equilibrium spirals into a limit cycle when eigenvalues cross the imaginary axis). Normal form theory truncates dynamics near bifurcation points to universal equations — the same unfolding patterns recur from fluid convection to laser thresholds.
+
+Center manifolds organize the non-hyperbolic residue eigenvalues cannot decide. Splitting the spectrum into stable, unstable, and center parts, the center manifold theorem reduces local dynamics to the center directions — often one- or two-dimensional equations whose normal forms determine bifurcation behavior. Hopf bifurcation analysis is the template: quadratic and cubic terms on the center manifold decide whether cycles are born stable or unstable, with first Lyapunov coefficient computing the sign. The computational burden is real, and normal-form software exists precisely because hand reduction is error-prone beyond cubic order.
+
+Lyapunov methods extend to robustness. Input-to-state stability certifies systems under disturbances: $\| \mathbf{x}(t) \| \leq \beta(\| \mathbf{x}_0 \|, t) + \gamma(\| \mathbf{u} \|_\infty)$ with decay $\beta$ and gain $\gamma$, composable across interconnections by small-gain theorems. Contractive systems — logarithmic norm negative — synchronize under coupling, explaining firefly synchrony and consensus algorithms. Passivity and Brayton-Moser potentials do the same work in circuits. The through-line from this lesson outward: stability is a certificate problem, and finding certificates is the algorithmic core of control engineering.
+
+For practice, students should prove the origin of $\mathbf{x}' = A \mathbf{x}$ is asymptotically stable when $A$ is Hurwitz by verifying $V = \|\mathbf{x}\|^2$ decreases after a change of coordinates diagonalizing $A$, or by solving the Lyapunov equation for $Q = I$. They should find a Lyapunov function for the damped pendulum's downward equilibrium using mechanical energy. Finally, they should apply linearization to the predator-prey equilibrium and classify it, noting the center case's structural fragility.
+
+## Key ideas
+- Stability, asymptotic and exponential stability are distinct strengths of attraction.
+- Hartman-Grobman: hyperbolic nonlinear equilibria mirror their linearizations topologically.
+- Lyapunov's theorem certifies stability by a decreasing scalar function $V$.
+- Quadratic Lyapunov functions solve $A^\top P + PA = -Q$ and drive LQR control.
+- Bifurcations — saddle-node, pitchfork, Hopf — organize stability loss under parameters.

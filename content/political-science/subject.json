@@ -379,7 +379,7 @@
       "id": "m81-upper-division",
       "title": "Upper Division",
       "level": "advanced",
-      "status": "planned",
+      "status": "available",
       "summary": "Political Science at the level of the upper-division courses a major takes in the third and fourth years.",
       "modules": [
         {
@@ -580,7 +580,7 @@
       "id": "m91-masters-level",
       "title": "Master's Level",
       "level": "masters",
-      "status": "planned",
+      "status": "available",
       "summary": "Political Science at the level of the core and common elective courses of a master's degree.",
       "modules": [
         {

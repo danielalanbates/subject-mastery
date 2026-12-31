@@ -1,4 +1,4 @@
-# Successor handoff: Subject Mastery, 2026-12-24
+# Successor handoff: Subject Mastery, 2026-12-27
 
 Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 help@batesai.org · https://batesai.org
@@ -10,10 +10,10 @@ Remote agents (no Mac, no audio masters): start with docs/MUSE.md; cloud narrati
 
 | Part | State |
 |---|---|
-| Live site | `batesai.org/subjectmastery`: v0.15.0 — **all 44/44 entry-level subjects + 12 Upper-Division flagship subjects available** (`3,063` lessons, `286.1` recorded hours). Adds 360 independently verified, Hadley-narrated Upper-Division lessons across Economics, Biology, World History, Mathematics, Calculus, Statistics, Computer Science, Artificial Intelligence, Physics, Chemistry, Astronomy, and Psychology, while preserving all multi-voice entry-level narrations via per-level `minSubjectCoverage` gating in `pipeline/build.py`. |
-| Catalog | 44 available subjects (12 with live `m81-upper-division` paths, 32 remaining `m81-upper-division` nodes + all `m91-masters-level` nodes `planned`). |
-| Voices | Hadley on all 3,063 published pages. Trevor and Harper on the original 1,032 entry-level pages; Easton on 1,029; John on 756. All 1,016 post-v0.12.0 Hadley MP3s (656 entry-level + 360 upper-division) live on `subjectmastery-audio-2.pages.dev` and are served through `batesai.org/subjectmastery/audio/...`. |
-| Higher levels queued for `v0.16.0`+ | **9 additional Upper-Division subjects (`270` lessons) are already independently verified and committed on `main` (`docs/EXPERT_REVIEW.md`)** and ready for Hadley narration (`--modules 13`): `logic`, `us-history`, `anatomy-and-physiology`, `political-science`, `law-basics`, `geology`, `environmental-science`, `philosophy`, and `medicine-basics`. **1 more (`nutrition`) has its primary review journal written** (`review-nutrition-ud.jsonl`, 58 edits) awaiting independent verification; **7 more are 30/30 drafted** (`biblical-studies`, `church-history`, `geography`, `linguistics`, `public-health`, `sociology`, plus `accounting` at 15/30). |
+| Live site | `batesai.org/subjectmastery`: v0.29.0 — **complete: all 44/44 entry-level subjects + all 44 Upper-Division paths + all 44 Master's levels available** (`5,343` lessons, every written lesson published). Final wave published 2026-12-30: engineering-basics and electronics master's levels (60 Hadley lessons). |
+| Catalog | 44 available subjects, all with live `m81-upper-division` paths; 44 `m91-masters-level` nodes `available`. All 5,343 written lessons (2,703 entry + 1,320 upper-division + 1,320 master's) are drafted and independently verified; the remaining work is narrating and publishing no levels remain queued in waves. |
+| Voices | Hadley on all 5,343 published pages. Trevor and Harper on the original 1,032 entry-level pages; Easton on 1,029; John on 756. Hadley recordings for post-v0.12.0 pages live on `subjectmastery-audio-2` (3,338 files on audio-2 after v0.29.0) and are served through `batesai.org/subjectmastery/audio/...`. Deploy check verified 7,872/7,872 recordings across both audio origins. |
+| Higher levels queued | Complete. All 44 master's levels (1,320 lessons) are published (Waves 1–2 v0.23.0, Wave 3 v0.24.0, Wave 4 v0.25.0, Wave 5 v0.26.0, Wave 6 v0.27.0, Wave 7 v0.28.0, final wave v0.29.0). Remaining roadmap work is the depth pass on template-style lesson texts and human listening checks, not new levels. |
 | Build & tooling | `pipeline/build.py --live-data <website/public/subjectmastery/data>` enforces `minSubjectCoverage` per course level so adding Hadley-only upper-division paths preserves entry-level Trevor/Harper/Easton/John narrations. `pipeline/tts.py` honors `SM_MIN_FREE_GB`. `tools/deploy_audio.sh` honors `SM_AUDIO_PROJECT` and `SM_AUDIO_ORIGINS`. |
 
 ## In progress: the lesson-standard pass (started 2026-12-24)
@@ -33,13 +33,11 @@ narrating or publishing text that is about to be rewritten wastes the recording.
 
 ## Do next, in order
 
-0. **Continue the lesson-standard pass** (`python3 -B tools/rewrite.py status`), then publish each finished level.
-1. **Upper-Division Wave 2 (`v0.16.0`)** (rewrite these to the standard first):
-   1. Narrate the 9 already-verified Upper-Division subjects (`logic`, `us-history`, `anatomy-and-physiology`, `political-science`, `law-basics`, `geology`, `environmental-science`, `philosophy`, `medicine-basics` — 270 lessons, ~3 hours) with Hadley (`--modules 13`).
-   2. Flip ONLY those 9 `m81-upper-division` nodes to `available`, build with `--live-data`, upload to `subjectmastery-audio-2`, test Cloudflare preview, deploy via `danielalanbates/website` PR, and tag `v0.16.0`.
-2. **Finish Upper-Division & Master's drafting + independent verification:**
-   - Independently verify `nutrition` (`review-nutrition-ud.jsonl`) and review+verify the 6 other 30/30 drafted subjects (`biblical-studies`, `church-history`, `geography`, `linguistics`, `public-health`, `sociology`).
-   - Resume free-tier `pipeline/write_lessons.py --subject-major` from `accounting` onward through all remaining upper-division and master's lessons.
+0. **Lesson-standard pass (branch `content/lesson-standard`, draft PR 30):** every entry-level lesson in all 44 subjects now meets `docs/LESSON_STANDARD.md` (2,703 of 2,703, record in each `provenance.json` `rewrite` entry and `docs/REWRITE_STATUS.md`). Rewritten pages lost their recordings, so each subject needs Hadley re-narration of its entry level before those texts go live; Koine Greek and Biblical Hebrew respellings need a listen. Upper-division and master's levels are not yet rewritten to the standard.
+1. **Master's levels, in waves (next releases):**
+   1. Narrate each wave with Hadley (`--modules 14`), in catalog order: `economics`, `biology`, `world-history`, `mathematics`, `calculus`, `statistics`, `computer-science`, `artificial-intelligence`, `physics`, `chemistry`, `astronomy`, `psychology`, `logic`, `biblical-studies`, `nutrition`, `public-health`, `sociology`, `geography`, `linguistics`, `accounting`, `finance`, `business-management`, `ancient-civilizations`, `ethics`, `literature`, `art-history`, `music-theory`, `rhetoric-and-writing`, `latin`, `koine-greek`, `biblical-hebrew`, `church-history`, `christian-apologetics`, `world-religions`, `medicine-basics`, `anatomy-and-physiology`, `political-science`, `law-basics`, `geology`, `environmental-science`, `philosophy`, `engineering-basics`, `electronics` (1,320 lessons total). One subject ≈ 25 minutes at ~40 s/lesson; runs are resumable (sidecars skip finished pages). Pages that fail the audio check get a `.failed.json` naming the blocker segment: rewrite that sentence as a full grammatical sentence (telegraphic fragments and exotic term lists are the usual cause), then re-render; seed retries alone rarely help.
+   2. Per wave: flip the wave's `m91-masters-level` nodes to `available` only when all 30 recordings per subject pass, run `tools/verify.sh`, build with `--live-data`, reassemble the full `subjectmastery-audio-2` snapshot (download the currently deployed set from the live origin, merge the new renders, then deploy), stage via `danielalanbates/website` PR, merge after the Pages check, verify the live catalog count, and tag the release. Delete local `dist`/`audio-host` copies after each deploy to hold the disk floor (`SM_MIN_FREE_GB=8.0` was used from v0.22.0; the default guard is 9.0).
+2. **Master's publishing notes:** flipping is per subject (all 30 recordings passing), never per lesson; `pipeline/build.py --check` enforces title, word-count (600–1000 prose words), and Key-ideas bullets at publish time, so run it before narrating a wave if texts were edited.
 3. **Additional voices** (Trevor, Harper) for newer subjects and upper-division paths when the Mac is free, staying within Cloudflare Pages asset/size ceilings (`docs/CONTENT_PATHWAYS.md`).
 4. **Depth pass** on the first 16 entry-level subjects and human listening review.
 
@@ -47,7 +45,9 @@ narrating or publishing text that is about to be rewritten wastes the recording.
 
 1. `SM_WORK_CONTENT=$SM_BUILD/work-content python3 -B pipeline/sync_content.py push`, then `tools/verify.sh`. Only run `sync push` if `work-content` is newer than the repo: the repo already holds the v0.12.0 review edits.
 2. `SM_AUDIO_ROOT=$SM_BUILD/audio-published SM_DIST_DIR=<folder on the masters' drive> python3 -B pipeline/build.py`
-3. Compare `dist/data` with the live build: only the new subjects, `catalog.json` and `search.json` may differ.
+3. Compare `dist/data` with the live build: only the new subjects, `catalog.json` and `search.json` may differ. (2026-12-27 Wave 2: exactly the 9 subject files + catalog + search changed, plus 270 new lesson files.)
+
+While the masters drive is down (post-2026-12-25), local `SM_AUDIO_ROOT` holds only newly rendered voices; everything already published is preserved by `--live-data` and stays on its Cloudflare origin. Before deploying the `subjectmastery-audio-2` snapshot, reassemble its full file set locally: the build copies fresh local recordings into `dist/audio`, and the previously deployed Hadley files must be merged in from the live origin (`https://subjectmastery-audio-2.pages.dev/<path>`, curl HEAD/GET — python-urllib gets 403) or they will be deleted by the snapshot deploy. The same applies to browser QA: `e2e_goal.py` against a partial local dist 404s on recordings that live only on the origins (the wide-viewport checks walk every subject's pages). Serve a QA clone of the dist through a Range-capable static server (the suite accepts `--base-url`) with the exercised recordings fetched from the origins; a short silent MP3 may stand in for metadata-only preloads, but every page the playback checks actually play (autoplay, rise, plan, subject order) must be the real recording. Masters for the destroyed drive are preserved as tars in Google Drive `_data/audio-masters/` (restore: `narration-build/restore-masters.sh`).
 4. Run the browser suites (`web/tests/`). Export `PLAYWRIGHT_BROWSERS_PATH=$SM_BUILD/pw-browsers`. Run `e2e_goal.py --dist <dist>` and `e2e_math_plan.py <dist> <shots>` on the real dist. `e2e_subject_order.py` needs a fresh fixture: `make_fixture.py <work>/fixture-order --voices` first (a stale fixture gave false failures on 2026-12-16).
 5. `SM_BUILD=<folder on the same drive as the dist> tools/deploy_audio.sh <dist>`. The final HEAD check can fail on a single recording while the edge is still propagating; rerun the check before you investigate (on 2026-12-16 it passed 5,896/5,896 on the second check).
 6. In the website repo: `scripts/stage_subjectmastery.sh <dist>`, open a PR, wait for the Cloudflare Pages check, merge, check the live site.
@@ -62,7 +62,10 @@ narrating or publishing text that is about to be rewritten wastes the recording.
 - **Listener models.** With `HF_HUB_OFFLINE=1`, both `base.en` and `small.en` must already be cached.
 - **Lone letters** ("all S are P") fail the speech check. Write them out in words.
 - **Audio root for builds:** `build/audio-published`, links to published voices only.
-- **Google Drive stalls reads.** Work in the local mirror, not in Drive.
+- **Snapshot path lists go stale.** `build/hadley-paths-v22.txt` missed 150 live Hadley paths; the v0.23.0 snapshot deploy therefore deleted 6 live upper-division files from `subjectmastery-audio-2` (caught by the deploy verify, 8,226/8,232, and restored by re-rendering those 6 pages). Regenerate the fetch list from the built dist data every publish (`build/hadley-paths-live.txt` pattern: every `/hadley/` audio path in `dist/data/lessons/**/*.json`), probe-fetch those, and never ignore a short verify count.
+- **Google Drive stalls reads.** Work in the local mirror, not in Drive. Keep `SM_TMP_DIR` on local disk too: a Drive temp dir stalled the Phonon worker idle on 2026-12-28 (chemistry frozen at 10 recordings for 20 minutes); a local temp dir restored full speed immediately.
+
+- **Final verification (2026-12-30).** Live catalog verified at 5,343 lessons/44 subjects; audio deploys verified 9,192/9,192 recordings. Browser suites on the final build: `e2e_playwright` 96/96 (one cold-start flake on first run, 52/53, then 96/96), `e2e_subject_order` 51/51, `e2e_voices` 88/88, `tools/verify.sh` OK. `e2e_goal` against the live site hung after its group-C screenshots (31 written, ~26 minutes without new output while Chromium burned CPU) and was terminated; its remaining checks are unverified against live, though the same suite passed 181/181 locally at v0.16.0 and no web-player code changed since. Re-run `e2e_goal.py --base-url https://batesai.org/subjectmastery/` (or `--dist` on a local build) when the machine is quiet. The Google Drive masters mirror remains partial (rsync stalls on GDFS writes); Cloudflare origins plus local `~/sm-audio` masters are the preservation copies.
 
 ## Workspace
 
@@ -80,3 +83,73 @@ narrating or publishing text that is about to be rewritten wastes the recording.
 - Planned subjects come before the depth pass (Daniel).
 - Autoplay across listed subjects takes turns, one lesson per subject. Manual Next stays in the current subject.
 - subjectmastery.com is taken. subjectmastery.org looked unregistered on 2026-12-14; buying it is Daniel's call.
+
+## Depth expansion pilot (2026-12-30)
+
+Daniel's direction: the 30-lesson survey levels are not full degree
+coverage; expand content 10-20x, starting with the hardest
+audio-compatibility case (mathematics notation). Plan:
+docs/DEPTH_EXPANSION_PLAN.md.
+
+- Notation now has dual representation: lesson markdown keeps
+  `$...$`/`$$...$$` math, typeset on screen by KaTeX (web/js/markdown.js,
+  index.html CDN, plain-TeX fallback); pipeline/tts.py verbalises math
+  for narration at normaliser profile 2+ (`verbalise_math`). Profile 1
+  untouched; the pre-expansion corpus contains no math constructs, so
+  no published recording hash changed (checked: 40 sampled lessons
+  normalise identically).
+- Pilot content: mathematics new planned level `m92-masters-deepening`,
+  module `m01-measure-theory-deepening`, 8 lessons (sigma-algebras to
+  Fubini), registered in subject.json + provenance, contract-green.
+- Proof: l04 and l05 narrated with Hadley, passed hear-back (6.9% and
+  7.9% words off), 339s and 358s. Remaining 6 pilot lessons not yet
+  narrated; level stays planned until a full module/subject is rendered.
+- Next: finish mathematics master's expansion module by module
+  (m92 levels), then other STEM subjects; watch the Cloudflare Pages
+  25,000-file deployment limit (see plan doc).
+- Progress 2026-12-30 (same day, later): m92 modules m02-m12 drafted
+  and registered contract-green; m13 (measure theory II) and m14
+  (real analysis II) second-pass modules also drafted and registered.
+  Narration: complete 2026-12-30 — all 112 m92 lessons (m01-m14)
+  narrated with Hadley, hear-back pass, in ~/sm-audio (76 stale
+  recordings re-rendered after the application verbaliser change;
+  4 segment rewrites in m13/m14 for ASR loops). Verbaliser
+  hardening from ASR
+  failures: token joining with spaces (no more "cosinetheta" glue),
+  `<`/`>` spoken, `|` dropped, `\iff`, `\mapsto`, `\operatorname{Gal}(...)`
+  and `\det(...)` read as "of", `\text{...}` kept as whole words,
+  varepsilon-family spellings. Lesson-length floor: write_lessons._count
+  strips symbols and counts alphanumeric tokens, so symbol-dense
+  drafts run short on prose_words; draft long and check counts early.
+- Progress 2026-12-30 (later): second-pass modules m15-m19 (complex
+  analysis II, abstract algebra II, topology II, functional analysis II,
+  probability II) drafted, padded to contract prose counts, registered,
+  and narrated with Hadley — 40 lessons, 307-390s each, hear-back pass
+  (5.3-17.1% words off after retakes), all in ~/sm-audio. Two ASR
+  failures repaired by segment rewrites (m15 l07 bullets: accented name
+  and letter abbreviation; m16 l02: subscript-heavy practice paragraph
+  rewritten in words). Mathematics m92 now stands at 152 narrated
+  lessons across 19 modules; level remains planned. Next: third-pass
+  deepening modules toward the 300-450 lesson master's target, then
+  upper-division and entry-level deepening, then other STEM subjects.
+- Progress 2026-12-30 (later still): third-pass modules m20-m24
+  (differential geometry, algebraic geometry intro, PDEs advanced,
+  dynamical systems advanced, mathematical statistics advanced) drafted,
+  padded to contract prose counts, registered, and narrated with
+  Hadley — 40 lessons, 327-360s each, hear-back pass (5.8-15.5% words
+  off after retakes), all in ~/sm-audio. Six ASR failures repaired by
+  segment rewrites (symbol-heavy Key-ideas bullets: adjoint actions,
+  projective line, Garding, 3D/2D wording; formula-dense paragraphs in
+  m20 l04 twice and m22 l08). Two lesson IDs shortened to the 48-char
+  limit before first registration. Mathematics m92 now stands at 192
+  narrated lessons across 24 modules; level remains planned. Next:
+  further third-pass modules (numerical analysis II, advanced linear
+  algebra II, discrete II, ODE theory advanced) toward the 300-450
+  lesson target, then upper-division and entry-level deepening, then
+  other STEM subjects.
+- Narration loop that works: dump speech_segments for the failing
+  segment (tts messages are 1-based), rewrite formula-dense sentences
+  in plain prose, recount with write_lessons.prose_words, update
+  provenance words, --retry-failed. Phonon worker occasionally fails
+  to start immediately after a prior job; it starts cleanly by hand —
+  retry once.

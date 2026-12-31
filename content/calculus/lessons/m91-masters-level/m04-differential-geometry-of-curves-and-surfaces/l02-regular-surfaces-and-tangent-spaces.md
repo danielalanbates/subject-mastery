@@ -1,0 +1,30 @@
+# Regular Surfaces and Tangent Spaces
+
+Regular surfaces are subsets of three-dimensional space locally graphs smooth parametrizations neighborhoods points around. Students should prove regular surfaces are two-dimensional topological manifolds with smooth structures compatible parametrizations. Tangent spaces at points spanned partial derivatives coordinate charts bases tangent vectors planes tangent surfaces approximate. Graduate differential geometry builds intrinsic extrinsic theories surfaces tangent bundles vector fields tensor fields sections manifolds. Regular surfaces students should master parametrizations regular values differentials surjective linear maps rank theorems inverse function theorems applications. Surface theory lessons students should connect local chart definitions global topological manifolds compactness orientability genus classifications examples spheres tori.
+
+Parametrizations surface patches open sets coordinate domains homeomorphisms smooth transition maps overlaps charts compatibility conditions. Students should construct parametrizations spheres cylindrical coordinates polar axis singularities charts require multiple patches cover poles. Students should analyze regular values points parametrizations nonzero cross products partial derivative vectors tangent planes span regularly. Graduate surfaces students should practice proving sets regular surfaces graphs functions level sets gradients nonzero regular value theorem implicit functions. Regular surfaces students should examine singular surfaces cones cusps edges points parametrizations fail regularity students should locate.
+
+Tangent spaces vector bundle total spaces tangent vectors points base surfaces manifolds dimensions double base dimensions fibers. Students should define tangent vectors curves surfaces derivations functions points directional derivatives velocities curves represents. Students should prove tangent space dimensions invariance chart maps Jacobians invertible changes coordinates frames bases transform. Graduate differential geometry students should study vector fields sections tangent bundles flows integral curves ODE existence uniqueness iterates. Tangent spaces lessons students should connect derivative maps curves surfaces differential of maps between manifolds pushforwards vectors.
+
+Orientations surfaces consistent choices unit normals patches parametrizations normals cross products partial derivatives signs coherent choices. Students should determine orientability spheres tori Klein bottles Möbius bands nonorientable surfaces examples topology classifications surfaces closed orientable genus theorems. Students should analyze boundaries manifolds edges surfaces with boundary boundary curves tangent spaces dimensions halves. Graduate surfaces students should master Stokes theorems integration chains forms boundaries orientations signs conventions. Regular surfaces students should close orientation boundary structures integration theory modules calculus manifolds develop.
+
+Examples surfaces graphs functions planes spheres cylinders cones ruled surfaces helices traces unit normals Gauss maps spheres values points normals. Students should compute tangent planes examples level sets gradients surface points implicit definitions equations. Students should study surfaces revolution profiles revolving curves axes parametrizations symmetries areas volumes Pappus centroid theorems applications solids. Graduate geometry students should use revolution surfaces testing fundamental forms metrics curvatures lessons following modules sequence curriculum develops. Regular surfaces lessons students should close atlas chart mastery before metrics second fundamental forms next lessons treat.
+
+For practice, students should prove sphere regular surface constructing coordinate patches poles charts covering singularities parametrizations cylindrical coordinates require.
+
+They should compute tangent planes level set surfaces gradients points implicit equations examples standard surfaces graphs functions.
+
+Discussion should address orientability tori Klein bottles Möbius bands nonorientable examples topology surfaces classifications closed genus theorems.
+
+That exercise teaches regular surface foundations hands-on.
+
+Students should also study parametrizations through surface patches transition maps overlaps compatibility conditions Jacobian determinants nonzero charts change coordinates. Students should verify smooth structures standard manifolds spheres tori projective planes real projective spaces identifications boundaries cubes. Graduate topology geometry students should practice chart atlas constructions examples exams courses assign proof sketches. Regular surfaces students should learn local definitions global topological consequences orientability compactness properties deduce.
+
+Students should also examine tangent bundles through vector fields sections flows integral curves existence uniqueness ODE theorems manifolds. Students should integrate vector fields surfaces examples rotations flows spheres translations planes visualize trajectories fields. Graduate dynamical geometry students should connect flows foliations singularities vector fields indices Poincaré Hopf theorems compact surfaces vector fields zeros sums Euler characteristics. Tangent spaces thus support dynamics geometry applications beyond static surface descriptions lessons present.
+
+## Key ideas
+- Regular surfaces locally graphs parametrizations smooth patches neighborhoods points operations functions implicit level sets gradients nonzero defined.
+- Tangent spaces spanned partial derivatives parametrizations bases tangent planes approximations surfaces points tangential vectors.
+- Charts atlases transition maps smooth compatibility conditions manifolds dimensions two surfaces regular structures manifolds topological.
+- Orientations consistent normals choices patches cross products partials coherence signs tori spheres Klein bottles nonorientable examples.
+- Gauss maps unit sphere values normals points surfaces correspondences tangent planes normals unit vectors images points surface.

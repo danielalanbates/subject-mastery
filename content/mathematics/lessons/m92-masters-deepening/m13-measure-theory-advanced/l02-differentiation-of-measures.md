@@ -1,0 +1,24 @@
+# Differentiation of Measures and the Maximal Function
+
+Averaging a locally integrable function over shrinking balls recovers its values almost everywhere. The Lebesgue differentiation theorem makes this precise, and the Hardy-Littlewood maximal function controls the averages uniformly. This lesson proves the maximal inequality and derives differentiation of integrals and of measures.
+
+For $f \in L^1_{\text{loc}}(\mathbb{R}^n)$, centered averages $f_r(x) = \frac{1}{|B(x, r)|} \int_{B(x, r)} f(y) \, dy$ converge to $f(x)$ almost everywhere as $r \to 0$. The Hardy-Littlewood maximal function $Mf(x) = \sup_{r > 0} \frac{1}{|B(x, r)|} \int_{B(x, r)} |f|$ satisfies weak-type inequality $\left| \{ Mf > \lambda \} \right| \leq \frac{C_n}{\lambda} \| f \|_1$ by Vitali covering: select disjoint balls capturing most of the level set's measure up to a dimensional constant. Marcinkiewicz interpolation upgrades weak $(1, 1)$ plus $L^\infty$ boundedness to strong $L^p$ bounds for $1 < p \leq \infty$: $\| Mf \|_p \leq C_p \| f \|_p$. Maximal control plus density of continuous functions in $L^1$ plus convergence for continuous functions gives differentiation almost everywhere by approximation.
+
+Differentiation of measures compares two Radon measures locally: the derivative at a point is the limit of the ratio of their masses of shrinking balls centered there. Besicovitch's differentiation theorem says this limit exists almost everywhere with respect to the denominator measure. It is finite exactly on the support of the absolutely continuous part, and infinite on the set where the singular part concentrates. The Lebesgue-Besicovitch covering theorem supplies the differentiation basis properties in Euclidean space that Vitali covering supplied before.
+
+Consequences cascade. Absolutely continuous functions on the line satisfy $f(b) - f(a) = \int_a^b f'(x) dx$ with $f'$ existing almost everywhere — the Lebesgue fundamental theorem upgrading the classical continuous-derivative version from the real analysis module. Approximate differentiability and density theorems in geometric measure theory (density of sets: points of density one almost everywhere inside measurable sets) rest here. Differentiation of integrals is also the analytic core of approximate identities: mollifiers $f * \varphi_\varepsilon \to f$ in $L^p$ are averaging with smooth kernels dominated by maximal functions.
+
+Maximal functions govern far more than differentiation. Pointwise ergodic theorems average maximally over orbits; Hardy-Littlewood maximal bounds control singular integrals' majorants in Calderón-Zygmund theory; differentiation bases on homogeneous spaces and groups extend the theorem to settings where balls are replaced by rectangles or dyadic cubes — dyadic maximal functions with martingale proofs from probability theory, rectangles failing differentiation without extra density bases (Jessen-Marcinkiewicz-Zygmund conditions), a genuine dimension-sensitive subtlety.
+
+Geometric consequences accumulate: Lebesgue density theorem says almost every point of a measurable set $E$ in $\mathbb{R}^n$ has density one, almost every point outside density zero — measurable sets are almost everywhere locally everything or nothing. Rectifiability theory characterizes sets carrying finite Hausdorff measure almost everywhere by approximate tangent planes; density ratios $\mathcal{H}^k(B(x, r)) / r^k$ converge to plane densities. Isoperimetric inequalities, Brunn-Minkowski, and concentration of measure all spend maximal-function currency. The differentiation theorem is analysis's microscope: infinitesimal local behavior determines global structure.
+
+Density points also define approximate continuity: functions approximately continuous almost everywhere on measurable sets form the Baire-measurable completion, Lusin's theorem quantifying that measurable functions are continuous off small sets — differentiation and Lusin are the two faces of almost-everywhere regularity.
+
+For practice, students should prove the weak-type maximal inequality via Vitali 5-covering in one dimension with intervals, tracking the factor $3$ from expansion. They should verify differentiation at continuity points directly from the definition, all averages converging. Finally, they should compute the derivative of Cantor measure with respect to Lebesgue measure almost everywhere — zero — and explain where its mass concentrates by singular support.
+
+## Key ideas
+- Centered ball averages converge almost everywhere to the function (Lebesgue differentiation).
+- Hardy-Littlewood maximal function obeys weak $(1,1)$ and strong $L^p$ bounds via Vitali covering.
+- Measure derivatives $\nu(B_r)/\mu(B_r)$ exist almost everywhere; infinite on singular supports.
+- Absolutely continuous functions integrate their almost-everywhere derivatives.
+- Maximal control makes approximate identities and density theorems work in $L^p$.

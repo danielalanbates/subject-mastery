@@ -5,54 +5,54 @@ Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved.
 
 Learn a subject by listening or reading. Skip what you already know, resume where you stopped, and build a personal Study Plan that plays subjects in your chosen order.
 
-**Version 0.15.0:** 3,063 available lessons across all 44 college subjects (286 recorded hours), including upper-division paths in 12 core subjects (Economics, Biology, World History, Mathematics, Calculus, Statistics, Computer Science, Artificial Intelligence, Physics, Chemistry, Astronomy, and Psychology). Every available lesson is recorded in Hadley (default); the original 16 entry-level subjects are also recorded in Trevor and Harper, 1,029 of their pages in Easton, and 756 in John. When a page does not yet have your chosen voice, it plays in Hadley with a note. Playback speed runs up to 3x, the Study Plan tab lets you arrange subjects and topic blocks in your own order, and any page can be heard in another available voice with your choice remembered.
+**Version 0.29.0:** 5,343 available lessons across all 44 college subjects (537.5 recorded hours), including upper-division paths in 44 core subjects (Economics, Biology, World History, Biblical Studies & Theology, Mathematics, Calculus, Statistics, Logic, Computer Science, Artificial Intelligence, Physics, Chemistry, Astronomy, Geology, Environmental Science, Anatomy & Physiology, Medicine Basics, Nutrition, Public Health, Psychology, Sociology, Political Science, Law Basics, Geography, Linguistics, Accounting, Finance, Business Management, US History, Ancient Civilizations, Philosophy, Ethics, Literature, Art History, Music Theory, Rhetoric & Writing, Latin, Koine Greek, Biblical Hebrew, Church History, Christian Apologetics, World Religions, Engineering Basics, and Electronics). Every available lesson is recorded in Hadley (default); the original 16 entry-level subjects are also recorded in Trevor and Harper, 1,029 of their pages in Easton, and 756 in John. When a page does not yet have your chosen voice, it plays in Hadley with a note. Playback speed runs up to 3x, the Study Plan tab lets you arrange subjects and topic blocks in your own order, and any page can be heard in another available voice with your choice remembered.
 
 | Subject | Available pages | Recorded hours |
 |---|---:|---:|
-| Economics (incl. Upper Division) | 91 | 9.1 |
-| Biology (incl. Upper Division) | 91 | 9.2 |
-| World History (incl. Upper Division) | 93 | 9.7 |
-| Biblical Studies & Theology | 65 | 6.2 |
-| Mathematics (incl. Upper Division) | 132 | 12.4 |
-| Calculus (incl. Upper Division) | 89 | 8.4 |
-| Statistics (incl. Upper Division) | 90 | 8.6 |
-| Logic | 60 | 5.3 |
-| Computer Science (incl. Upper Division) | 90 | 8.0 |
-| Artificial Intelligence (incl. Upper Division) | 90 | 8.3 |
-| Physics (incl. Upper Division) | 88 | 8.5 |
-| Chemistry (incl. Upper Division) | 93 | 8.8 |
-| Astronomy (incl. Upper Division) | 90 | 8.1 |
-| Geology | 60 | 5.4 |
-| Environmental Science | 60 | 5.7 |
-| Anatomy & Physiology | 60 | 5.8 |
-| Medicine Basics | 59 | 5.6 |
-| Nutrition | 60 | 5.8 |
-| Public Health | 60 | 5.8 |
-| Psychology (incl. Upper Division) | 98 | 9.2 |
-| Sociology | 61 | 6.1 |
-| Political Science | 57 | 5.4 |
-| Law Basics | 60 | 5.5 |
-| Geography | 60 | 5.5 |
-| Linguistics | 59 | 5.3 |
-| Accounting | 60 | 5.3 |
-| Finance | 60 | 5.5 |
-| Business Management | 61 | 5.8 |
-| US History | 66 | 6.4 |
-| Ancient Civilizations | 60 | 5.7 |
-| Philosophy | 60 | 5.5 |
-| Ethics | 60 | 5.3 |
-| Literature | 60 | 5.3 |
-| Art History | 59 | 5.4 |
-| Music Theory | 59 | 4.9 |
-| Rhetoric & Writing | 59 | 5.1 |
-| Latin | 60 | 5.1 |
-| Koine Greek | 60 | 5.4 |
-| Biblical Hebrew | 62 | 5.4 |
-| Church History | 66 | 6.0 |
-| Christian Apologetics | 60 | 5.8 |
-| World Religions | 55 | 5.2 |
-| Engineering Basics | 60 | 5.7 |
-| Electronics | 60 | 5.9 |
+| Economics (incl. Upper Division) | 121 | 12.1 |
+| Biology (incl. Upper Division) | 121 | 12.6 |
+| World History (incl. Upper Division) | 123 | 13.1 |
+| Biblical Studies & Theology (incl. Upper Division) | 125 | 12.5 |
+| Mathematics (incl. Upper Division) | 162 | 15.8 |
+| Calculus (incl. Upper Division) | 119 | 12.1 |
+| Statistics (incl. Upper Division) | 120 | 12.5 |
+| Logic (incl. Upper Division) | 120 | 11.6 |
+| Computer Science (incl. Upper Division) | 120 | 11.4 |
+| Artificial Intelligence (incl. Upper Division) | 120 | 11.8 |
+| Physics (incl. Upper Division) | 118 | 12.5 |
+| Chemistry (incl. Upper Division) | 123 | 12.1 |
+| Astronomy (incl. Upper Division) | 120 | 12.7 |
+| Geology (incl. Upper Division) | 120 | 11.9 |
+| Environmental Science (incl. Upper Division) | 120 | 12.7 |
+| Anatomy & Physiology (incl. Upper Division) | 120 | 12.3 |
+| Medicine Basics (incl. Upper Division) | 119 | 13.0 |
+| Nutrition (incl. Upper Division) | 120 | 13.3 |
+| Public Health (incl. Upper Division) | 120 | 12.8 |
+| Psychology (incl. Upper Division) | 128 | 12.8 |
+| Sociology (incl. Upper Division) | 121 | 12.9 |
+| Political Science (incl. Upper Division) | 117 | 12.2 |
+| Law Basics (incl. Upper Division) | 120 | 12.1 |
+| Geography (incl. Upper Division) | 120 | 12.1 |
+| Linguistics (incl. Upper Division) | 119 | 11.6 |
+| Accounting (incl. Upper Division) | 120 | 11.4 |
+| Finance (incl. Upper Division) | 120 | 11.0 |
+| Business Management (incl. Upper Division) | 121 | 11.8 |
+| US History (incl. Upper Division) | 126 | 13.7 |
+| Ancient Civilizations (incl. Upper Division) | 120 | 11.9 |
+| Philosophy (incl. Upper Division) | 120 | 12.8 |
+| Ethics (incl. Upper Division) | 120 | 11.5 |
+| Literature (incl. Upper Division) | 120 | 11.6 |
+| Art History (incl. Upper Division) | 119 | 11.6 |
+| Music Theory (incl. Upper Division) | 119 | 10.8 |
+| Rhetoric & Writing (incl. Upper Division) | 119 | 11.4 |
+| Latin (incl. Upper Division) | 120 | 11.6 |
+| Koine Greek (incl. Upper Division) | 120 | 11.9 |
+| Biblical Hebrew (incl. Upper Division) | 122 | 11.4 |
+| Church History (incl. Upper Division) | 126 | 13.1 |
+| Christian Apologetics (incl. Upper Division) | 120 | 12.2 |
+| World Religions (incl. Upper Division) | 115 | 11.5 |
+| Engineering Basics (incl. Upper Division) | 120 | 11.7 |
+| Electronics (incl. Upper Division) | 120 | 12.1 |
 
 Lessons are original AI-assisted texts with review provenance. Further expert corrections are welcome. See [content status](docs/CONTENT_STATUS.md), [expert review](docs/EXPERT_REVIEW.md) and [Mathematics review](docs/MATH_REVIEW.md).
 

@@ -3,7 +3,11 @@
 //
 // Tiny, deliberately limited markdown renderer for lesson text.
 // Supports: headings, paragraphs, **bold** / __bold__, *italic* / _italic_,
-// `code`, bullet lists, numbered lists, > quotes, --- rules.
+// `code`, bullet lists, numbered lists, > quotes, --- rules, and math:
+// $...$ inline and $$...$$ display, rendered with KaTeX when it is loaded
+// (index.html) and shown as plain TeX source otherwise. Math spans are
+// pulled out before escaping, exactly like code spans, so TeX can never
+// inject markup; KaTeX output is typeset HTML built from the TeX source.
 // Every piece of source text is HTML-escaped BEFORE any markup is added, and
 // the only tags ever emitted are the fixed ones below — so the result is safe to
 // assign to innerHTML even if the markdown contains <script> or attributes.
@@ -18,13 +22,36 @@ export function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, (c) => ESC[c]);
 }
 
+function renderMathSpan(tex, display) {
+  const katex = globalThis.katex;
+  if (katex && typeof katex.renderToString === 'function') {
+    try {
+      return katex.renderToString(tex, { displayMode: display, throwOnError: false });
+    } catch { /* fall through to plain TeX */ }
+  }
+  return `<span class="math">${escapeHtml(tex)}</span>`;
+}
+
 /** Inline formatting on one block of raw text. Returns safe HTML. */
 export function renderInline(raw) {
   const codes = [];
+  const maths = [];
   // 1. Pull out code spans so their contents are not formatted.
   let s = String(raw).replace(/`([^`\n]+)`/g, (_, code) => {
     codes.push(code);
     return `\u0000${codes.length - 1}\u0000`;
+  });
+  // 1b. Pull out math spans ($$...$$ display first, then $...$ inline) so
+  // TeX is neither escaped nor emphasis-formatted. The inline opener must
+  // not follow a word character or another $ (money!) and must not be
+  // followed by space, so prices like "$5 and $10" stay literal text.
+  s = s.replace(/\$\$([^$\n]+?)\$\$/g, (_, tex) => {
+    maths.push({ tex: tex.trim(), display: true });
+    return `\u0001${maths.length - 1}\u0001`;
+  });
+  s = s.replace(/(?<![\w$])\$([^\s$\n][^$\n]*?)\$(?![\w$])/g, (_, tex) => {
+    maths.push({ tex: tex.trim(), display: false });
+    return `\u0001${maths.length - 1}\u0001`;
   });
   // 2. Links -> their text.
   s = s.replace(LINK_RE, '$1');
@@ -35,8 +62,9 @@ export function renderInline(raw) {
   s = s.replace(/(^|[^\w])__(?=\S)([^_]*?\S)__(?![\w])/g, '$1<strong>$2</strong>');
   s = s.replace(/(^|[^*\w])\*(?=[^\s*])([^*]*?[^\s*])\*(?![*\w])/g, '$1<em>$2</em>');
   s = s.replace(/(^|[^_\w])_(?=[^\s_])([^_]*?[^\s_])_(?![_\w])/g, '$1<em>$2</em>');
-  // 5. Put code spans back (escaped).
+  // 5. Put code spans back (escaped), then math spans (typeset or plain).
   s = s.replace(/\u0000(\d+)\u0000/g, (_, i) => `<code>${escapeHtml(codes[Number(i)])}</code>`);
+  s = s.replace(/\u0001(\d+)\u0001/g, (_, i) => renderMathSpan(maths[Number(i)].tex, maths[Number(i)].display));
   return s;
 }
 

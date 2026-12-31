@@ -1,0 +1,30 @@
+# Photoredox and Dual Metal Catalysis
+
+Photoredox catalysis generates radicals and ions through excited-state electron transfer under visible light. Excited photocatalysts reach strongly oxidizing or reducing potentials inaccessible thermally from ground states. Ruthenium and iridium polypyridyl complexes dominate classical photoredox platforms with tunable potentials. Organic photocatalysts including acridinium and cyanoarenes offer metal-free alternatives sustainably. Students should calculate excited-state potentials from spectroscopic and electrochemical data before substrate pairing. Potential windows predict feasible electron transfer partners thermodynamically.
+
+Reductive quenching cycles accept electrons from donors generating strong reductant photocatalyst states. Oxidative quenching cycles donate electrons to acceptors generating strong oxidant states complementarily. Stern-Volmer quenching studies identify operative cycles through emission quenching analysis. Radical addition, fragmentation, and atom-transfer reactions propagate photoredox-generated intermediates synthetically. Students should distinguish energy transfer from electron transfer by quencher potential correlations. Mechanism misassignment misguides catalyst selection systematically.
+
+Metallaphotoredox dual catalysis merges photoredox radical generation with nickel cross-coupling cycles synergistically. MacMillan's merger enabled C-N and C-C couplings from carboxylic acids and alcohols previously inaccessible. Photoredox generates alkyl radicals captured by nickel complexes undergoing cross-electrophile couplings. Copper-photoredox dual systems achieve enantioselective radical functionalizations through chiral copper complexes. Students should design dual cycles matching radical generation rates to metal capture kinetics. Rate mismatch causes radical dimerization side reactions predictably.
+
+Energy transfer catalysis through triplet sensitization enables [2+2] cycloadditions and isomerizations unreachable thermally. Dexter energy transfer requires collisional orbital overlap distinguishing it from Förster dipole mechanisms. Chiral sensitizers induce enantioselective triplet reactions through confined encounter complexes. Students should measure triplet energies matching sensitizer donor and substrate acceptor levels. Energy ordering predicts sensitization feasibility thermodynamically straightforwardly.
+
+Electro-photoredox and electrophotocatalytic systems replace sacrificial reagents with potential-controlled turnovers sustainably. Photoelectrochemical cells drive oxidations at photoanodes coupled to cathodic reductions valuably. Catalyst turnover through electrode regeneration eliminates stoichiometric chemical oxidants reductants wastefully. Students should evaluate dual systems by quantum efficiency and faradaic efficiency jointly. Efficiency metrics expose impractical laboratory demonstrations honestly.
+
+For practice, students should execute a photoredox decarboxylative coupling generating alkyl radicals from carboxylic acids. They should screen photocatalysts by excited-state potential matching against substrate oxidation potentials. They should then couple radical generation with nickel catalysis forming C-C bonds. Discussion should address radical capture versus dimerization selectivity outcomes. That exercise teaches dual catalysis integration hands-on.
+
+Students should also study photoredox mechanisms through spectroscopic observation of transient intermediates during mechanistic exercises. Transient absorption resolves photocatalyst excited and radical ion state kinetics directly. EPR spectroscopy detects organic radicals under continuous photolysis conditions operando. Students should correlate transient lifetimes with productive turnover frequencies mechanistically. Spectroscopy-kinetics integration distinguishes spectator states from productive intermediates.
+
+Students should also examine solar fuels photoredox coupling light harvesting to hydrogen evolution catalytically during energy applications study. Molecular photocatalysts paired with cobalt or nickel proton reduction catalysts mimic photosynthetic charge separation. Dye-sensitized photoelectrodes achieve solar hydrogen efficiencies approaching practical interest steadily. Students should assess stability under aqueous operating conditions as primary barrier. Longevity, not initial efficiency, gates solar fuel commercialization.
+
+Students should also design photoredox enantioselective transformations through chiral photocatalysts or dual chiral metal complexes during asymmetric synthesis study. Chiral-at-metal iridium catalysts control stereochemistry through octahedral chirality directly. Students should screen chiral photocatalyst libraries against radical coupling targets systematically. Enantioselective photoredox remains frontier expanding rapidly through catalyst innovation. Asymmetric induction mechanisms in excited states differ fundamentally from thermal analogues.
+
+
+Students should also scale photoredox reactions addressing photon penetration limits during process engineering study. Batch reactors suffer Beer-Lambert attenuation limiting irradiated volumes practically. Continuous flow photoreactors maintain uniform irradiation through thin channels efficiently. Students should model photon flux distributions when scaling photochemistry. Flow photochemistry enables kilogram-scale radical processes industrially.
+
+
+## Key ideas
+- Excited photocatalysts access extreme redox potentials enabling radical and ion generation under visible illumination.
+- Quenching cycle analysis distinguishes reductive, oxidative, energy-transfer, and electron-transfer photoredox mechanisms.
+- Metallaphotoredox dual catalysis merges radical generation with transition metal cross-coupling cycles synergistically.
+- Triplet sensitization enables cycloadditions and isomerizations through Dexter energy transfer thermally forbidden otherwise.
+- Electrochemical integration and solar fuels applications extend photoredox sustainability through reagent-free catalyst turnover.

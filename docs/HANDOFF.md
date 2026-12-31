@@ -328,6 +328,19 @@ docs/DEPTH_EXPANSION_PLAN.md.
   level remains planned. Next m83 wave 4: sets relations functions,
   combinatorics depth, graph theory intro, and number theory intro;
   then other STEM subjects.
+- Progress 2026-12-31 (later still): m83 wave 4 modules m13-m16
+  (sets/relations/functions, combinatorics depth, graph theory intro,
+  number theory intro) drafted at full length, topped up to contract
+  prose counts, registered, and narrated with Hadley -- 32 lessons,
+  hear-back pass on all but two (m13 l03 partial-orders segment 4 and
+  m15 l04 planar-graphs segment 10 needed plain-prose segment rewrites,
+  then passed; zero remaining failures), all in ~/sm-audio under
+  mathematics/m83-entry-level-deepening/. Mathematics m83 stands at
+  128 narrated lessons across 16 modules; level remains planned.
+  Next m83 wave 5: remaining entry topics (complex numbers intro,
+  vectors matrices intro, limits continuity intro, probability
+  distributions depth) or other STEM subjects per plan; then other
+  STEM subjects at all three levels.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

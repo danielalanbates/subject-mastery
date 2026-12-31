@@ -2930,6 +2930,194 @@
               "summary": "Dimension scales beyond Hausdorff measure quantify fractals at fine/coarse/local scales: box dimensions from neighborhood counts, Assouad dimension from local covering ratios..."
             }
           ]
+        },
+        {
+          "id": "m41-complex-analysis-iii",
+          "title": "Complex Analysis III",
+          "summary": "Third-pass complex analysis: several complex variables, pseudoconvexity and the Levi problem, Teichmüller theory and quasiconformal maps, Riemann-Hilbert problems, uniformization and Fuchsian groups, conformal welding and Loewner theory, Stein manifolds, and complex dynamics.",
+          "lessons": [
+            {
+              "id": "l01-several-complex-variables",
+              "title": "Several Complex Variables: Hartogs Phenomenon and Domains of Holomorphy",
+              "summary": "In several variables holomorphic rigidity is extreme: functions on domains with holes often extend across the holes (Hartogs phenomenon), domains of holomorphy are exactly the..."
+            },
+            {
+              "id": "l02-pseudoconvexity-and-levi-problem",
+              "title": "Pseudoconvexity and the Levi Problem",
+              "summary": "Pseudoconvexity is the boundary curvature condition making domains of holomorphy: Levi form positivity on complex tangents characterizes pseudoconvex boundaries, the Levi..."
+            },
+            {
+              "id": "l03-teichmuller-and-quasiconformal",
+              "title": "Teichmuller Theory and Quasiconformal Mappings",
+              "summary": "Quasiconformal maps generalize conformal maps by bounded distortion: Beltrami equations $\\bar{\\partial} f = \\mu \\partial f$ with $|\\mu| \\leq k < 1$ solve for dilatation..."
+            },
+            {
+              "id": "l04-riemann-hilbert-problems",
+              "title": "Riemann-Hilbert Problems: Factorization and Index Theory",
+              "summary": "Riemann-Hilbert problems seek holomorphic sections with prescribed multiplicative jumps across contours: factorization $G = G_-^{-1} G_+$ of matrix coefficient functions, index..."
+            },
+            {
+              "id": "l05-uniformization-and-fuchsian-groups",
+              "title": "Uniformization and Fuchsian Groups",
+              "summary": "Uniformization says every simply connected Riemann surface is the sphere, plane, or disc: covering-space plus PDE (Koebe proof via uniformization of punctured spheres, Ricci..."
+            },
+            {
+              "id": "l06-conformal-welding-and-loewner",
+              "title": "Conformal Welding and Loewner Theory",
+              "summary": "Conformal welding glues Riemann surfaces along quasicircles by boundary values of conformal maps, Loewner evolution encodes growing hulls by driving functions with Brownian..."
+            },
+            {
+              "id": "l07-stein-manifolds-and-cartan-theorems",
+              "title": "Stein Manifolds: Cartan Theorems and Holomorphic Convexity",
+              "summary": "Stein manifolds are the holomorphic analogs of Stein—holomorphically convex complex manifolds where global holomorphic functions separate points and tangents: Cartan Theorems A..."
+            },
+            {
+              "id": "l08-complex-dynamics",
+              "title": "Complex Dynamics: Fatou and Julia Sets of Rational Maps",
+              "summary": "Iteration of rational maps reveals chaotic fractal geometry: Fatou sets are normality domains decomposing into attracting basins, Siegel disks, Herman rings, and parabolic..."
+            }
+          ]
+        },
+        {
+          "id": "m42-abstract-algebra-iii",
+          "title": "Abstract Algebra III",
+          "summary": "Third-pass abstract algebra: homological algebra computations, group cohomology, semisimple Lie algebras, commutative algebra dimension theory, noncommutative rings, algebraic K-theory, modular representation theory, and Galois cohomology.",
+          "lessons": [
+            {
+              "id": "l01-homological-algebra-computations",
+              "title": "Homological Algebra: Resolutions, Ext, and Tor",
+              "summary": "Homological algebra computes derived functors by resolutions: projective resolutions define Ext, flat resolutions define Tor, dimension shifting reduces computations to..."
+            },
+            {
+              "id": "l02-group-cohomology",
+              "title": "Group Cohomology: Resolutions, Rings, and Tate Theory",
+              "summary": "Group cohomology $H^n(G, M)$ measures extensions and obstructions for group actions: standard resolutions from group rings, cohomology rings with cup products, periodic..."
+            },
+            {
+              "id": "l03-semisimple-lie-algebras",
+              "title": "Semisimple Lie Algebras: Root Systems and Weyl Character Formula",
+              "summary": "Semisimple Lie algebras are classified by root data: Cartan subalgebras and root decompositions, Dynkin diagrams enumerating simple types $A_n$ through $G_2$, Weyl group..."
+            },
+            {
+              "id": "l04-commutative-algebra-dimension",
+              "title": "Commutative Algebra: Dimension Theory, Normalization, and Completion",
+              "summary": "Commutative algebra dimensions measure ring complexity: Krull dimension counts prime chains, Noether normalization reduces affine algebras to polynomial subrings, integral..."
+            },
+            {
+              "id": "l05-noncommutative-rings",
+              "title": "Noncommutative Rings: Density Theorems and Simple Artinian Structure",
+              "summary": "Noncommutative ring theory classifies simple modules and matrix-like rings: Jacobson density says simple modules are vector spaces over division endomorphism rings with dense..."
+            },
+            {
+              "id": "l06-algebraic-k-theory",
+              "title": "Algebraic K-Theory: Projective Modules, Units, and Milnor K-Theory",
+              "summary": "Algebraic K-theory assigns invariants to rings/groups measuring stable isomorphism classes: $K_0$ classifies projectives stably, $K_1$ is abelianized units $GL(R)^{ab}$,..."
+            },
+            {
+              "id": "l07-modular-representation-theory",
+              "title": "Modular Representation Theory: Brauer Characters and Blocks",
+              "summary": "Modular representation theory studies group algebra representations in characteristic $p$ dividing group order: simple modules are fewer (composition factors), Brauer..."
+            },
+            {
+              "id": "l08-galois-cohomology",
+              "title": "Galois Cohomology: Brauer Groups, Norms, and Poitou-Tate Duality",
+              "summary": "Galois cohomology $H^n(\\mathrm{Gal}(\\bar{k}/k), M)$ computes obstructions to rational points and torsors: $H^1$ classifies torsors/forms, $H^2$ contains Brauer groups of..."
+            }
+          ]
+        },
+        {
+          "id": "m43-pdes-iii",
+          "title": "PDEs III",
+          "summary": "Third-pass partial differential equations: nonlinear elliptic equations, free boundary problems, Hamilton-Jacobi and viscosity solutions, compensated compactness for hyperbolic systems, critical well-posedness theory, geometric optics and WKB, mountain pass methods, and inverse boundary value problems.",
+          "lessons": [
+            {
+              "id": "l01-nonlinear-elliptic-equations",
+              "title": "Nonlinear Elliptic Equations: Variational Structure and Holder Regularity",
+              "summary": "Nonlinear elliptic equations $-\\mathrm{div}\\,A(x, u, \\nabla u) = f$ generalize Laplace theory: variational minimization gives weak solutions, De Giorgi-Nash-Moser theory proves..."
+            },
+            {
+              "id": "l02-free-boundary-problems",
+              "title": "Free Boundary Problems: Obstacle, Stefan, and Regularity",
+              "summary": "Free boundary problems have unknown interfaces determined by the solution: the obstacle problem models contact constraints, Stefan problems model melting fronts with latent..."
+            },
+            {
+              "id": "l03-hamilton-jacobi-equations",
+              "title": "Hamilton-Jacobi Equations and Viscosity Solutions",
+              "summary": "Hamilton-Jacobi equations $u_t + H(Du, x) = 0$ arise from optimal control/dynamic programming: classical solutions break down at shocks/caustics, viscosity solutions..."
+            },
+            {
+              "id": "l04-compensated-compactness-hyperbolic",
+              "title": "Compensated Compactness and Nonlinear Hyperbolic Systems",
+              "summary": "Nonlinear hyperbolic systems develop shocks where weak solutions need entropy selections: compensated compactness (Murat, Tartar) extracts convergence from div-curl..."
+            },
+            {
+              "id": "l05-critical-wellposedness-theory",
+              "title": "Critical Well-Posedness Theory for Nonlinear PDE",
+              "summary": "Critical well-posedness asks for existence/uniqueness/continuous dependence in scale-critical function spaces where scaling invariance balances nonlinearity: local theory by..."
+            },
+            {
+              "id": "l06-geometric-optics-and-wkb",
+              "title": "Geometric Optics and WKB Approximation for PDE",
+              "summary": "Geometric optics approximates high-frequency waves $u \\sim a e^{iS/\\epsilon}$ by eikonal equations for phase and transport equations for amplitude: rays follow Hamiltonian..."
+            },
+            {
+              "id": "l07-mountain-pass-methods",
+              "title": "Minimax Methods: Mountain Pass and Nehari Manifold PDE Applications",
+              "summary": "Minimax principles locate critical points by topology: mountain pass theorem finds saddle points between low-high-low energy geometry, linking/minimax over homology classes,..."
+            },
+            {
+              "id": "l08-inverse-boundary-value-problems",
+              "title": "Inverse Boundary Value Problems: Calderon Problem and Uniqueness",
+              "summary": "The Calderon problem asks whether conductivity/electrode measurements determine interior coefficients: Dirichlet-to-Neumann maps $\\Lambda_{\\gamma}$ from boundary..."
+            }
+          ]
+        },
+        {
+          "id": "m44-dynamical-systems-iii",
+          "title": "Dynamical Systems III",
+          "summary": "Third-pass dynamical systems: advanced ergodic theory and SRB measures, structural stability and Anosov systems, global bifurcation theory, twist maps and Aubry-Mather theory, celestial mechanics, random dynamical systems, symbolic dynamics, and coupled oscillator synchronization.",
+          "lessons": [
+            {
+              "id": "l01-ergodic-theory-advanced",
+              "title": "Advanced Ergodic Theory: Entropy, Invariant Measures, and SRB Theory",
+              "summary": "Ergodic theory classifies invariant measures and their statistical properties: Krylov-Bogolyubov existence for continuous maps on compacta, Kolmogorov-Sinai entropy as..."
+            },
+            {
+              "id": "l02-structural-stability-anosov",
+              "title": "Structural Stability and Anosov Systems",
+              "summary": "Structural stability asks whether small perturbations preserve orbit topology: Peixoto's theorem characterizes structurally stable flows on compact surfaces by hyperbolicity..."
+            },
+            {
+              "id": "l03-global-bifurcation-theory",
+              "title": "Global Bifurcation Theory: Rabinowitz Theorem and Exchange of Stability",
+              "summary": "Local bifurcation theory analyzes branches near bifurcation points; global bifurcation theory follows branches to infinity or secondary bifurcations: Rabinowitz global theorem..."
+            },
+            {
+              "id": "l04-twist-maps-aubry-mather",
+              "title": "Twist Maps and Aubry-Mather Theory",
+              "summary": "Area-preserving twist maps of the annulus/cylinder model Hamiltonian dynamics: generating functions encode orbits as minima/maxima of action sums, Aubry-Mather theory describes..."
+            },
+            {
+              "id": "l05-celestial-mechanics-foundations",
+              "title": "Celestial Mechanics Foundations: Three-Body Problem and Regularization",
+              "summary": "Celestial mechanics studies gravitational $N$-body dynamics: Kepler problem integrability, three-body chaos and resonance, collision regularization (Levi-Civita,..."
+            },
+            {
+              "id": "l06-random-dynamical-systems",
+              "title": "Random Dynamical Systems: Pullback Attractors and Stochastic Bifurcation",
+              "summary": "Random dynamical systems model dynamics driven by stationary noise: cocycles over metric dynamical systems generate random attractors pulling back from $-\\infty$, Lyapunov..."
+            },
+            {
+              "id": "l07-symbolic-dynamics-subshifts",
+              "title": "Symbolic Dynamics: Subshifts of Finite Type and Sofic Systems",
+              "summary": "Symbolic dynamics codes continuous dynamics by sequences: subshifts of finite type are characterized by transition matrices with Perron entropy, sofic shifts are labelings of..."
+            },
+            {
+              "id": "l08-synchronization-oscillators",
+              "title": "Synchronization of Coupled Oscillators: Kuramoto Models and Chimera States",
+              "summary": "Coupled oscillator networks synchronize phases under coupling: Kuramoto mean-field models exhibit order-parameter transitions by coupling/disorder, Winfree phase models,..."
+            }
+          ]
         }
       ]
     }

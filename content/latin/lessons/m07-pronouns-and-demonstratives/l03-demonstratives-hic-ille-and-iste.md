@@ -1,25 +1,39 @@
 # Demonstratives Hic Ille and Iste
 
-Imagine you are standing in the middle of a bustling Roman forum. You want to point out the person standing right next to you, the one standing across the square, and the annoying fellow bothering someone else nearby. In English, we might just use the words this and that, but Latin requires more precision. After our look at reflexive pronouns, which turned our focus inward toward the subject, we now turn outward to the world around us. We use demonstrative pronouns to point to things in space and to convey our emotional distance from them.
+In 70 BCE Cicero prosecuted Gaius Verres, a former governor of Sicily, for plundering his province. In the speeches against Verres, Cicero again and again refers to the defendant not by name but as iste, that man. The word points at someone beside the person being addressed, on the listener's side of the room, and in a courtroom that is where the accused sits. It is one of three Latin demonstratives, words that point. Hic means this, near me. Ille means that, over there, away from us both. Iste means that, near you. How do the three divide the space around a speaker, why does iste so often sound hostile, and how are they declined?
 
-The first of our three primary demonstratives is hic, haec, hoc. Think of hic as the word for "this" or "this one here." It refers to objects or people that are physically close to the speaker. If you are holding a stylus and gesturing toward it, you would use hic. It is the most immediate of the demonstratives, anchoring the conversation in your current proximity. Because it is so frequently used, you will see it in almost every Latin text, often acting as a shorthand for the person or thing currently under discussion.
+Start with the meanings, because they explain the uses. Latin divides space by person, much as it divides verbs. Hic, this, belongs to the speaker's sphere: this book in my hand, this city where we are, this present time. Ille, that, belongs to neither speaker nor listener: that hill on the horizon, those men of long ago. Because it points into the distance, ille can also mean that famous one, as when a writer speaks of a great figure of the past with the single word ille. Iste, that near you, belongs to the listener's sphere: that book of yours, that opinion you hold.
 
-Next, we move further away with ille, illa, illud. This is the classic "that" word. It points to something distant from both the speaker and the listener. If you look toward the distant hills or a building on the far side of the forum, you use ille. Beyond mere physical distance, ille often carries a sense of prestige or fame. When a Roman orator wanted to evoke a legendary figure of the past, he would use ille. It elevates the subject, placing them in a space far removed from the mundane present.
+The listener's sphere explains the hostility. A speaker who points at your book with iste is neutral. A speaker who points at your client, your plan or your argument with iste is holding it at arm's length, as something that belongs to the other side. Roman orators used it constantly of opponents, so it often carries scorn. But the scorn comes from the context, not from the word. Iste can be perfectly polite.
 
-Then there is the trickier third demonstrative: iste, ista, istud. This is often translated as "that of yours." It refers to something near the person you are talking to. If you are debating someone and you want to point at the scroll they are holding, you would use iste. However, iste has a dark side. Because it points at the person you are addressing, it frequently takes on a tone of contempt or hostility. It is the pronoun of the courtroom, used by lawyers to distance themselves from the arguments of their opponents. When the orator Cicero wanted to insult a rival, he would call him iste, effectively saying, "that man of yours" or "that fellow."
+Each word has three forms in the nominative singular, one for each gender. Hic, haec, hoc is this. Ille, illa, illud is that. Iste, ista, istud is that near you. Most of their other forms look like those of bonus, bona, bonum, with two important differences. First, the genitive singular ends in long i u-s for all three genders: illīus and istīus, and for hic the form huius. Second, the dative singular ends in long i for all three genders: illī and istī, and for hic the form huic. The rest of hic needs memorizing because its letters are compressed. The accusative singular is hunc, hanc, hoc, and the ablative is hōc, hāc, hōc. In the plural, the nominative is hī, hae, haec, the genitive hōrum, hārum, hōrum, the accusative hōs, hās, haec, and the dative and ablative hīs.
 
-To see how these work in a sentence, consider a simple case of agreement. Remember that these pronouns must agree with the noun they modify in gender, number, and case, just like adjectives. If you want to say "this man" in the nominative case, you use hic vir. If you want to say "that woman" across the square, you use illa femina. If you are accusing someone of holding a bad opinion, you might say istam sententiam, meaning "that opinion of yours," where istam is in the accusative case to match the feminine noun sententiam.
+These words work both as adjectives and as pronouns. As adjectives they agree with a noun: hic liber, this book, illa urbs, that city. As pronouns they stand alone: hic means this man, haec this woman or these things, illud that thing. When two people have just been mentioned, hic often means the latter, the nearer in the sentence, and ille the former.
 
-The declension of these pronouns follows a pattern similar to the first and second declension adjectives, but with some irregular forms that you must memorize. For instance, the genitive singular for all three genders ends in the letters i, u, s. The dative singular endings, however, are not constant. Hic becomes huic, while ille and iste become illi and isti. Consider the sentence huic puero donum do, meaning "I give a gift to this boy." Here, the word huic, spelled h-u-i-c, serves as the dative singular of hic.
+Here is a worked case: an invented sentence, Illī mīlitī hunc gladium dō.
 
-By using these three words, you gain the ability to map your entire environment through language. You can pull items into your own sphere with hic, push them into the distance with ille, or create a sharp, critical distance between you and your listener with iste. This spatial and emotional mapping is what gives Latin its remarkable rhetorical power.
+Step one, find the verb. Dō is I give, from dō, dare. The subject is I.
 
-As you practice identifying these demonstratives, look for how they define the relationship between the speaker and the objects of their speech. While these pronouns help us point to specific things, we often need to clarify exactly who is doing the pointing or to emphasize the identity of the person involved. In our next lesson, we will explore the intensive pronoun ipse and the identity pronoun idem, which allow us to emphasize the self and confirm the sameness of people and things.
+Step two, place hunc. Hunc is masculine accusative singular, the only form of its kind, so it is the object, and it agrees with gladium, sword, also masculine accusative singular. This sword is what I give.
+
+Step three, test illī. It could be dative singular of any gender, or masculine nominative plural. The verb has a singular subject, I, so illī is not a subject. It must be dative singular.
+
+Step four, find its noun. Mīlitī is the dative singular of mīles, soldier, so illī mīlitī is to that soldier, the receiver.
+
+Step five, translate. I give this sword to that soldier.
+
+Here is the usual mistake: reading each form as if it had only one possible meaning. Learners see illī and translate those men, because the masculine plural is what they met first. Or they see haec and assume feminine singular. Both words carry several possible meanings, and the sentence decides between them, as the verb's number decided in the worked case. A second slip is treating iste as always insulting, and translating that wretch where the context only means that one near you.
+
+Now a check. What is haec in each of these phrases: haec urbs, this city, with urbs feminine, and haec templa, these temples, with templa neuter plural? Answer before going on.
+
+In haec urbs, haec is feminine nominative singular, agreeing with urbs. In haec templa, haec is neuter plural, nominative or accusative, agreeing with templa, which has the neuter plural short a. The same four letters serve both, and only the noun tells you which.
+
+The Koine Greek lesson Demonstrative Pronouns shows Greek managing with two demonstratives, houtos for this and ekeinos for that. Latin adds a third, iste, so that the listener's side of the room has a word of its own. You can now choose among hic, ille and iste by the space each points into, decline the forms that matter most, and read iste's scorn from its context rather than from the word alone.
 
 ## Key ideas
 
-- The demonstrative hic refers to objects or people close to the speaker, functioning as "this."
-- The demonstrative ille identifies things distant from both speaker and listener and often implies fame or remoteness, functioning as "that."
-- The demonstrative iste points to something associated with the listener and often conveys a tone of contempt or legal hostility, functioning as "that of yours."
-- All demonstratives must agree with the noun they modify in gender, number, and case, functioning as both pronouns and adjectives.
-- The dative singular forms of these pronouns are irregular, with hic becoming huic, while ille and iste become illi and isti.
+- Hic means this, near the speaker; ille means that, away from speaker and listener, or that famous one; iste means that, near the listener.
+- Iste often sounds scornful in speeches, as in Cicero's references to Verres, because it places a person on the opponent's side, but the scorn comes from context.
+- Ille and iste have a genitive singular in long i u-s and a dative singular in long i for every gender, as in illīus and illī.
+- Hic, haec, hoc has compressed forms to memorize, such as huius, huic, hunc and hanc in the singular and hī, hae, haec in the plural.
+- In Illī mīlitī hunc gladium dō, illī is dative singular, not nominative plural, because the singular verb and the dative mīlitī rule out a subject.

@@ -1,27 +1,46 @@
 # Substantive Adjectives as Nouns
 
-Imagine you are at a crowded marketplace. You look for a friend who is wearing a bright red coat. In English, you might point and say, "The red one is over there." In that sentence, the word "one" acts as a placeholder for the noun "coat." You have taken an adjective—red—and turned it into a substantive. In Hebrew, the language is even more efficient. It does not need the word "one" at all. It simply uses the adjective on its own to stand in for the person or thing being described.
+In Genesis chapter eighteen, verse twenty-five, Abraham pleads for Sodom, and the King James Version gives his words as: That be far from thee to do after this manner, to slay the righteous with the wicked. The Hebrew for the righteous with the wicked is three words, tsadiq im rasha. Tsadiq means righteous and rasha means wicked. Both are adjectives, and neither has a noun beside it. There is no word for person, man or people, and not even an article, yet the sense is plain. How can an adjective stand alone and do the work of a noun?
 
-In our previous lesson, we looked at predicate adjectives, where the adjective acts as a statement about a noun, such as "the man is good." Today, we are moving to a different function entirely. We are looking at what scholars call the substantive use of the adjective. When an adjective is used as a substantive, it loses its role as a modifier and takes on the grammatical weight of a noun itself. It becomes the subject or the object of the sentence.
+An adjective used this way is called substantive, from an old name for nouns. It stands in the place of a noun phrase, and its own form supplies what the missing noun would have said. Hebrew does this freely, much more freely than English, which can say the righteous but not a righteous for a righteous person.
 
-Think of the Hebrew adjective for good, which is transliterated as tov. When you use it as an attributive adjective, you might say "good man" or "good woman." But if you want to say "the good person," Hebrew can simply use the word hattov for a masculine "the good one" or hattovah for a feminine "the good one." The adjective carries the gender and number of the person or thing it represents. If the context is clear, the reader understands that the adjective is standing in for the entity itself.
+The key is that a Hebrew adjective already carries gender and number. Those features, which the lessons on agreement used to match adjective to noun, now tell the reader what kind of noun to supply.
 
-Consider a common example found in the psalms. You might encounter the word hatsaddiq. This word is formed by the definite article ha, followed by the noun-adjective tsaddiq, which means righteous. The tsade is doubled by a dagesh forte, and the word includes a hireq-yod. Literally, this translates as "the righteous one." In this instance, the word is not modifying a noun like "man" or "king." Instead, it is functioning as the noun itself. It means "the righteous person." The adjective has been promoted to perform the work of a substantive.
+A masculine singular adjective standing alone usually means a person of that kind. Tsadiq is a righteous one, a righteous man, and rasha is a wicked one. Abraham speaks of any righteous person and any wicked one, so English renders it the righteous and the wicked, as classes.
 
-This happens frequently in Hebrew because the language is highly inflected. Because the adjective already contains the gender and number information within its own structure, the noun it replaces is often implied by the context. You do not need to say "righteous man" if the text has already established who is being discussed. You simply use the adjective, and the reader understands the identity of the person being described. It is a way of creating concise, powerful descriptions.
+A masculine plural means people of that kind as a group. Psalm one, verse six, says in the King James Version: For the LORD knoweth the way of the righteous: but the way of the ungodly shall perish. The Hebrew has derekh tsadiqim, the way of righteous ones, and derekh reshaim, the way of wicked ones. Plural adjectives, no nouns.
 
-To identify a substantive adjective, look for the absence of a noun that the adjective would otherwise modify. While scholars note that substantive adjectives often appear with the definite article, they can also appear as indefinite substantives without the article. For instance, the word tov can function as "a good thing" or "good things" depending on the context. When you encounter an adjective that lacks a noun to modify, ask yourself what the word is doing. If it is the subject of the verb or the object of a preposition, it is acting as a noun.
+A feminine singular adjective standing alone often means a thing or an idea, not a woman. Hebrew has no neuter gender, and the feminine often fills that role. In Genesis chapter fifty, verse twenty, Joseph tells his brothers, in the King James Version: ye thought evil against me; but God meant it unto good. Evil is raah and good is tovah, feminine forms of ra and tov, meaning a bad thing and a good thing.
 
-Let us practice with the word harasha. The root is resh, shin, ayin, and the adjective rasha means wicked. With the article, harasha is masculine, singular, and definite, translating to "the wicked one." If you see this word as the subject of a sentence, you know it means "the wicked person is doing something." The adjective provides the identity of the actor. By using the adjective as a noun, the writer creates a direct, punchy, and often more impactful statement.
+These are tendencies, not rules. A masculine singular can also name an abstract idea, as the check at the end of this lesson shows. And some adjectives have been used as nouns so long that lexicons treat them as both. Zaqen means old, but zeqenim, old ones, is the usual word for the elders of a city or of Israel.
 
-This structure is a hallmark of biblical Hebrew’s economy of style. It allows the writers to focus on the quality or the state of the person rather than their title. It is a beautiful way to generalize a concept. By stripping away the specific noun, the adjective becomes universal. It applies to anyone who fits the description provided. Sometimes, the referent is not recoverable from context alone, and the adjective represents a broad class, such as "the righteous" or "the wicked" as a collective group.
+The article works as it does with nouns. Hatsadiq is the righteous one, a particular person or the class as a whole, and harasha is the wicked one.
 
-As you continue reading Hebrew texts, keep an eye out for these adjectives standing alone. They are not merely modifiers waiting for a partner; they are the main characters of the phrase. Understanding this will help you see how the writers emphasize character traits by making them the center of the action.
+Why does Hebrew lean on substantive adjectives so heavily? Partly because its adjectives are marked so fully. A form like tsadiqim already says masculine and plural, so a noun beside it would add little. And partly because much of the Bible's moral language sorts people into kinds, the righteous and the wicked, the wise and the foolish, and the substantive adjective names a kind in a single word.
+
+Here is a worked case: tsadiq im rasha in Genesis chapter eighteen, verse twenty-five.
+
+Step one, identify the words. Tsadiq is an adjective, righteous. Im is a preposition, with. Rasha is an adjective, wicked.
+
+Step two, look for a noun. There is none for either adjective to describe, so both are substantive.
+
+Step three, read their forms. Both are masculine singular, which points to a person of each kind.
+
+Step four, check definiteness. Neither has the article. Abraham means any righteous person, not one in particular.
+
+Step five, translate. Hebrew says to slay a righteous one with a wicked one. English prefers the class nouns the righteous and the wicked, which is what the King James Version gives.
+
+Here is the usual mistake: reading a feminine substantive as a woman. In Job chapter forty-two, verse seven, God tells Job's friends that they have not spoken of me the thing that is right, in the King James Version. The Hebrew word is nekhonah, a feminine singular adjective meaning right or firm. It does not mean a right woman. Its feminine form marks an abstract thing, which is why the translators wrote the thing that is right. Read the gender of a substantive as grammar first, and supply a person only where the context calls for one.
+
+Now a check. Genesis chapter two, verse nine, names the tree of knowledge of good and evil, and good and evil is tov vara. Both are masculine singular, with no noun. Do they name people, as tsadiq and rasha did? Answer before going on.
+
+They do not. Here masculine singular substantives name abstract ideas, good and evil, because the context, knowledge of, calls for ideas, not persons. That is why gender gives a tendency, not a rule. The form tells you what kind of noun is possible, and the context decides which one fits.
+
+The Koine Greek lesson Demonstrative Pronouns shows the same move in Greek, where a pointing word standing alone takes its meaning from its gender, so houtos is this man and touto is this thing. You can now recognize a substantive adjective, read its gender and number for the kind of noun it stands for, and let the context settle whether it names a person or an idea.
 
 ## Key ideas
-
-- A substantive adjective functions as a noun within a sentence, acting as the subject or object rather than modifying another word.
-- The gender and number of the substantive adjective allow the reader to infer the identity of the person or thing represented, even when the noun is omitted.
-- Substantive adjectives can be definite, using the prefix ha, or they can be indefinite, appearing without the definite article.
-- The referent of a substantive adjective is sometimes a specific person or thing, but at other times it represents a generic class of people or things.
-- Using adjectives as substantives is a common stylistic choice in biblical Hebrew to provide emphasis and grammatical efficiency.
+- A substantive adjective stands alone and does the work of a noun, as tsadiq and rasha do in Genesis chapter eighteen.
+- Its gender and number suggest the missing noun, so a masculine form often means a person and a masculine plural means a group.
+- A feminine singular often names a thing or an idea, as raah and tovah do, because Hebrew has no neuter gender.
+- These are tendencies, so a masculine singular can name an idea, as tov vara, good and evil, shows.
+- Read the form for what is possible and the context for what fits, and do not turn nekhonah, the thing that is right, into a woman.

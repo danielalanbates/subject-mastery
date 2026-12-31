@@ -1,27 +1,44 @@
 # Demonstrative Pronouns and Adjectives
 
-Imagine walking through an ancient market and pointing across a stall. You might gesture toward a clay jar nearby and say "this jar," or point toward the city gate in the distance and say "that gate." In language, pointing words are called demonstratives. They allow speakers to locate people, objects, and ideas in physical space and narrative time. In Biblical Hebrew, demonstratives are remarkably flexible. A single word can act either as a descriptive modifier alongside a noun, or as an independent pronoun standing on its own.
+Psalm one hundred eighteen, verse twenty-four, says in the King James Version: This is the day which the LORD hath made. The Hebrew begins zeh hayom, this the day. Deuteronomy chapter thirty-four, verse six, says of the grave of Moses that no man knoweth of his sepulchre unto this day, and the Hebrew is ad hayom hazeh, until the day the this. The same two words, zeh and yom, make a sentence in one verse and a phrase in the other. The difference lies in their order and in a single article. What are the rules that make this the day different from this day?
 
-In our previous lesson, we examined how adjectives can step into the place of a noun, functioning substantively. Demonstratives share this adaptable character. Depending entirely on their placement and their relationship to the definite article, these words can mean "this thing" as an independent subject, or "this" as a modifier attached to a noun. To understand them, we must first learn the inventory of near and far demonstratives, and then observe how word order and the definite article signal their grammatical role.
+A demonstrative is a pointing word, this or that. Hebrew has two sets. The near set points to what is close, in space or in the text. Zeh is masculine singular, this. Zot is feminine singular. Eleh, these, serves both genders in the plural.
 
-Biblical Hebrew divides demonstratives into two spatial categories: near, meaning "this" and "these," and far, meaning "that" and "those." The near demonstratives have distinct singular forms and a shared plural. For the masculine singular, Hebrew uses zeh, spelled zayin, he. For the feminine singular, it uses zot, spelled zayin, aleph, taw. When pointing to a group nearby, whether masculine, feminine, or mixed, Hebrew uses the common plural form elleh, spelled aleph, lamed, he. So, zeh indicates "this" masculine, zot indicates "this" feminine, and elleh indicates "these."
+The far set points to what is farther off, often to an earlier time. Its forms are the same words as the third person pronouns. Hu is he, hi is she, and hem and henah are they, masculine and feminine. Used as demonstratives, they mean that and those.
 
-For far demonstratives—pointing to someone or something more distant—Hebrew elegantly repurposes its third-person independent pronouns. You will encounter hu, spelled he, waw, aleph, for "that" masculine, and hi, spelled he, yod, aleph, for "that" feminine. For the plural meaning "those," the language uses hem or hemmah for masculine groups, and hen or hennah for feminine groups. Context reveals whether hu means simply "he" or "that one," though its position in the sentence makes the grammatical distinction clear.
+A demonstrative can be used in two ways, just as an adjective can.
 
-Now consider how these words operate as modifiers, functioning as demonstrative adjectives. When modifying a noun, a demonstrative behaves just like the attributive adjectives we studied earlier. It follows the noun it modifies, and it agrees with that noun in gender, number, and definiteness. Because demonstratives inherently point to specific, identifiable entities, the noun they modify is almost always definite. Consequently, the demonstrative adjective must also take the definite article prefix, ha-.
+First, it can stand beside a noun as an adjective. Then it behaves like an attributive adjective, as the first lesson of this module set out. It follows its noun, it agrees in gender and number, and it agrees in definiteness, which means it takes the article. So this day is hayom hazeh, and this land is haarets hazot. The far set takes the article in the same way. That king is hamelekh hahu, and those days are hayamim hahem. Judges chapter seventeen, verse six, begins bayamim hahem, which the King James Version renders In those days there was no king in Israel.
 
-Let us look at a concrete phrase. The masculine noun ish means "man." If we make it definite, it becomes ha-ish, meaning "the man." If we wish to say "this man," we place the demonstrative zeh after the noun and attach the definite article to it as well, yielding ha'ish hazzeh. Literally, the Hebrew says "the man, the this." Similarly, the feminine noun erets means "land." The phrase "this land" becomes ha'arets hazzot, with the definite article prefixed to both words. If we point into the distance, "that day" becomes hayom hahu, literally "the day, the that." Notice the strict agreement: noun first, demonstrative second, both carrying the definite article.
+When a noun has both an adjective and a demonstrative, the demonstrative comes last. The order is noun, adjective, demonstrative, each with its article.
 
-By contrast, a demonstrative can function independently as a pronoun. In this role, it does not modify an existing noun; instead, it often serves as the subject of a complete verbless clause. When a demonstrative serves as an independent pronoun subject, it does not take the definite article, even if the predicate noun following it is definite. For instance, consider the words zeh ha-ish. Here, zeh lacks the definite article while ha-ish carries it. This is no longer the phrase "this man." It is a complete sentence meaning "This is the man." The absence of the article on the demonstrative breaks attributive agreement and creates a predicate relationship.
+Second, a demonstrative can stand alone as a pronoun. Then it has no article. It often stands as the subject of a verbless clause, so zeh hayom means this is the day, as the lesson on predicate adjectives would predict. It can also be the object, or stand alone in a question. In Exodus chapter thirteen, verse fourteen, a son asks about the rite of the firstborn, mah zot, which the King James Version renders What is this? Zot is feminine because it names a thing, as the lesson on substantive adjectives explained.
 
-Sometimes a biblical author wants both to describe an object and to point to it, as in the phrase "this good man." In Biblical Hebrew, word order follows a strict hierarchy. The noun comes first, followed by the descriptive adjective, followed finally by the demonstrative. Furthermore, every element in the phrase takes the definite article: ha'ish hattov hazzeh. In English we place "this" at the very beginning of the phrase, but Hebrew builds outward from the core noun: first the noun, then its quality, and finally its demonstrative position.
+Why does the article matter so much here? For the same reason it mattered with adjectives. A demonstrative with the article belongs inside the noun phrase, and without it, the demonstrative makes a claim. That is the whole difference between Psalm one hundred eighteen and Deuteronomy chapter thirty-four.
 
-Recognizing whether a demonstrative is modifying a noun or asserting a complete statement is one of the most rewarding milestones in reading biblical prose. Now that you understand how nouns, descriptive adjectives, and demonstratives assemble into noun phrases, our next step is to explore how adjectives express comparison, discovering how Hebrew conveys that something is greater, smaller, or the most elevated of all.
+Here is a worked case, Deuteronomy chapter four, verse six. Moses says the nations will hear of Israel's laws and say, in the King James Version: Surely this great nation is a wise and understanding people. The Hebrew ends am chakham venavon hagoy hagadol hazeh.
+
+Step one, find the nouns. There are two, am, people, and goy, nation. Goy is used of Israel here, as it often is.
+
+Step two, sort the words by the article. Am chakham venavon has no article at all: a people wise and understanding. Hagoy hagadol hazeh has the article on all three words.
+
+Step three, read the definite phrase. Hagoy is the nation, hagadol is the great, and hazeh is this. Noun, adjective and demonstrative appear in that order, each with its article, so this is one phrase, this great nation.
+
+Step four, find the predicate. The phrase without the article, a wise and understanding people, makes the claim about the nation. The clause has no verb.
+
+Step five, translate. This great nation is a wise and understanding people. The word raq, just before this clause, adds emphasis, and the King James Version renders it Surely.
+
+Here is the usual mistake: reading the far demonstrative as a personal pronoun. A reader who knows that hu means he may take hamelekh hahu as the king, he. But a pronoun after a noun with the article on both is a demonstrative, that king. Only without the article does hu mean he, as in hu hamelekh.
+
+Now a check. Compare hu hamelekh and hamelekh hahu. What does each mean, and what tells them apart? Answer before going on.
+
+Hu hamelekh means he is the king. Hu has no article, so it is a pronoun, and the two words form a verbless clause. Hamelekh hahu means that king. Hahu has the article, agrees with the noun and follows it, so it is a demonstrative adjective inside the phrase.
+
+The Koine Greek lesson Demonstrative Pronouns shows the Greek pattern, houtos ho anthropos, this man, where the demonstrative stands outside the article and noun unit and has no article of its own. Hebrew does the opposite, putting the article on the demonstrative too. You can now form the near and far demonstratives, place them in a noun phrase, and use the article to tell a phrase from a clause.
 
 ## Key ideas
-
-- Near demonstratives point to nearby entities and include zeh for masculine singular, zot for feminine singular, and elleh for the common plural.
-- Far demonstratives point to distant entities and use the third-person independent pronouns, such as hu for "that" masculine and hi for "that" feminine.
-- In an attributive modifier role, the demonstrative follows the noun and matches it in gender, number, and definiteness, requiring the definite article prefix ha-.
-- In a pronominal role, the demonstrative stands independently without the definite article, often serving as the subject in a verbless clause like zeh ha-ish, meaning "This is the man."
-- In complex noun phrases containing both descriptive and demonstrative modifiers, standard Hebrew word order places the noun first, the descriptive adjective second, and the demonstrative last.
+- The near demonstratives are zeh, zot and eleh, meaning this and these, and the far ones are the pronouns hu, hi, hem and henah, meaning that and those.
+- As adjectives, demonstratives follow the noun, agree with it and take the article, as in hayom hazeh, this day, and hamelekh hahu, that king.
+- With an adjective as well, the order is noun, adjective, demonstrative, each with the article, as in hagoy hagadol hazeh.
+- Without the article, a demonstrative is a pronoun and often the subject of a verbless clause, as in zeh hayom, this is the day.
+- The article on the far demonstrative separates that king, hamelekh hahu, from he is the king, hu hamelekh.

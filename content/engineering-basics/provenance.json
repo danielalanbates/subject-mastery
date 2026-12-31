@@ -19,6 +19,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 907,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 49,
       "words": 685
     },
@@ -40,6 +47,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 882,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 84,
       "words": 702
     },
@@ -59,6 +73,13 @@
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-2.5-flash",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 926,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 76,
       "words": 744
     },
@@ -78,6 +99,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 924,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 65,
       "words": 754
     },
@@ -95,6 +123,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 931,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 81,
       "words": 743
     },
@@ -114,6 +149,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 916,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 8,
       "words": 757
     },
@@ -133,6 +175,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 933,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 5,
       "words": 785
     },
@@ -150,6 +199,13 @@
       "review_issues": 4,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 923,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 14,
       "words": 759
     },
@@ -170,6 +226,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 929,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 5,
       "words": 867
     },
@@ -189,6 +252,13 @@
       "review_issues": 4,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 910,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 74,
       "words": 868
     },
@@ -208,6 +278,13 @@
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 931,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 56,
       "words": 796
     },
@@ -225,6 +302,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 908,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 62,
       "words": 802
     },
@@ -244,6 +328,13 @@
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 930,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 70,
       "words": 933
     },
@@ -261,6 +352,13 @@
       "review_issues": 5,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 953,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 56,
       "words": 880
     },
@@ -280,6 +378,13 @@
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 934,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 67,
       "words": 840
     },
@@ -299,6 +404,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 930,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 17,
       "words": 1093
     },
@@ -316,6 +428,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 872,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 16,
       "words": 1032
     },
@@ -335,6 +454,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 931,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 14,
       "words": 993
     },
@@ -354,6 +480,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 911,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 15,
       "words": 1032
     },
@@ -375,6 +508,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 922,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 35,
       "words": 820
     },
@@ -394,6 +534,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 909,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 8,
       "words": 761
     },
@@ -413,6 +560,13 @@
       "review_issues": 3,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 940,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 9,
       "words": 983
     },
@@ -432,6 +586,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 925,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 16,
       "words": 870
     },
@@ -452,6 +613,13 @@
       "review_issues": 5,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.5-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 940,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 11,
       "words": 797
     },
@@ -471,6 +639,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 927,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 8,
       "words": 740
     },
@@ -488,6 +663,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 909,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 5,
       "words": 840
     },
@@ -507,6 +689,13 @@
       "review_issues": 4,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 893,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 9,
       "words": 828
     },
@@ -524,6 +713,13 @@
       "review_issues": 4,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 916,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 15,
       "words": 751
     },
@@ -543,6 +739,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 888,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 8,
       "words": 750
     },
@@ -563,6 +766,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "skipped (review passed)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 933,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 10,
       "words": 785
     },
@@ -582,6 +792,13 @@
       "review_issues": 4,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 916,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 55,
       "words": 790
     },
@@ -601,6 +818,13 @@
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 937,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 48,
       "words": 882
     },
@@ -618,6 +842,13 @@
       "review_issues": 2,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 897,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 40,
       "words": 881
     },
@@ -637,6 +868,13 @@
       "review_issues": 5,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 922,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 123,
       "words": 917
     },
@@ -657,6 +895,13 @@
       "review_issues": 5,
       "review_verdict": "revise",
       "revise": "gemini:gemini-3.1-flash-lite",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 907,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "seconds": 66,
       "words": 910
     },
@@ -676,6 +921,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 872,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 988
     },
     "engineering-basics/m08-dynamics-and-motion/l02-newtons-laws-in-dynamic-systems": {
@@ -692,6 +944,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 871,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1031
     },
     "engineering-basics/m08-dynamics-and-motion/l03-work-energy-and-power": {
@@ -708,6 +967,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 887,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 989
     },
     "engineering-basics/m08-dynamics-and-motion/l04-impulse-momentum-and-collisions": {
@@ -724,6 +990,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 901,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 998
     },
     "engineering-basics/m08-dynamics-and-motion/l05-introduction-to-mechanical-vibration": {
@@ -740,6 +1013,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 931,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1045
     },
     "engineering-basics/m09-fundamentals-of-electrical-engineering/l01-charge-voltage-and-current": {
@@ -756,6 +1036,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 915,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 987
     },
     "engineering-basics/m09-fundamentals-of-electrical-engineering/l02-resistance-and-ohms-law": {
@@ -772,6 +1059,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 926,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1018
     },
     "engineering-basics/m09-fundamentals-of-electrical-engineering/l03-direct-current-circuit-basics": {
@@ -788,6 +1082,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 925,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1023
     },
     "engineering-basics/m09-fundamentals-of-electrical-engineering/l04-power-dissipation-and-electrical-energy": {
@@ -806,6 +1107,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 917,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1027
     },
     "engineering-basics/m09-fundamentals-of-electrical-engineering/l05-alternating-current-and-basic-components": {
@@ -822,6 +1130,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 935,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1051
     },
     "engineering-basics/m10-engineering-design-process/l01-defining-functional-requirements": {
@@ -838,6 +1153,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 927,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 952
     },
     "engineering-basics/m10-engineering-design-process/l02-conceptual-design-and-solution-generation": {
@@ -857,6 +1179,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 920,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1004
     },
     "engineering-basics/m10-engineering-design-process/l03-rapid-prototyping-and-physical-models": {
@@ -873,6 +1202,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 897,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 954
     },
     "engineering-basics/m10-engineering-design-process/l04-verification-and-system-testing": {
@@ -889,6 +1225,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 863,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 935
     },
     "engineering-basics/m10-engineering-design-process/l05-root-cause-and-failure-analysis": {
@@ -905,6 +1248,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 866,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 958
     },
     "engineering-basics/m11-safety-reliability-and-risk/l01-designing-with-factors-of-safety": {
@@ -921,6 +1271,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 865,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1019
     },
     "engineering-basics/m11-safety-reliability-and-risk/l02-reliability-engineering-and-redundancy": {
@@ -937,6 +1294,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 874,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1061
     },
     "engineering-basics/m11-safety-reliability-and-risk/l03-quantitative-risk-assessment-methods": {
@@ -955,6 +1319,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 888,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1062
     },
     "engineering-basics/m11-safety-reliability-and-risk/l04-structural-failures-and-lessons-learned": {
@@ -971,6 +1342,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 867,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1035
     },
     "engineering-basics/m11-safety-reliability-and-risk/l05-system-safety-and-risk-mitigation": {
@@ -990,6 +1368,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 874,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1057
     },
     "engineering-basics/m12-system-engineering-capstone/l01-translating-needs-into-system-architecture": {
@@ -1006,6 +1391,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 854,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1022
     },
     "engineering-basics/m12-system-engineering-capstone/l02-modeling-system-subcomponents": {
@@ -1022,6 +1414,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 938,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1059
     },
     "engineering-basics/m12-system-engineering-capstone/l03-trade-off-analysis-and-system-optimization": {
@@ -1040,6 +1439,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 852,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1045
     },
     "engineering-basics/m12-system-engineering-capstone/l04-developing-a-comprehensive-test-plan": {
@@ -1056,6 +1462,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 872,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1060
     },
     "engineering-basics/m12-system-engineering-capstone/l05-evaluating-performance-against-design": {
@@ -1072,6 +1485,13 @@
       "review_issues": 0,
       "review_verdict": "pass",
       "revise": "not needed (verifier fixes applied as expert_review edits)",
+      "rewrite": {
+        "date": "2026-12-30",
+        "standard": 1,
+        "verifier": "Claude (separate reader: every lesson read in full, facts, quotations and derivations checked)",
+        "words": 877,
+        "writer": "Claude (writer agent, tools/rewrite_brief.md)"
+      },
       "words": 1052
     },
     "engineering-basics/m81-upper-division/m01-advanced-structural-analysis/l01-method-of-virtual-work": {

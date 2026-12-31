@@ -1,23 +1,43 @@
 # Characteristics of Debt Securities
 
-Imagine you want to build a new factory, but you do not have the millions of dollars required to pay for the construction today. You could sell part of your company to new owners, but that would mean giving up control and sharing your future profits. Instead, you decide to borrow the money from the public. You issue a formal contract promising to pay back the borrowed amount at a future date, along with regular interest payments in the meantime. This contract is what we call a bond. In the world of finance, bonds are the primary vehicle for debt financing, acting as a bridge between those who need capital and those who have extra savings to lend.
+In July 1993 the Walt Disney Company borrowed three hundred million dollars by selling bonds that would not be repaid until 2093. Investors who bought them agreed to receive interest for a century and their money back at the end, long after most of the original buyers would have died. They were nicknamed Sleeping Beauty bonds, after the princess who slept a hundred years. Why would anyone accept a promise that long, and what exactly does a bond promise?
 
-In our previous lesson, we mastered the mechanics of time value of money, learning how to shift cash flows across time using interest rates. Now, we apply those concepts to the specific structure of debt securities. A bond is essentially a sequence of cash flows defined by three core components: the face value, the coupon rate, and the maturity date. Understanding these three pillars is essential because they dictate exactly what the bondholder is entitled to receive and when they will receive it.
+A bond is a loan cut into tradable pieces. A government or a company, called the issuer, borrows from many investors at once by selling them bonds, and each bond is a written promise to make a fixed schedule of payments. Moving Value Across Time described borrowing as pulling future value into the present. A bond is that move in standardized form: the issuer receives money now and owes a known list of payments later. Three features define the list.
 
-The face value, sometimes called the par value or principal, is the amount of money the bond issuer agrees to pay back to the investor when the bond reaches its end. Think of this as the original loan amount. If you buy a bond with a face value of one thousand dollars, that is the amount you are owed when the contract expires. This face value is usually fixed at the start and does not change over the life of the bond, regardless of what happens in the wider economy.
+The first is face value, also called par value or principal. It is the amount the issuer repays at the end, and it is also the base on which interest is figured. American corporate bonds are usually issued in pieces of one thousand dollars of face value.
 
-Next, we have the coupon rate. This is the annual interest rate that the issuer promises to pay the bondholder. The term coupon is a historical holdover from the days when bonds were physical paper certificates with small detachable slips that investors would mail in to claim their interest payments. Today, these payments are electronic, but the name stuck. If a one thousand dollar bond has a coupon rate of five percent, the issuer pays the investor fifty dollars every year. This payment is typically divided into two installments of twenty-five dollars every six months.
+The second is the coupon rate, the annual interest the issuer promises, stated as a percentage of face value. The name comes from the paper certificates of the past, which carried small coupons to be clipped and presented for each interest payment. The annual coupon equals the coupon rate times the face value. Most American bonds pay it in two halves, six months apart.
 
-The final pillar is the maturity date. This is the specific day in the future when the bond contract concludes. On this date, the issuer makes the final interest payment and returns the full face value to the investor. Maturity dates can range from a few months to thirty years or more. A short-term bond might mature in two years, while a long-term bond might not mature for decades. The length of time until maturity is a crucial factor because it dictates how long the investor must wait to get their principal back and how much risk they are exposed to while holding that debt.
+The third is maturity, the date the last coupon and the face value are paid and the bond ends. United States Treasury bills mature within a year, Treasury notes in two to ten years, and Treasury bonds in twenty or thirty. Companies sometimes go further, as Disney did.
 
-Let us look at a concrete example to see how these parts work together. Suppose a corporation issues a bond with a face value of one thousand dollars, a coupon rate of four percent, and a maturity date of ten years from today. As an investor, you know exactly what you are getting. You will receive forty dollars in interest every year for ten years. Then, at the end of the tenth year, you will receive your original one thousand dollars back. It is a predictable stream of cash. However, this predictability comes with a trade-off. Because you are lending money over a long period, you are exposed to the risk that the company might struggle to pay, or that inflation might erode the value of those fixed forty-dollar payments.
+Together these three features fix a bond's cash flows completely. Valuing Multiple Cash Flows showed how to value any stream of payments, and a bond is an annuity of coupons with one large payment added at the end.
 
-Every bond is a promise, and like any promise, its value depends on the likelihood that it will be kept. For a typical fixed-rate bond, the face value and coupon rate are set in stone at the time of issuance, although floating-rate and inflation-linked bonds adjust. Either way, the price at which you can buy or sell that bond in the secondary market will fluctuate. These fluctuations happen because the market constantly re-evaluates the value of those fixed payments against the changing landscape of interest rates. As we move into our next discussion, we will see how these fixed cash flows interact with market forces to create a fascinating, inverse relationship between interest rates and bond prices.
+Here is a worked case. The figures are illustrations, not investment advice. An invented public authority that runs a toll bridge, the Halden Bridge Authority, issues bonds with a face value of one thousand dollars. They carry a coupon rate of four and a half percent paid twice a year, and they mature six years from today.
+
+Step one, the annual coupon. Four and a half percent of one thousand dollars is forty-five dollars a year.
+
+Step two, each payment. Paid twice a year, that is twenty-two dollars and fifty cents every six months.
+
+Step three, the count. Six years of half-year payments make twelve coupon payments.
+
+Step four, the whole schedule. The bondholder receives twelve payments of twenty-two dollars and fifty cents, which is two hundred seventy dollars, plus one thousand dollars of face value with the last coupon. The promised total is one thousand two hundred seventy dollars. What that schedule is worth today depends on market interest rates, the subject of The Inverse Relationship.
+
+Now your turn. A company sells a bond with a face value of five thousand dollars, a coupon rate of three percent paid twice a year, and eight years to maturity. How large is each coupon payment, and how many are there? Answer before going on.
+
+Three percent of five thousand dollars is one hundred fifty dollars a year, so each half-year payment is seventy-five dollars. Eight years of half-year payments make sixteen. The holder receives sixteen payments of seventy-five dollars and the five thousand dollars of face value at the end.
+
+Not every bond follows this pattern. A zero-coupon bond pays no coupons at all, only its face value at maturity, so it sells for less than face value and the buyer's return is the gap between the price paid and the face value received. A floating-rate bond resets its coupon from time to time to follow a market interest rate. An inflation-protected bond adjusts its face value with prices. Many bonds are callable, meaning the issuer may repay them early on set terms, usually after rates have fallen and it can borrow more cheaply.
+
+Beyond the payment schedule, a bond's contract, called an indenture, records the issuer's other promises. Covenants may limit how much more the issuer can borrow or require it to keep certain financial ratios. Seniority sets the order in which bondholders are paid if the issuer fails. These terms do not change the promised payments, but they change how likely the payments are to arrive, the subject of Credit Risk and Default Premiums.
+
+Here is the usual mistake: treating the coupon rate as the return an investor earns. The coupon rate is fixed against face value when the bond is issued. An investor who buys later pays the market price, which may be above or below face value, and the return depends on that price. A four and a half percent coupon bought for nine hundred dollars returns more than four and a half percent. Understanding Yield to Maturity measures that return properly.
+
+You can now describe a bond by its face value, coupon rate and maturity, write out the full schedule of payments it promises, recognize zero-coupon, floating-rate, inflation-protected and callable bonds, and explain why the coupon rate is not the investor's return.
 
 ## Key ideas
 
-- A bond is a formal debt contract that obligates an issuer to make regular interest payments and return the principal at a set time.
-- The face value is the predetermined amount of money the issuer returns to the bondholder upon the maturity date.
-- The coupon rate determines the annual interest payment, which is calculated as a percentage of the bond's face value.
-- The maturity date defines the lifespan of the bond, marking the point at which the issuer's obligation to pay interest and principal ends.
-- While the bond's contractual cash flows are fixed, its market value will shift as external interest rates change.
+- A bond is a tradable loan in which the issuer promises a fixed schedule of payments defined by face value, coupon rate and maturity.
+- The annual coupon equals the coupon rate times the face value, and most American bonds pay it in two equal halves each year.
+- A one-thousand-dollar bond with a four and a half percent semiannual coupon and six years to maturity promises twelve payments of twenty-two dollars and fifty cents plus one thousand dollars at the end.
+- A zero-coupon bond pays only its face value at maturity and sells below face value, so its return comes entirely from the gap between price and face value.
+- The coupon rate is fixed against face value at issue, so it equals an investor's return only for an investor who pays exactly face value.

@@ -1,23 +1,42 @@
 # Consonant Groups and Breathing Marks
 
-Imagine trying to speak a language without using your lips or teeth to shape the airflow, relying only on open vowels. It would sound like a continuous sigh. In our last lesson, we explored how Koine Greek opens up with its vowels and diphthongs, but the real architecture of the language comes from its consonants. Consonants provide the friction, the stops, and the structural bones that turn breath into distinct words. Today, we examine how the Koine Greek consonant system is organized and how the Greeks added special marks at the beginning of words to control how breath escapes the mouth.
+English spells rhythm, rhetoric and rhinoceros with an h after the r, though no English speaker pronounces it. It writes hero, harmony and hippopotamus with an h at the front. All six words are Greek, and the h in every one of them records a mark that Greek writes over the first letter of a word, a breathing. Roman writers heard a puff of air there and spelled it with their letter h. What are these marks, and how do they fit with the rest of the Greek consonants?
 
-To understand Greek consonants, we first need to look at how they are classified by mouth position and airflow. Grammarians divide Greek stop consonants—those sounds where the breath is momentarily blocked completely—into three distinct categories based on where the mouth closes. Labials are formed primarily with the lips, using the letters pi, beta, and phi. Velars are formed by placing the back of the tongue against the soft palate, using the letters kappa, gamma, and chi. Dentals are formed by touching the tongue to the back of the teeth, using the letters tau, delta, and theta.
+Begin with the consonants, because they are more orderly than they first appear. Nine of them are stops, sounds made by closing the mouth completely and then releasing the air. They form a grid of three rows and three columns. The rows give the place where the mouth closes. Pi, beta and phi close at the lips. Tau, delta and theta close with the tongue at the teeth. Kappa, gamma and chi close at the back of the mouth, where English makes k and hard g. The columns give the manner. Pi, tau and kappa are voiceless, made without humming the vocal cords. Beta, delta and gamma are voiced. Phi, theta and chi are aspirated, which means released with a puff of breath.
 
-Beyond grouping stops by their place of articulation, classical and koine grammars also classify these same nine stop consonants by their manner of articulation into three series. The voiceless stops are pi, tau, and kappa. The voiced stops are beta, delta, and gamma. The aspirated stops are phi, theta, and chi, which carry an audible puff of breath. Recognizing these groups is not just a memorization exercise; it is vital because these consonants behave in predictable ways when verbs change their tenses later on.
+Why learn a grid instead of a list? Because Greek treats each row as a family. When a sigma is added to a verb stem, the three letters of one row all change in the same way, so the grid predicts forms that a later module builds.
 
-Beyond the stops, Greek features sibilants, liquids, and nasals. The letter sigma is the sole sibilant in the alphabet, creating a hissing friction. The liquids are lambda and rho, named because the sound seems to flow fluidly around the tongue. The nasals are mu and nu, which resonate through the nasal cavity. When you string these sounds together, Koine Greek maintains a crisp, rhythmic clarity. You will also encounter double consonants like zeta, xi, and psi, each of which packs a combination of sounds into a single written letter, making writing faster and more compact.
+The aspirated letters need a word on sound. In classical Athens they were probably stops with a strong puff, like the t of top, and over later centuries they became the sounds of thin, fan and the German Bach. Erasmian teaching usually says theta as the th of thin and phi as f, and this course says chi as k. Modern Greek pronunciation, which many teachers prefer, also softens beta, gamma and delta into v, a breathy g, and the th of this.
 
-Now let us turn to a feature that has no direct equivalent in modern English spelling: breathing marks. Every Greek word that begins with a vowel or a rho must carry a tiny mark associated with that initial letter. These marks tell the reader how to launch the breath at the very start of the word. They sit quietly on top of lowercase letters or just to the left of capital letters, yet they completely change how a word is pronounced and sometimes even what it means.
+The other consonants fall into smaller groups. Lambda and rho are liquids, sounds the tongue lets flow. Mu and nu are nasals, sounded through the nose. Sigma is the one hissing sound, and at the end of a word it takes a different written shape. Three letters are double consonants that pack two sounds into one sign: xi is k plus s, psi is p plus s, and zeta was a d sound joined to a z, though scholars still debate its exact value.
 
-The first of these is the smooth breathing mark, shaped like a tiny apostrophe that curves like a closing parenthesis. The smooth breathing mark tells you to pronounce the initial vowel cleanly, without any extra puff of air. For example, if a word begins with the letter alpha marked by a smooth breathing, you simply voice the ah sound directly, much like the English word father. It is the default setting for starting a vowel sound.
+Now the breathings. Every Greek word that begins with a vowel, a diphthong or rho carries one. The smooth breathing, a small mark shaped like an apostrophe, means start the vowel cleanly, with no added sound. The rough breathing, the same mark turned the other way, means put an h before it. Two rules are worth holding onto. An initial rho always takes the rough breathing, which is why English writes rh. An initial upsilon always takes it too, which is why so many Greek words, and English words like hydrogen and hyper, begin with an h before the u.
 
-The second is the rough breathing mark, shaped like a tiny apostrophe turned around so that it curves like an opening parenthesis, which looks like a backwards comma. The rough breathing mark adds a distinct h-sound right at the front of the vowel. If that same alpha carries a rough breathing mark, it sounds like ha. In English transcription, we represent this rough breathing with the letter h. This single mark transforms an ordinary vowel into an aspirated breath, a distinction that can completely change a Greek word's meaning.
+Where does the mark sit? Over a small initial vowel, and just before a capital one. On a diphthong it sits over the second vowel, so in huios, son, the mark is written on the iota, though the h is heard at the very start. The breathing changes meaning. The word eis, with a smooth breathing, means into. The word heis, with a rough breathing, means one.
 
-The rough breathing mark also plays a mandatory role whenever a word begins with the letter rho. Even though rho is a consonant, an initial rho always takes a rough breathing mark, telling you to lightly aspirate the rolling r-sound. Furthermore, when a word begins with a capital vowel, the breathing mark is written just before the letter rather than over it. When a word begins with a diphthong, the mark stays on the second vowel of the pair, even if the first letter is a capital. Mastering these consonant classifications and breathing marks ensures that your pronunciation sounds authentic and precise as you begin building your vocabulary. Next, we will learn how to divide Greek words into syllables and where to place the stress accents that bring the spoken language to life.
+Here is a worked case, the word hagios, holy, written alpha with a rough breathing, then gamma, iota, omicron, sigma.
+
+Step one, look at the first letter. It is a vowel, so it must carry a breathing.
+
+Step two, read the breathing. It is rough, so the word opens with h: ha.
+
+Step three, place each consonant on the grid. Gamma is the voiced stop at the back of the mouth, a hard g. The final sigma is the hissing sound, in its end-of-word shape.
+
+Step four, say the whole word: hah ghee oss.
+
+Step five, test it against English. The word hagiography, writing about saints, keeps the h.
+
+Here is the usual mistake: hunting for the h among the letters. The capital form of eta looks exactly like an English H, and beginners read it as h. It is a vowel. The reason is historical. Athens once used that letter for the h sound, but when the city adopted the Ionian alphabet around 403 BCE, the sign became the long vowel eta, and h was left without a letter. Later grammarians marked it with a small sign, and the rough breathing is that sign. The h sound itself faded from everyday speech over the following centuries, and modern Greek has none.
+
+Now a check. Where do phi, delta and kappa sit on the grid, and which of the three is aspirated? Then, why does English spell rhetoric with an h? Answer before going on.
+
+Phi closes at the lips, delta at the teeth, and kappa at the back of the mouth. Only phi is aspirated; delta is voiced and kappa is voiceless. English writes rhetoric with an h because the Greek word begins with rho, every initial rho takes the rough breathing, and Latin spelled that breath as h.
+
+You can now sort any Greek consonant by place and manner, read a breathing at the start of a word, and explain the silent h of rhythm.
 
 ## Key ideas
-- Greek stop consonants are classified by their place of articulation into labials, velars, and dentals, and by their manner of articulation into voiceless, voiced, and aspirated series.
-- Liquids and nasals, including lambda, rho, mu, and nu, provide flowing and resonant sounds within Greek words.
-- Every initial vowel or rho in Koine Greek must carry either a smooth or a rough breathing mark to indicate airflow.
-- A smooth breathing mark requires a clean vowel attack without aspiration, while a rough breathing mark adds an h-sound to the beginning of the word.
+- The nine Greek stops form a grid: pi, beta and phi at the lips, tau, delta and theta at the teeth, kappa, gamma and chi at the back, each set voiceless, voiced and aspirated in that order.
+- Lambda and rho are liquids, mu and nu are nasals, sigma is the one sibilant, and xi, psi and zeta each stand for two sounds.
+- Every word beginning with a vowel, a diphthong or rho carries a breathing, smooth for no sound and rough for an h.
+- Initial rho and initial upsilon always take the rough breathing, which is why English writes rhythm and hydrogen.
+- The breathing can change meaning, as eis means into while heis means one, and on a diphthong it is written over the second vowel.

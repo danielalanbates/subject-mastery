@@ -1,24 +1,45 @@
 # Fluid Dynamics and Flow
 
-Imagine holding a piece of paper by its top edge, letting it curve downward, and blowing a steady stream of air right over the top surface. Intuition might suggest that blowing air onto the paper would push it down. Yet the paper leaps upward. To understand why, we must leave behind the stationary fluids of our previous lesson on pressure and buoyancy and enter the dynamic world of moving liquids and gases. When fluids flow, their speed and internal pressure engage in a fascinating tug of war governed by one of the most powerful principles in physics.
+On 1 June 2009, Air France Flight 447, an Airbus A330 flying from Rio de Janeiro to Paris, crashed into the Atlantic, and all two hundred twenty-eight people aboard died. French investigators found that the chain of events began when ice crystals briefly blocked the aircraft's pitot tubes, small open tubes that point forward into the airflow. The airspeed readings became unreliable, the autopilot disconnected, and the crew lost control. How can a tube that measures nothing but pressure tell a pilot how fast the aircraft is moving?
 
-Fluid dynamics describes fluids in motion, whether it is water rushing through a municipal pipe or air rushing over an airplane wing. To make sense of this movement, physicists often picture an ideal fluid. This model assumes the fluid is incompressible, meaning its density cannot change, and that it flows without internal friction, which is known as viscosity. While real honey is sticky and real air can be compressed, this simplified model lets us see the core mechanical rules at play without getting bogged down in messy details.
+The answer is a link between the speed of a moving fluid and its pressure, first worked out by Daniel Bernoulli in his Hydrodynamica of 1738.
 
-Before looking at pressure, we must examine how fluids behave geometrically through the principle of continuity. This principle states that the mass flow rate of an incompressible fluid must remain constant from one section of a pipe to another. As a fluid enters a narrower region, the conservation of mass requires the fluid to speed up so that the same volume passes every point in every second.
+Start with a model. An ideal fluid is incompressible, meaning its density never changes, and it flows without internal friction, which is called viscosity. Water is close to incompressible. Air is not, but at speeds well below the speed of sound it behaves almost as if it were. The flow is also steady, unchanging with time at each place.
 
-The central rule connecting fluid speed and pressure was discovered by the eighteenth-century Swiss mathematician Daniel Bernoulli. Bernoulli’s equation is fundamentally a statement of energy conservation applied to a continuous stream of fluid. As a parcel of fluid moves along a path, its total mechanical energy remains constant, shared among its kinetic energy of motion, its gravitational potential energy due to height, and the work done by its internal pressure.
+The first rule is continuity. In a pipe full of incompressible fluid, whatever volume enters one end each second must leave the other end, because the fluid cannot pile up or thin out. The volume passing each second is the cross-sectional area times the speed. So where the pipe narrows to a quarter of its area, the fluid must move four times as fast.
 
-The most striking consequence of this conservation law is that where a fluid moves faster, its internal pressure drops. Think of water flowing through a garden hose that pinches down to a narrower nozzle. To squeeze the same volume of water through a tighter space in the same amount of time, the water must speed up according to our principle of continuity. As the speed of the water increases in that narrow bottleneck, its internal static pressure decreases. Fast moving fluid exerts less outward push against its surroundings than slow moving fluid does.
+The second rule is Bernoulli's, and the reason for it comes straight from Newton's second law. A parcel of fluid that speeds up must have a net force pushing it forward. In a level pipe, the only thing that can supply that force is the surrounding fluid, pushing harder from behind than from ahead. So the pressure behind the parcel is higher than the pressure in front. Follow the parcel into a narrow, fast section, and it has moved into lower pressure. Where a fluid moves faster, its pressure is lower.
 
-Let us walk through a concrete example. Suppose water flows horizontally through a large pipe with the cross-sectional area equal to zero point two square meters at a steady speed of two meters per second. The pipe then narrows to the cross-sectional area equal to zero point one square meters. Because the area is cut in half, the principle of continuity dictates that the water speed must double to four meters per second to keep the mass flow rate constant. If the initial pressure in the wide section is one hundred and fifty thousand pascals, what is the pressure in the narrow section? Using Bernoulli's equation, we know the kinetic energy increase must be paid for by a pressure drop. The pressure drop equals one half times the density of water, one thousand kilograms per cubic meter, times the difference between the squared speeds, sixteen minus four, which is twelve. That gives a drop of six thousand pascals, so the pressure in the narrow section is one hundred and forty-four thousand pascals, a noticeable decrease driven entirely by the acceleration of the water.
+Bernoulli put this as an energy account. Along the path of a parcel, the pressure, plus one half of the density times the speed squared, plus the density times g times the height, stays constant. The middle term is kinetic energy per cubic meter, and the last is gravitational potential energy per cubic meter. Pressure is the third share, the work the surrounding fluid can do. When one share grows, another must shrink, just as in the lesson on conservation of mechanical energy.
 
-This exact mechanism is what helps keep airplanes in the air. The curved shape of an airplane wing forces air traveling across the top to move faster than the air passing underneath. Because the top air moves faster, its pressure drops below the pressure of the slower air beneath the wing. That pressure difference creates an upward push called lift, overcoming gravity and carrying heavy airliners into the sky. The same principle helps explain why chimney smoke is drawn upward on a windy day. Bernoulli's principle is also often used to explain why a shower curtain billows inward when the water runs, but that case is still debated, and other proposed causes are rising warm air and a swirling eddy of air driven by the falling spray.
+Now the pitot tube. Its open end faces the oncoming air, so air entering it is brought to rest. By Bernoulli's rule, that air has traded all its kinetic energy per cubic meter for pressure. A second opening on the side of the aircraft, called a static port, feels the pressure of air flowing past undisturbed. The difference between the two pressures is one half of the air's density times the speed squared, and the instrument turns that into airspeed.
 
-Fluid dynamics also reveals the hidden limits of our ideal models. When flow speeds become too high, or when obstacles disrupt the smooth paths of fluid particles, laminar flow breaks down into chaotic, swirling eddies known as turbulence. In turbulent flow, internal friction and mixing dissipate energy rapidly, making exact calculations much more complex. Even so, Bernoulli’s insight remains a cornerstone for understanding everything from the design of racing cars to the flow of blood through human arteries.
+Here is a worked case with made-up figures for a small aircraft flying low, where air has a density of about one point two kilograms per cubic meter.
+
+Step one: the instrument reads a difference of one thousand two hundred pascals between the pitot tube and the static port.
+
+Step two: that difference equals one half of the density times the speed squared. Double the difference to get two thousand four hundred, and divide by the density, one point two. The speed squared is two thousand square meters per second squared.
+
+Step three: the square root of two thousand is about forty-four point seven meters per second.
+
+Step four: convert to check the size. Multiplying by three point six gives about one hundred sixty-one kilometers per hour, a sensible speed for a light aircraft.
+
+Step five: notice the role of density. Higher up the air is thinner, so the same pressure difference means a higher true speed. Pilots still fly by the indicated value, because a wing's lift also depends on one half of the density times the speed squared.
+
+Here is the usual mistake, and it concerns wings. A popular story says air going over the curved top of a wing must meet the air going underneath at the back edge at the same moment, so it has farther to go and must travel faster. Wind tunnel smoke shows that air over the top actually arrives first. The wing's shape and its tilt make the air above flow faster, and Bernoulli's rule then gives lower pressure above. The same lift can be described another way. The wing deflects air downward, and by the third law the air pushes the wing up. Both descriptions are correct, and neither needs the equal-time story.
+
+Now a check. The pressure difference across the same pitot tube grows from one thousand two hundred pascals to four thousand eight hundred, at the same air density. How fast is the aircraft now moving? Answer before going on.
+
+The difference is four times as large, and it is proportional to the speed squared, so the speed doubles, to about eighty-nine meters per second.
+
+The model has limits. Real fluids have viscosity, which drains energy along a pipe, and fast or obstructed flow breaks into swirling turbulence, where Bernoulli's rule holds only roughly. Near the speed of sound, air compresses and the formula must be corrected.
+
+You can now use continuity to find how speed changes with area, and Bernoulli's rule to turn a pressure difference into a speed.
 
 ## Key ideas
-- Fluid dynamics models moving liquids and gases by assuming they are incompressible and free of internal viscosity.
-- The principle of continuity establishes that the mass flow rate of a fluid remains constant, forcing fluid to speed up when passing through a narrower channel.
-- Bernoulli’s equation applies the law of conservation of energy to flowing fluids, linking height, speed, and pressure.
-- According to Bernoulli’s principle, an increase in the speed of a fluid occurs simultaneously with a decrease in its internal pressure.
-- The pressure difference created by varying fluid speeds provides the lift for airplane wings and explains everyday suction effects.
+
+- Continuity says that in a steady incompressible flow, cross-sectional area times speed stays constant, so fluid speeds up where a pipe narrows.
+- A parcel of fluid speeds up only if the pressure behind it exceeds the pressure ahead, so faster flow has lower pressure.
+- Bernoulli's equation says pressure plus one half of density times speed squared plus density times g times height stays constant along a streamline in an ideal fluid.
+- A pitot tube measures the pressure rise of air brought to rest, one half of density times speed squared, so one thousand two hundred pascals in low-level air means about forty-five meters per second.
+- The claim that air over a wing must rejoin air from underneath at the same time is false, and lift can be described either by Bernoulli's pressure difference or by the wing deflecting air downward.

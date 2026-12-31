@@ -1,24 +1,40 @@
 # Predicate Adjectives and Implied Verbs
 
-Imagine you are looking at a simple portrait. If you say, "The tall man," you have identified a person, but you have not actually told me anything about him. You have only given me a noun phrase. To make a complete statement, you need to say, "The man is tall." In English, we rely on the verb "to be" to link the subject to its description. But in Biblical Hebrew, the language often dispenses with that helping verb entirely. When you use an adjective to describe a subject in a complete sentence, you are using what grammarians call a predicate adjective.
+Genesis chapter one, verse four, says in the King James Version: And God saw the light, that it was good. The Hebrew for that it was good is two words, ki tov. Ki is that, and tov is good. There is no word for it and no word for was. The translators supplied both, and printed editions of the King James Version set such supplied words in italic type to show they are not in the original. How can a sentence state a fact with no verb, and how does a reader know the time it speaks of?
 
-In our last lesson, we looked at attributive adjectives. You learned that when an adjective acts as an attribute, it must follow the noun it modifies and match it in gender, number, and definiteness. For example, "the good king" is rendered as "hammelekh hattov." Notice how both words carry the definite article. However, a predicate adjective works quite differently. It functions as the core of a verbless clause. Because it is making a claim about the subject rather than just modifying it, the adjective usually does not take the definite article, even if the subject is definite.
+An adjective used as a predicate makes a claim about a noun. The land is good is a claim, where the good land only names something, as the last lesson showed. In English the claim needs the verb is. In Hebrew it usually does not. A noun and an adjective placed side by side can make a full sentence, which grammars call a verbless or nominal clause.
 
-Think of the predicate adjective as the "news" you are reporting about the subject. If I want to say "the king is good," I write "hammelekh tov." Here, "hammelekh" is the subject, and "tov" is the predicate. Notice that "tov" lacks the definite article. If you were to add the article to "tov," you would turn the phrase back into a simple noun phrase meaning "the good king," which does not form a complete sentence. This is a crucial distinction. The predicate adjective may also stand first, as in tov hammelekh, with the same meaning, and that order is common. The absence of the article on the adjective is your primary clue that you are looking at a predicate construction rather than a simple description.
+The signs of a predicate adjective follow from the rules for attributive ones. A predicate adjective agrees with its noun in gender and number, just as an attributive one does. But it does not agree in definiteness. It never takes the article, even when the noun has one. So tovah haarets means the land is good: the adjective has no article, and the noun does. That mismatch is the signal.
 
-Just like attributive adjectives, predicate adjectives must still agree with their subjects in gender and number. If the subject is masculine singular, the adjective must be masculine singular. If the subject is feminine singular, the adjective must be feminine singular. For instance, if we speak of the queen, "hammalkah," and we want to say she is good, we must use the feminine form of the adjective, "tovah." So, "hammalkah tovah" means "the queen is good." The gender and number agreement remains strict, even though the verb "is" is implied rather than written.
+Word order helps too. A predicate adjective often comes before its subject, as in tovah haarets, though it can also follow, as in haarets tovah. Grammars differ on which order is normal. Gesenius treats the subject first as the natural order and the adjective first as a sign of emphasis, while some later studies find the adjective first more common in plain descriptions. Both orders mean the same thing in English. The article, not the order, is what settles the matter, since an attributive adjective must follow its noun and match its article.
 
-This structure creates what we call a verbless clause. In English, we find this slightly strange because we are so accustomed to linking verbs. We feel like something is missing. But in Hebrew, the juxtaposition of the subject and the predicate adjective is sufficient to convey a complete thought. The relationship between the two words implies the existence or state of the subject. You do not need a word for "is" or "are" to make the statement valid. This allows for a very punchy, direct style of communication that is common in biblical prose and poetry.
+Why can Hebrew leave out the verb? It does have a verb meaning to be, hayah, but it uses it mainly where the time or the sequence of events needs to be marked. Genesis chapter one, verse two, says the earth haytah, was, without form, and that verb places the state at a point in the story. For a plain description, especially in the present, Hebrew lets the two words stand together and the relation between them carry the sense. English allows this only in headlines, but Hebrew does it in ordinary prose.
 
-Let us look at a plural example to cement this concept. Consider the phrase "the words are good." The word for words is "devarim," which is masculine plural. The adjective for good is "tov," and its masculine plural is "tovim." To say the words are good, we write "haddevarim tovim." Notice that the adjective "tovim" takes the masculine plural ending, spelled with a hireq, a yod, and a mem. The subject is definite, but the predicate adjective remains indefinite. This confirms it is a complete sentence rather than just a modified noun.
+That raises the question of time. A verbless clause has no tense of its own, so the reader takes the time from the context. In a narrative of the past, it means was. In a speech about the present, it means is. In a promise, it can mean will be. Genesis chapter one, verse thirty-one, has tov meod, which the King James Version renders it was very good, because the chapter tells of the past.
 
-When you encounter these clauses, take a moment to identify the noun and the adjective. Ask yourself if the adjective has the definite article. If it does not, and the noun just before it does, you are likely looking at a predicate adjective. This simple mental check will help you distinguish between a noun phrase, like "the good words," and a verbless clause, like "the words are good." Mastering this difference is essential for reading the Hebrew text with precision, as it reveals the underlying logic of how the language builds its claims.
+Here is a worked case, Numbers chapter fourteen, verse seven. Joshua and Caleb report on the land they have explored, and the King James Version renders their words: The land, which we passed through to search it, is an exceeding good land. The Hebrew of the claim is tovah haarets meod meod.
 
-As you continue to practice identifying these structures, you will begin to see them everywhere in the Hebrew Bible. They are a fundamental building block of the language's syntax. Once you are comfortable with how adjectives function as predicates, we will move on to a fascinating variation where the adjective stops modifying a noun entirely and begins to function as a noun itself.
+Step one, find the noun. Haarets is the article joined to erets, land, so the noun is definite.
+
+Step two, find the adjective. Tovah is the feminine singular of good, matching erets, a feminine noun.
+
+Step three, compare definiteness. The noun has the article and the adjective does not, so the adjective is not attributive. It is a predicate, and the clause is a claim.
+
+Step four, read the rest. Meod meod is very, said twice for strength, very very.
+
+Step five, supply the verb and its time. Joshua and Caleb speak of the land as it is now, so the verb is is: the land is very, very good. The King James Version renders it is an exceeding good land.
+
+Here is the usual mistake: always supplying is. A reader who has learned that Hebrew drops the verb tends to put in the present tense every time. But ki tov in Genesis is it was good, because the story is told in the past. The adjective gives the claim, and the context gives the time. Ask what time the passage is speaking of before choosing is, was or will be.
+
+Now a check. In First Kings chapter eighteen, verse twenty-four, Elijah proposes a test at Mount Carmel, and the people answer tov hadavar. Is tov attributive or predicate, and what does the clause mean? Answer before going on.
+
+Tov is a predicate. The noun hadavar, the word, has the article, and tov does not, so the clause makes a claim: the word is good. The people are agreeing with Elijah's proposal, and the King James Version renders it It is well spoken.
+
+The lesson Nominal and Verbless Clauses studies these clauses in full, including those with nouns and pronouns as predicates. The Koine Greek lesson Attributive and Predicate Positions opens with Romans chapter seven, verse twelve, a Greek clause with no verb that also relies on the article. You can now spot a predicate adjective by its missing article, read a verbless clause, and choose its time from the context.
 
 ## Key ideas
-
-- A predicate adjective forms a complete verbless clause by asserting a quality about a subject without using an explicit verb like "is" or "are."
-- Unlike attributive adjectives, predicate adjectives do not take the definite article, even when the subject they describe is definite.
-- Predicate adjectives must still strictly agree with the subject in both gender and number to maintain grammatical clarity.
-- When the noun has the definite article but the adjective following it does not, the adjective is functioning as a predicate.
+- A predicate adjective makes a claim about a noun, and Hebrew often states that claim with no verb at all.
+- It agrees with its noun in gender and number but never takes the article, so tovah haarets means the land is good.
+- The predicate adjective may come before or after its subject, so the article, not the order, settles whether it is a predicate.
+- Hebrew uses its verb hayah mainly to mark time or sequence, so a plain description usually stands without it.
+- A verbless clause has no tense of its own, so the context decides between is, was and will be, as ki tov shows.

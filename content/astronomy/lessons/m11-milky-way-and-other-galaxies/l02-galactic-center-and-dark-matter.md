@@ -1,21 +1,43 @@
 # The Galactic Center and Dark Matter
 
-In the solar system, the planets farthest from the Sun move the most slowly. Now imagine a system whose outermost members move just as fast as the ones near the center. That surprise is exactly what astronomers find when they map how stars orbit within the Milky Way. Building on our understanding of our galaxy's overall spiral structure, we now zoom into its mysterious heart and out to its invisible fringes. What we discover there changes our entire picture of what the universe is made of.
+In May 2018 a star called S2 swung around the center of our galaxy at about seven thousand six hundred fifty kilometers per second, about two and a half percent of the speed of light. At its closest it passed about one hundred twenty astronomical units from the exact center, about four times Neptune's distance from the Sun. Two teams, based in Germany and California, had followed it in infrared light for over twenty years. Nothing visible sits at the focus of its orbit. So what is S2 going around?
 
-At the very center of the Milky Way, located in the direction of the constellation Sagittarius, lies the Milky Way's central black hole. For decades, astronomers suspected a compact power source was hidden there behind thick clouds of interstellar dust. To prove it, researchers led by astronomers such as Andrea Ghez and Reinhard Genzel used large telescopes equipped with infrared cameras to track the precise paths of individual stars orbiting that exact point over many years. The results were astonishing. Several stars whip around the center at speeds reaching thousands of kilometers per second, following tightly curved elliptical paths.
+The tool is one the lesson on orbits promised for exactly this: Newton's form of Kepler's third law. In units of years, astronomical units and solar masses, the total mass times the period squared equals the average distance cubed. Orbits weigh whatever is inside them. This lesson uses that idea twice, near the center and far out in the disk.
 
-Using Newton's laws of motion and universal gravitation, we can weigh whatever object sits at the focus of those orbits. If a star is at an average distance of one thousand astronomical units from the center, and takes about fifteen years to complete one orbit, we can calculate the mass enclosed within that orbit. One astronomical unit is the average distance from the Earth to the Sun, about one hundred and fifty million kilometers. When astronomers run this calculation for the fastest-moving stars near the Galactic center, the math reveals an invisible concentration of mass equal to about four million solar masses packed into a space smaller than the distance from the Sun to Pluto. Because no normal stars or gas clouds can be squeezed that tightly without collapsing, this is our most secure evidence for a supermassive black hole ruling the center of our galaxy.
+Here is the worked case: weighing the center with S2.
 
-Yet the surprises do not stop at the core. When we look at how the entire Milky Way rotates, we uncover a puzzle on a grander scale. If you study our solar system, you notice that planets orbiting farther from the Sun move more slowly. Mercury races along in its orbit, while distant Neptune creeps lazily because the Sun's gravitational pull weakens with distance. Astronomers expected the outer stars of the Milky Way to follow the same rule, slowing down as their distances from the center increased. Instead, radio observations of the galaxy's gas show that the rotation speed stays stubbornly high all the way out to the distant edges of the disk, the same pattern that Vera Rubin and Kent Ford measured in other spiral galaxies in the nineteen seventies.
+Step one, the period. S2 orbits once in about sixteen years.
 
-This flat rotation curve means that the outer stars feel a powerful gravitational pull that visible matter cannot explain. The glowing stars, bright nebulae, and gas clouds we can see do not possess nearly enough mass to keep those outer stars moving so quickly without flinging them into intergalactic space. To hold the galaxy together, there must be a vast, spherical halo of unseen material extending far beyond the visible spiral disk. Astronomers call this missing mass dark matter.
+Step two, the size of the orbit. Its average distance from the center appears in the sky as about one eighth of an arcsecond. The center is about twenty-six thousand light-years away, about eight thousand parsecs. By the definition of the parsec, at eight thousand parsecs an arcsecond spans eight thousand astronomical units, so one eighth of an arcsecond is about one thousand astronomical units.
 
-Well-tested observations across many decades confirm that dark matter does not absorb, reflect, or emit light, making it completely invisible to our telescopes. We detect it only through its gravitational influence on normal matter. Calculations show that this mysterious substance outweighs the visible stars and gas in the Milky Way by a factor of roughly five to one. While we know its gravitational footprint with high confidence, what dark matter actually is remains one of the greatest open questions in modern science, with physicists testing various exotic subatomic particles in underground laboratories to find out.
+Step three, the mass. One thousand cubed is a billion. Sixteen squared is two hundred fifty-six. A billion divided by two hundred fifty-six is about three point nine million solar masses. Fits to the full orbits of S2 and its neighbors give about four point three million.
 
-As we step back to look at the Milky Way as a whole, we realize our home is just one member of a vast community. In our next lesson, we will explore the different types of galaxies and how they gather into groups and clusters across the cosmos.
+Step four, the size limit. S2 comes within one hundred twenty astronomical units, so all that mass lies inside a region smaller than that. Four million Suns packed so tightly would blaze, yet the center shows only a faint, flickering radio and infrared source.
+
+Step five, the check. Only a black hole fits. At about three kilometers of horizon radius per solar mass, from the lesson on black holes, its horizon is about twelve million kilometers in radius, about eighteen times the Sun's radius, and far inside S2's closest approach.
+
+As S2 passed closest in 2018, its light was reddened by the black hole's gravity by just the amount general relativity predicts. In 2022 the Event Horizon Telescope released an image of a glowing ring of hot gas around the dark shadow of our galaxy's central black hole, its size matching about four million solar masses. Reinhard Genzel and Andrea Ghez, who led the two teams, shared the 2020 Nobel Prize in Physics with Roger Penrose, honored for showing that black holes follow from general relativity.
+
+Now go far out. The same law says how fast things should orbit at each distance from the center. If nearly all the mass sat in the middle, orbital speeds would fall with distance, as Neptune moves more slowly than Earth. Most of a galaxy's starlight comes from its inner parts, so if light marks mass, speeds should drop in the outskirts.
+
+They do not. In the 1970s Vera Rubin and Kent Ford measured the rotation of spiral galaxies from the Doppler shifts of their glowing gas, the use the lesson on the Doppler effect promised. Radio measurements of hydrogen reached far beyond the visible edges. Again and again the speeds stay nearly level out to the farthest gas. A level speed means the mass inside keeps growing in step with distance, long after the starlight has faded. Our own galaxy behaves similarly, though its outer curve is harder to measure from inside, and recent Gaia studies disagree about how fast it eventually falls.
+
+The unseen material is called dark matter. As early as 1933 Fritz Zwicky had found that galaxies in the Coma cluster move too fast for the visible mass to hold them together. Today the Milky Way's total mass is estimated at roughly a trillion solar masses, uncertain by about a factor of two, while its stars total only a few tens of billions. Across the universe, dark matter outweighs ordinary matter about five to one.
+
+What it is remains unknown. The leading idea is a kind of particle that feels gravity but neither gives off nor absorbs light; detectors deep underground have searched for decades without a confirmed signal. A minority of researchers argue instead that gravity itself behaves differently at very low accelerations. Evidence from gravitational lensing and the early universe, met in later lessons, is hard to explain without dark matter.
+
+Here is the usual mistake: assuming dark matter is just ordinary material that happens to be dim, such as dust, cold gas or burned-out stars. Gas and dust glow in radio and infrared light and are counted. Searches for dim compact objects found far too few, and measurements of the early universe limit how much ordinary matter exists at all.
+
+Now a check. Gas at twice the Sun's distance from the center still orbits at about two hundred thirty kilometers per second. Compared with the mass inside the Sun's orbit, how much mass lies inside the gas's orbit? Answer before going on.
+
+About twice as much. The mass inside an orbit goes as the speed squared times the distance, so the same speed at twice the distance means twice the mass. If no mass lay beyond the Sun's orbit, the gas would move about thirty percent more slowly.
+
+You can now weigh a central black hole from a star's orbit and explain why level rotation speeds reveal dark matter.
 
 ## Key ideas
-- Tracking the rapid orbits of stars near the center of the Milky Way reveals a supermassive black hole of about four million solar masses.
-- The rotation speed of the Milky Way does not drop off with distance as expected, proving that invisible mass exists far out in the galaxy.
-- Dark matter outweighs all the visible stars, gas, and dust in our galaxy by a factor of about five to one.
-- While the gravitational effects of dark matter are thoroughly tested and observed, its exact physical nature remains one of the major unsolved puzzles in modern science.
+
+- Newton's form of Kepler's third law weighs whatever lies inside an orbit, from a star's period and average distance.
+- The star S2, orbiting every sixteen years at about one thousand astronomical units, reveals about four million solar masses packed inside one hundred twenty astronomical units, which only a black hole can explain.
+- The Event Horizon Telescope's 2022 image showed the shadow of our galaxy's central black hole, and the 2020 Nobel Prize honored the stellar orbit work.
+- Rotation speeds of spiral galaxies stay nearly level far beyond their starlight, so the mass inside keeps growing with distance.
+- That unseen mass, dark matter, outweighs ordinary matter about five to one, and what it is remains unknown.

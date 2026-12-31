@@ -1,25 +1,40 @@
 # First Aorist Active Indicative
 
-Imagine you are looking at a photograph of a lightning strike. The image captures a single, sudden event. It does not show the sky darkening or the thunder rolling afterward; it simply preserves the moment the flash occurred. In Koine Greek, when you want to describe an action as a single, complete event in the past, you use the aorist tense. While the imperfect tense focuses on the ongoing process of an action, the aorist is like that snapshot. It views the action as a whole, undefined by duration or repetition.
+The shortest verse in the King James Version is John, chapter eleven, verse thirty-five: Jesus wept. The Greek is three words, edakrusen ho Iesous. Jesus had just asked where his friend Lazarus was buried, and the weeping surely took some time. Yet John did not use the imperfect, he was weeping, which would have shown the tears from inside, as they fell. He used a different past tense, one that presents the weeping as a single whole event. That tense is the aorist, the most common past tense of Greek narrative. What does it express, and how is the regular kind of aorist built?
 
-The first aorist active indicative is one of the most common ways to convey historical narrative in the New Testament. To build this tense, you start with the same three structural components used for other past tenses: the augment, the tense formative, and the secondary endings.
+The aorist carries the outside view of an action. Where the present and imperfect show an action from inside, as under way, the aorist shows it from outside, complete, as a whole, without looking into how it unfolded. Grammarians call this perfective aspect. The name aorist comes from a Greek word meaning without boundaries, undefined, because the form does not define the action's course. In the indicative, the aorist also carries an augment, so it refers to the past. The usual English translation is the simple past: he loosed, he wrote, he wept.
 
-First, you must add the augment to the front of the verb stem. If the verb begins with a consonant, you add an epsilon to the beginning. For example, if you have the verb stem lu, meaning to loose, you add the epsilon to get elu, which becomes elusa once the rest of the form is added. This augment acts as a marker to the reader that the action takes place in the past. It serves as a historical anchor, telling us that this event is not happening now, but has already occurred.
+Greek has two ways of forming the aorist. The first aorist, the regular pattern, adds a tense sign to the stem. The second aorist, the subject of the next lesson, changes the stem instead. The labels name patterns, not meanings: a verb normally uses one or the other, and both kinds mean the same thing.
 
-Next, we introduce the tense formative, which is the signature of the first aorist. For the first aorist, we insert the letters sigma and alpha between the verb stem and the rest of the ending. Using our example of the stem lu, we add the sigma and the alpha to create elusa. That combination of sigma and alpha is the key identifier for this tense. When you see a word starting with an epsilon and containing a sigma-alpha sequence after the stem, you can be fairly confident you are looking at a first aorist.
+The first aorist is built in four slots. An augment, as in the imperfect. The verb stem, not the present stem with its connecting vowel. The tense sign sigma alpha. And the secondary endings, attached after the alpha. For luo, the first aorist active indicative runs: elusa, I loosed; elusas, you loosed; eluse, he, she or it loosed, often with a final nu, elusen; elusamen, we loosed; elusate, you loosed, to more than one; elusan, they loosed. Two forms break the pattern slightly. The I form ends in the bare alpha, with no nu. The he, she or it form has epsilon instead of alpha.
 
-Finally, we attach the personal endings. After the sigma, the first aorist uses alpha-based endings, close cousins of the imperfect endings. The six forms pair each personal ending directly with its subject: elusa means I loosed, elusas means you loosed, eluse means he or she loosed, elusamen means we loosed, elusate means you all loosed, and elusan means they loosed. Notice that the third person singular ends in an epsilon, with an optional movable nu, creating the form eluse.
+The sigma meets consonants exactly as it did in the future, so the grid of stops applies again. A lip consonant plus sigma gives psi, so grapho, I write, gives egrapsa, I wrote. A back consonant plus sigma gives xi, so dioko gives edioxa, I pursued. A teeth consonant drops, so peitho gives epeisa, I persuaded. Contract verbs lengthen their stem vowel before the sigma, as in the future. Poieo gives epoiesa, I did, with eta. Agapao gives egapesa, I loved, with a temporal augment at the front and an eta before the sigma.
 
-Let us look at a practical example using the verb stem pisteu, meaning to believe. To say I believed, we add the augment epsilon, the stem pisteu, the tense formative sigma-alpha. This results in the form episteusa. If you were to encounter this in a text, you would recognize the epsilon augment and the sigma-alpha formative, immediately identifying the verb as a first aorist, active, indicative, first person singular. It presents the act of believing, as a whole, as something in the past.
+Here is a worked case: forming we wrote from grapho.
 
-It is important to remember that the aorist does not tell us how long the action lasted. It does not care if the belief happened in a split second or over a long period. It simply presents the event as a whole, without saying whether it was long or short. Many grammarians stress that the aorist describes the way the author views the event, not whether it was finished or successful.
+Step one, add the augment. Grapho begins with a consonant, so the augment is a syllabic epsilon.
 
-As you begin to parse these verbs, keep an eye out for how the sigma-alpha formative interacts with the final consonants of different verb stems. Sometimes, the sigma will cause a consonant to change its form, a process we call assimilation. For example, a stem ending in a guttural consonant like kappa, gamma, or chi will combine with the sigma to form a xi. A stem ending in a dental consonant like tau, delta, or theta will drop the dental and leave only the sigma. Finally, a stem ending in a labial consonant like pi, beta, or phi will combine with the sigma to form a psi. Recognizing these sound shifts will make your identification of the first aorist much faster and more accurate as you read through the Greek text.
+Step two, find the verb stem and meet the sigma. The stem is graph. Phi is a lip consonant, so phi plus sigma gives psi: egraps.
+
+Step three, add the alpha of the tense sign: egrapsa.
+
+Step four, add the secondary ending for we, mu epsilon nu. The form is egrapsamen.
+
+Step five, check it from both sides. Without the augment and the alpha, grapsomen would be we will write, the future. With the augment and the alpha, egrapsamen can only be the aorist, we wrote.
+
+Here is the usual mistake: taking a first aorist for a future, or the reverse, because both have the sigma. The two differ in two places. The aorist indicative has an augment at the front, and the future never does. And after the sigma the aorist has alpha, while the future has the connecting vowels of the present, omicron or epsilon. Luso is I will loose; elusa is I loosed. Lusei is he will loose; eluse is he loosed. Check the front and then the vowel after the sigma, and the two tenses cannot be confused.
+
+The aorist is so common in narrative because it is the default way to tell what happened. A story is mostly a chain of events, each told as a whole: he came, he saw, he spoke. The imperfect is used when the writer wants the reader inside an action, as background or as something repeated. So the aorist is the unmarked choice and the imperfect the more noticeable one. That is why edakrusen, Jesus wept, says nothing about the weeping being brief. It reports the weeping as one event in a sequence, as a narrator naturally would.
+
+Now a check. Parse egapesen, from agapao, I love. Its first letter is an eta. Answer before going on.
+
+The eta is a temporal augment, the lengthened alpha of agapao, so the form is a past indicative. The stem agapa has lengthened its alpha to eta before the sigma, as contract verbs do. The sigma marks a first aorist. The ending epsilon, with a final nu, is the he, she or it form, which in the first aorist has epsilon instead of alpha. Egapesen is first aorist active indicative, third person singular: he, she or it loved.
+
+The lesson Future Active Indicative showed the same sigma and the same consonant changes, so the aorist adds only the augment and the alpha. You can now build the first aorist active indicative of regular and contract verbs, tell it from the future, and explain why the aorist is the plain past of narrative.
 
 ## Key ideas
-
-- The aorist tense presents an action as a single, summarized event in the past without emphasizing its duration.
-- The first aorist active indicative is built using an epsilon augment, the verb stem, a sigma-alpha tense formative, and personal endings.
-- The epsilon augment serves as a historical marker, signaling that the verb is in a past tense.
-- Recognizing the sigma-alpha sequence is the primary way to identify first aorist verbs in the New Testament.
-- Consonant assimilation occurs when the sigma of the tense formative meets a guttural, dental, or labial consonant at the end of a verb stem.
+- The aorist presents an action from outside, as a whole, which is called perfective aspect, and in the indicative it refers to the past.
+- The first aorist active indicative is augment, verb stem, the tense sign sigma alpha and secondary endings: elusa, elusas, eluse, elusamen, elusate, elusan.
+- The sigma changes consonants as in the future, so grapho gives egrapsa, dioko gives edioxa and peitho gives epeisa, and contract verbs lengthen their vowel, as in epoiesa.
+- The future has no augment and no alpha after the sigma, so luso means I will loose while elusa means I loosed.
+- John chapter eleven, verse thirty-five, edakrusen ho Iesous, Jesus wept, uses the aorist to report the weeping as one event, not to say it was brief.

@@ -1,21 +1,43 @@
 # Work and Kinetic Energy
 
-Imagine you are pushing a heavy crate across a smooth, flat floor. In our earlier study of forces and Newton's laws, we focused on the push itself and how it creates acceleration. But today, we want to ask a different question. Where does that effort actually go? When you exert a force on an object over a distance, you are doing physical work on it. In physics, work is not about labor or fatigue. Work is a specific mechanism for transferring energy into or out of a system. By applying a force while something moves, you change its state of motion, feeding energy into the object and altering its speed.
+For decades, natural philosophers argued over how to measure the force of a moving body. René Descartes had measured motion by mass times speed. In 1686 Gottfried Leibniz argued that the right measure was mass times speed squared, which he called living force. In the 1720s, experimenters in the Netherlands dropped brass balls of different masses from different heights into soft clay, and the dents grew with mass times speed squared, not with mass times speed. Émilie du Châtelet made those results famous in her Institutions de physique of 1740. Who was right? Both, as it turned out, about two different quantities. This lesson is about the one that goes with the square of the speed, and why.
 
-To understand this mathematically, we look at how force and displacement interact. When a constant force pushes an object in the exact direction the object travels, the work done on that object equals the force multiplied by the distance. If the force pushes at an angle to the path of motion, the work equals the force multiplied by the distance multiplied by the cosine of the angle between them. For a force that changes as the object moves, the work equals the area under a graph of force versus position. We measure work in joules. One joule of work is done when a force of one newton moves an object a distance of one meter in the direction of the force.
+When a constant force acts on an object while the object moves, the work done by that force is the force times the distance moved along the direction of the force. If the force points at an angle to the motion, only its component along the motion counts, so the work is the force times the distance times the cosine of the angle between them. Work is measured in joules. One joule is the work done by a force of one newton acting through one meter.
 
-When you do positive work on an object, you are transferring energy to it. What happens to that energy? If the object is free to move, that transferred energy shows up as an increase in its speed. Physicists call the energy of motion kinetic energy. Kinetic energy is a scalar quantity, meaning it has magnitude but no direction, and its unit, the joule, is identical to the unit of work. The kinetic energy of an object depends on two things, its mass and the square of its speed. Specifically, kinetic energy equals one half multiplied by the mass multiplied by the square of the speed. This relationship tells us that doubling an object's mass doubles its kinetic energy, but doubling its speed quadruples its kinetic energy because speed is squared.
+The angle makes work behave in three ways. A force along the motion does positive work. A force against the motion, such as friction on a sliding box, does negative work. A force at right angles to the motion does no work at all. That last case explains something from the lesson on circular motion: the inward force on an object circling at steady speed is always at right angles to its velocity, so it does no work, and the speed never changes.
 
-The link between these two concepts is the work-energy theorem. This fundamental principle follows directly from Newton's second law by connecting net force, mass, acceleration, and displacement. The theorem states that the total work done on an object by the net force of all forces acting on the object equals the exact change in that object's kinetic energy. It is vital to consider the net work of every force acting on the object, rather than just a single applied force. If you push something forward while friction resists, the net work is the combined effect of both forces. If you push something forward, you do positive net work, and its kinetic energy increases. If you apply a force against its motion, you do negative work, removing kinetic energy and slowing the object down. Work is the bridge that transfers energy, and kinetic energy is the ledger where that motion is recorded.
+Why should work matter? Follow a single constant net force acting on an object that starts from rest. By the second law, its acceleration is the net force divided by the mass. By the relation without time from the lesson on constant acceleration, the final speed squared is twice the acceleration times the distance. Put the two together and rearrange: the net force times the distance equals one half of the mass times the final speed squared. The left side is the net work. The right side is a new quantity, kinetic energy, the energy an object has because it moves: one half of its mass times its speed squared.
 
-Let us walk through a practical example. Suppose you are pushing a sled with a mass of fifty kilograms across a frozen pond, starting from rest. You apply a constant horizontal force of one hundred newtons over a distance of four meters, ignoring any friction. To find the work done, you multiply the force of one hundred newtons by the distance of four meters, giving four hundred joules of work. According to the work-energy theorem, those four hundred joules are transferred directly into the kinetic energy of the sled.
+If the object was already moving, the same steps give the general result, called the work-energy theorem: the net work done on an object equals its change in kinetic energy. Positive net work speeds an object up, and negative net work slows it down. Work is how energy passes from one thing to another.
 
-Now we can determine how fast the sled is moving at the end of that push. We know the kinetic energy is four hundred joules, and we know the mass is fifty kilograms. The formula for kinetic energy tells us that four hundred joules equals one half multiplied by fifty kilograms multiplied by the square of the speed. Multiplying one half by fifty gives twenty-five. Dividing four hundred by twenty-five leaves sixteen. Since sixteen is the square of the speed, the final speed of the sled is four meters per second. This is a moderate jogging speed, so our answer makes physical sense. You have successfully used the concept of work to calculate a change in motion.
+The squared speed is what Leibniz and the clay had pointed to. It also explains the braking distances from the lesson on constant acceleration. Brakes remove kinetic energy by doing negative work, roughly a steady force times a distance. Double the speed and the kinetic energy is four times as large, so the stopping distance is four times as long.
 
-As we continue exploring this landscape, we will find that energy does not only manifest as motion. Energy can also be stored safely away in arrangements of objects and forces, waiting to be released.
+Here is a worked case with made-up numbers. A bobsled team pushes a two-hundred-kilogram sled from rest along level ice. Over twenty meters they push with a steady five hundred sixty newtons, while friction resists with sixty newtons.
+
+Step one: the push does work of five hundred sixty newtons times twenty meters, which is eleven thousand two hundred joules.
+
+Step two: friction points against the motion, so its work is negative sixty times twenty, negative one thousand two hundred joules.
+
+Step three: gravity and the normal force are vertical, at right angles to the motion, so each does zero work.
+
+Step four: the net work is eleven thousand two hundred minus one thousand two hundred, which is ten thousand joules.
+
+Step five: by the work-energy theorem, the sled's kinetic energy rises from zero to ten thousand joules. One half of two hundred is one hundred, so the speed squared is ten thousand divided by one hundred, which is one hundred. The speed is ten meters per second, thirty-six kilometers per hour.
+
+Step six: check with forces. The net force of five hundred newtons gives an acceleration of two and a half meters per second squared, and twice that times twenty meters gives one hundred for the speed squared again.
+
+Here is the usual mistake: treating effort as work. Hold a heavy suitcase still for a minute, and your arms tire, yet your upward force does no work on the suitcase, because the suitcase does not move. Carry it across a level room at a steady pace, and your upward force, at right angles to the motion, still does no work on it. In physics a force does work only when the point where it acts moves along the force. Why your muscles tire anyway is a question for the lesson on energy in living systems.
+
+Now a check. Speeding a cart from rest to ten meters per second takes a certain amount of net work. How much more work does it take to go on from ten to twenty meters per second? Answer before going on.
+
+Three times as much. Kinetic energy goes with the speed squared, so at twenty meters per second the cart has four times its kinetic energy at ten. The first stage supplied one share, so the second stage must supply the other three.
+
+You can now compute the work done by a force at any angle, find a speed from the net work, and explain why stopping distance grows with the square of speed.
 
 ## Key ideas
-- Work is the transfer of energy to or from an object, calculated as force multiplied by distance and the cosine of the angle between them, or as the area under a force versus position graph for variable forces.
-- The work-energy theorem follows directly from Newton's second law, linking net force, acceleration, and energy.
-- Kinetic energy is a scalar quantity representing the energy of motion, and its unit, the joule, is identical to the unit of work.
-- The work-energy theorem requires the net work of all forces acting on the object, rather than just a single applied force.
+
+- The work done by a constant force is the force times the distance moved times the cosine of the angle between them, measured in joules.
+- A force at right angles to the motion does no work, which is why a steady inward force leaves the speed of circular motion unchanged.
+- Kinetic energy is one half of the mass times the speed squared, so doubling the speed quadruples it.
+- The net work done on an object equals its change in kinetic energy, a result that follows from the second law and the constant-acceleration relations.
+- Ten thousand joules of net work brings a two-hundred-kilogram sled from rest to ten meters per second.

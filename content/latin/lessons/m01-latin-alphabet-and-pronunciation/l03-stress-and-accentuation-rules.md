@@ -1,25 +1,43 @@
 # Stress and Accentuation Rules
 
-Imagine you are standing in the Roman Forum, listening to a public speaker address a crowd. You notice that his words have a rhythmic, musical quality, with certain syllables rising in pitch or intensity to guide the listeners. In Latin, this is not just a matter of personal style; it is a fundamental rule of the language. While we have already explored the individual sounds of consonants and vowels, we must now learn how to breathe life into those sounds by placing the stress in the right place. In Latin, we do not simply string sounds together; we follow precise rules that dictate which syllable in a word should be emphasized.
+A Latin dictionary prints no accent marks. Yet everyone trained in classical pronunciation says fēmina, woman, with the weight on its first syllable, and rēgīna, queen, with the weight on its second. Both words have three syllables, and both end in a. No one needs to memorize the two stresses separately. What tells a reader where the stress goes?
 
-The most important thing to remember is that Latin stress is entirely dependent on the length of the syllables. Unlike English, where we often stress words based on history or patterns that seem arbitrary, Latin follows a logical set of rules. To determine where the stress falls, we look at the second-to-last syllable, which scholars call the penultimate syllable. If that syllable is long, it must be stressed. If it is short, the stress falls back one more syllable to the third-to-last, known as the antepenultimate. We never stress the very last syllable of a Latin word.
+The answer is the length of one syllable, the next to last, which grammarians call the penult. The syllable before it is the antepenult, and the stressed syllable of a word is called its accent. The whole rule fits in three sentences. A word of two syllables is stressed on the first. A word of three or more syllables is stressed on the penult if the penult is heavy. If the penult is light, the stress moves back to the antepenult. The stress never falls on the last syllable of a word of more than one syllable, and it never goes further back than the antepenult.
 
-A syllable is considered long if it contains a long vowel or a diphthong. You will recall from our earlier lessons that a long vowel is held for twice the duration of a short one. Furthermore, a syllable is generally considered long if the vowel is followed by two or more consonants, or by a double consonant like the letter x. This is because the extra consonants create a weight in the pronunciation, effectively lengthening the time it takes to say that syllable. If the vowel is short and followed by only one consonant, the syllable is short.
+Everything therefore depends on telling heavy syllables from light ones, and that needs two ideas. The first is how Latin divides a word into syllables. A single consonant between two vowels goes with the vowel after it, so fēmina divides as fē, mi, na. Two consonants between vowels are usually split, one to each side, so puella divides as pu, el, la.
 
-However, there is a vital exception to the rule regarding consonant clusters. This is known as the muta cum liquida exception. A mute consonant—which includes p, b, t, d, c, and g—followed by a liquid consonant—specifically l or r—does not necessarily make the preceding syllable long. In these cases, the cluster counts as a single consonant. For example, in the word tenebrae, meaning darkness, the b and r cluster allows the preceding syllable to remain short. Consequently, the stress falls on the antepenultimate syllable, the opening te, so you say tenebrae with the weight on its first syllable.
+The second idea is weight. A syllable is heavy if its vowel is long, as in the mī of amīcus, friend. It is also heavy if it holds a diphthong. And it is heavy if its vowel, even a short one, is followed by two consonants, because the first of them closes the syllable and lengthens the time it takes to say. The letter x counts as two consonants, k and s. Every other syllable is light. In rēgīna the penult is gī, with a long i, so it is heavy and takes the stress. In fēmina the penult is mi, with a short i and only one consonant after it, so it is light, and the stress moves back to fē.
 
-Let us look at other concrete examples to see how these rules function. Take the word amicus, which means friend. We break this into three syllables: the letter A on its own, then mi, then cus. To find the stress, we look at the penultimate syllable, which is mi. We know that the i in this word is long. Because the penultimate syllable is long, the stress falls directly on it. Therefore, we say amicus with the weight on mi. The stress sits firmly in the middle. Now, consider the word dominus, meaning master. We break this into do, mi, and nus. Here, the penultimate syllable is mi, but the vowel is short and followed by only one consonant. Since the penultimate syllable is short, the stress must jump back to the antepenultimate syllable, the do. We pronounce this dominus, with the weight on do.
+How do we know the rule? Roman grammarians stated it, and the Romance languages confirm it, since they mostly kept the stress where Latin had it. Italian amico, friend, is stressed in the middle, like amīcus. Italian popolo, people, is stressed at the front, like populus. What kind of emphasis the stress was is still debated. Roman grammarians borrowed Greek terms that describe a rise in pitch, while most modern scholars think ordinary speech marked it mainly by loudness and length, as English does.
 
-This system might feel like a puzzle at first, but it quickly becomes intuitive. When you see a word with a long vowel marked in your textbook, or when you learn the natural length of the vowels in a word, the stress rule becomes automatic. You are essentially letting the structure of the word tell you how to speak it. This creates a predictable, rolling cadence that defines the sound of Classical Latin. Whether you are reading a line of poetry or a simple piece of prose, applying these rules ensures that you are pronouncing the language as the Romans intended, giving each word its proper weight and clarity.
+Now a worked case: agricola, farmer, a word with no macrons at all.
 
-Sometimes, you might encounter a word with only two syllables, such as mater, meaning mother. In a two-syllable word, the rule is even simpler: the stress always falls on the first syllable. Because there is no antepenultimate syllable to retreat to, the word simply begins with the emphasis. It is a helpful shortcut that saves you from having to count syllables in shorter words. By mastering these scenarios—the long penultimate syllable, the short penultimate syllable, and the two-syllable word—you have effectively unlocked the secret to the rhythmic flow of the entire language.
+Step one, find the vowels and divide. Agricola has four vowels, so four syllables: a, gri, co, la. The g and r both go with the following vowel, because a stop followed by r or l tends to begin a syllable together.
 
-As you practice these patterns, try saying the words aloud, exaggerating the stressed syllable just a little bit at first. This helps your ear adjust to the shift in energy. You will find that Latin has a very distinct pulse, quite different from the stress patterns we use in English. Once you feel comfortable placing the stress in the Classical tradition, you will be prepared to meet Ecclesiastical pronunciation, which keeps these same stress rules but changes many of the sounds, in the next lesson.
+Step two, find the penult, the next to last syllable. Here it is co.
+
+Step three, weigh it. Its vowel o is short, since no macron marks it, and only one consonant, the l, follows. So co is light.
+
+Step four, move back one. The stress falls on the antepenult, gri: agricola, with the weight on the second syllable.
+
+Step five, check. Italian kept the word as agricola, also stressed on its second syllable, which agrees.
+
+One refinement belongs to the cluster in step one. When a short vowel stands before a stop followed by l or r, as in tenebrae, darkness, the syllable is usually light in ordinary speech, even though two consonants follow. Poets could count it either way. So tenebrae is normally stressed on its first syllable.
+
+Here is the usual mistake, and it is a subtle one. Students hear that a penult with two consonants after it is "long" and conclude that its vowel is long, so they drag out the e of puella. The vowel is short and stays short. What makes the syllable heavy is the closing l, which you hold briefly before the second l. A long vowel and a heavy syllable are different things. The first is a property of one vowel. The second is a property of a whole syllable, which can be heavy with a short vowel in it.
+
+Now a check. Where does the stress fall in puella, girl, and why? Answer before going on.
+
+Puella has three syllables, pu, el and la. The penult is el. Its vowel is short, but two consonants follow, the double l, so the syllable is heavy and takes the stress: puella, with the weight on el. The e itself is still short.
+
+One more example shows a long penult in a long word. Rōmānōrum, of the Romans, has four syllables. Its penult is nō, with a long o, so the stress falls there, near the end of the word, however long the word grows in front of it.
+
+The same placement holds in Church Latin, which changes many sounds but keeps the stress where the classical rule puts it. The Linguistics lesson Suprasegmentals and Stress describes languages whose stress is fixed, such as Finnish and Czech, which stress the first syllable, while Latin places it by the weight of the penult. You can now divide a Latin word, weigh its penult, and place the stress on any word whose vowel lengths you know.
 
 ## Key ideas
 
-- Latin word stress is determined by the length of the penultimate syllable rather than by arbitrary custom.
-- A syllable is long if it contains a long vowel, a diphthong, or if the vowel is followed by two or more consonants.
-- The muta cum liquida exception allows a stop followed by a liquid to be treated as a single consonant, keeping the preceding syllable short.
-- If the penultimate syllable is long, it receives the stress; if it is short, the stress shifts to the antepenultimate syllable.
-- Words consisting of only two syllables always place the stress on the first syllable.
+- A Latin word of two syllables is stressed on the first, and a longer word is stressed on the penult if the penult is heavy and otherwise on the antepenult.
+- A syllable is heavy if it has a long vowel, a diphthong, or a short vowel followed by two consonants, with x counting as two.
+- Agricola is stressed on gri because its penult co has a short vowel followed by one consonant.
+- A short vowel before a stop followed by l or r usually leaves the syllable light in prose, so tenebrae is stressed on its first syllable.
+- A heavy syllable is not the same as a long vowel: the e of puella stays short even though el is heavy and stressed.

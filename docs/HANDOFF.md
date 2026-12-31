@@ -16,8 +16,24 @@ Remote agents (no Mac, no audio masters): start with docs/MUSE.md; cloud narrati
 | Higher levels queued | Complete. All 44 master's levels (1,320 lessons) are published (Waves 1–2 v0.23.0, Wave 3 v0.24.0, Wave 4 v0.25.0, Wave 5 v0.26.0, Wave 6 v0.27.0, Wave 7 v0.28.0, final wave v0.29.0). Remaining roadmap work is the depth pass on template-style lesson texts and human listening checks, not new levels. |
 | Build & tooling | `pipeline/build.py --live-data <website/public/subjectmastery/data>` enforces `minSubjectCoverage` per course level so adding Hadley-only upper-division paths preserves entry-level Trevor/Harper/Easton/John narrations. `pipeline/tts.py` honors `SM_MIN_FREE_GB`. `tools/deploy_audio.sh` honors `SM_AUDIO_PROJECT` and `SM_AUDIO_ORIGINS`. |
 
+## In progress: the lesson-standard pass (started 2026-12-24)
+
+Daniel asked for every lesson to be brought up to world-class teaching quality. Each page is being rewritten
+to [`LESSON_STANDARD.md`](LESSON_STANDARD.md), read in full by a second reader, and recorded again by Hadley.
+Method, order, commands and the live progress table are in [`REWRITE_STATUS.md`](REWRITE_STATUS.md); the
+branch is `content/lesson-standard` (it contains `content/world-class-rewrite` and targets `main`). Until it finishes, this pass comes before everything under "Do next":
+narrating or publishing text that is about to be rewritten wastes the recording.
+
+| What changes while the pass runs | Detail |
+|---|---|
+| Recordings | A rewritten page keeps only recordings made from its new text. Hadley is recorded first; Trevor, Harper and Easton can follow per subject; John is not recorded again. |
+| Audio hosting | New recordings go to a third Pages project, `subjectmastery-audio-3`, which the website's audio function asks first (website branch `subjectmastery/audio-current-origin`). The earlier recordings stay at the same paths on the two older projects. Bump `AUDIO_EPOCH` in that function whenever recordings are replaced at existing paths. |
+| Masters | `$SM_AUDIO_ROOT/hadley/` holds only recordings of the new text. The masters of the earlier text are the 2026-12-17 archives in Drive. |
+| The Mac writer's mirror | `$SM_BUILD/work-content` is older than the repo. Do not `sync push` from it. |
+
 ## Do next, in order
 
+0. **Lesson-standard pass (branch `content/lesson-standard`, draft PR 30):** every entry-level lesson in all 44 subjects now meets `docs/LESSON_STANDARD.md` (2,703 of 2,703, record in each `provenance.json` `rewrite` entry and `docs/REWRITE_STATUS.md`). Rewritten pages lost their recordings, so each subject needs Hadley re-narration of its entry level before those texts go live; Koine Greek and Biblical Hebrew respellings need a listen. Upper-division and master's levels are not yet rewritten to the standard.
 1. **Master's levels, in waves (next releases):**
    1. Narrate each wave with Hadley (`--modules 14`), in catalog order: `economics`, `biology`, `world-history`, `mathematics`, `calculus`, `statistics`, `computer-science`, `artificial-intelligence`, `physics`, `chemistry`, `astronomy`, `psychology`, `logic`, `biblical-studies`, `nutrition`, `public-health`, `sociology`, `geography`, `linguistics`, `accounting`, `finance`, `business-management`, `ancient-civilizations`, `ethics`, `literature`, `art-history`, `music-theory`, `rhetoric-and-writing`, `latin`, `koine-greek`, `biblical-hebrew`, `church-history`, `christian-apologetics`, `world-religions`, `medicine-basics`, `anatomy-and-physiology`, `political-science`, `law-basics`, `geology`, `environmental-science`, `philosophy`, `engineering-basics`, `electronics` (1,320 lessons total). One subject ≈ 25 minutes at ~40 s/lesson; runs are resumable (sidecars skip finished pages). Pages that fail the audio check get a `.failed.json` naming the blocker segment: rewrite that sentence as a full grammatical sentence (telegraphic fragments and exotic term lists are the usual cause), then re-render; seed retries alone rarely help.
    2. Per wave: flip the wave's `m91-masters-level` nodes to `available` only when all 30 recordings per subject pass, run `tools/verify.sh`, build with `--live-data`, reassemble the full `subjectmastery-audio-2` snapshot (download the currently deployed set from the live origin, merge the new renders, then deploy), stage via `danielalanbates/website` PR, merge after the Pages check, verify the live catalog count, and tag the release. Delete local `dist`/`audio-host` copies after each deploy to hold the disk floor (`SM_MIN_FREE_GB=8.0` was used from v0.22.0; the default guard is 9.0).

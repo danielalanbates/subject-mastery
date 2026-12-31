@@ -1,22 +1,39 @@
 # The Third and Fourth Conjugations
 
-Imagine you are looking at a row of ancient Roman stone inscriptions. You notice that while many verbs follow the predictable patterns we learned in our previous lesson, others behave differently. The third conjugation in particular does not use the long, stable vowels we saw in the first and second conjugations. Instead, it shifts its vowels, creating a sharper, more concise sound. This lesson covers the third and fourth conjugations. Understanding them is the key to unlocking the vast majority of Latin literature, as these patterns are incredibly common in classical prose.
+In the family tomb of the Scipios, outside the walls of Rome, the epitaph of Lucius Cornelius Scipio, consul in 259 BCE, praises him in Latin of the late third century BCE. It says that most Romans agree he was the best of good men, and its word for they agree is spelled cosentiont. Classical Latin would write cōnsentiunt, from cōnsentiō, cōnsentīre, agree. The older spelling has an o where the classical form has u. That small difference is a window onto the two families of this lesson, whose vowels shift in ways the first and second conjugations never do. Why do they shift, and how do you conjugate them reliably?
 
-To identify a verb’s conjugation, look at the infinitive form, which is the dictionary entry. First conjugation verbs end in a long ARE. Second conjugation verbs end in a long ERE. Third conjugation verbs end in a short ERE, while fourth conjugation verbs end in a long IRE. This infinitive ending is your primary guide for knowing which pattern to follow.
+Start with the third conjugation, the family whose infinitive ends in a short e followed by r-e, such as regere, to rule. Its present stem, rege, ends in a short vowel, and short vowels in Latin were unstable. Historically, the vowel that joined the stem to the ending was e in some forms and o in others. The o turned to u before n-t, which is exactly the change the Scipio epitaph caught in progress. The e weakened to a short i in the middle forms. The result is the present tense regō, regis, regit, regimus, regitis, regunt: I rule, you rule, he, she or it rules, we rule, you all rule, they rule. Hold the connecting vowels as a pattern: nothing before the o, short i in the four middle forms, u before n-t.
 
-The third conjugation is often called the short E conjugation. Take the verb regere, which means to rule. The stem ends in a short E. When we conjugate it, that short E is unstable. In the first person singular, the thematic vowel E is lost before the ending O, resulting in rego, meaning I rule. In the other forms, that short E shifts into an I or a U. We use the pattern O, IS, IT, IMUS, ITIS, UNT. Thus, we have rego, regis, regit, regimus, regitis, and regunt. It is a rhythmic, rapid-fire pattern that feels much punchier than the long, drawn-out vowels of the earlier conjugations.
+A smaller group of the third conjugation ends in i-o in its first principal part, such as capiō, capere, take. These verbs keep an i wherever the next sound is a vowel, so the forms are capiō, capis, capit, capimus, capitis, capiunt. Only the first and last forms differ from regō's pattern, each with an extra i.
 
-There is a specific sub-type of the third conjugation called the I-stem. These verbs are a hybrid. They look like third conjugation verbs, but they keep a sneaky I sound before their personal endings. A classic example is the verb capere, meaning to take or capture. Because it is an I-stem, the I persists in the third person plural. Instead of a simple U, we get the ending IUNT. So, we say capiunt, meaning they take. When you encounter a verb ending in IO in its dictionary form, keep your ears open for that extra I sound. It is a subtle detail, but it is exactly what separates a precise Latin speaker from a confused one. The full pattern for these I-stem verbs is capio, capis, capit, capimus, capitis, and capiunt.
+The fourth conjugation is the family whose infinitive ends in long i followed by r-e, such as audīre, to hear. Its stem, audī, has a long i that holds firm, except where the rules from the first and second conjugations shorten it: before another vowel, before final t and before n-t. That gives audiō, audīs, audit, audīmus, audītis, audiunt.
 
-Then we move to the fourth conjugation, which is the long I conjugation. If the first conjugation is the loudest and the second is the most stable, the fourth is the most melodic. Think of the verb audire, which means to hear. The stem ends in a long I. Unlike the third conjugation, which forces the stem vowel to change or vanish, the fourth conjugation holds onto that long I for most forms. We use the pattern IO, IS, IT, IMUS, ITIS, IUNT. We get audio for I hear, audis for you hear, and audit for he or she hears. Moving to the plural, we have audimus for we hear, auditis for you all hear, and finally audiunt for they hear. It is remarkably consistent.
+Notice that capiō and audiō both end in i-o, and both end the plural in i-u-n-t. The difference is in the middle. Capimus has a short i, and audīmus a long one. The principal parts tell you which family a verb belongs to: a short e in the infinitive, capere, means third conjugation, and a long i, audīre, means fourth.
 
-To master these, you must rely on your ears as much as your eyes. When you see a verb, identify the stem vowel immediately. If you see a short E, prepare for it to shift. If you see a long I, expect it to persist through almost every form. These patterns are not just arbitrary rules; they are the result of centuries of linguistic evolution. The third conjugation is the workhorse of the language, appearing in almost every philosophical text or history book you will encounter. By learning to recognize these shifts, you are training your brain to anticipate the structure of a sentence before you even finish reading it.
+Here is a worked case: the forms for we and they of three verbs, one from each pattern. The verbs are pōnō, pōnere, put; faciō, facere, make or do; and sentiō, sentīre, feel.
 
-Practice by taking a common verb like scribere, which means to write. Try to conjugate it in your head. You know it is a third conjugation verb, so you start with scribo. Then, keep the vowel shifts in mind as you move through the singular and plural forms. You will find that the rhythm becomes second nature. Once you have the third and fourth conjugations under your belt, you will have covered the core mechanics of the Latin verb system. You will be able to handle almost any action word you find in a classical text.
+Step one, classify each from its principal parts. Pōnō ends in a bare o and pōnere has a short e, so it follows regō. Faciō ends in i-o, but facere has a short e, so it follows capiō. Sentiō ends in i-o and sentīre has a long i, so it follows audiō.
+
+Step two, form we. Pōnō and faciō take a short i: pōnimus, facimus. Sentiō takes a long i: sentīmus.
+
+Step three, form they. Pōnō takes u: pōnunt. Faciō and sentiō keep their i before the u: faciunt, sentiunt.
+
+Step four, place the stress, which shows that the vowel lengths matter. Pōnimus has a short penult, ni, so the stress moves back to pō. Facimus, likewise, is stressed on fa. Sentīmus has a long penult, tī, so it is stressed there. The ear hears the difference between the families even when the spelling looks close. The infinitives differ in the same way: pōnere and facere are stressed on their first syllable, sentīre on its second.
+
+The verb sentiō is also the root of the Scipio epitaph's cōnsentiō, so sentiunt shows the same ending that the stone spells with an o.
+
+Here is the usual mistake: treating the i-o verbs of the third conjugation as if they belonged to the fourth. Seeing capiō beside audiō, learners write capīmus and capītis with long vowels, and stress them on the wrong syllable. Those forms are wrong. Capiō keeps its extra i only where a vowel follows, in capiō and capiunt, and otherwise behaves exactly like regō. The infinitive capere, with its short e, is the warning sign.
+
+Now a check. What are the Latin forms for we take, from capiō, and they hear, from audiō? Answer before going on.
+
+We take is capimus, with a short i, stressed on its first syllable like regimus. They hear is audiunt, with the i kept before the u, as in every fourth conjugation verb. It is stressed on its first syllable, because the i before the u is short.
+
+The third conjugation is large and includes many of the commonest verbs, such as dūcō, lead, mittō, send, and scrībō, write. Its shifting vowels are the most demanding part of the present tense. You can now classify a verb into the third conjugation, its i-o group, or the fourth, and produce all six of its present forms.
 
 ## Key ideas
 
-- The third conjugation is identified by a short ERE infinitive and uses the thematic vowel pattern of O, IS, IT, IMUS, ITIS, UNT.
-- Third conjugation I-stem verbs retain an extra I sound before their endings, most notably resulting in an IUNT ending in the third person plural.
-- The fourth conjugation is identified by a long IRE infinitive and maintains a consistent long I sound throughout its pattern of IO, IS, IT, IMUS, ITIS, IUNT.
-- Identifying the infinitive ending is the essential first step in determining which conjugation pattern a verb will follow.
+- Third conjugation verbs such as regō, regere, rule, have the forms regō, regis, regit, regimus, regitis, regunt, with short i in the middle forms and u before n-t.
+- The u of regunt was once an o, as the spelling cosentiont for cōnsentiunt on a Scipio epitaph of the late third century BCE shows.
+- Third conjugation verbs in i-o, such as capiō, capere, take, keep an i only before a vowel: capiō, capis, capit, capimus, capitis, capiunt.
+- Fourth conjugation verbs such as audiō, audīre, hear, keep a long i except before a vowel, final t or n-t: audiō, audīs, audit, audīmus, audītis, audiunt.
+- The infinitive separates the i-o groups, since capere has a short e and audīre a long i, and the stress follows, falling on the first syllable of capimus but the second of audīmus.

@@ -1,27 +1,39 @@
 # Personal and Possessive Pronouns
 
-Imagine you are standing in the Roman Forum, watching a politician address a crowd. He does not simply shout names; he shifts his focus, pointing to himself, then to the senators, and finally to the distant, unseen enemies of the state. To do this effectively, he relies on a sophisticated system of pronouns. We have already mastered the tense systems that allow us to place actions in time. Now, we turn to the actors themselves. We must learn how to designate the people involved in a sentence without repeating their names constantly.
+The poet Catullus begins one short poem with an invitation: Cēnābis bene, mī Fabulle, apud mē, you will dine well, my Fabullus, at my place. The joke follows at once. The dinner will be good if Fabullus brings it, along with wine, wit and a pretty girl, because Catullus's purse is full of cobwebs. The first line alone holds three ways of talking about people. Cēnābis, you will dine, carries its subject in its ending, as the lesson Personal Endings in Present Active described. Mī is a form of my, used when addressing someone. Mē is me, after apud, at the house of. How does Latin say I, you, we, he and she when it needs separate words for them, and how does it say my, your and our?
 
-In Latin, personal pronouns represent the speaker, the person being addressed, or the person being discussed. We categorize these as first, second, and third person. The first person is "I" in the singular, or "we" in the plural. English uses the word "you" for both singular and plural, but Latin distinguishes between "tu" for one person and "vos" for a group. The third person is "he," "she," or "it." Like many other languages, Latin is a pro-drop language, meaning the subject pronoun is often omitted if the context is clear. When we do include it, we are usually emphasizing that specific person.
+Start with the first and second persons, the speaker and the person addressed. I is ego, and we is nōs. You, speaking to one person, is tū, and you, speaking to several, is vōs. These words have their own declension, which matches no noun family. For I, the forms are ego, then mihi for to me and mē for me, both as object and in the ablative. For you, to one person, they are tū, tibi and tē. For we, they are nōs, nōbīs for to us or with us, and nōs again for us as an object. For you, to several, they are vōs, vōbīs and vōs. The preposition cum, with, is joined to the end of these words: mēcum, with me, tēcum, with you, nōbīscum, with us.
 
-Let us look at the forms. For the first person, we have "ego," meaning "I," and "nos," meaning "we." For the second person, we use "tu," meaning "you" singular, and "vos," meaning "you" plural. These pronouns decline irregularly; they do not follow the standard patterns of nouns. If you want to say "you see me," you use the nominative "tu" for the subject, but you must use the accusative form of the pronoun for the object. "Me" in Latin is "me." So, "tu me vides" means "you see me."
+Because the verb already shows its subject, a Latin writer uses ego or tū as a subject only for emphasis or contrast. Ego cēnābō, tū pecūniam dabis means I will dine, you will pay, with the stress on the two people. Without contrast, Latin leaves the pronoun out.
 
-For the third person, Latin uses the pronoun "is," "ea," "id," which translates to "he," "she," and "it." These forms change to match the gender and number of the person or thing being discussed, and they decline across cases.
+For the third person, Latin uses is, ea, id, which means he, she or it, or that person or thing. Its gender follows the noun it stands for, not the sex of a person, so a word for a thing that is grammatically feminine takes ea. The forms to hold onto are these. Him, her and it as objects are eum, eam and id. Of him, of her and of it are all eius. To him, to her and to it are all eī. In the plural, they are eī, eae and ea, them as objects are eōs, eās and ea, of them is eōrum or eārum, and to them is eīs.
 
-Possessive adjectives function differently. While they act like pronouns in English—saying "my book" or "your house"—in Latin, they function as adjectives. This means they must agree in gender, number, and case with the noun they modify. If I want to say "my friend," and the word for friend is masculine, I use the masculine form of "my," which is "meus." If I refer to "my gift," and the word for gift is neuter, I use "meum." Because they are adjectives, their endings follow the thing possessed, not the gender of the owner.
+Possession works differently. My, your, our and your for several people are adjectives: meus, mea, meum; tuus, tua, tuum; noster, nostra, nostrum; and vester, vestra, vestrum. Like any adjective of the lesson First and Second Declension Adjectives, each agrees with the noun it describes, the thing owned, in gender, number and case. The forms meī, tuī, nostrī and nostrum also exist, but they are genitives of the pronouns, used in phrases like ūnus nostrum, one of us, not for ownership. For his, her, its and their, Latin uses the genitive of is: eius, his or her, and eōrum or eārum, their. A genitive does not agree with anything, so eius never changes its ending.
 
-We must also distinguish between possessive adjectives and the genitive case of personal pronouns. Personal pronouns also have genitive forms, such as "mei" for "of me," "tui" for "of you," and "nostri" for "of us." These do not show possession. They appear in phrases like "the memory of you." To say "my," "your," or "our," Latin uses the possessive adjectives "meus," "tuus," and "noster." Note that "noster" and "vester" are specifically used for plural possessors, meaning "our" and "your" plural, while "meus" and "tuus" are singular.
+Here is a worked case: building the sentence my friend gives you our book, speaking to one person.
 
-Consider the phrase "my brother loves you." The word for brother is "frater," which is masculine. Therefore, we use "meus frater." The verb "loves" is "amat." Finally, we add the direct object "you," which is "te." The full sentence is "meus frater te amat."
+Step one, find the verb. Gives, with a singular subject, is dat.
 
-In his work De Amicitia, or On Friendship, Cicero quotes a line of the early poet Ennius: "Amicus certus in re incerta cernitur," which means "A sure friend is recognized in an uncertain matter." If we wanted to speak of his friend, we would use the genitive of the third-person pronoun, "eius," to mean "of him" or "his." Using "eius" allows us to specify possession clearly when the context requires it.
+Step two, build the subject. Friend is amīcus, masculine, nominative singular. My must agree with it, so it is meus: amīcus meus.
 
-As we move forward, you will see that these personal pronouns are the foundation for a more complex category of words. Sometimes, we need to refer back to the subject of a sentence in a specific way, particularly when the subject is acting upon itself. In our next lesson, we will examine reflexive pronouns and adjectives, which allow us to turn the action of a verb back onto the subject.
+Step three, build the receiver. You, one person, receives the book, so the dative: tibi.
+
+Step four, build the object. Book is liber, librī, masculine, so the accusative is librum. Our agrees with librum, not with us, so it is masculine accusative singular: nostrum.
+
+Step five, put it together. Amīcus meus tibi librum nostrum dat. Had the book been his, meaning some other man's, it would be librum eius, with eius unchanged.
+
+Here is the usual mistake: making the possessive agree with the owner. A woman saying my book is tempted to write liber mea, because she is female. But mea agrees with nothing in that phrase. Liber is masculine, so it is liber meus, whoever owns it. The same rule explains Catullus's mī Fabulle. Mī is the form of meus used in address, matching the vocative Fabulle, not the poet. A related slip is using meī or nostrī to mean my or our. Those are pronoun genitives, and possession needs the adjective.
+
+Now a check. Say in Latin our daughter sees you all, with fīlia, daughter, and videt, sees. Then say I give the water to them, with aqua, water, and dō, I give. Answer before going on.
+
+Our daughter sees you all is Fīlia nostra vōs videt. Fīlia is feminine nominative singular, so our agrees as nostra, and you all as an object is vōs. I give the water to them is Aquam eīs dō. Aquam is the object, eīs is the dative plural of is for the receivers, and dō needs no ego, because there is no contrast.
+
+You can now use the personal pronouns in every case they commonly take, make the possessive adjectives agree with the thing owned, and use eius and eōrum for his, her and their. That last pair has a rival when the owner is the subject of the sentence, and the lesson Reflexive Pronouns and Adjectives explains it.
 
 ## Key ideas
 
-- Personal pronouns serve as the grammatical anchors for the speaker, the listener, and the third parties mentioned in a sentence.
-- Latin personal pronouns decline irregularly and do not follow the standard declension patterns of nouns.
-- The third-person pronoun "is, ea, id" is used to specify "he, she, or it" and declines to match the gender and number of the noun it replaces.
-- Possessive adjectives such as meus and tuus must agree in gender, number, and case with the noun they modify, while the genitive forms mei and tui are not used to show possession.
-- Latin frequently omits subject pronouns because the verb ending often makes the identity of the actor clear.
+- The personal pronouns ego, tū, nōs and vōs have their own forms, such as mihi and mē for to me and me, and tibi and tē for to you and you.
+- Latin uses a subject pronoun only for emphasis or contrast, because the verb ending already shows the subject.
+- The third person pronoun is, ea, id has the object forms eum, eam, id, the genitive eius and the dative eī in the singular.
+- The possessives meus, tuus, noster and vester are adjectives that agree with the thing owned, so my book is liber meus whoever owns it.
+- Catullus's Cēnābis bene, mī Fabulle, apud mē uses mī, the form of meus for addressing someone, and mē, the accusative of ego.

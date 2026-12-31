@@ -1,22 +1,41 @@
 # Calculating Future and Present Value
 
-Imagine someone offers you a choice. You can receive one thousand dollars today, or you can receive that exact same one thousand dollars five years from now. Unless you have an immediate vault emergency, you will undoubtedly take the money today. In our last lesson, we explored how money grows over time through compounding, watching present dollars blossom into larger future sums. But finance requires us to travel in both directions. Today, we turn that lens around to answer the opposite question. What is a pile of money waiting for us in the future actually worth to us right now?
+A Series EE savings bond from the United States Treasury carries an unusual guarantee: held for twenty years, it will be worth at least twice what was paid for it. A buyer hands over a sum today in exchange for double that sum two decades from now. Is that a good price? To answer, we need a way to say what money arriving in the future is worth today.
 
-To answer this, we use a process called discounting. Discounting is simply compounding run in reverse. If compounding answers how a seed grows into a tree, discounting answers what a future tree is worth if we want to buy it today. This mathematical mechanism lets us translate a future cash flow into its equivalent value in present terms. By stripping away the anticipated effects of interest and time, we can compare financial opportunities that happen at completely different moments in history on a single, level playing field.
+The Power of Compound Interest ran money forward. The future value of a sum is what it grows to at a given rate over a given time: the future value equals the present value times one plus the rate, raised to the number of years. That factor, one plus the rate raised to the number of years, is called the growth factor. At six percent for three years it is one point zero six multiplied by itself three times, about one point one nine one.
 
-Let us walk through a concrete example. Suppose a business contract promises to pay you one thousand three hundred thirty-one dollars three years from now. Assume a steady annual interest rate of ten percent. How much is that future payout worth to you today? To find out, we divide that future amount by one plus the interest rate, raised to the third power to account for the three years involved. Each year we step backward in time, we divide out the accrued interest for that period, removing the return that would have accumulated.
+Present value runs the same arithmetic backward. The present value of a future sum is the amount that, invested today at the given rate, would grow into that sum. So the present value equals the future value divided by the growth factor. Finding a present value is called discounting, and the rate used is called the discount rate.
 
-When you divide that one thousand three hundred thirty-one dollars by one point one cubed, the math brings you back to exactly one thousand dollars. That one thousand dollars is the present value. It represents the exact sum of money you would need to invest today, at a ten percent interest rate, to safely match that future payout in three years. If someone offers to sell you that future contract for nine hundred dollars today, you are looking at a bargain. If they demand eleven hundred dollars today, you are overpaying.
+Why is a future dollar worth less than a dollar today? Because a dollar today can be invested and become more than a dollar later. The discount rate is the return you give up by waiting, the best return available elsewhere on an investment of similar risk. It is an opportunity cost, the idea Economics develops in Opportunity Cost and Decision Making. A riskier promise calls for a higher discount rate, because the alternatives of similar risk pay more.
 
-This calculation relies heavily on a foundational financial concept known as the discount rate. The discount rate represents the required rate of return, reflecting both the time value of money and the underlying risk of the cash flow. Remember that return and risk always travel together. A promise from a stable government agency carries very little risk, so it commands a low discount rate. A promise from a shaky startup carrying high default risk demands a much higher discount rate to compensate you for uncertainty.
+Here is a worked case. The figures are illustrations, not financial advice. Gus Whitcombe, who runs a plant nursery, is selling a strip of land to a neighbor. The neighbor offers ten thousand dollars today or twelve thousand dollars in three years. The nursery has a business loan charging six percent, which the cash could pay down, so six percent is the return Gus gives up by waiting.
 
-The higher the discount rate you apply, the more heavily a future sum is penalized. If that same future payout of one thousand three hundred thirty-one dollars is risky and commands a twenty percent discount rate instead of ten percent, its present value shrinks from one thousand dollars to about seven hundred seventy dollars. A harsh discount rate tells us that future money is eroded by risk and time, making it worth noticeably less in our hands today. Understanding this relationship protects decision-makers from overvaluing distant promises that might never materialize.
+Step one, find the growth factor. One point zero six raised to the third power is about one point one nine one.
 
-Mastering present value calculations transforms how we look at commitments across time. It allows individuals and enterprises to evaluate future earnings, debts, and contract offers with mathematical clarity. Yet, in the real world, financial commitments rarely arrive as a single isolated payout in the distant future. More often, they come in messy streams of multiple cash flows arriving year after year.
+Step two, discount. Twelve thousand dollars divided by one point one nine one is about ten thousand seventy-five dollars. That is the present value of the later payment.
+
+Step three, compare like with like. A present value of ten thousand seventy-five dollars beats ten thousand dollars today, so at six percent the later payment is the better offer, by about seventy-five dollars in today's money.
+
+Step four, check by running forward. Ten thousand dollars today, used to pay down the six percent loan, leaves the nursery about eleven thousand nine hundred ten dollars better off after three years, a little less than the twelve thousand the neighbor would pay. The two methods agree, as they must.
+
+Now your turn. Suppose the loan charged seven percent instead. Which offer is better? Answer before going on.
+
+At seven percent the growth factor for three years is about one point two two five. Twelve thousand divided by one point two two five is about nine thousand seven hundred ninety-six dollars, less than the ten thousand on offer today. So at seven percent Gus should take the cash now. One percentage point changed the answer. Present values are sensitive to the discount rate, and more sensitive the further away the payment lies, because the rate is compounded once for every year of waiting.
+
+That sensitivity gives three rules. A higher discount rate means a lower present value. A longer wait means a lower present value. And a riskier payment, discounted at a higher rate, is worth less today than a safe one of the same size.
+
+Return to the savings bond. Doubling in twenty years means a growth factor of two over twenty years. The rate that does this is about three and a half percent a year, since one point zero three five three multiplied by itself twenty times is two. So the guarantee is a promise of about three and a half percent a year, compounded, for a buyer who holds the full twenty years. Whether that is a good price depends on what else the buyer could earn at similar safety, which changes with market rates. These terms describe the program as of 2026.
+
+Here is the usual mistake: discounting by subtraction. Someone reasons that six percent for three years is eighteen percent, takes eighteen percent off twelve thousand dollars and gets nine thousand eight hundred forty. That treats the wait as simple interest and takes the percentage of the wrong amount. The correct method divides by the growth factor, giving about ten thousand seventy-five dollars here, and the gap between the two answers grows quickly with longer waits and higher rates.
+
+Present value lets money at different dates be compared at all. Accounting uses it in Accelerated Depreciation and Taxes to explain why paying tax later is worth something even when the total paid is the same. Valuing Multiple Cash Flows applies it to a series of payments.
+
+You can now compute the future value and present value of a single sum, explain what the discount rate represents, check a present value by running it forward, and predict how the rate, the wait and the risk change it.
 
 ## Key ideas
-- Discounting is the mathematical reverse of compounding, used to determine the value of future cash flows in today terms.
-- The present value represents the exact amount of capital needed today to match a future sum at a given interest rate.
-- The discount rate incorporates both the time value of money and the risk associated with the promised cash flow.
-- Higher discount rates heavily reduce present values, reflecting greater uncertainty and risk in future payouts.
-- Moving beyond single payments, financial analysis often requires evaluating streams of multiple cash flows across time.
+
+- The future value equals the present value times one plus the rate, raised to the number of years, and the present value equals the future value divided by that growth factor.
+- The discount rate is the return given up by waiting, the best available return on an investment of similar risk.
+- Twelve thousand dollars due in three years is worth about ten thousand seventy-five dollars today at six percent and about nine thousand seven hundred ninety-six at seven percent.
+- A higher discount rate, a longer wait or more risk each lowers a future payment's present value.
+- Discounting divides by the growth factor, and subtracting simple interest instead understates the present value.

@@ -1,24 +1,41 @@
 # Continuous Distributions and Density Curves
 
-Imagine you are waiting for a bus. The schedule says a bus should arrive every ten minutes, but in reality it might show up in three minutes, three minutes and fifteen seconds, or three minutes fifteen seconds and two hundred milliseconds. The exact waiting time can be any value within a range, not just a handful of separate counts. That is the hallmark of a continuous random variable, which contrasts with the discrete counts we examined last time, such as the number of phone calls received in an hour.
+At the 2009 World Championships in Berlin, Usain Bolt ran one hundred meters in a world record nine point five eight seconds. Official times are given to the hundredth of a second, so that figure really stands for a small range of possible times. What is the probability that a sprinter's true time is exactly nine point five eight seconds, with zeros forever after the eight? The answer is zero, and seeing why is the key to every continuous measurement.
 
-A continuous random variable can assume infinitely many values inside any interval. Height, weight, temperature, the precise time to finish a task, or the amount of rainfall in a day are classic examples. Between zero and one, there are values like zero point one, zero point zero one, zero point zero zero one, and so on without end. Because there are infinitely many possibilities, the probability of the variable taking any single exact value is zero. In other words, asking “What is the chance the bus arrives in exactly three minutes?” yields a probability of zero.
+A continuous random variable can take any value in an interval: a time, a length, a weight. Its values cannot be listed one by one, because between any two of them lie infinitely many more. Suppose each exact value had some positive probability, however small. Infinitely many of them, all inside one interval, would add up to more than one, which is impossible. So for a continuous variable, probability belongs to intervals, not to single values.
 
-Instead of single points, we ask about intervals. For instance, “What is the probability the bus arrives between three and five minutes?” To answer, we use a probability density curve, or density curve for short. The curve is drawn from a function called the probability density function, or PDF. The probability that the variable falls inside a chosen interval equals the area under the PDF over that interval. Mathematically, that area is obtained by integrating the density function.
+The tool that carries those probabilities is a density curve: a curve that never dips below the horizontal axis and encloses a total area of exactly one beneath it. The probability that the variable falls in an interval is the area under the curve above that interval. One way to see where such a curve comes from is the histogram from the module on describing data. Measure more and more values, make the bars narrower and narrower, and scale each bar so that its area is the share of values it holds. The jagged tops smooth into a curve, and areas under that curve are the long-run shares. An exact value is an interval of zero width, and a strip of zero width has zero area. That is why, for a continuous variable, "less than five" and "at most five" have the same probability.
 
-A fundamental rule is that the total area under any density curve must equal one, or one hundred percent, because the variable must assume some value somewhere in its range. The height of the curve, however, need not be limited to one. If a variable is uniformly spread between zero and half a minute, the height must be two so that the base of half a minute times the height of two still gives an area of one. The height itself does not represent a probability; it merely indicates where values are more likely to appear. Higher sections of the curve correspond to regions of greater likelihood.
+A worked case with two made-up waits. Trains on a line come every ten minutes, and you reach the platform at a random moment.
 
-The simplest continuous model is the uniform distribution. In a uniform distribution every value inside a specific interval is equally likely. If the bus arrival time were uniformly distributed from zero to ten minutes, the PDF would be a flat line at height one divided by ten, that is zero point one, over that interval and zero elsewhere. To find the probability the bus arrives between three and five minutes, we take the width of that sub-interval—two minutes—and multiply by the constant height zero point one, giving zero point two, or twenty percent.
+Step one: describe the distribution. Your wait is equally likely to fall anywhere between zero and ten minutes, so the density is flat, a level line over that stretch. This is the uniform distribution. For the area under it to be one, a rectangle ten minutes wide must be one tenth high, so the height is one tenth per minute.
 
-A second common model is the exponential distribution, which describes the time until a random event occurs when events happen at a constant average rate. Think of the time between customer arrivals at a store, the lifespan of an electronic component, or the duration of a phone call. The distribution is governed by a single rate parameter, written with the Greek letter lambda. If customers arrive at an average of two per hour, lambda equals two. The mean waiting time is one divided by lambda, so in this case it is half an hour, and the variance is one divided by lambda squared.
+Step two: find an interval's probability. The chance of waiting between three and seven minutes is the area of a strip four minutes wide and one tenth high, which is point four.
 
-The exponential PDF starts at a high value when time equals zero and then falls off exponentially as time increases, always staying above the horizontal axis. This shape reflects that short waiting times are more probable than long ones. A distinctive property of the exponential distribution is memorylessness: the chance of an event occurring in the next interval does not depend on how much time has already elapsed. Consequently, the probability that a component lasts another hour is the same whether it has already run for ten hours or one hundred hours. The cumulative distribution function, or CDF, gives the probability that the variable is less than or equal to a particular value; for the exponential it is one minus Euler's number e raised to the power of negative lambda times x.
+Step three: find a single value's probability. The chance of waiting exactly five minutes is zero. The chance of waiting less than five minutes is the area of a strip five wide, point five, the same as the chance of waiting at most five.
 
-Both the uniform and exponential families illustrate how probability for continuous variables is interpreted as area under a curve. Mastering this idea prepares you for the most celebrated continuous model, the normal distribution, which will be the focus of the next lesson.
+Step four: find the mean. A flat density balances at its middle, so the mean wait is five minutes.
+
+Now a different wait. A made-up help line receives calls at random, independently, at an average rate of two per hour, so the number of calls in any period follows the Poisson model of the previous lesson. How long until the next call?
+
+Step five: link the wait to the count. Waiting more than half an hour means no calls in that half hour. The Poisson mean for half an hour is one, so the probability of no calls is e to the power negative one, about point three six eight. In general, the chance of waiting longer than some time is e to the power of negative the rate times that time. This wait has the exponential distribution. Its density starts at its highest point at zero and falls steadily, with a long tail to the right.
+
+Step six: find the center. The mean wait is one divided by the rate, half an hour. Because the distribution is skewed right, the median is smaller, about twenty-one minutes, the point that splits the area in half.
+
+Step seven: notice the exponential's odd property. If you have already waited half an hour with no call, the chance of waiting another half hour is still about point three six eight. Calls arrive independently, so the line has no memory of how long it has been quiet. This memoryless property belongs to the exponential alone among continuous distributions.
+
+The usual mistake is to read the height of a density curve as a probability. Heights are probability per unit of measurement, and only areas are probabilities. Measure the train wait in hours instead of minutes, with trains every half hour, and the flat density over that half hour must be two high to enclose an area of one. A height of two is no contradiction, because no probability is ever read from the height alone.
+
+Your turn. A made-up bus comes every twenty minutes and you arrive at a random moment. What is the height of the density for your wait, and what is the probability that you wait less than five minutes? Answer before going on.
+
+The wait is uniform between zero and twenty minutes, so the height is one twentieth per minute, making the total area one. Waiting less than five minutes is a strip five wide and one twentieth high, an area of one quarter.
+
+You can now explain why a single exact value of a continuous variable has probability zero, find probabilities as areas under a density curve, and work with the uniform and exponential distributions. The density curve the rest of the course leans on most is the bell-shaped normal curve.
 
 ## Key ideas
-- For a continuous random variable, the probability of any single exact value is zero.
-- Probabilities are obtained by integrating the probability density function over an interval, giving the area under the curve.
-- The total area under a density curve always equals one, even though the curve’s height may exceed one.
-- In a uniform distribution all values in the range are equally likely, with constant density equal to one divided by the range length.
-- The exponential distribution models waiting times with a constant rate lambda, has mean one divided by lambda, and is memoryless.
+
+- A continuous random variable takes any value in an interval, and probabilities are areas under a density curve whose total area is one.
+- Any single exact value of a continuous variable has probability zero, so "less than" and "at most" give the same probability.
+- A uniform distribution on an interval has a flat density whose height is one divided by the interval's width, as one tenth per minute for a wait of up to ten minutes.
+- The exponential distribution describes the wait between Poisson events, the chance of waiting longer than a time is e to the power of negative the rate times that time, and its mean is one divided by the rate.
+- A density's height is probability per unit, not a probability, and it can exceed one.

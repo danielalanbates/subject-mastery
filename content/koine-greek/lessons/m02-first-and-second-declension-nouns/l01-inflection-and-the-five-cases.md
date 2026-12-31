@@ -1,22 +1,46 @@
 # Inflection and the Five Cases
 
-Imagine walking down a busy street in an ancient Mediterranean city where shopkeepers, philosophers, and traders are shouting over one another in Koine Greek. If you only know the dictionary form of a word, you will hear a jumble of sounds that refuse to make sense. That is because Greek words do not stay the same. They shift their endings depending on whether they are throwing a ball, catching a ball, or talking to the person holding the ball. In English, we mostly rely on word order to tell who is doing what to whom. We say the dog bites the man, and we know the dog is the biter. But Koine Greek uses inflection, changing the tail end of a word to signal its exact job in the sentence.
+The Greek text of John, chapter one, verse eighteen, begins with the word theon, God. The King James Version translates the clause: No man hath seen God at any time. In English, God has moved from first place to the middle of the sentence, after the verb, because English shows who does what by word order. Greek put God first and still meant that God is the one not seen. The reader knew this from one letter, the n at the end of theon. How can a single ending carry the job that English gives to word order?
 
-Building directly on our work transliterating essential biblical vocabulary from the alphabet and pronunciation modules, we now step past the letters themselves and into the functional machinery of the language. When you encounter a Greek noun, you are looking at a linguistic chameleon. It wears different endings to perform different duties. In English, we might say of a house, to a house, or from a house, using extra little words like of, to, and from. Greek handles these nuances internally by changing the suffix of the noun itself. This system of changing endings is called declension, and the various grammatical roles these endings signal are known as cases.
+The answer is inflection, which means changing the form of a word to show its role in a sentence. English keeps a little of it. He saw him and him saw he share the same words, yet only the first sounds right, because he is the form for the one who acts and him the form for the one acted upon. English keeps such forms only in a few pronouns. Greek keeps them on every noun. Each form of a noun that marks a role is called a case, and Koine Greek has five.
 
-Koine Greek relies on five distinct cases, and mastering them is the secret key to unlocking grammatical architecture. The first of these is the nominative case, which serves as the naming form and the primary actor of the sentence. Whenever a noun is doing the verb, or renaming the subject, it stands in the nominative. For instance, if you want to say the word for God, the dictionary form you will find is the nominative, spelled theta, epsilon, omicron, sigma, transliterated as theos, meaning God as the subject. If God is acting, or if you are identifying someone as God, you use this nominative form.
+The nominative is the case of the subject, the one who does the action of the verb. It is also the form a dictionary lists. Theos, God, is nominative. The nominative also names what the subject is, after a verb meaning is, so in the sentence the word is truth, both word and truth stand in the nominative.
 
-Next comes the genitive case, which is the case of source, description, and possession. When you see a genitive ending, think of the English word of. If you write the word of God, the second word shifts its ending into the genitive. In Greek, this looks like theta, epsilon, omicron, upsilon, transliterated as theou, meaning of God. The genitive narrows down a broad noun, telling us to whom something belongs, where it came from, or what kind of quality it possesses. It acts like a lens that focuses our attention on a specific relationship between two ideas.
+The accusative is the case of the direct object, the person or thing that receives the action. Theon is accusative, so in John's verse God is the one seen. With certain prepositions the accusative also marks motion toward a place, and it can measure how long or how far something lasted.
 
-Moving forward, we find the dative case, which handles indirect objects and spheres of action. The dative usually answers the questions to whom or for whom something is done, or in what context an action occurs. Imagine saying I give a book to the servant. The word for servant would take a dative ending. In Greek, this often involves a subtle iota subscript under the vowel, marking out a destination or a point of reference. The dative points to the receiver, the helper, or the instrument used to accomplish a task.
+The genitive is the case that most often answers the question of what or whose. The word of God is ho logos tou theou, with theou in the genitive. It marks possession, source, or a description that narrows the noun before it, and with certain prepositions it marks motion away from something.
 
-The fourth case is the accusative, which marks the direct object of the verb. The accusative is the destination of the action, receiving the force of what the subject is doing. If a sentence says the man sees the light, the word light receives the seeing, so it sits in the accusative case. The accusative also governs various spatial and temporal directions, telling us where an action is moving or how long it lasted. Without the accusative, verbs of action would have nothing concrete to strike or embrace.
+The dative is the case of the indirect object, the one to or for whom something is done. It also marks the means by which something is done, and the place in which it happens. So a dative can be translated to, for, by, with or in, and context chooses.
 
-Finally, we encounter the vocative case, which is delightfully straightforward because it is used strictly for direct address. Whenever you are calling out to someone or something directly, you use the vocative. If you cry out, oh Lord, that noun shifts into the vocative form to catch the listener's attention. While it shares many similarities with the nominative in form, it stands apart by its function of direct engagement. As we move into our next lesson, we will see how these five cases interact dynamically with the definite article system to bring even greater precision to every noun we translate.
+The vocative is the case of direct address, the form for calling someone. The Gospels often have kurie, Lord, the vocative of kurios. Many vocatives look like the nominative, and in the plural they always do.
+
+Why only five? The parent language of Greek, Latin and Sanskrit seems to have had eight cases. In Greek, the jobs of three of them merged into the genitive and the dative, which is why those two cases carry so many meanings. Latin kept one more, the ablative, as the Latin lesson Introduction to Grammatical Cases explains. Some grammars of New Testament Greek, such as A. T. Robertson's of 1914, therefore count eight cases by function. Most teach five, because Greek has only five sets of endings.
+
+Here is a worked case, an invented sentence: ho angelos tou theou ton logon legei tois anthropois. The verb legei means says, and verbs come in the next module.
+
+Step one, find the verb. Legei, says, is the anchor of the clause.
+
+Step two, find the nominative. Ho angelos, with the ending omicron sigma and the article ho, is the subject: the messenger says.
+
+Step three, find the accusative. Ton logon, ending in omicron nu, is the direct object: says the word.
+
+Step four, find the dative. Tois anthropois, ending in omicron, iota, sigma, is the indirect object: to the people.
+
+Step five, attach the genitive. Tou theou, ending in omicron upsilon, describes the noun beside it: the messenger of God.
+
+Step six, assemble and test. The messenger of God says the word to the people. Now reverse the order of the Greek words. The endings have not changed, so the meaning has not changed either. Only the emphasis shifts, because Greek tends to put what it stresses first.
+
+Here is the usual mistake: reading the first noun as the subject because English works that way. A reader who meets theon first in John's verse and translates God saw no one has reversed the meaning. The cure is to read endings before positions. Find the verb, find its nominative, and let every other noun take the job its ending gives it.
+
+Now a check. In the invented sentence ton angelon ho anthropos blepei, the verb blepei means sees. Who sees whom? Answer before going on.
+
+The man sees the messenger. Ho anthropos ends in omicron sigma and has the article ho, so it is nominative and is the subject. Ton angelon ends in omicron nu and is accusative, so it is the object. The messenger stands first only because the writer chose to stress it.
+
+The Linguistics lesson Case and Theta Roles shows the same principle in German, where case markers, not word order, assign the roles. You can now name the five Greek cases, give the main job of each, and find the subject and object of a sentence whatever their order.
 
 ## Key ideas
-- Inflection is the process of changing a word's ending to show its grammatical function in a sentence.
-- The nominative case marks the subject or naming form of a noun.
-- The genitive case indicates possession, source, or description, frequently translated with the word of.
-- The dative case designates the indirect object, recipient, or sphere of an action.
-- The accusative case identifies the direct object receiving the action of the verb, while the vocative handles direct address.
+- Inflection changes the ending of a word to show its role, so Greek can begin John chapter one, verse eighteen, with theon, God, as the object.
+- The nominative marks the subject and what the subject is, and the accusative marks the direct object.
+- The genitive usually answers of what or whose, as in ho logos tou theou, the word of God.
+- The dative marks the indirect object and can also mean by, with or in, while the vocative, such as kurie, Lord, is used to address someone.
+- Greek has five sets of case endings because the jobs of older cases merged into the genitive and dative, which is why some grammars count eight cases by function.

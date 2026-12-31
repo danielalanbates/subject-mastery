@@ -1,26 +1,43 @@
 # The Physics of Projectiles
 
-Imagine throwing a baseball. It leaves your hand, arcs through the air, and then falls into a catcher's mitt. Or picture a cannonball fired from a fortress, tracing a grand curve before it impacts the ground. This common type of motion, where an object is launched and then moves under the sole influence of gravity (ignoring air resistance), is called projectile motion. The object itself is a projectile, and the path it follows is its trajectory.
+Biomechanists who film elite long jumpers find that they leave the board at around twenty degrees above the horizontal. Yet a standard result of introductory physics says that a launch at forty-five degrees carries an object farthest. Are the best jumpers in the world doing it wrong? The answer lies in how anything moves once thrown, and in what the forty-five-degree rule assumes.
 
-In our last lesson, we explored how to break down a vector, like a velocity, into its independent horizontal and vertical components. This concept is fundamental to understanding projectile motion. For a projectile, these parts of its motion are entirely separate; they don't affect each other. Once launched, the only significant force is gravity, pulling straight down. With no horizontal component to gravity, horizontal velocity remains constant (ignoring air resistance). Vertically, the projectile experiences constant downward acceleration due to gravity, exactly the free-fall motion we've studied.
+A projectile is an object moving through the air with gravity as the only force on it. As with free fall, that ignores air resistance, which is a fair model for a compact, dense object over a short flight. The path it follows is called its trajectory. The whole subject rests on one idea from the lesson on vector components: perpendicular directions do not interfere.
 
-To analyze projectile motion, we treat it as two independent one-dimensional problems: constant velocity horizontally, and constant acceleration vertically due to gravity (roughly nine point eight meters per second squared downwards). For a projectile launched at an angle, we decompose its initial velocity into horizontal and vertical components using trigonometry. If launched with initial speed 'v' at angle 'theta' above horizontal, its initial horizontal velocity is 'v' multiplied by cosine of 'theta', and initial vertical velocity is 'v' multiplied by sine of 'theta'.
+Apply that idea to a thrown object. Gravity pulls straight down, so it has no horizontal component. With nothing pushing or pulling sideways, the horizontal velocity never changes. Vertically, the object is in free fall, with an acceleration of nine point eight meters per second squared downward, exactly as if it had been thrown straight up. A projectile is therefore two simple motions running at once: steady motion horizontally, and free fall vertically. The only thing they share is the clock. Whatever time the vertical motion takes, the horizontal motion lasts exactly as long.
 
-The combination of constant horizontal velocity and constantly changing vertical velocity due to gravity gives the projectile's trajectory a characteristic parabolic shape. This path is symmetrical about its highest point, the apex. As the projectile rises, its vertical velocity decreases until it momentarily reaches zero at the apex, then it increases in the downward direction as the projectile falls. Throughout this, the horizontal velocity remains unchanged.
+Roll one ball off a table edge while dropping an identical ball from the same height at the same instant, and both hit the floor together. Sideways motion does nothing to the fall.
 
-Three important quantities describe projectile motion: time of flight, maximum height, and horizontal range. Time of flight is the total duration in the air, determined by vertical motion. Maximum height is the greatest vertical distance reached, also determined by vertical motion. Horizontal range is the total horizontal distance traveled, depending on constant horizontal velocity and time of flight. On level ground, neglecting air resistance, a launch angle of forty-five degrees achieves the greatest horizontal range.
+The shape follows from the two motions. Horizontal distance grows evenly with time, while vertical distance changes with the square of time. A curve built that way is a parabola, symmetric about its highest point when it starts and ends at the same height.
 
-Consider a classic demonstration: drop a ball from a table while simultaneously rolling an identical ball horizontally off the edge. Surprisingly, both balls hit the floor at the same time. The horizontal motion of the second ball does not affect how quickly gravity pulls it down. Both have the same initial vertical velocity (zero) and experience the same downward acceleration due to gravity. Their vertical motion is identical.
+Here is a worked case, made up for clarity. A ball is kicked from level ground at fifteen meters per second, thirty degrees above the horizontal. How long is it in the air, how high does it go, and how far away does it land?
 
-Let's consider an example: a ball thrown horizontally off a forty-five meter high cliff at twenty meters per second. We'll find its time in air and horizontal range, ignoring air resistance. For time, we use vertical motion: initial vertical velocity is zero, vertical displacement is forty-five meters downwards, and gravity's acceleration is approximately ten meters per second squared. Because the initial vertical velocity is zero, forty-five meters equals one half times ten meters per second squared times the time squared. That makes the time squared equal to nine, so the time in the air is three seconds.
+Step one: split the launch velocity. The horizontal part is fifteen times the cosine of thirty degrees, about thirteen meters per second. The vertical part is fifteen times the sine of thirty degrees, seven and a half meters per second.
 
-Now, for the horizontal distance traveled. Since there's no horizontal acceleration, the horizontal velocity remains constant at twenty meters per second. The horizontal distance is simply this constant horizontal velocity multiplied by the three seconds of time in the air. This gives us a horizontal distance of sixty meters. So, the ball lands sixty meters away from the base of the cliff, three seconds after being thrown.
+Step two: find the time to the top. At the top, the vertical velocity is zero. Gravity removes nine point eight meters per second of upward velocity each second, so seven and a half meters per second lasts seven and a half divided by nine point eight, about zero point seven seven seconds.
 
-This method of separating motion into independent horizontal and vertical components is incredibly powerful. It allows us to analyze complex two-dimensional motion using simpler one-dimensional equations we've already mastered. Whether it's a golf ball flying, a person jumping, or water spraying, the same principles apply. In our next lesson, we'll explore how motion is perceived by different observers, introducing relative velocity and frames of reference.
+Step three: find the total time. On level ground the fall mirrors the rise, so the flight lasts twice as long, about one point five three seconds.
+
+Step four: find the maximum height. Using the relation without time, the height is the vertical speed squared divided by twice g: fifty-six and a quarter divided by nineteen point six, about two point nine meters.
+
+Step five: find the range, the horizontal distance traveled. The horizontal velocity stays at about thirteen meters per second for one point five three seconds, so the ball lands about nineteen point nine meters away.
+
+Step six: compare angles. At forty-five degrees, the same fifteen meters per second gives a range of about twenty-three meters. That angle balances time aloft against horizontal speed.
+
+Here is the usual mistake: saying that a projectile's velocity is zero at the top of its path. Only the vertical part is zero there. The horizontal part is still thirteen meters per second, as it was at launch. So at the top the ball is moving horizontally at its slowest overall speed, but it is far from stopped. Gravity keeps accelerating it downward the whole time.
+
+Now a check. At fifteen meters per second, a thirty-degree kick lands nineteen point nine meters away. Is there another angle that lands at the same spot? Answer before going on.
+
+Yes: sixty degrees. At sixty degrees the two components swap, about thirteen meters per second vertically and seven and a half horizontally. The ball now stays up about two point six five seconds, longer, but moves sideways more slowly, and seven and a half times two point six five is again about nineteen point nine meters. Range depends on the product of the horizontal speed and the time aloft, and complementary angles, adding to ninety degrees, give the same product.
+
+Now the long jumpers. The forty-five-degree rule assumes that the launch speed is the same whatever the angle. For a jumper that is false. A jumper arrives at the board running at roughly ten meters per second horizontally, and a single foot planted for a fraction of a second can add only a limited upward velocity. Trying to leave at forty-five degrees would mean braking hard on the board and losing far more horizontal speed than the extra time aloft could repay. The best compromise, for human legs, comes out near twenty degrees. The jumpers are right, and the rule is right too, inside its assumptions. Air resistance, which this model ignores, also shortens real flights, especially for light objects such as a badminton shuttlecock.
+
+You can now split a launch into horizontal and vertical motion, find a projectile's flight time, height and range, and say when the forty-five-degree rule applies.
 
 ## Key ideas
-- Projectile motion describes the movement of an object launched into the air, moving solely under the influence of gravity, with air resistance typically neglected.
-- Projectile motion can be analyzed by treating its horizontal and vertical components of motion independently.
-- The initial velocity of a projectile launched at an angle can be decomposed into horizontal and vertical components using trigonometry.
-- The trajectory of a projectile is a parabola, symmetrical about its highest point, resulting from constant horizontal velocity and constant vertical acceleration.
-- On level ground and neglecting air resistance, a launch angle of forty-five degrees yields the greatest horizontal range.
+
+- A projectile moves with constant horizontal velocity and, at the same time, falls freely with a downward acceleration of nine point eight meters per second squared, the two motions sharing only the clock.
+- Ignoring air resistance, the trajectory is a parabola, symmetric about its highest point on level ground.
+- A ball kicked at fifteen meters per second and thirty degrees from level ground stays up about one point five three seconds, rises about two point nine meters and lands about nineteen point nine meters away.
+- At the top of the path only the vertical velocity is zero, while the horizontal velocity and the downward acceleration continue.
+- The forty-five-degree rule for greatest range assumes level ground, no air resistance and the same launch speed at every angle, which is why long jumpers take off near twenty degrees.

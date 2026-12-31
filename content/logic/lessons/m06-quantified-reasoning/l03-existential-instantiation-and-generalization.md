@@ -1,23 +1,48 @@
 # Existential Instantiation and Generalization
 
-Imagine a detective arriving at a scene where a footprint proves that someone broke a window, even though no one knows who did it. In logic, we often find ourselves in a similar position. We know that something exists, but we do not know its specific identity. Last time, we looked at how to handle universal statements that apply to everything in our domain. Today, we turn to the other side of the coin: handling claims that assert existence. How do we safely pull a single, witness-bearing individual out of an existential claim without accidentally inventing information we do not possess?
+Uranus kept straying from its predicted path. In the summer of 1846, the French astronomer Urbain Le Verrier worked out where an unseen planet would have to be to explain the drift. He did not know that such a planet existed. He reasoned that, if his explanation was right, there was some planet beyond Uranus pulling on it, and he treated that planet as if it had a name. On the night of the twenty-third of September, Johann Galle at the Berlin Observatory looked near the predicted spot and found Neptune within about a degree of it. Reasoning about the planet, whatever it is, is ordinary and risky. When may a proof give a name to something it knows only exists?
 
-To answer this, we need two core rules of natural deduction in predicate logic: existential instantiation and existential generalization. Let us start with the first one. Suppose we have the premise that there is someone in the building who holds the master key. In symbols, we would say there is some person x such that x is a person and x holds the master key. Existential instantiation allows us to temporarily give that anonymous person a name, calling them a fresh constant like person c, so we can work with them in our proof steps.
+Two rules govern existential claims. The easy one is existential generalization. From a line F of c, you may write "there is some x such that F of x." It is valid because the object c names is a witness, and one witness makes the existential claim true. There is no restriction on the name.
 
-Here is where learners often stumble, running straight into a scope error. You cannot use a name that is already active in your proof. If you have already named a specific individual, perhaps naming the building manager, you cannot simply dump your anonymous master-key holder into that same name. Doing so would illegitimately smuggle the assumption that the anonymous person is the building manager. Existential instantiation demands that you pick a brand-new, completely fresh constant that has never appeared anywhere else in your proof so far. That name stands for one particular unknown individual, so you may never use universal generalization on it, and it must not appear in your final conclusion.
+The other rule is existential instantiation. From a line "there is some x such that F of x," you may write F of n, where n is a new name. New means that n appears nowhere earlier in the proof, in no premise, and not in the conclusion the proof is aiming at. The name is a label for a witness, whichever object that is.
 
-Once you have safely introduced that fresh name, you can drop the existential quantifier and treat your newly named individual as a placeholder for whatever property was claimed. If there is someone who is a master key holder, we write down that c holds the master key, using our fresh name. We can then combine this with other premises, run our standard propositional logic rules, and discover consequences about our newly named individual.
+Why must the name be new? Because the existential claim says only that something has F. It does not say which thing. If you instantiated to a name already in use, say Saturn, you would be asserting that Saturn in particular has F, which the claim never said. A fresh name carries only what the existential line gives it. That also explains the third condition promised in the previous lesson. A name introduced by existential instantiation stands for one particular witness, so it is not arbitrary, and universal generalization may never be applied to it.
 
-The reverse movement is existential generalization, and it feels much safer because it is far more permissive. Suppose you establish through a proof that a specific person named Alexander is a brilliant strategist. From that solid fact, you want to conclude that there is at least one person who is a brilliant strategist. Existential generalization lets you take any individual constant inside your proof and wrap an existential quantifier around it, replacing that name with a variable.
+Here is a proof that uses both rules. Let the domain be the bodies of the solar system. Let P stand for "is a planet," O for "orbits the Sun," and B for "lies beyond Uranus."
 
-Why is generalization so much easier than instantiation? Because going from the particular to the general cannot accidentally introduce unauthorized assumptions. If Alexander is a brilliant strategist, then it is strictly true that someone is a brilliant strategist. You are not narrowing a crowd down to an unsafe guess; you are expanding a known fact into a broader claim of existence.
+Line one, a premise: for every x, if P of x, then O of x.
 
-Let us walk through a quick combined example to see how these two rules dance together. Imagine our premises state that there is an active whistleblower in the corporation, and every whistleblower is protected by union policy. We want to prove that someone in the corporation is protected by union policy. We begin by instantiating our existential premise. We drop the existential quantifier and name our anonymous whistleblower, let us call them w. We now know that w is a whistleblower. Next, we use universal instantiation on our second premise, applying it to our newly named person w, which tells us that if w is a whistleblower, then w is protected by union policy. By a simple application of modus ponens, we deduce that w is protected by union policy. Finally, we apply existential generalization to our conclusion, wrapping it back up to state that there is someone who is protected by union policy.
+Line two, a premise: there is some x such that P of x and B of x.
 
-Mastering these two rules lets you bridge the gap between general principles and specific, localized proofs without breaking the structural integrity of your arguments. As we move forward, we will see how these mechanical steps multiply in power when we start juggling multiple and nested quantifiers, where the order in which you handle your variables becomes the ultimate key to avoiding logical collapse.
+The goal: there is some x such that O of x and B of x.
+
+Line three: P of n, and B of n. This follows by existential instantiation from line two, with n a new name, used nowhere before.
+
+Line four: if P of n, then O of n. This follows by universal instantiation from line one.
+
+Line five: P of n. This follows by simplification from line three.
+
+Line six: O of n. This follows by modus ponens from lines four and five.
+
+Line seven: B of n. This follows by simplification from line three.
+
+Line eight: O of n, and B of n. This follows by conjunction from lines six and seven.
+
+Line nine: there is some x such that O of x and B of x. This follows by existential generalization from line eight.
+
+Notice the order. Existential instantiation came before universal instantiation. Had we instantiated line one to n first, n would no longer have been new, and existential instantiation to n would have been forbidden. The working rule is simple: instantiate existentials first, with fresh names, then instantiate universals to the names you already have. Notice too that n is gone from the final line. The conclusion speaks only of some object, and that is all the premises can support.
+
+The usual mistake is to reuse a name across two existential claims. Take two true premises: there is some x such that x is a planet, and there is some x such that x is a dwarf planet. A careless proof instantiates both to the same name n, conjoins them, and generalizes to "there is some x such that x is a planet and x is a dwarf planet." That is false, and a small world shows it. Let the domain hold two objects, Neptune and Pluto. Neptune is a planet and not a dwarf planet; Pluto is a dwarf planet and not a planet. Both premises are true, and the conclusion is false. Each existential claim gets its own fresh name, since two claims of existence may be about different things.
+
+Your turn. From the single premise "there is some x such that x is a whale and x sings," derive "there is some x such that x sings," naming the rule for each line. Then say why the proof may not stop at a line that mentions the instantiated name. Answer before going on.
+
+Line two: c is a whale and c sings, by existential instantiation from line one, with c a new name. Line three: c sings, by simplification from line two. Line four: there is some x such that x sings, by existential generalization from line three. The proof may not stop at line three, because "c sings" claims something about a particular object the premise never identified. The name c was only a label for a witness, so a finished conclusion must not depend on it.
+
+You can now generalize from any named instance, instantiate an existential claim to a fresh name, order the two instantiation rules correctly, and spot a proof that smuggles in the claim that two witnesses are the same.
 
 ## Key ideas
-- Existential instantiation allows a proof to strip away an existential quantifier by assigning a brand-new, completely fresh constant to the anonymous individual.
-- Scope errors occur during existential instantiation if a proof reuses an already active constant, which illegitimately imports unearned assumptions about identity.
-- Existential generalization permits a proof to move safely from a specific individual fact to a broader claim of existence by replacing a constant with a variable.
-- Combining these rules lets a formal system draw out implications from existence claims and wrap them back into general conclusions without breaking validity.
+- Existential generalization: from F of c, write there is some x such that F of x, with no restriction on the name.
+- Existential instantiation: from there is some x such that F of x, write F of n, where n is a new name that appears in no earlier line, no premise and not in the conclusion.
+- A name introduced by existential instantiation stands for one particular witness, so universal generalization may never be applied to it.
+- In a proof, existential claims are instantiated first with fresh names, and universal claims are then instantiated to those names.
+- Instantiating two existential claims to the same name is invalid, as a world holding only Neptune, a planet, and Pluto, a dwarf planet, shows.

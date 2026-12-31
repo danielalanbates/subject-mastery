@@ -1,23 +1,46 @@
 # Operating Systems
 
-Imagine you are sitting in a busy restaurant kitchen. You have several chefs working on different dishes, a limited number of burners on the stove, and a constant stream of orders arriving from the dining room. If every chef tried to grab the same pan at the same time or if the ingredients were scattered randomly across the floor, the kitchen would descend into chaos. You need a manager—someone to coordinate who uses which burner, ensure the ingredients are accessible, and keep the orders moving in a fair sequence. In the world of computing, the operating system is that kitchen manager. It is the master program that keeps the hardware organized and makes sure your software applications have exactly what they need to function.
+In November 1961 a group at the Massachusetts Institute of Technology led by Fernando Corbató demonstrated the Compatible Time-Sharing System. Until then, using a large computer usually meant handing a deck of punched cards to an operator and waiting hours for printed results, because the machine ran one job at a time. Corbató's system let several people at typewriter terminals use one computer at once, each seeming to have it alone. The program that made this possible was an early operating system. How can one processor serve many programs, and what else must such a program manage?
 
-The operating system acts as the intermediary between raw, physical components and the programs you run. It manages the central processing unit (CPU). Even if you have only one processor, your computer seems to run dozens of programs at once. It does this through a technique called multitasking. The operating system gives each program a tiny slice of time on the processor, switching between them so quickly that your human eyes perceive it as simultaneous action.
+An operating system is the program that controls the hardware and shares it among other programs. Its central part, the kernel, starts when the machine boots and stays in charge. It shares out processor time, memory, storage and devices, and it gives people a way to direct it all.
 
-To maintain order, the operating system enforces a strict division of labor through two execution states: kernel mode and user mode. In user mode, your applications run with restricted access to hardware. This prevents a faulty program from accidentally damaging the system or interfering with other tasks. When an application needs a restricted service, such as reading a file from the disk or sending data to the network, it must request help from the operating system through a mechanism called a system call. A system call acts as a formal request that triggers a transition into kernel mode. In this privileged state, the operating system performs the task on behalf of the application, ensuring that the request is safe and authorized before returning control back to user mode.
+First, time. A processor core runs one stream of instructions at a time, so the kernel gives each running program, called a process, a short turn, a time slice, and then switches to another. Each switch saves the outgoing process's registers, including its program counter, and restores those of the next, so each process resumes exactly where it stopped. But how does the kernel get control back from a program that never offers it? A hardware timer interrupts the processor at regular intervals and forces a jump into the kernel, which then decides who runs next. Without that timer, one runaway program could keep the processor forever.
 
-Consider how the system manages memory. When you launch a program, the operating system finds an available block of main memory and loads the necessary data into it. It protects these memory blocks so that one program cannot accidentally overwrite the data belonging to another. It is like assigning each guest at a banquet their own seat; the operating system ensures no two programs try to sit in the same chair at the same time. If the system runs low on space, the operating system might even temporarily move less active data from the fast main memory to the slower storage, a process that keeps your active tasks running smoothly even under a heavy load.
+Here is the worked case, with made-up numbers and the cost of switching ignored. Three programs arrive together. Program P needs twenty-five milliseconds of processor time, program Q needs ten, and program R needs forty. The kernel gives turns in order, ten milliseconds each.
 
-The operating system also acts as a librarian for your files. Whether you are saving a photo or a document, you do not need to know which specific magnetic sector on your disk drive stores the information. You just give the file a name. The operating system handles the complex mapping required to find that data again later. It maintains a file system, which is essentially a structured index that tracks where every piece of data lives, what type of file it is, and who is allowed to open it.
+Step one: P runs from zero to ten milliseconds, leaving fifteen. Q runs from ten to twenty and finishes at twenty.
 
-Beyond managing internal resources, the operating system is the gatekeeper for your hardware devices. Your mouse, keyboard, monitor, and speakers are all separate pieces of machinery that communicate in different ways. The operating system provides a universal language for these devices through specialized programs called drivers. When you plug in a new printer, the operating system uses the driver to translate general commands from your computer into the specific signals the printer understands. This abstraction allows you to print from any application without needing to know the technical details of the printer itself.
+Step two: R runs from twenty to thirty, leaving thirty. P runs from thirty to forty, leaving five.
 
-Finally, the operating system provides the user interface. This is the bridge between the complex machine and you. Whether it is a graphical desktop with icons and windows or a text-based terminal, the interface translates your physical actions into commands the computer can understand. It captures your keystrokes or mouse clicks and routes them to the correct program. By managing these inputs and outputs, the operating system creates a consistent, reliable environment where you can interact with your data. Now that we understand how the operating system coordinates these complex tasks, we are ready to start looking at the building blocks of the programs themselves.
+Step three: R runs from forty to fifty, leaving twenty. P needs only five more milliseconds and finishes at fifty-five.
+
+Step four: R runs alone from fifty-five to seventy-five, and finishes.
+
+The short job, Q, finished at twenty milliseconds, long before the others. Short slices let quick, interactive work, such as answering a keystroke, get through promptly even while a long job runs. Real systems use slices of a few milliseconds to a few tens of milliseconds, and switch so often that everything seems to run at once.
+
+Your turn. Suppose the slice were fifty milliseconds instead, so each program runs until it finishes. When does Q finish? Answer before going on.
+
+P runs first and finishes at twenty-five, so Q runs from twenty-five to thirty-five. Q finishes at thirty-five instead of twenty. Long slices waste less time on switching but make short jobs wait. Every switch costs a little time to save and restore registers, so slices cannot be made as short as we like.
+
+Second, memory. The kernel gives each process its own range of addresses, called virtual memory, and the hardware translates those addresses into real locations in main memory. Two programs can each use the same address number without colliding, and neither can read or overwrite the other's data, because its addresses lead only to its own part of memory. When main memory runs short, the kernel can move little-used parts of a process out to storage and bring them back when they are needed.
+
+To keep these protections in place, the processor itself has two modes. In kernel mode, code may do anything. Ordinary programs run in user mode, where instructions that touch devices or change memory settings are refused. To read a file or send data over a network, a program makes a system call, a request that switches the processor into kernel mode at a fixed entry point, where the kernel checks the request and carries it out.
+
+Third, files. A disk offers only numbered blocks. The kernel's file system turns them into named files in folders, keeps track of which blocks belong to which file, and records who may read or change each one. Deleting a file often just marks its blocks as free, which is why deleted data can sometimes be recovered.
+
+Fourth, devices. Every keyboard, screen, network card and printer works differently. A device driver is a piece of software, usually supplied by the device's maker, that translates the kernel's standard requests into that device's own commands, so programs can print or save without knowing the hardware.
+
+Finally, the operating system provides the interface people use: a graphical desktop with windows and icons, a touch screen, or a text command line.
+
+The usual mistake is to think the operating system is that interface. The desktop or home screen is only one program running on top of the kernel. It can be replaced, or can crash and restart, while the kernel goes on doing everything else.
+
+You can now explain how an operating system shares the processor with time slices and timer interrupts, keeps programs apart in memory, turns disk blocks into files, drives devices, and presents an interface.
 
 ## Key ideas
 
-- The operating system acts as a manager that coordinates hardware resources, including the central processing unit, memory, and storage, to ensure multiple programs can run reliably.
-- By distinguishing between user mode and kernel mode, the operating system protects the hardware and ensures that only authorized processes can perform sensitive operations.
-- Application programs request services from the operating system through system calls, which act as the formal interface for hardware access.
-- Through multitasking, the operating system allocates small slices of time on the processor to different programs, creating the illusion of simultaneous execution.
-- The operating system uses device drivers and file systems to provide a standardized, abstract way for users and programs to interact with hardware and data.
+- An operating system's kernel controls the hardware and shares processor time, memory, storage and devices among programs.
+- A hardware timer interrupt returns control to the kernel, which switches processes by saving and restoring their registers.
+- With ten-millisecond slices, jobs needing twenty-five, ten and forty milliseconds finish at fifty-five, twenty and seventy-five, so the short job finishes first.
+- Virtual memory gives each process its own addresses, so programs cannot read or overwrite one another's data.
+- Programs run in user mode and ask the kernel for protected services through system calls, while file systems and device drivers hide the details of disks and devices.
+- The desktop or command line is only the interface, one program running on top of the kernel.

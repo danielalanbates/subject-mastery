@@ -1,21 +1,44 @@
 # Attributive and Predicate Positions
 
-Imagine you are looking at two signs in a garden. The first sign says, "The good flower is red." The second sign says, "The flower is good." In English, both sentences are clear. We easily distinguish between the adjective describing the flower and the adjective making an assertion about the flower. Koine Greek handles this distinction through the placement of the definite article. Since you have already mastered how adjectives agree with nouns in gender, number, and case, we are now ready to see how those adjectives behave within a sentence structure.
+Romans chapter seven, verse twelve, reads in the King James Version, Wherefore the law is holy, and the commandment holy, and just, and good. The Greek of that verse has no verb at all. After hoste, wherefore, it reads ho men nomos hagios: the law, a small word men that sets up a contrast, and holy. Nothing in it means is. Yet no translator renders it the holy law. English versions supply the verb, and readers of Greek agree that the verse makes a statement. What tells them? The answer is the position of the adjective relative to the article.
 
-In Greek, the position of an adjective in relation to the noun and its article creates two distinct functions: the attributive position and the predicate position. Let us start with the attributive position. This is how we describe a noun. An adjective is in the attributive position if it is placed between the article and the noun, or if the noun is followed by the article and then the adjective.
+Two terms first. An adjective is attributive when it describes a noun as part of a single phrase, as in the holy law. The phrase names something, and the adjective helps pick it out. An adjective is predicate when it asserts something about the noun, as in the law is holy. The phrase makes a claim. English marks the difference with word order and the verb is. Greek often leaves the verb out, as Romans does, so it needs another signal, and the signal is the article.
 
-For the first pattern, if you see the phrase, "ho agathos anthropos," you are seeing the article, the adjective, and then the noun. This translates as "the good man." Here, the adjective "good" is an attribute of the man. It identifies which man we are talking about. For the second pattern, you might see the noun first, followed by a second article and then the adjective. For instance, "ho anthropos ho agathos," which literally means "the man, the good one." In both variations, the adjective is tied to an article. Think of the article as a tether. If the adjective is attached to that tether, it is functioning as a descriptive modifier. It narrows the field of reference for the noun.
+Here is the rule. The article and its noun form a unit, and the article marks where that unit begins. An adjective that stands inside the unit, right after an article that agrees with it, is attributive. An adjective that stands outside the unit, with no article of its own, is predicate.
 
-Now, contrast this with the predicate position. This is where we make an assertion about the noun, essentially saying something is true of it. In this position, the adjective does not have an article directly preceding it. This is known as the anarthrous predicate, meaning the adjective is without an article. If we write, "ho anthropos agathos," we are saying "the man is good." Notice that the adjective "agathos" lacks an article. Because the article is attached only to "anthropos," the adjective is forced into a predicative role. It is no longer just describing a specific man; it is asserting a quality about that man.
+That gives two common attributive orders. In the first, the adjective sits between the article and the noun: ho agathos logos, the good word. In the second, the noun comes first with its article, and the adjective follows with an article of its own: ho logos ho agathos, literally the word, the good one, which still means the good word. In both orders an article stands directly before the adjective. A third order, a noun without an article followed by the article and the adjective, also occurs, though less often, and it too is attributive.
 
-This distinction matters for reading the New Testament accurately. In John 10:11, the King James Version reads, I am the good shepherd. The Greek is ho poimen ho kalos, the shepherd, the good one, with the article repeated, so the adjective is attributive. In Romans 7:12, the King James Version reads, Wherefore the law is holy. The Greek is ho nomos hagios, with no article before the adjective, so the adjective is predicate: the law is holy. Word order in Greek is flexible, and some grammarians treat the article rule as strict while others point to exceptions, so always check the context as well.
+The predicate orders put the adjective outside the unit. It can come first, as in agathos ho logos, or after the noun, as in ho logos agathos. Both mean the word is good. When the adjective comes first, it usually carries emphasis: good is what the word is.
 
-Let us practice with a third declension noun. Take the word sarx, meaning flesh. If you want to say the weak flesh, you would place the adjective in the attributive position, writing he asthenes sarx, where the feminine article he covers the noun. But if you want to assert that the flesh is weak, as in Matthew 26:41, you would write he sarx asthenes, leaving the adjective asthenes without an article. By moving the adjective outside the influence of the article, you transform a simple descriptor into a declarative statement.
+So Romans settles quickly. In ho men nomos hagios, the article ho goes with nomos, law. The adjective hagios follows the noun and has no article of its own. It is outside the unit, so it is predicate: the law is holy. The rest of the verse runs the same way for the commandment, which is why the King James wording repeats holy, and just, and good without repeating is.
 
-Recognizing these positions allows you to see the logical flow of a Greek sentence. You are no longer just identifying the case endings of nouns and adjectives; you are observing how the author builds an argument. When you encounter a passage, ask yourself if the adjective is tucked safely under the article’s umbrella or if it stands out on its own. This simple check will clarify whether the text is labeling an object or defining its character. As you continue your studies, you will find that these patterns of word order become second nature. You will begin to see these structures not as rules to memorize, but as tools for precision.
+Here is a worked case with four invented phrases built from the article ho, the noun logos and the adjective agathos. The procedure is the same for each.
+
+Step one, find the article and the noun it belongs to. In every phrase that is ho and logos, both masculine nominative singular.
+
+Step two, look at the word just before the adjective. If it is an article that agrees with the adjective, the adjective is inside a unit.
+
+Step three, read ho agathos logos. The adjective follows ho and sits before the noun. It is attributive: the good word.
+
+Step four, read ho logos ho agathos. The adjective has its own article. It is attributive: the good word.
+
+Step five, read ho logos agathos and agathos ho logos. In both the adjective has no article before it, so it stands outside the unit. Both are predicate: the word is good, the second with stress on good.
+
+Two kinds of word describe their noun from outside the unit and must be learned as exceptions. One is pas, all, which is why panta ta ethne, in the previous lesson, means all the nations. The other kind is the pointing words such as this and that, which the lesson Demonstrative Pronouns takes up.
+
+Here is the usual mistake: reading Greek order as if it were English. In English an adjective before a noun is nearly always descriptive, so a beginner reads agathos ho logos as the good word. In Greek that order is a statement, the word is good, because the adjective stands before the article, outside the unit. The test is never whether the adjective comes first or last. It is whether an article stands immediately before it.
+
+When the noun has no article at all, the signal is missing. Agathos logos can be a good word or a word is good, and only the context decides.
+
+Now a check. In John chapter ten, verse eleven, Jesus says, in the King James wording, I am the good shepherd, and the Greek for the good shepherd is ho poimen ho kalos. Kalos means good. Is kalos attributive or predicate, and why does no one translate the shepherd is good? Answer before going on.
+
+Kalos has its own article, ho, which agrees with it, so it stands inside the unit in the second attributive order. The phrase names the good shepherd. It makes no claim by itself, and the sentence's statement comes from the verb I am that precedes it.
+
+The lesson Parsing Nouns in Sentences used the article to find the subject of a sentence with is, and the same small word now separates description from assertion. You can now classify any article, noun and adjective group as attributive or predicate, supply is where Greek leaves it out, and explain why Romans chapter seven, verse twelve, is a statement.
 
 ## Key ideas
-- The attributive position uses the definite article to attach an adjective directly to a noun as a descriptive modifier.
-- The predicate position occurs when the adjective is anarthrous, meaning it lacks an article, signaling that the adjective is making an assertion about the noun.
-- In the attributive position, the adjective is placed between the article and the noun, or follows the noun with its own article.
-- Word order in Greek is flexible, but the presence or absence of the definite article remains the primary indicator of whether an adjective is descriptive or predicative.
+- An attributive adjective describes its noun inside one phrase, while a predicate adjective asserts something about the noun, often with no verb is in the Greek.
+- An adjective directly after an article that agrees with it is attributive, as in ho agathos logos and ho logos ho agathos, both the good word.
+- An adjective with no article of its own outside the article and noun unit is predicate, so ho logos agathos and agathos ho logos mean the word is good.
+- In Romans chapter seven, verse twelve, ho men nomos hagios has no verb, yet hagios is predicate, so the law is holy.
+- The test is whether an article stands immediately before the adjective, not whether the adjective comes before or after the noun.

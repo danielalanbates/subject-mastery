@@ -1,24 +1,42 @@
 # Future Active Indicative
 
-Imagine you are standing at the edge of a vast, calm sea. You are looking toward the horizon, waiting for a ship to appear. You know it is coming, but it has not arrived yet. In the world of Koine Greek, this sense of anticipation—this focus on an action that has not yet occurred—is captured by the future tense. While our study of the present tense helped us describe actions happening right now, the future tense shifts our gaze entirely to what is expected to unfold. The future tense expresses simple future time. It stands beside other tenses, such as the aorist, which views an action as a whole and which we will meet in the next lesson.
+A Greek speaker today says tha grapso for I will write. The small word tha grew over many centuries out of a phrase that meant I want that, much as English will once meant want. Koine needed no helper word. In the Greek of the New Testament, grapso alone meant I will write, and the whole future was carried by one letter tucked inside the word: a sigma, hidden here in the psi. How does that sigma make a future, and why is it so easy to miss?
 
-In English, we usually add a helping word like "will" or "shall" to indicate the future. Greek handles this differently. Instead of adding a separate word, Greek modifies the verb stem itself. The primary tool for this transformation is the letter sigma. Think of the sigma as a structural marker that acts like a signal flare. When you see a sigma tucked between the verb stem and the personal ending, you are looking at the future tense.
+The future active indicative is built like the present, with one addition. Take the stem, add a sigma, which grammarians call the tense sign of the future, and then add the primary endings with their connecting vowels, exactly as in the present. There is no augment, because the future is not a past tense. For luo, the future runs: luso, I will loose; luseis, you will loose; lusei, he, she or it will loose; lusomen, we will loose; lusete, you will loose, to more than one; lusousi, they will loose, often lusousin. Set it beside the present, luo, lueis, luei, and the only difference is the sigma.
 
-Let us look at how this works with the verb luo, spelled lambda-upsilon-omega, which means "I loose" or "I set free." In the present tense, we take the stem and add our personal endings. To move this into the future, we take the stem, lu, and attach the sigma. This creates the new stem, lus. We then add the primary active endings. The full conjugation is luso, luseis, lusei, lusomen, lusete, and lusousi. These endings are the same as the present tense, but they are preceded by the sigma marker.
+That is easy with a stem that ends in a vowel. When the stem ends in a consonant, the sigma meets it, and here the grid of stops from the lesson Consonant Groups and Breathing Marks earns its place. Each row of the grid behaves as a family. A stem ending at the lips, in pi, beta or phi, combines with the sigma to make psi. A stem ending at the back of the mouth, in kappa, gamma or chi, combines with the sigma to make xi. A stem ending at the teeth, in tau, delta or theta, loses that consonant before the sigma. So peitho, I persuade, has the future peiso, I will persuade.
 
-This process is consistent, but it requires an eye for sound changes. When a verb stem ends in a consonant, the addition of the sigma creates specific combinations. If a stem ends in a velar letter like kappa, gamma, or chi, the sigma joins it to make the double-consonant xi. For example, the verb dioko, meaning I pursue, spelled delta-iota-omega-kappa-omega, becomes dioxo, spelled delta-iota-omega-xi-omega. If a stem ends in a labial like pi, beta, or phi, the result is psi. For example, grapho, meaning I write, spelled gamma-rho-alpha-phi-omega, becomes grapso, spelled gamma-rho-alpha-psi-omega. If the stem ends in a dental sound like tau, delta, or theta, the dental drops out before the sigma, so peitho, I persuade, becomes peiso.
+Why do these changes happen? Because the sounds collide. A voiced b or an aspirated ph cannot keep its voice or its breath directly before an s, so all three lip sounds come out as p plus s, which Greek writes with its single letter psi. The back sounds come out as k plus s, written xi. The teeth sounds simply drop. The rule is mechanical, which is why it can be learned once for all three rows.
 
-The future tense does not use the past augment. You might recall that we added an epsilon at the beginning of verbs to signal past time in the imperfect tense. You must leave that augment behind entirely when working with the future. The future tense is defined by its forward-looking nature.
+Contract verbs add one more step. Before the sigma, their stem vowel lengthens. Alpha and epsilon become eta, and omicron becomes omega. So poieo, I do, has the future poieso, with an eta, and agapao, I love, has agapeso. A future of agapao is familiar to many readers. The command to love one's neighbor, quoted from the law in Matthew chapter twenty-two, verse thirty-nine, begins in the King James wording Thou shalt love. The Greek is agapeseis, a future, with eta, sigma and the ending for you. The future here works as a command, a use that New Testament Greek shares with the Greek translation of the Hebrew law.
 
-Let us practice with the verb pisteuo, spelled pi-iota-sigma-tau-epsilon-upsilon-omega, meaning "I believe." To turn this into the future, we take the stem, pisteu, and add the sigma to create pisteus. For the third person singular, which means "he, she, or it," we add the ending ei. The resulting word is pisteusei, spelled pi-iota-sigma-tau-epsilon-upsilon-sigma-epsilon-iota. This translates to "he or she will believe."
+Here is a worked case: forming they will write from grapho.
 
-You will eventually encounter irregular verbs. For example, the verb eimi, spelled epsilon-iota-mu-iota, meaning "I am," changes its stem entirely to esomai, spelled epsilon-sigma-omicron-mu-alpha-iota, in the future. Contract verbs, whose stems end in alpha, epsilon, or omicron, lengthen that final vowel before the sigma. Alpha and epsilon become eta, and omicron becomes omega. For instance, the verb timao, meaning I honor, spelled tau-iota-mu-alpha-omega, becomes timeso with a long e, spelled tau-iota-mu-eta-sigma-omega.
+Step one, find the stem. Remove the omega of grapho: graph.
 
-Mastering the standard sigma-based formation provides you with the foundation needed to read most of the New Testament. You are learning to recognize the intent of the speaker. As you practice identifying these forms, look for that telltale sigma. It is your key to unlocking the timeline of the text. Having established how we mark the future tense with the sigma, we are now prepared to contrast this expected action with the completed nature of the past, which we will explore in our next lesson.
+Step two, place its last consonant on the grid. Phi closes at the lips, so it belongs to the lip row.
+
+Step three, combine with the sigma. Lip consonant plus sigma gives psi: the future stem is graps.
+
+Step four, add the primary ending for they, with its connecting vowel: omicron, upsilon, sigma, iota. The form is grapsousi, or grapsousin.
+
+Step five, check by comparing the present. Graphousi means they write. Grapsousi means they will write. The endings are identical, and the only difference is the psi where the present had phi.
+
+How much does the future say about aspect? Less than the present and the imperfect. Greek has only one future, with no separate forms for an inside view and an outside view, and scholars debate whether it expresses aspect at all or only expectation of what is to come. All agree on its main use: it refers to what will happen, and sometimes, as in the command to love, to what must.
+
+Here is the usual mistake: reading past a sigma that has disappeared into another letter. Beginners look for a sigma before the ending, do not find one in grapso or dioxo, and parse them as presents. The sigma is there, inside the psi and the xi. Whenever a form ends like a present but its stem ends in psi or xi where the dictionary form has some other consonant, suspect a future.
+
+One common verb does not follow the plan. Eimi, I am, has the future esomai, I will be, which takes endings of the kind the module on middle and passive voices sets out.
+
+Now a check. Dioko means I pursue or I persecute. Form he will pursue. Answer before going on.
+
+The stem is diok. Kappa closes at the back of the mouth, so kappa plus sigma gives xi, and the future stem is diox. Add the ending for he, she or it, epsilon iota. The form is dioxei, he will pursue. Its plural, dioxousin, they will persecute, appears in Luke's Gospel among the warnings of trouble to come.
+
+The Latin lesson The Future Tense Across Conjugations shows Latin using two different patterns for its future, while Greek uses its sigma in most verbs whatever their type. You can now form the future active indicative of regular and contract verbs, predict the consonant changes, and find a sigma hidden in psi or xi.
 
 ## Key ideas
-- The future tense in Koine Greek is primarily signaled by the addition of a sigma tense marker to the verb stem.
-- The future active indicative uses the same primary personal endings as the present tense, but it does not use the past augment.
-- Phonological rules dictate that a velar plus a sigma becomes a xi, a labial plus a sigma becomes a psi, and a dental drops out before the sigma.
-- Irregular verbs and contract verbs require special attention, as their future stems may differ from their present stems.
-- The future tense expresses simple future time and focuses on an action that has not yet occurred.
+- The future active indicative adds the tense sign sigma to the stem and then the primary endings, with no augment, as in luso, luseis, lusei, lusomen, lusete, lusousi.
+- A lip consonant plus sigma becomes psi, a consonant from the back of the mouth plus sigma becomes xi, and a consonant at the teeth drops before sigma, as grapho gives grapso, dioko gives dioxo, and peitho gives peiso.
+- Contract verbs lengthen their stem vowel before the sigma, alpha and epsilon to eta and omicron to omega, as in poieso and agapeso.
+- The future refers to what will happen and can also give a command, as agapeseis, thou shalt love, does in Matthew chapter twenty-two, verse thirty-nine.
+- A form with present endings but a psi or xi where the dictionary form has another consonant is probably a future.

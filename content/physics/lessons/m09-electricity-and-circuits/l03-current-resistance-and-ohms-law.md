@@ -1,21 +1,43 @@
 # Current, Resistance and Ohm's Law
 
-Imagine turning on a garden hose connected to a pressurized water tank. The pressure pushes the water forward, but the inner walls of the hose push back with a certain friction, slowing the rush of liquid. Electric circuits behave in a remarkably similar way. In our last lesson, we explored electric potential and voltage, which acts much like the water pressure in our tank, creating a push that can drive electric charges through a conducting path. When that charge actually begins to flow through a material rather than just sitting in static fields, we have an electric current.
+On 8 April 1911, in Heike Kamerlingh Onnes's laboratory at Leiden, a thread of frozen mercury was cooled with liquid helium. Near four point two kelvins, a little above absolute zero, its electrical resistance did not just shrink. It vanished, dropping too low to measure. This was superconductivity, and it turns the usual question around. If resistance can disappear, what causes it in the first place, and why does an ordinary wire resist the flow of charge at all?
 
-Electric current is simply the rate at which charge moves past a given point in a circuit, measured in amperes. One ampere of current means that one coulomb of charge flows through the cross section of a wire every single second. Inside a solid metal wire, the actual charge carriers are microscopic electrons, which drift through a lattice of fixed metal ions. Historically, physicists defined conventional current as the direction that positive charge would flow, moving from areas of high potential to areas of low potential. Even though we now know that electrons actually drift in the opposite direction, this standard convention of positive current remains the universal language of circuit analysis.
+Start with what flows. Electric current is the rate at which charge passes a point: the charge crossing a section of wire divided by the time taken. Its unit, the ampere, is one coulomb per second. The charges that actually move are called charge carriers. In a metal they are the free electrons met in the lesson on electric charge and fields. In salt water, and in the fluids of the human body, they are ions, atoms carrying a net charge. By an old convention, the direction of current is the direction positive charge would move. In a metal wire the electrons drift the opposite way, but the convention gives the same answers.
 
-Not every material lets charge move with the same ease, however. The property that describes how much a material opposes the flow of charge is called resistance, measured in ohms. Metals like copper and aluminum have very low resistance, making them excellent conductors. Rubber, glass, and dry wood have extraordinarily high resistance, which is why we use them as insulators to keep currents safely contained where we want them. This resistance arises because the moving charges constantly collide with the vibrating atoms of the material, scattering their paths and losing some of their forward momentum as thermal energy.
+Why does current need a voltage to keep it going? Connect a battery across a wire, and the voltage sets up an electric field inside the metal, as the previous lesson described between plates. The field pushes on every free electron. Unhindered, each electron would speed up without limit. Instead, each electron gains a little speed and then collides with the metal's ions, which are jiggling with thermal motion, or with impurities and flaws in the crystal. Each collision scatters it in a random direction and passes its gained energy to the metal as heat. The result is a slow average drift along the wire, superimposed on fast random motion. A stronger field gives a proportionally faster drift, and so a proportionally larger current.
 
-To control currents precisely, engineers manufacture specialized components called resistors. A resistor is a small device designed to introduce a specific amount of resistance into a circuit. By placing resistors in a pathway, we can throttle down the flow of charge, keeping delicate components from receiving more current than they can safely handle. The relationship connecting the voltage push, the resulting current, and the hindering resistance was discovered in the early nineteenth century by the German physicist Georg Simon Ohm.
+Resistance measures how much a piece of material holds back the current. It is defined as the voltage across the piece divided by the current through it, and its unit is the ohm, one volt per ampere. For a uniform wire, resistance equals a property of the material called resistivity times the length, divided by the cross-sectional area. The reasons are direct. A longer wire makes each carrier run a longer gauntlet of collisions. A thicker wire offers more paths side by side. Copper's resistivity is about one point seven times ten to the negative eighth ohm meters, among the lowest of any metal.
 
-Ohm found a wonderfully simple proportionality governing most standard metallic conductors at a constant temperature. This relationship, known as Ohm's law, states that the electric current flowing through a conductor equals the voltage applied across it divided by the resistance of the path. Put another way, the voltage drop across a resistor equals the current multiplied by the resistance. If you double the voltage push while keeping the resistance steady, the current doubles as well. If you increase the resistance while keeping the voltage constant, the current drops proportionally.
+Georg Simon Ohm reported in 1827 that, for metal conductors held at a steady temperature, the current is proportional to the voltage. In other words, the resistance stays constant whatever voltage is applied. This is Ohm's law: the current through such a conductor equals the voltage across it divided by its resistance.
 
-Let us walk through a quick example to see how this works in practice. Suppose you connect a nine volt battery to a small ceramic heating element whose resistance has been manufactured to stay at a steady three ohms. To find the current flowing through the element, you divide the voltage of nine volts by the resistance of three ohms. Nine divided by three gives three, so the current flowing through the circuit is three amperes. That steady stream of charge warms the resistor, converting electrical energy into thermal energy at a predictable rate.
+The collision picture predicts one more thing. Heat a metal and its ions jiggle harder, so collisions come more often and resistance rises. For copper near room temperature, resistance climbs by about zero point three nine percent for each degree Celsius. Engineers use this to find how hot a motor's buried copper winding runs, without a thermometer inside it.
 
-Ohm's law provides our foundational tool for analyzing how circuits behave under different loads, but real world devices often require combining multiple paths and components. Understanding how currents divide and share their paths when we hook up multiple resistors in sequence or side by side will be our next major step forward.
+Here is a worked case with made-up figures. A small motor's winding is tested at twenty degrees Celsius, then again just after a long run.
+
+Step one: cold, a steady six volts across the winding drives one and a half amperes. The resistance is six divided by one and a half, four ohms.
+
+Step two: hot, the same six volts drives only one point two amperes. The resistance is six divided by one point two, five ohms.
+
+Step three: the resistance rose by one ohm out of four, an increase of twenty-five percent.
+
+Step four: at zero point three nine percent per degree, a twenty-five percent rise means twenty-five divided by zero point three nine, about sixty-four degrees of warming.
+
+Step five: so the winding was running at about twenty plus sixty-four, roughly eighty-four degrees Celsius, hot but within what common winding insulation tolerates.
+
+Superconductivity lies outside this picture. Below a critical temperature, the carriers in a superconductor move together in a coordinated quantum state that the collisions cannot disrupt. A full explanation came only in 1957, from John Bardeen, Leon Cooper and Robert Schrieffer.
+
+Here is the usual mistake: treating Ohm's law as a law of nature that every conductor obeys. It is a description of many materials under steady conditions. The definition of resistance, voltage divided by current, applies to anything, but for many devices the result changes with the voltage. A lamp filament's resistance climbs steeply as it heats from cold to glowing, and a diode, met in the Electronics course of this library, conducts readily one way and hardly at all the other. Ohm's law holds only where the ratio stays fixed.
+
+Now a check. Take a copper wire, then a second copper wire twice as long with twice the cross-sectional area, both at the same temperature. Which has the greater resistance? Answer before going on.
+
+Doubling the length doubles the resistance, and doubling the area halves it. The two effects cancel, so the wires have the same resistance and carry the same current at the same voltage.
+
+You can now describe current as the motion of charge carriers, explain resistance through collisions, compute resistance from voltage and current or from a wire's dimensions, and say when Ohm's law applies.
 
 ## Key ideas
-- Electric current measures the rate at which electric charge flows past a point, expressed in amperes, with conventional current defined as the direction of positive charge flow.
-- Resistance describes how strongly a material opposes the flow of charge, measured in ohms.
-- Georg Simon Ohm discovered that current equals the applied voltage divided by the circuit resistance.
-- Resistors are designed components used to limit and control the flow of charge in an electrical pathway.
+
+- Current is the rate of charge flow, measured in amperes, where one ampere is one coulomb per second, and its conventional direction is that of positive charge.
+- Resistance arises because carriers pushed by the field keep colliding with vibrating ions and flaws, giving up energy as heat and drifting slowly.
+- Resistance is voltage divided by current, and for a uniform wire it equals resistivity times length divided by cross-sectional area.
+- Ohm's law says current is proportional to voltage for many conductors at constant temperature, but filaments and diodes do not obey it.
+- A metal's resistance rises with temperature, about zero point three nine percent per degree for copper, so a winding that goes from four to five ohms has warmed by about sixty-four degrees.

@@ -1,26 +1,39 @@
 # Integration by Parts
 
-Imagine you are trying to find the area under a curve, and the function you are given is not a simple sum or a basic composition, but a product of two entirely different kinds of functions. Back when we studied growth and decay, or found areas between curves, we relied on antidifferentiation rules that handled neat, straightforward expressions. But what happens when you face an integral like the integral of x times the natural logarithm of x, with respect to x? Substitution does not help here because the derivative of the natural logarithm of x does not cancel out the x neatly. We need a brand new strategy, a method designed precisely for products, and that strategy is called integration by parts.
+The derivative of the natural logarithm is one over x, one of the simplest results in the course. Now run it the other way. What function has the natural logarithm of x as its derivative? None of the rules so far will say. Substitution finds no inside expression to work on. Yet the answer is short: x times the natural logarithm of x, minus x. Differentiate it and see. The product rule turns x times the natural logarithm of x into the natural logarithm of x plus one, and the minus x removes the one. The method that finds such answers, instead of guessing them, is integration by parts. It is the product rule run backward.
 
-The development of calculus in the seventeenth century brought forth this powerful technique, though it also sparked a bitter priority dispute between Isaac Newton and Gottfried Wilhelm Leibniz over who invented calculus first. Each mathematician introduced distinct notation that shaped how we write mathematics today. Leibniz introduced the long stylized s for the integral sign and the notation d x to represent an infinitesimal change, while Newton used dot notation above variables to represent derivatives.
+Start from the product rule. For two functions u and v of x, the derivative of u times v is u times the derivative of v, plus v times the derivative of u. Integrate both sides. The left side, an integral of a derivative, gives back u times v. Rearranging, and writing d v for the derivative of v times d x, and d u likewise, gives the rule: the integral of u, d v, equals u times v, minus the integral of v, d u.
 
-Integration by parts is the integral version of the product rule for differentiation. Remember from our earlier rules that the derivative of a product of two functions, let us call them u and v, is equal to the first function u times the derivative of the second function, plus the second function v times the derivative of the first function. If we take that product rule equation and integrate every term with respect to x, a wonderful transformation occurs. We can rearrange the resulting equation to isolate one of the product terms on one side. This gives us the integration by parts formula.
+Why should trading one integral for another help? Because the trade changes which factor gets differentiated. The rule takes a product, differentiates one factor, u, and integrates the other, d v. If differentiating u makes it simpler, and integrating d v does not make it worse, the new integral is easier than the old. Choosing the parts is the whole skill.
 
-Stated in words, the integral of u d v is equal to u times v minus the integral of v d u, where d v and d u represent the differentials of our chosen functions. The entire trick to this method lies in choosing the right parts. When you look at an integrand that is a product, you must split it into two pieces. One piece becomes u, and you will differentiate it to find d u, which usually simplifies things. The other piece becomes d v, and you must be able to integrate it to find v without too much trouble.
+Here is the worked case: the integral from zero to one of x times e to the x, d x.
 
-Let us watch this happen with a concrete example. Suppose we want to evaluate the integral of x times the natural logarithm of x, with respect to x. If we choose our function u to be the natural logarithm of x, its derivative d u is one over x, d x, which is wonderfully simple. That leaves the remaining part, x d x, to be our d v. Integrating x gives us our function v, which is one half of x squared. Now we apply our integration by parts formula.
+Step one: choose the parts. Differentiating x gives one, which is simpler. Integrating e to the x gives e to the x, which is no worse. So let u be x and d v be e to the x, d x.
 
-We multiply u and v together, giving us one half of x squared times the natural logarithm of x. From that, we must subtract the integral of v d u. That new integral is the integral of one half of x squared times one over x, with respect to x. Notice how the x terms simplify inside that new integral. One factor of x cancels, leaving us with just one half of x, with respect to x. That is a basic power rule integral we can solve instantly. The antiderivative of one half of x is one fourth of x squared.
+Step two: find the missing pieces. Then d u is just d x, and v is e to the x.
 
-So our complete result is one half of x squared times the natural logarithm of x minus one fourth of x squared, plus the constant c. To be entirely confident in our answer, we can check our work by differentiating our final result. If we take the derivative of this expression using the product rule on the first term and the power rule on the second term, the result simplifies right back down to our original integrand, x times the natural logarithm of x.
+Step three: apply the rule. The integral of x e to the x, d x, equals x e to the x, minus the integral of e to the x, d x. That last integral is easy: e to the x. So an antiderivative is x e to the x minus e to the x.
 
-Sometimes, a single application of integration by parts is not enough to finish the job. If you encounter an integral like the integral of x squared times the exponential of x, with respect to x, you will need to apply the formula twice. Each time you differentiate the polynomial part, its power drops by one, eventually turning into a constant that you can integrate easily.
+Step four: evaluate from zero to one. At one, it is e minus e, which is zero. At zero, it is zero minus one, which is negative one. Zero minus negative one is one. The area is exactly one.
 
-As we move forward into our next lesson, we will build directly upon these algebraic skills to explore trigonometric integrals and trigonometric substitution, unlocking even more complex forms.
+Step five: check by differentiating. The product rule turns x e to the x into e to the x plus x e to the x. Subtract the derivative of e to the x, which is e to the x, and what remains is x e to the x, the function we started with.
+
+The opening answer comes the same way. For the integral of the natural logarithm of x, d x, take u to be the natural logarithm of x and d v to be plain d x. Then d u is one over x, d x, and v is x. The rule gives x times the natural logarithm of x, minus the integral of x times one over x, d x. That last integrand is just one, whose integral is x. So the answer is x times the natural logarithm of x, minus x, plus a constant. The trick was to treat the missing second factor as one.
+
+The usual mistake is a poor choice of parts. Take x e to the x again, but let u be e to the x and d v be x, d x. Then v is x squared over two, and the new integral is of x squared over two times e to the x, a higher power than before. The method has not failed; it has been pointed the wrong way. A useful habit is to let u be the factor that simplifies when differentiated: a logarithm, which turns into a power, or a power of x, which drops a degree each time. Exponentials and sines are good choices for d v, because they integrate without growing. The second common slip is losing the minus sign in front of the new integral.
+
+Brook Taylor, remembered for Taylor series, is usually credited with first publishing it, in his book on increments of 1715, though earlier geometric arguments come close to the same idea.
+
+Your turn. Find the integral from zero to pi of x times the sine of x, d x. Answer before going on.
+
+Let u be x, so d u is d x, and let d v be the sine of x, d x, so v is the negative cosine of x. The rule gives negative x times the cosine of x, plus the integral of the cosine of x, which is the sine of x. So an antiderivative is negative x cosine x, plus sine x. At pi, the cosine is negative one and the sine is zero, giving pi. At zero, everything is zero. The answer is pi. A check from earlier: one arch of the sine curve has area two, and the factor x weights each strip of the arch by its position. The arch is balanced around its middle, pi over two, so the weighted total is pi over two times two, which is pi.
+
+You can now choose parts that simplify, apply the rule to definite and indefinite integrals, and integrate the natural logarithm.
 
 ## Key ideas
-- Integration by parts is the integral equivalent of the product rule for differentiation, developed during the era of the bitter priority dispute between Isaac Newton and Gottfried Wilhelm Leibniz.
-- Leibniz introduced the integral sign and the d x notation, while Newton used dot notation for rates of change.
-- The integration by parts formula states that the integral of u d v equals u times v minus the integral of v d u.
-- Successful application of the method depends on carefully splitting the integrand into a part to differentiate and a part to integrate.
-- Some complex integrals require applying the integration by parts formula multiple times until the remaining integral becomes straightforward.
+
+- Integration by parts reverses the product rule: the integral of u, d v, equals u times v minus the integral of v, d u.
+- Choose u as the factor that gets simpler when differentiated, such as a power of x or a logarithm, and d v as a factor that integrates without growing.
+- The integral from zero to one of x times e to the x is exactly one, with antiderivative x e to the x minus e to the x.
+- The natural logarithm of x integrates to x times the natural logarithm of x, minus x, by taking d v to be plain d x.
+- Letting u be e to the x in x times e to the x raises the power of x, a sign the parts were chosen the wrong way round.

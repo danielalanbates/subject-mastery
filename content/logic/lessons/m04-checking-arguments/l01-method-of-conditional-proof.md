@@ -1,25 +1,42 @@
 # The Method of Conditional Proof
 
-Imagine you are trying to convince a friend that if they study for their history exam tonight, they will definitely pass the course. You don't know for sure if they will study, and you don't know for sure if they will pass. Yet, you are confident that the first event guarantees the second. In formal logic, we often want to prove these types of conditional statements—statements that follow the "if then" structure. Last time, we explored how to derive complex conclusions using the rules of natural deduction. Today, we refine that process by introducing the method of conditional proof, a powerful strategy designed specifically for proving statements that look like a conditional.
+In 1976 the computer scientist Gary Miller published a fast method for testing whether a large number is prime, and proved that it always gives the right answer, on one condition. The condition was the generalized Riemann hypothesis, a famous conjecture about prime numbers that nobody has proved or refuted, then or since. So what exactly did Miller prove? Not that his test works, and not that the hypothesis is true. He proved a conditional: if the hypothesis is true, then the test works. Mathematicians accept that kind of result as a real theorem. The question for this lesson is how anyone can establish "if P then Q" while knowing nothing about whether P is true.
 
-The method of conditional proof is built on a simple but elegant insight. If you want to prove that some statement P implies some statement Q, you can simply assume that P is true for a moment. Then, you use your existing premises to see if you can arrive at Q. If you succeed, you have shown that Q follows from P, given those premises. Once you have reached that conclusion, you close your subproof and state the final conditional: if P, then Q. This feels like a shortcut because you are essentially creating a temporary world where your assumption holds true, allowing you to bridge the gap between two ideas.
+The previous module gave the answer in its simplest form. Conditional proof says: assume the antecedent as a temporary assumption, derive the consequent inside the subproof, then close the subproof and write the conditional. The assumption is discharged, so the conditional rests on the premises alone. Nothing in this asserts P. The subproof only explores what would follow if P held, and the conditional reports exactly that. A conditional is false in just one case, a true antecedent with a false consequent, and the subproof shows that whenever the premises are true, that case cannot arise.
 
-Let us walk through a concrete example. Suppose we have two premises. The first premise is: if it rains, then the ground gets wet. The second premise is: if the ground gets wet, then the flowers will grow. We want to prove the conclusion: if it rains, then the flowers will grow. With hypothetical syllogism, this takes a single step, which makes it a clear case for practicing the new method. Using the method of conditional proof, we start by assuming the antecedent of our conclusion. In this case, we assume it rains.
+This lesson turns that single move into a method for harder goals. The method has three habits. First, let the goal choose the assumption. If the goal's main connective is "if, then," assume its antecedent, exactly as written, and make its consequent the new target. Second, if the new target is itself a conditional, repeat: open a second subproof inside the first, assuming the inner antecedent. Subproofs may be nested as deeply as the goal requires. Third, close them in reverse order. The last subproof opened is the first one closed.
 
-Once we make this temporary assumption, it sits in our subproof as a new, working premise. Now, we apply our existing knowledge. We take our first premise, if it rains then the ground gets wet, and apply the rule of modus ponens. Since we have assumed it rains, we can now conclude that the ground gets wet. Next, we look at our second premise, if the ground gets wet then the flowers will grow. Because we have already established that the ground gets wet, we apply modus ponens again. This gives us the result that the flowers will grow.
+Here is a goal that needs two subproofs, set in a made-up river valley. Let S stand for "the dam's spillway opens," F for "the river is above flood stage," and L for "the lower road closes." The single premise is a rule from the valley's emergency plan: if S and F, then L. The goal is "if S, then, if F, then L." It says the same thing in a different shape: once the spillway opens, high water alone is enough to close the road.
 
-We have now reached our target, which is the consequent of our original conclusion. We started with the assumption that it rains, and through logical steps, we arrived at the fact that the flowers will grow. Because we reached this result within our subproof, we are now permitted to discharge the assumption. We wrap the entire process into one single statement: if it rains, then the flowers will grow. We have effectively proven a conditional statement by showing that the consequent is a necessary consequence of the antecedent.
+Line one, a premise: if S and F, then L.
 
-This technique is incredibly useful when you are faced with a long or complicated argument where the conclusion is a conditional. Without this method, you might spend a long time trying to manipulate your premises into the right shape. By assuming the antecedent, you give yourself a clear starting point and a clear destination. You are not just rearranging symbols; you are testing the strength of the relationship between two specific claims. You are essentially saying, let us see what happens if this condition is met, and if the logical path leads us to the result, then the link is valid.
+Line two: S, a temporary assumption. The goal is a conditional with antecedent S, so S is what we assume. The new target is the consequent, "if F then L," which is itself a conditional.
 
-It is important to remember that the assumption you make for a conditional proof is only temporary. It exists only within the walls of your subproof. Once you have derived the final consequent and stated your conditional, the assumption is retired. You cannot use it to prove anything else outside of that specific subproof. This keeps your logic clean and prevents you from accidentally claiming that the antecedent is true in the real world. You are only claiming that the connection between the antecedent and the consequent holds, given your premises.
+Line three: F, a second temporary assumption, opening a subproof inside the first. The target is now L.
 
-As you practice this method, you will find it becomes second nature to look at a conclusion and ask if it can be broken down into an "if then" structure. If it can, the conditional proof is usually your most efficient path forward. It turns a daunting logical puzzle into a manageable series of steps. Mastering this technique prepares you for even more sophisticated strategies, such as when you need to prove a conclusion by showing that its opposite leads to a logical impossibility.
+Line four: S and F. This follows by conjunction from lines two and three. Both assumptions are still open, so both may be used.
+
+Line five: L. This follows by modus ponens from lines one and four.
+
+Line six: if F then L. This follows by conditional proof from lines three to five. The inner subproof closes, and the assumption F is discharged. Line six still depends on S, because the outer subproof is open.
+
+Line seven: if S, then, if F, then L. This follows by conditional proof from lines two to six. The outer subproof closes, and line seven rests on the premise alone.
+
+Every assumption was read straight off the goal, and every target was the next consequent in. Nested conditional proof is less a new rule than a way of peeling a goal one conditional at a time.
+
+A conditional proved this way is an ordinary line. Later steps may use it with modus ponens, modus tollens or hypothetical syllogism like any premise. Many longer proofs establish a conditional in a subproof, close it, then fire it with a fact the premises supply.
+
+The usual mistake is to assume the wrong thing. Students facing "if S, then, if F, then L" sometimes assume L, the statement they want. Assuming what you want proves nothing, because a subproof can only discharge into "if the assumption, then what you reached." Assume L and reach L, and the proof delivers "if L then L," which is true and useless. The rule is fixed: assume the antecedent of the conditional you are trying to prove, never its consequent. The second mistake is to close subproofs out of order, discharging S while F is still open. Then line seven would quietly depend on F, an assumption nobody granted. Closing the innermost subproof first keeps every line honest about what it rests on.
+
+Your turn. From the single premise "if P then Q," prove "if not Q, then not P." Decide what to assume, which rule gives the next line, and what closes the subproof. Answer before going on.
+
+Line two: not Q, a temporary assumption, because "not Q" is the antecedent of the goal. Line three: not P, by modus tollens from lines one and two. Line four: if not Q, then not P, by conditional proof from lines two to three. The goal's antecedent chose the assumption, and the goal's consequent was the target. The result is called the contrapositive of the premise. A truth table would show the two are equivalent, and now a proof shows that one follows from the other.
+
+You can now prove a conditional by assuming its antecedent, nest subproofs for conditionals inside conditionals, close them innermost first, and use a proved conditional as an ordinary line. Miller's theorem has exactly this shape, and it remains true whatever becomes of the hypothesis.
 
 ## Key ideas
-
-- The method of conditional proof is a logical strategy used to prove statements that take the form of an "if then" conditional.
-- To use this method, you begin a subproof by assuming the antecedent of the conclusion is true.
-- You then use your provided premises to derive the consequent of the conclusion within the subproof.
-- Once the consequent is reached, you close the subproof and conclude that the conditional statement itself is proven true.
-- Assumptions made for a conditional proof are temporary and must be discharged once the final conditional statement is established.
+- Conditional proof establishes if P then Q by assuming P in a subproof, deriving Q, and discharging the assumption, without ever asserting P.
+- When the consequent of the goal is itself a conditional, a second subproof is opened inside the first, assuming the inner antecedent.
+- Nested subproofs are closed in reverse order, so the last assumption made is the first discharged.
+- From if S and F then L, the conditional if S, then if F then L follows in seven lines using two nested conditional proofs.
+- Assuming the consequent of the goal instead of its antecedent only yields a conditional of the form if L then L, which proves nothing.

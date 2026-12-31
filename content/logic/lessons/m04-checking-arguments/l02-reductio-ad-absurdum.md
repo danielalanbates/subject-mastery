@@ -1,22 +1,48 @@
 # Reductio ad Absurdum
 
-Imagine you are debating a friend about whether a specific city ordinance is fair. Your friend insists that the policy is perfect because it treats every citizen exactly the same. To test this claim, you do not just argue against it directly. Instead, you say, let us assume for a moment that your view is correct. If we assume that absolute, uniform treatment is always fair, then we must also accept that it is fair to charge a wealthy business owner and a person living in poverty the exact same dollar amount for a basic utility service. You then point out that many people would find this unfair, because it ignores differences in ability to pay. By showing that their premise leads to a result they may not be willing to accept, you have put real pressure on their position. This everyday move is weaker than a strict proof, because an unwelcome result is not yet a contradiction.
+Does a heavy stone fall faster than a light one? Aristotle said yes. In Two New Sciences, published in 1638, Galileo's spokesman Salviati answers without appealing to any experiment. In paraphrase, he reasons like this. Suppose a heavy stone falls faster than a light one. Tie the two together. The light stone, falling more slowly, should hold the heavy one back, so the pair falls slower than the heavy stone alone. But the pair is heavier than the heavy stone, so it should fall faster. The supposition yields both results at once. Why does that settle anything about falling bodies?
 
-This technique is known as Reductio ad Absurdum, a Latin phrase meaning reduction to absurdity. It is one of the most powerful tools in a logician’s kit. In our last lesson, we explored the method of conditional proof, where we assume a premise to see what follows from it. Reductio works on a similar principle, but with a different goal. Instead of trying to prove a conditional statement, we use this method to prove that a specific claim must be false by showing that if we assume it is true, we inevitably run into a logical contradiction.
+The answer is a method of proof with a Latin name, reductio ad absurdum, reduction to absurdity. In formal logic it is called indirect proof. Module two called a statement a contradiction when it is false in every row of its truth table, so that no possible situation makes it true. The simplest kind, and the kind proofs aim for, is a statement joined to its own denial, such as Q and not Q. So if an assumption, together with premises we accept, leads by valid steps to a contradiction, then the assumption cannot be true along with those premises. It has to go.
 
-A contradiction occurs when we arrive at a state where a statement is both true and false at the same time. In formal logic, this is often represented as a statement and its own negation, such as saying it is raining and it is not raining simultaneously. Because a contradiction cannot possibly be true in any logical world, the original assumption that led us there must be flawed. If an assumption leads to an impossibility, that assumption itself must be false.
+Indirect proof is the second way to close a subproof, promised in module three. It comes in two forms. To prove "not P," assume P, derive a contradiction inside the subproof, then close the subproof and write "not P." To prove P, assume "not P," derive a contradiction, then close and write P. The second form works because "not P" and P are the only two options: if denying P is impossible, P is true.
 
-Let us walk through a quick example. Suppose we want to prove the claim that there is no smallest positive rational number. To test this using Reductio, we start by assuming the opposite: suppose that there is a smallest positive rational number, and let us call it X. If X is a positive rational number, then by the laws of arithmetic, we can divide X by two. The result, which we can call Y, is also a positive rational number. Furthermore, Y is clearly smaller than X. But this creates a direct contradiction. We started with the assumption that X was the smallest number, yet we have logically derived a number Y that is even smaller. Because our assumption led us to this impossible situation, the assumption must be wrong. Therefore, we have proven that there is no smallest positive rational number.
+Why is the rule valid? Take any situation in which the premises are true. If the assumption were also true there, every line of the subproof would be true too, since each follows by a valid rule. That includes the contradiction, which can never be true. So in that situation the assumption is false, and the conclusion of the indirect proof, its denial, is true. That is exactly what a valid step requires.
 
-When you use this method in your own arguments, you must be careful to distinguish between a conclusion that is merely uncomfortable and one that is truly contradictory. A conclusion might be unpopular or even morally distasteful, but that does not necessarily make it a logical contradiction. A true Reductio requires you to show that your opponent’s position collapses under its own weight, violating the basic laws of consistency. It is not enough to show that a claim leads to a result you dislike; you must show that it leads to a result that is impossible to maintain within the rules of logic.
+The method earns its keep on goals that the direct rules struggle to reach. Here is one, set in a made-up city. Let I stand for "the incumbent wins the mayoral race," C for "the challenger wins," and B for "the transit budget passes." Both candidates have pledged to pass it.
 
-This strategy is particularly useful when dealing with complex arguments where the path to the truth is not immediately obvious. By temporarily holding an opponent's claim as a premise, you can trace its consequences until they hit a wall. If that wall is a contradiction, you have successfully refuted the claim. This is a rigorous way to sharpen your critical thinking, as it forces you to look at the internal consistency of an argument rather than just the surface-level rhetoric.
+Line one, a premise: I or C.
 
-As you practice this, remember that your success depends on the validity of the steps you take after making your initial assumption. If your logic is sound and you arrive at a contradiction, your proof is complete. If you cannot find a contradiction, it does not necessarily mean the original claim is true; it only means you have not yet found the flaw. Mastering this technique prepares you for more advanced ways to challenge arguments, especially when you need to show that a position is not just wrong, but fundamentally incoherent. In our next lesson, we will move from proving the falsity of a claim to constructing specific scenarios that demonstrate why an argument is invalid.
+Line two, a premise: if I then B.
+
+Line three, a premise: if C then B.
+
+The goal is B. No single rule gets there. Modus ponens needs I or C on a line of its own, and the premises never say which candidate wins. So assume the opposite of the goal.
+
+Line four: not B, a temporary assumption for indirect proof.
+
+Line five: not I. This follows by modus tollens from lines two and four.
+
+Line six: not C. This follows by modus tollens from lines three and four.
+
+Line seven: C. This follows by disjunctive syllogism from lines one and five.
+
+Line eight: C and not C. This follows by conjunction from lines six and seven. The subproof has reached a contradiction.
+
+Line nine: B. This follows by indirect proof from lines four to eight. The assumption is discharged, and line nine rests on the three premises alone.
+
+Notice how the assumption helped. "Not B" was something to work with. It let modus tollens run on both conditionals, and from there the earlier rules did the rest. Whenever a goal seems unreachable, assuming its denial gives you one more line to use, and often that is the line you were missing.
+
+The usual mistake is to blame the wrong claim. A contradiction shows only that the premises and the assumption cannot all be true together. Indirect proof rejects the assumption because the premises are accepted. If a premise is doubtful, the contradiction may count against it instead. Galileo's argument shows this. It rests on an unstated premise, that a slower body tied to a faster one slows it down, and a defender of Aristotle could try to deny that premise rather than give up the original view. A reductio is only as strong as the premises it holds fixed. The second mistake is to call an unwelcome result a contradiction. Showing that a view leads somewhere strange or unpopular is pressure, not proof. Indirect proof needs a statement and its denial, both derived inside the subproof.
+
+Your turn. Module two found that the form "if P then Q; if P then not Q; therefore not P" is valid by truth table. Prove it instead by indirect proof, naming the rule for each line. Answer before going on.
+
+Lines one and two are the premises. Line three: P, a temporary assumption for indirect proof, since the goal is "not P." Line four: Q, by modus ponens from lines one and three. Line five: not Q, by modus ponens from lines two and three. Line six: Q and not Q, by conjunction from lines four and five. Line seven: not P, by indirect proof from lines three to six. That is the truth-table result of module two, now reached by rules, and it is the skeleton of every reductio: a supposition that leads both to something and to its denial must be false.
+
+You can now prove a claim by assuming its denial, derive a contradiction by the rules already known, discharge the assumption, and judge whether a reductio counts against the assumption or against a shaky premise.
 
 ## Key ideas
-
-- Reductio ad Absurdum is a logical method that proves a claim is false by showing that its assumption leads to a contradiction.
-- A contradiction in logic occurs when a statement is proven to be both true and false at the same time, which is impossible.
-- To apply this method, you assume the opposite of what you want to prove, follow the logical consequences, and demonstrate that they result in an absurdity.
-- This technique is effective because it focuses on the internal consistency of an argument rather than relying on external evidence or personal opinion.
+- A contradiction is false in every possible situation, and the kind a proof aims for is a statement joined to its own denial, such as Q and not Q.
+- Indirect proof, also called reductio ad absurdum, proves not P by assuming P and deriving a contradiction, and proves P by assuming not P and deriving a contradiction.
+- Indirect proof is valid because, where the premises are true, a true assumption would make the contradiction true, which is impossible.
+- From I or C, if I then B, and if C then B, the line B follows in nine lines by assuming not B, using modus tollens twice, disjunctive syllogism and conjunction.
+- A contradiction counts against the assumption only if the premises are accepted, which is why a reductio is only as strong as the premises it holds fixed.

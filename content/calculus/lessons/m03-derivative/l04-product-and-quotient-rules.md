@@ -1,34 +1,41 @@
 # Product and Quotient Rules
 
-Imagine calculating total revenue for a growing business. Revenue equals price multiplied by the number of items sold. In a dynamic market, both price and sales volume change continuously over time. To find the rate at which total revenue changes, you might be tempted to multiply the rate of price change by the rate of sales change. However, calculus reveals that the derivative of a product is not simply the product of individual derivatives.
+A made-up concert hall charges forty dollars a ticket and sells five hundred tickets a week. The manager is raising the price by two dollars a week, and sales are dropping by ten tickets a week. Is weekly revenue rising or falling right now, and how fast? Multiplying the two rates, two dollars times negative ten tickets, gives negative twenty dollars per week. That answer is wrong, even in its sign. Seeing why gives the product rule.
 
-To see why, picture a rectangle whose width and length expand over time. Area equals length times width. As both sides grow, total area expands in two directions. The increasing length stretches out along the current width, creating new area. Meanwhile, the increasing width stretches along the current length, creating additional area. The overall rate of area growth depends on both original dimensions and both individual rates of change.
+Look at one week of change. The price goes from forty to forty-two dollars, and sales from five hundred to four hundred ninety. Revenue, price times sales, goes from twenty thousand dollars to 20,580, a rise of five hundred eighty. The price rise earns two dollars more on all five hundred tickets, one thousand dollars. The ten lost tickets cost forty dollars each, four hundred dollars. And the two changes together, two extra dollars on ten lost tickets, take away another twenty. One thousand, minus four hundred, minus twenty, is five hundred eighty.
 
-This geometric intuition leads directly to the product rule. If a function is constructed by multiplying two expressions, f of x and g of x, its derivative is the first function times the derivative of the second, plus the second function times the derivative of the first. In spoken words, the derivative of f of x times g of x is f of x times g prime of x, plus g of x times f prime of x.
+Now shrink the time step. Over any short time, revenue changes by three parts: the change in price times the sales, plus the price times the change in sales, plus the change in price times the change in sales. Divide by the time step and let it shrink. The first two parts become rates. The third part is a product of two small changes, so even after dividing by the time step it keeps one small change as a factor, and it goes to zero. In the limit, revenue changes at forty times negative ten, plus five hundred times two. That is negative four hundred plus one thousand, or six hundred dollars per week. Revenue is rising.
 
-By mathematical induction, this rule extends to products with three or more factors. For three functions, the derivative is a sum of three terms, where in each term we differentiate one factor while leaving the other two unchanged.
+That is the product rule. If a function is the product of f of x and g of x, its derivative is f prime of x times g of x, plus f of x times g prime of x. Differentiate each factor in turn, keeping the other, and add. Each factor's change is weighted by the current size of the other factor.
 
-Let us walk through a concrete example. Suppose we want the derivative of h of x, defined as x squared times the quantity x plus three. Let our first function, f of x, be x squared. Using the power rule, its derivative, f prime of x, is two x. Let our second function, g of x, be x plus three. Its derivative, g prime of x, is one.
+A quotient yields to the same idea. Call the quotient q, equal to f over g, where g is not zero. Then f is the product of q and g. By the product rule, f prime is q prime times g, plus q times g prime. Solving for q prime, replacing q by f over g and clearing fractions gives the quotient rule. The derivative of f over g is g times f prime, minus f times g prime, all over g squared. In short: bottom times derivative of top, minus top times derivative of bottom, over bottom squared.
 
-Now we apply the product rule step by step. First, we multiply the original first function by the derivative of the second: x squared times one, giving x squared. Next, we multiply the original second function by the derivative of the first: the quantity x plus three times two x. Expanding yields two x squared plus six x. Finally, we add these results together. Combining x squared and two x squared plus six x gives three x squared plus six x.
+Here is the worked case, from a made-up dye test. Dye is poured into a stream, and its concentration at a gauge downstream, t hours later, is ten t over the quantity t squared plus four, in milligrams per liter. How fast is it changing, and when does it peak?
 
-We check our answer by expanding the expression before taking derivatives. Expanding x squared times the quantity x plus three gives x cubed plus three x squared. Taking the derivative directly with the power rule yields three x squared plus six x, matching our product rule result.
+Step one: name the parts. The top is ten t, with derivative ten. The bottom is t squared plus four, with derivative two t.
 
-Now consider division. When one function is divided by another, such as f of x divided by g of x, we apply the quotient rule. Crucially, this rule is valid only where the denominator function, g of x, is not equal to zero, because division by zero is undefined.
+Step two: bottom times derivative of top is ten times the quantity t squared plus four, or ten t squared plus forty.
 
-To derive the quotient rule, define q of x as f of x divided by g of x. Multiplying both sides by g of x gives f of x equals q of x times g of x. Differentiating both sides with the product rule yields f prime of x equals q prime of x times g of x, plus q of x times g prime of x. Isolating q prime of x and substituting f of x divided by g of x back in for q of x reveals the quotient rule formula.
+Step three: top times derivative of bottom is ten t times two t, or twenty t squared.
 
-In words, the derivative of f of x divided by g of x is the denominator g of x times f prime of x, minus the numerator f of x times g prime of x, all divided by the quantity g of x, squared.
+Step four: subtract. Ten t squared plus forty, minus twenty t squared, leaves forty minus ten t squared, which is ten times the quantity four minus t squared.
 
-Let us apply the quotient rule to h of x equals x divided by the quantity x plus two, where x is not negative two. The top function is f of x equals x, with derivative f prime of x equal to one. The bottom function is g of x equals x plus two, with derivative g prime of x equal to one.
+Step five: divide by the bottom squared. The rate of change is ten times the quantity four minus t squared, over the quantity t squared plus four, all squared.
 
-To build the numerator, we multiply the bottom function by the derivative of the top: the quantity x plus two times one, which is x plus two. Subtract the top function times the derivative of the bottom: x times one, which is x. Subtracting x from x plus two leaves two. The denominator is the original bottom function squared. Thus, the derivative h prime of x is two divided by the quantity x plus two, all squared.
+Step six: read it. At one hour the rate is ten times three, over five squared, which is thirty over twenty-five, or one point two milligrams per liter per hour. The top is zero when t is two, so the concentration levels off at two hours, at twenty over eight, which is two point five milligrams per liter. After that it falls. At four hours the concentration is two, as at one hour, but the rate is negative zero point three: the same level, now falling slowly.
 
-Isaac Newton and Gottfried Wilhelm Leibniz both established these operational rules in the late seventeenth century, though their bitter priority dispute over inventing calculus lasted for life. Newton used a dot notation called fluxions, whereas Leibniz introduced the differential d y over d x notation, framing rates of change as ratios of differences.
+The usual mistake is the opening's: taking the derivative of a product to be the product of the derivatives. For x times x, that would give one times one, which is one, but x times x is x squared, whose derivative is two x. In the quotient rule the usual slip is the order of subtraction. Reversing it flips the sign of the answer, and here it would have the dye level falling during its first two hours.
+
+Your turn. Use the product rule to find the derivative of x times the square root of x, at x equal to four. Then check it with the power rule. Answer before going on.
+
+The first factor, x, has derivative one. The second, the square root of x, has derivative one over two times the square root of x. The product rule gives the square root of x, plus x over two times the square root of x. At four that is two, plus four over four, which is three. As a check, x times the square root of x is x to the three halves, and the power rule gives three halves times the square root of x, which at four is three halves times two, or three.
+
+You can now differentiate products and quotients, and explain where the two terms of the product rule come from.
 
 ## Key ideas
 
-- The product rule states that the derivative of two functions multiplied together is the first function times the derivative of the second, plus the second function times the derivative of the first, and it extends to multiple factors via mathematical induction.
-- The quotient rule calculates the derivative of one function divided by another, requiring the denominator function to be nonzero.
-- The quotient rule can be derived algebraically by applying the product rule to the equation formed by multiplying the quotient function by its denominator.
-- Isaac Newton and Gottfried Wilhelm Leibniz independently established these differentiation rules, with Newton introducing fluxion notation and Leibniz introducing differential d y over d x notation, years before their bitter priority dispute.
+- The derivative of f times g is f prime times g, plus f times g prime, because each factor's change is weighted by the current size of the other.
+- In the made-up concert hall, revenue rises at six hundred dollars per week, not the negative twenty that multiplying the rates suggests.
+- The product of two small changes vanishes in the limit, which is why the product rule has two terms.
+- The derivative of f over g is g times f prime, minus f times g prime, all over g squared, wherever g is not zero.
+- For ten t over the quantity t squared plus four, the derivative is ten times the quantity four minus t squared, over the bottom squared, so the level peaks at t equal to two.

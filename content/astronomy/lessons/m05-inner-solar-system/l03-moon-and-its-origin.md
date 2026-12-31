@@ -1,21 +1,43 @@
 # The Moon and Its Origin
 
-When you look up at the full Moon on a clear night, you see a familiar patchwork of bright regions and dark, smooth patches. Ancient stargazers imagined these dark markings as seas of water, naming them maria, which is the Latin word for seas, even though no liquid water ever filled them. Building on our previous look at Earth as a living planet, we now turn our gaze to our nearest celestial companion to explore how these contrasting landscapes formed and what they tell us about the earliest days of the inner solar system.
+In January 1970, at the first scientific conference on the rocks brought back by Apollo 11, the geologist John Wood of the Smithsonian Astrophysical Observatory reported something odd. The astronauts had landed on a dark lava plain, yet scattered through the soil they scooped up were small white fragments of a different rock, made mostly of a single light-colored mineral. Wood argued that the fragments had been thrown in by impacts from the bright highlands, and that the highlands themselves had formed as this light mineral floated to the top of a global ocean of molten rock. Why would a newborn moon melt to such depth, and where did it come from?
 
-The bright areas on the lunar surface are known as the highlands, or the terrae. These rugged regions sit higher than the maria and are densely crowded with impact craters of every size, overlapping one another from billions of years of cosmic collisions. The dark maria, by contrast, are vast volcanic plains carved by ancient floods of runny, basaltic lava that flowed across low-lying impact basins and solidified into dark volcanic rock. Because the highlands have more craters per square kilometer than the maria, geologists can tell that the highlands are much older, having recorded a heavy bombardment that tapered off long ago.
+Look at the full Moon and you see two kinds of ground. The bright highlands cover most of the surface. They are rugged and saturated with craters, and their rock, called anorthosite, is the light crust Wood described. The dark patches are the maria, from the Latin for seas. They are plains of basalt, a dark, iron-rich lava that welled up and flooded the floors of huge impact basins. The maria cover about a sixth of the surface, almost all on the side facing Earth.
 
-To turn these relative ages into actual numbers, scientists turned to the rock samples brought back by the Apollo astronauts. By measuring the ratio of radioactive parent isotopes to stable daughter isotopes in these returned basalts and highland breccias, laboratories determined the absolute ages of the lunar crust. The highland rocks crystallized about 4.4 billion years ago, while the dark lava plains formed later, mostly between 3.8 billion and 3.2 billion years ago. Crater counts across the entire solar system are calibrated using these exact radiometric dates from the Moon.
+Six Apollo landings and three robotic Soviet Luna missions brought back samples between 1969 and 1976, and radioactive dating gave them ages. The decay of elements such as uranium and potassium works like a clock that starts when a rock solidifies. Highland anorthosites came out at about four point three to four point five billion years. Mare basalts came out younger, mostly about three point one to three point nine billion years.
 
-Understanding the Moon's surface is one thing, but explaining its origin is another. Before the Apollo missions, astronomers debated three main hypotheses. One suggested the Moon formed alongside Earth as a double planet from the same cloud of gas and dust. A second proposed that Earth spun so rapidly in its youth that a large piece flung off, leaving the basin of the Pacific Ocean behind. A third idea was that the Moon formed elsewhere in the solar system and was captured by Earth's gravity as it passed too close.
+Those ages turned crater counting into a calibrated clock. As the previous lessons explained, an older surface carries more craters. Once samples fixed the ages of a few landing sites, the crater density at each site could be matched to its age, giving a curve that dates surfaces no one has visited, on the Moon and, with adjustments, on Mars and Mercury. China's Chang'e 5 mission added a key point in 2020 with basalts about two billion years old, from a sparsely cratered plain.
 
-Every one of these classical ideas ran into severe mathematical and chemical difficulties. The double-planet notion failed to explain why the Moon has a very small iron core compared to Earth, since a co-forming pair should have similar proportions of dense metals. The fission theory required an impossibly fast initial rotation rate for our planet. The capture theory demanded an improbable gravitational dance that would likely result in a near-miss or a collision rather than a stable orbit.
+Now the origin. Older ideas each failed a test. A Moon spun off a fast-turning Earth needs an impossibly fast spin. A Moon captured whole needs unlikely braking. A Moon formed alongside Earth from the same cloud should have a big iron core like Earth's, and the Moon's density tests that.
 
-Today, planetary scientists agree on a fourth scenario known as the giant impact hypothesis. Shortly after Earth formed, a Mars-sized body, sometimes given the name Theia, struck the young Earth a glancing blow. This catastrophic impact vaporized and melted the outer layers of both bodies, blasting a colossal plume of debris into orbit around Earth. This ring of orbiting rock and vapor rapidly coalesced into the Moon we see today.
+Here is the worked case: what the Moon's density says about its iron.
 
-This giant impact model explains several stubborn facts at once. It accounts for the Moon's depleted iron core because the material mostly came from the rocky mantles of the colliding worlds rather than their dense metal centers. It explains why lunar rocks share chemical and isotopic similarities with Earth's mantle. Furthermore, the immense energy of the collision explains why the early Moon was thoroughly melted, creating a global ocean of magma that eventually cooled to form the crust we study today. As we continue our journey through the inner solar system, we will cross paths with worlds like Mercury and Venus to see how their geological histories compare to our cratered companion.
+Step one, the measurements. The Moon's mass, found from its pull on orbiting spacecraft, is about seven point three times ten to the twenty-second kilograms. Its radius is about one thousand seven hundred thirty-seven kilometers.
+
+Step two, the volume. Four thirds times pi times the radius cubed gives about two point two times ten to the nineteenth cubic meters, about one fiftieth of Earth's volume.
+
+Step three, the density. Mass divided by volume is about three thousand three hundred forty kilograms per cubic meter, about three and a third times the density of water.
+
+Step four, the comparison. Earth as a whole averages about five and a half times water, because a third of its mass is an iron core. Earth's rocky mantle, brought to surface pressure, is about three and a third. The Moon matches mantle rock, not the whole Earth.
+
+Step five, the check. The Moon's weak gravity squeezes its interior very little, so its measured density is close to its natural one. The conclusion holds: the Moon has only a small iron core, about two percent of its mass or less.
+
+The giant impact hypothesis, proposed in the mid-1970s by two separate teams and widely favored after a conference in Kona, Hawaii, in 1984, explains this. Late in Earth's formation, after its iron had sunk to the core, a body roughly the size of Mars struck it a glancing blow. Rock from the mantles of both bodies was blasted into orbit, and it soon gathered into the Moon. That explains the missing iron, the Moon's dryness, since the hot debris lost its water and other easily vaporized substances, and the magma ocean, since rapid assembly from hot debris would melt the young Moon deeply.
+
+One puzzle remains open. The Moon's oxygen, and several other elements, have isotope ratios almost identical to Earth's, though an impactor born elsewhere should have left a different signature. Proposed answers include a more violent impact that mixed everything, or an impactor made of material like Earth's. The impact itself is widely accepted; its details are not settled.
+
+Here is the usual mistake: assuming that the dark, smooth maria are the oldest, most battered parts of the Moon. They are the youngest large surfaces. Their lava filled the basins long after the basins were dug, and it covered older craters, which is why the maria look smooth.
+
+Now a check. Suppose the Moon had formed alongside Earth from the same mix of rock and iron. What density would you expect it to have, compared with the three and a third it actually has? Answer before going on.
+
+Noticeably higher. With an iron core holding about a third of its mass, as Earth's does, the Moon would be denser than mantle rock, somewhere around four to four and a half times water even without Earth's crushing pressure.
+
+You can now tell the highlands from the maria and say how old each is, explain how dated samples calibrate crater counts, and lay out the evidence for the giant impact and the puzzle it leaves.
 
 ## Key ideas
-- The Moon features bright, heavily cratered highlands and dark volcanic plains called maria formed by ancient lava flows.
-- Apollo rock samples provided radiometric dates showing that the highlands are older than the maria.
-- Classical theories of lunar origin failed to explain the Moon's small iron core and chemical composition.
-- The widely accepted giant impact hypothesis proposes that the Moon formed from debris ejected when a Mars-sized body struck the young Earth.
+
+- The bright highlands are ancient anorthosite crust about four point three to four point five billion years old, while the dark maria are basalt lava plains mostly about three point one to three point nine billion years old.
+- Radioactive dating of Apollo and Luna samples calibrated crater counts, so crater density can date surfaces on the Moon and other worlds.
+- The Moon's density of about three and a third times water matches Earth's mantle rock, showing that it has only a small iron core.
+- The giant impact hypothesis says a Mars-sized body struck the young Earth and debris from both mantles formed the Moon, explaining its small core, dryness and early magma ocean.
+- The near-identical isotopes of Earth and Moon remain an open puzzle for the details of the giant impact.

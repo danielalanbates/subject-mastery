@@ -1,24 +1,42 @@
 # Singular, Plural, and Dual Forms
 
-Imagine you are describing the contents of a room. If you see one chair, you use the singular form. If you see many chairs, you use the plural. But what if you are talking about your own two eyes, your two hands, or your two feet? In English, we simply use the plural for these, but Biblical Hebrew possesses a unique grammatical category specifically for these natural pairs. It is called the dual form. Today, we move beyond the basic gender categories we established in our previous lesson to see how Hebrew nouns expand their meaning to indicate quantity.
+A law in Exodus chapter twenty-one, verse twenty-one, turns on how long an injured servant survives, and the King James Version renders the time if he continue a day or two. The Hebrew for a day or two is yom o yomayim. Yomayim is not the ordinary plural of yom, day. It is a third number that English lacks, the dual, which means exactly two. Hebrew can say two days in a single word. How many numbers does a Hebrew noun have, and how does a reader tell them apart?
 
-In Hebrew, every noun has a singular form. This is the base stem of the word. To express plurality, the language relies on specific suffixes that attach to the end of that stem. For masculine nouns, the standard plural suffix is spelled with a hireq vowel, a yod, and a final mem, which we transliterate as "im." For example, the word for horse is "sus." When we add the plural ending, it becomes "susim," meaning horses. Notice how the stem remains largely intact while the suffix tells us exactly how many there are.
+Hebrew nouns have three numbers: singular, plural and dual. The singular is the form you learned in the lesson on gender. The plural and the dual are made by adding an ending, and each ending is stressed. Hearing where the stress falls helps a reader catch the ending even before reading it.
 
-Feminine nouns follow a different pattern. Recall that many feminine nouns end with the "ah" sound, spelled with a he at the end. When we make these words plural, we drop that feminine singular ending and replace it with a waw carrying a holem vowel, followed by a taw, which we transliterate as "ot." Take the word for a mare, or a female horse, which is "susah." To make it plural, we remove the "ah" and add "ot," resulting in "susot," or mares. This "ot" ending is the hallmark of feminine plural nouns, though you will occasionally encounter masculine nouns that take this ending as well.
+The masculine plural ending is im, written with a chireq, a yod and a final mem. Sus, horse, becomes susim, horses. Davar, word, becomes devarim, words, and the shortening inside the word is the one the lesson on word stress showed in gadol and gedolim, so for now notice only the ending.
 
-Now, let us turn to the dual form. This is one of the most distinctive features of Biblical Hebrew. The dual form is reserved almost exclusively for things that naturally come in pairs, such as parts of the body or items that function as a set. The suffix for the dual is a yod followed by a hireq vowel and a mem, attached to a stem that ends with a patah vowel. We transliterate this full ending as "ayim." If we take the word for hand, which is "yad," we add this suffix to get "yadayim," meaning two hands. Unlike the plural suffixes, the dual ending "ayim" is gender-neutral; it is used for both masculine and feminine nouns.
+The feminine plural ending is ot, written with a cholem and a tav, often with a waw as a vowel letter. Susah, mare, becomes susot, mares. Torah, instruction, becomes torot. Notice what happens to the feminine a. It does not stay on before the plural ending. The ending ot replaces it.
 
-It is important to note that the dual form is not used for just any pair of objects. You would not use it to describe two separate chairs sitting in a room, because chairs are not biologically or functionally tethered together. You use it for eyes, ears, nostrils, hands, feet, and even some periods of time, such as yomayim, meaning two days. When you see the "ayim" suffix, your mind should immediately recognize the concept of a natural pair.
+The dual ending is ayim, stressed on its first a. Yom becomes yomayim, two days. A feminine noun takes the dual ending on its t form, the form that reappears in the bound state: shanah, year, becomes shenatayim, two years. Numbers use the dual too, so matayim is two hundred and alpayim is two thousand.
 
-Sometimes, the transition from singular to dual involves a slight change in the internal vowels of the noun. As we learned when discussing syllabification, adding a suffix can shift the stress of a word, which may cause some vowels to shorten or reduce. For instance, the word for foot is "regel." When we make it dual, the vowels shift to accommodate the new ending, resulting in "raglayim." As you practice parsing these, pay close attention to how the vowel pointing changes to maintain the rhythm of the word.
+Why does a language keep a whole number just for two? Most of the time it does not. In Biblical Hebrew the dual is no longer a general number, and you cannot put just any noun into it. It survives in two places. One is with units of time and measure, where two of something is a common amount. The other is with things that come in natural pairs, above all body parts: yadayim, hands, raglayim, feet, oznayim, ears. For those nouns the dual has become the ordinary plural. Yadayim can mean the hands of a whole crowd, not only one pair. That history explains a rule that would otherwise look odd. Hebrew has no dual adjectives and no dual verbs. Whatever agrees with a dual noun takes the plural.
 
-You should also be aware of a special category of nouns called pluralia tantum. These are words that only appear in the plural or dual form, even when they refer to a single entity. Examples include "shamayim," meaning heavens, "mayim," meaning water, and "panim," meaning face. English treats these ideas as singular, but the Hebrew words look like plurals or duals, and mayim, shamayim, and panim usually take plural verbs and adjectives.
+A few nouns look dual but are used only in a plural sense, with no singular in use. Mayim, water, and shamayim, heavens, are the famous ones. Gesenius treats them as plurals of old singular forms, not true duals, and other grammars simply list them with the duals. Panim, face, is plural only and ends in the ordinary im. So mayim is one water, never two, though its ending looks like the dual.
 
-By identifying the singular stem and then spotting the suffix, you can determine if the author is talking about one item, a general group of items, or a specific, inseparable pair. Mastering these endings gives you the ability to parse the vast majority of nouns you will encounter in your reading. Once you are comfortable identifying these quantities, we can begin to explore how Hebrew attaches the definite article to these nouns.
+Here is a worked case, Proverbs chapter six, verse seventeen. The verse lists things the LORD hates, and its third item in the King James Version is hands that shed innocent blood. The Hebrew is veyadayim shofekhot dam naqi, and hands shedding blood innocent.
+
+Step one, find the noun. Veyadayim is the conjunction ve, and, joined to yadayim.
+
+Step two, read the ending. Ayim is the dual ending, on the noun yad, hand, a natural pair.
+
+Step three, recall the gender. Yad is feminine, though it has no feminine ending, like most paired body parts.
+
+Step four, find the word that agrees. Shofekhot, shedding, is a participle, a verb form that behaves like an adjective, and it ends in ot, the feminine plural.
+
+Step five, explain the match. The noun is feminine dual and its participle is feminine plural, because Hebrew has no dual participle. The agreement is correct and complete.
+
+Here is the usual mistake: taking the ending to show the gender. The ending im is called masculine and ot feminine, but they describe the usual pattern, not the noun. Some feminine nouns take im, and some masculine nouns take ot. Av, father, is masculine and its plural is avot. The noun keeps its gender in the plural whatever ending it takes, and adjectives agree with the gender, not with the ending.
+
+Now a check. Shanah, year, has two forms in the Bible besides the singular: shenatayim and shanim. Which is dual, which is plural, and is shanim masculine? Answer before going on.
+
+Shenatayim is the dual, two years, made by adding ayim to the t form shenat. Shanim is the plural, years. Shanim is not masculine. It ends in im, but shanah is a feminine noun, and it stays feminine in the plural, as an adjective beside it would show with an ot ending.
+
+The Linguistics lesson Agreement and Features treats number as a feature that a noun carries and other words copy, and the dual here is a case where the copy is made with fewer choices. You can now form the plural and the dual, explain where the dual survives, and match a dual noun with its plural partner.
 
 ## Key ideas
-- The plural suffix for masculine nouns is "im," while the plural suffix for feminine nouns is typically "ot."
-- The dual form, marked by the suffix "ayim," is a gender-neutral ending reserved for nouns that represent natural pairs.
-- Nouns known as pluralia tantum appear only in plural or dual forms, even when they name what English treats as a single thing.
-- When adding suffixes to form plurals or duals, Hebrew noun stems may undergo vowel changes to accommodate the new syllable structure and stress.
-- Understanding these quantity-based suffixes allows the reader to accurately parse the number of items being described in any given biblical passage.
+- Hebrew nouns have three numbers, singular, plural and dual, and the plural and dual endings are stressed.
+- The usual masculine plural ending is im and the usual feminine one is ot, and ot replaces the feminine a ending.
+- The dual ending ayim survives mainly with units of time and measure and with natural pairs such as yadayim, hands.
+- Hebrew has no dual adjectives or verbs, so a dual noun takes plural agreement, as in veyadayim shofekhot.
+- The plural ending does not settle the gender, so av, father, stays masculine as avot, and shanah, year, stays feminine as shanim.

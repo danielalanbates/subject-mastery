@@ -1,25 +1,46 @@
 # Attributive Adjectives and Definiteness Agreement
 
-Imagine you are looking at a painting of a garden. In English, you might describe it as a beautiful garden. If you want to be more specific, you might call it the beautiful garden. Notice how the adjective beautiful stays exactly the same in both cases, and only the little word the is added at the front of the phrase. In Biblical Hebrew, however, the adjective does not just sit next to the noun; it must mirror the noun in three very specific ways. If you have mastered how to add the definite article to a noun, you are already halfway to understanding how adjectives behave in Hebrew.
+In Deuteronomy chapter eight, Moses describes the land ahead twice in a few verses. Verse seven says, in the King James Version, that God bringeth thee into a good land, and the Hebrew is erets tovah. Verse ten speaks of the good land which he hath given thee, and the Hebrew is haarets hatovah. The second phrase has the article twice, once on the noun and once on the adjective. English says the once. Hebrew says it twice, as if to say the land, the good one. Why should an adjective need its own the?
 
-When an adjective acts as an attribute—that is, when it describes a noun directly, like saying the good land—it must agree with that noun in gender, number, and definiteness. Let us break those three requirements down. First, gender means that if your noun is masculine, your adjective must be masculine. If your noun is feminine, the adjective must be feminine. Second, number means that if your noun is singular, the adjective is singular. If the noun is plural, the adjective is plural. Finally, and most importantly for this lesson, we have definiteness.
+An adjective used this way is called attributive. It describes a noun as part of a single phrase, a good land or the good land, and the phrase names something. The opposite use, the predicate, makes a claim, the land is good, and it is the subject of the next lesson. The difference between the two is exactly what the second article signals.
 
-In Biblical Hebrew, if a noun is definite, the adjective that modifies it must also be definite. This is a rule that often surprises English speakers. In English, we say the good man. We only put the definite article, the, on the first word. In Hebrew, you must mark both the noun and the adjective with the definite article. If you are describing a man, the word for man is ish. The adjective for good is tov. To say the good man, you write ha'ish hattov, with the first letter of tov doubled.
+First, the position. An attributive adjective in Hebrew comes after its noun, never before it. Erets tovah is literally land good. English puts the adjective first, so translation reverses the order every time.
 
-Note that the definite article is usually a prefix consisting of the letter he followed by a patach, which is a short ah vowel, and a dagesh forte in the following consonant. However, when the noun begins with a guttural letter like aleph, the vowel under the he often changes to a qamats, which is a long ah vowel, and the dagesh is omitted. For example, in the phrase for the man, which is ha-ish, the aleph prevents the doubling of the consonant. You will see this same pattern of agreement across both the noun and its adjective.
+Second, agreement. The adjective agrees with its noun in three ways. It agrees in gender and in number, as the lessons on gender and number prepared. Good has four forms: tov for masculine singular, tovah for feminine singular, tovim for masculine plural and tovot for feminine plural. Erets is feminine, though it has no feminine ending, so it takes tovah. The adjective often shows a noun's gender more plainly than the noun does.
 
-Let us look at a feminine example. The word for woman is ishshah, and the feminine form of the word for good is tovah. To say the good woman, you must make both words definite. You write ha'ishshah hattovah. Every time you see a noun followed by an adjective, and both words begin with that familiar definite article prefix, your brain should immediately recognize them as a single, definite unit. The adjective is essentially shadowing the noun, repeating its grammatical identity to ensure the reader knows exactly which specific object is being described.
+Third, and most important, the adjective agrees in definiteness. If the noun is definite, the adjective takes the article too. If the noun is indefinite, the adjective has none. So a good land is erets tovah, and the good land is haarets hatovah.
 
-What happens if the noun is indefinite? If you want to say a good man, you simply use the indefinite forms: ish tov. There is no article on the noun, so there is no article on the adjective. If you said ha-ish tov, you would actually be creating a sentence that says the man is good, which is a different grammatical structure entirely. We will explore those sentences in our next lesson. For now, focus on the fact that the attributive adjective—the one that simply adds detail to a noun—normally follows the noun it describes. In ordinary prose you will almost never see the adjective placed before the noun in Biblical Hebrew.
+Why does Hebrew insist on this? Because without it, a phrase would be ambiguous. Hebrew can make a whole sentence with no verb by putting a noun and an adjective side by side, and haarets tovah, with the article only on the noun, means the land is good. The article on the adjective is the sign that it belongs inside the phrase and is not a claim about it. Agreement in definiteness is how Hebrew tells the good land from the land is good.
 
-To practice this, think of the word for horse, which is sus. The adjective for big or great is gadol. If you want to say a big horse, you use sus gadol. If you want to say the big horse, you add the article to both: hassus haggadol. The pattern is consistent, logical, and reliable. If you see two words that match in gender, number, and definiteness, you are almost certainly looking at a noun and its attributive adjective.
+A noun can be definite without the article. A proper name is definite, and so is a noun with a possessive suffix. An adjective after either one still takes the article. In Genesis chapter twenty-seven, verse one, Isaac calls Esau his eldest son, and the Hebrew is beno hagadol, his son the great one. Beno, his son, has a suffix, not an article, but it is definite, so gadol takes the article. Jonah chapter one, verse two, calls Nineveh that great city, ninveh hair hagedolah, where the proper name stands first and then the city, the great one.
 
-This agreement rule is a foundational building block for reading complex narrative texts. It prevents ambiguity. When you see a string of words in a sentence, the agreement patterns act like signposts, telling you which adjectives belong to which nouns. As you continue your studies, you will find that these small, repeating prefixes are your best friends in deciphering the rhythm and meaning of the text. By observing how these adjectives mirror their nouns, you are learning to see the underlying architecture of the language. Now that we have mastered how adjectives describe nouns directly as attributes, we are ready to move on to a different role where the adjective acts as the main point of a statement, which we call the predicate position.
+When two adjectives describe one noun, each follows the same rules, and each takes the article if the noun is definite.
+
+Here is a worked case, Genesis chapter forty-one, verse thirty-five. Joseph advises Pharaoh to gather all the food of those good years, and the Hebrew for those good years is hashanim hatovot.
+
+Step one, find the noun. Hashanim is the article ha joined to shanim, years.
+
+Step two, find its gender. Shanim ends in im, but its singular, shanah, is feminine, and the noun stays feminine in the plural.
+
+Step three, read the adjective. Hatovot is the article joined to tovot, the feminine plural of good.
+
+Step four, check agreement. The noun is feminine, plural and definite. The adjective is feminine, plural and definite. All three match, so the adjective is attributive.
+
+Step five, translate. The good years, which the King James Version renders those good years, because the years were the ones Joseph had just foretold.
+
+Notice the endings do not match: im on the noun, ot on the adjective. The adjective follows the gender, not the spelling, as the lesson on number warned.
+
+Here is the usual mistake: reading a noun with the article and an adjective without it as the good noun. Haarets tovah is not the good land. It is a sentence, the land is good. Before translating any noun and adjective, look at both for the article. If both have it, or neither does, the adjective is attributive. If only the noun has it, the phrase is very likely a claim.
+
+Now a check. What does haish hagadol mean, and how would you write a great man, with no article? Answer before going on.
+
+Haish hagadol is the great man, with the article on both words. A great man is ish gadol, with the article on neither. Gadol is masculine singular, matching ish.
+
+The Koine Greek lesson Attributive and Predicate Positions shows Greek doing the same thing with ho logos ho agathos, the word, the good one, where the adjective's own article marks it as attributive. Hebrew uses that pattern almost always. You can now place an attributive adjective after its noun, make it agree in gender, number and definiteness, and use the article to tell a phrase from a claim.
 
 ## Key ideas
-
-- An attributive adjective must match its governing noun in gender, number, and definiteness.
-- Unlike English, where only the noun phrase takes an article, Biblical Hebrew requires the definite article to be prefixed to both the noun and its attributive adjective.
-- If a noun is indefinite, the attributive adjective must also remain indefinite, appearing without the definite article.
-- Attributive adjectives normally follow the noun they modify, creating a cohesive noun phrase that functions as a single unit in a sentence.
-- The definite article prefix adapts its vowel and consonant doubling when attached to nouns beginning with guttural letters like aleph.
+- An attributive adjective describes a noun inside one phrase, and in Hebrew it always follows the noun.
+- It agrees with its noun in gender, number and definiteness, so the good land is haarets hatovah and a good land is erets tovah.
+- The article on the adjective is what separates the good land from the land is good, which is haarets tovah.
+- A proper name or a noun with a suffix is definite, so its adjective still takes the article, as in beno hagadol, his eldest son.
+- The adjective follows the noun's gender, not its ending, as in hashanim hatovot, the good years.

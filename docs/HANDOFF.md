@@ -224,6 +224,20 @@ docs/DEPTH_EXPANSION_PLAN.md.
   pending remaining subjects and levels. Next: modules m53-m56 plus a
   final module to close the 450 upper target, then upper-division and
   entry-level deepening, then other STEM subjects.
+- Progress 2026-12-30 (later still): closing modules m53-m57
+  (geometric measure theory II, topology IV, functional analysis IV,
+  complex analysis IV, abstract algebra IV) drafted at full length,
+  topped up to contract prose counts, registered, and narrated with
+  Hadley — 40 lessons, 287-342s each, hear-back pass (4.9-25.0% words
+  off after retakes), all in ~/sm-audio. One ASR failure repaired by
+  de-accenting a Key-ideas bullet in m56 l07. Mathematics m92 now
+  stands at 456 narrated lessons across 57 modules, past the 450
+  upper target; level remains planned pending remaining subjects and
+  levels. Next: upper-division (u92) and entry-level (e92)
+  deepening, then other STEM subjects. The per-level publish rule
+  still gates the live site: m92 flips only at 100% narration for
+  the level as published, so depth remains unpublished until the
+  level's full lesson set is complete under the publish contract.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

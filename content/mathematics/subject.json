@@ -3494,6 +3494,241 @@
               "summary": "Mirror symmetry relates pairs of Calabi-Yau manifolds exchanging complex and Kähler moduli, Strominger-Yau-Zaslow fibrations realize mirrors as dual torus fibrations, and..."
             }
           ]
+        },
+        {
+          "id": "m53-geometric-measure-theory-ii",
+          "title": "Geometric Measure Theory II",
+          "summary": "Second module of geometric measure theory: rectifiable currents and Federer-Fleming compactness, BV functions and sets of finite perimeter, density monotonicity and Allard regularity, free boundary regularity, minimal surfaces via GMT and min-max theory, Hausdorff measure and Preiss' theorem, varifolds and Brakke flow, and phase transitions with Modica-Mortola convergence.",
+          "lessons": [
+            {
+              "id": "l01-rectifiable-currents-federer-fleming",
+              "title": "Rectifiable Currents: Federer-Fleming Compactness and Deformations",
+              "summary": "Integral currents are rectifiable sets with integer multiplicities and orientations, the Federer-Fleming compactness theorem bounds sequences of integral currents with bounded..."
+            },
+            {
+              "id": "l02-bv-functions-finite-perimeter",
+              "title": "BV Functions and Sets of Finite Perimeter: De Giorgi Theory",
+              "summary": "Functions of bounded variation have distributional derivatives that are finite Radon measures, sets of finite perimeter are measurable sets whose characteristic functions lie..."
+            },
+            {
+              "id": "l03-density-monotonicity-allard",
+              "title": "Density, Monotonicity, and Allard Regularity for Varifolds and Currents",
+              "summary": "Monotonicity formulas control area ratios of minimal surfaces at every scale, density functions measure tangent cone masses at points, and Allard's regularity theorem promotes..."
+            },
+            {
+              "id": "l04-free-boundary-regularity",
+              "title": "Free Boundary Regularity: Alt-Caffarelli and Weiss Monotonicity",
+              "summary": "Free boundary problems have unknown interfaces where solutions change regime, the Alt-Caffarelli functional models optimal insulation and cavity problems, Weiss monotonicity..."
+            },
+            {
+              "id": "l05-minimal-surfaces-gmt-existence",
+              "title": "Minimal Surfaces via GMT: Meeks-Simon-Yau and Min-Max Theory",
+              "summary": "Geometric measure theory constructs minimal surfaces as area-minimizing currents, Meeks-Simon-Yau theory minimizes genus in isotopy classes of embedded surfaces, and..."
+            },
+            {
+              "id": "l06-hausdorff-measure-preiss-theorem",
+              "title": "Hausdorff Measure and Rectifiability: Preiss Theorem and Density Criteria",
+              "summary": "Hausdorff measure is built from optimal coverings by small sets, rectifiable sets have tangent planes almost everywhere, and Preiss' theorem characterizes rectifiability by..."
+            },
+            {
+              "id": "l07-varifolds-brakke-flow",
+              "title": "Varifolds and Brakke Flow: Weak Mean Curvature Motion",
+              "summary": "Varifolds generalize submanifolds by averaging tangent planes with measures, first variation defines generalized mean curvature, and Brakke flow evolves varifolds by mean..."
+            },
+            {
+              "id": "l08-phase-transitions-modica-mortola",
+              "title": "Phase Transitions: Modica-Mortola Gamma-Convergence and Allen-Cahn",
+              "summary": "Modica-Mortola functionals approximate perimeter by phase-field energies with small parameter epsilon, Gamma-convergence sends minimizers to perimeter minimizers with diffuse..."
+            }
+          ]
+        },
+        {
+          "id": "m54-topology-iv",
+          "title": "Topology IV",
+          "summary": "Fourth-pass topology: stable homotopy theory and Adams spectral sequences, bordism theory and Thom spectra, Floer homology foundations, knot homology beyond Jones, surgery theory and s-cobordism, characteristic class computations, infinity categories and model categories, and exotic spheres with the Kervaire invariant problem.",
+          "lessons": [
+            {
+              "id": "l01-stable-homotopy-theory",
+              "title": "Stable Homotopy Theory: Spectra and Adams Spectral Sequence",
+              "summary": "Stable homotopy theory stabilizes spaces by suspending indefinitely, spectra are sequences of spaces with structure maps, and the Adams spectral sequence computes stable..."
+            },
+            {
+              "id": "l02-bordism-theory-thom",
+              "title": "Bordism Theory: Thom Spectra and Cobordism Invariance",
+              "summary": "Bordism groups classify manifolds up to cobordism, Thom spectra represent bordism theories, and Thom's theorem says manifolds are determined cobordism-wise by characteristic..."
+            },
+            {
+              "id": "l03-floer-homology-foundations",
+              "title": "Floer Homology: Lagrangian Intersections and Hamiltonian Dynamics",
+              "summary": "Floer homology counts pseudoholomorphic strips between Lagrangian submanifolds or Hamiltonian orbits, its invariances give symplectic rigidity theorems, and Seidel..."
+            },
+            {
+              "id": "l04-knot-homology-advanced",
+              "title": "Knot Homology Beyond Jones: Khovanov and Heegaard Floer Theory",
+              "summary": "Modern knot invariants are homologies categorifying polynomial invariants: Khovanov homology lifts the Jones polynomial to a bigraded theory, Heegaard Floer homology lifts the..."
+            },
+            {
+              "id": "l05-surgery-theory-scobordism",
+              "title": "Surgery Theory: h-Cobordisms, s-Cobordisms, and Structure Sets",
+              "summary": "Surgery theory classifies manifolds by normal invariants and surgery obstructions in L-groups, the Browder-Novikov-Sullivan-Wall theorem realizes homotopy equivalences up to..."
+            },
+            {
+              "id": "l06-characteristic-classes-computations",
+              "title": "Characteristic Classes Computations: Pontryagin Numbers and Cobordism",
+              "summary": "Characteristic classes are natural transformations from vector bundles to cohomology, Pontryagin and Stiefel-Whitney classes are determined by splitting principles, and..."
+            },
+            {
+              "id": "l07-infinity-categories-model-categories",
+              "title": "Infinity Categories and Model Categories: Homotopy Coherent Algebra",
+              "summary": "Infinity categories enhance ordinary categories with homotopy-coherent composition, model categories present them via cofibrations, fibrations, and weak equivalences, and..."
+            },
+            {
+              "id": "l08-exotic-spheres-kervaire-invariant",
+              "title": "Exotic Spheres and Kervaire Invariant: Differential Topology Frontiers",
+              "summary": "Exotic spheres are smooth manifolds homeomorphic but not diffeomorphic to spheres, Milnor constructed them through twisted sphere bundles and Pontryagin numbers, and the..."
+            }
+          ]
+        },
+        {
+          "id": "m55-functional-analysis-iv",
+          "title": "Functional Analysis IV",
+          "summary": "Fourth-pass functional analysis: C*-algebra classification and the Elliott program, von Neumann factors and Connes embedding, free probability and random matrices, Fredholm theory and K-homology, noncommutative Lp spaces and interpolation, quantum entropy and operator convexity, Banach local theory with type and cotype, and C*-dynamics with crossed products.",
+          "lessons": [
+            {
+              "id": "l01-cstar-classification-elliott",
+              "title": "C*-Algebra Classification: Elliott Program and Kirchberg Theorem",
+              "summary": "The Elliott classification program classifies simple nuclear C*-algebras by K-theoretic and tracial invariants, Kirchberg proved tensorial absorption theorems characterizing..."
+            },
+            {
+              "id": "l02-von-neumann-factors-connes",
+              "title": "Von Neumann Factors: Type Classification and Connes Embedding",
+              "summary": "Von Neumann algebras decompose into factors of types I, II, and III by projection lattices, type II1 factors arising from group algebras drive operator algebra research, and..."
+            },
+            {
+              "id": "l03-free-probability-random-matrices",
+              "title": "Free Probability and Random Matrices: Voiculescu Theory",
+              "summary": "Free probability studies noncommuting random variables with freeness independence replacing classical independence, random matrix eigenvalues converge to free distributions,..."
+            },
+            {
+              "id": "l04-fredholm-index-khomology",
+              "title": "Fredholm Theory and K-Homology: Index Pairings",
+              "summary": "Fredholm operators on Hilbert space have finite-dimensional kernels and cokernels with integer index stable under compact perturbations, Toeplitz operators realize index..."
+            },
+            {
+              "id": "l05-noncommutative-lp-interpolation",
+              "title": "Noncommutative Lp Spaces and Interpolation: Pisier Theory",
+              "summary": "Noncommutative Lp spaces generalize Schatten classes to von Neumann algebras with trace, complex interpolation computes their duals and embeddings, and Pisier's operator space..."
+            },
+            {
+              "id": "l06-quantum-entropy-operator-convexity",
+              "title": "Quantum Entropy and Operator Convexity: Relative Entropy Inequalities",
+              "summary": "Quantum relative entropy measures distinguishability of density matrices, operator convexity of logarithm and power functions governs monotonicity under positive maps, and..."
+            },
+            {
+              "id": "l07-banach-local-theory-type-cotype",
+              "title": "Banach Space Local Theory: Type, Cotype, and Dvoretzky Phenomena",
+              "summary": "Local theory studies finite-dimensional subspaces of infinite-dimensional Banach spaces: type and cotype quantify Euclidean structure in random sums, Dvoretzky's theorem finds..."
+            },
+            {
+              "id": "l08-cstar-dynamics-crossed-products",
+              "title": "C*-Dynamics and Crossed Products: Takai Duality and KMS States",
+              "summary": "Group actions on C*-algebras by automorphisms form crossed products universal for covariant representations, Takai duality identifies double crossed products with tensor..."
+            }
+          ]
+        },
+        {
+          "id": "m56-complex-analysis-iv",
+          "title": "Complex Analysis IV",
+          "summary": "Fourth-pass complex analysis: several complex variables deepening and Oka theory, CR geometry and embeddability, complex dynamics and rigidity, Teichmüller theory deepening with Weil-Petersson geometry and Mirzakhani volumes, quasiconformal mappings and extremal Teichmüller maps, Nevanlinna value distribution theory, pluripotential theory and complex Monge-Ampère, and Stein and Oka manifolds.",
+          "lessons": [
+            {
+              "id": "l01-several-complex-variables-deepening",
+              "title": "Several Complex Variables: Hartogs Phenomena and Oka Theory",
+              "summary": "In several variables, holomorphic functions extend across compact holes by Hartogs' theorem, domains of holomorphy are characterized by pseudoconvexity, and Oka theory..."
+            },
+            {
+              "id": "l02-cr-geometry-embeddability",
+              "title": "CR Geometry: Embeddability and Rossi Phenomenon",
+              "summary": "CR geometry studies manifold boundaries of complex domains with tangential Cauchy-Riemann equations, embeddability asks when abstract CR structures arise from complex..."
+            },
+            {
+              "id": "l03-complex-dynamics-rigidity",
+              "title": "Complex Dynamics: Fatou-Julia Theory and Rigidity",
+              "summary": "Complex dynamics studies iteration of rational maps: Fatou sets decompose into attracting basins and Siegel domains, Julia sets are chaotic boundaries where iteration is..."
+            },
+            {
+              "id": "l04-teichmuller-theory-deepening",
+              "title": "Teichmüller Theory Deepening: Weil-Petersson Geometry and Mirzakhani Volumes",
+              "summary": "Teichmüller space parametrizes marked Riemann surfaces, Weil-Petersson geometry gives it Kähler metrics of negative curvature, earthquake flows act through measured..."
+            },
+            {
+              "id": "l05-quasiconformal-mappings-extremal",
+              "title": "Quasiconformal Mappings: Extremal Teichmüller Maps and Ahlfors-Bers Theory",
+              "summary": "Quasiconformal mappings generalize conformal maps with bounded distortion, extremal mappings realize Teichmüller distances through quadratic differentials, and the Ahlfors-Bers..."
+            },
+            {
+              "id": "l06-nevanlinna-value-distribution",
+              "title": "Value Distribution Theory: Nevanlinna Second Main Theorem",
+              "summary": "Value distribution theory quantifies how meromorphic functions take values through characteristic functions counting poles and zeros, Nevanlinna's second main theorem gives..."
+            },
+            {
+              "id": "l07-pluripotential-theory-monge-ampere",
+              "title": "Pluripotential Theory: Bedford-Taylor Products and Complex Monge-Ampère",
+              "summary": "Pluripotential theory extends potential theory to several complex variables through plurisubharmonic functions, Bedford-Taylor defined Monge-Ampère measures of bounded..."
+            },
+            {
+              "id": "l08-stein-oka-manifolds",
+              "title": "Stein and Oka Manifolds: Approximation Theorems in Higher Dimensions",
+              "summary": "Stein manifolds are holomorphically convex spaces where holomorphic functions separate points and prescribe jets, Oka manifolds are those where holomorphic maps from Stein..."
+            }
+          ]
+        },
+        {
+          "id": "m57-abstract-algebra-iv",
+          "title": "Abstract Algebra IV",
+          "summary": "Fourth-pass abstract algebra: derived categories and t-structures, spectral sequence computations and convergence, group cohomology duality and Tate cohomology, Brauer groups and Azumaya algebras, Chevalley groups and Borel-Tits theory, Quillen algebraic K-theory and localization, noncommutative localization and Ore conditions, and cohomological dimension with duality groups.",
+          "lessons": [
+            {
+              "id": "l01-derived-categories-triangulated",
+              "title": "Derived Categories: Triangulated Structure and t-Structures",
+              "summary": "Derived categories invert quasi-isomorphisms of complexes to organize homological algebra, triangulated axioms govern distinguished triangles, t-structures slice categories..."
+            },
+            {
+              "id": "l02-spectral-sequences-computations",
+              "title": "Spectral Sequences Computations: Filtrations and Convergence",
+              "summary": "Spectral sequences organize double complexes and filtrations into pages of successive approximations, Grothendieck spectral sequences compute derived functors of compositions,..."
+            },
+            {
+              "id": "l03-group-cohomology-duality",
+              "title": "Group Cohomology Duality: Tate Cohomology and Poincaré Duality Groups",
+              "summary": "Group cohomology is Ext over group rings, Tate cohomology extends it periodically for finite groups, Poincaré duality groups have cohomology dual to homology by cap product,..."
+            },
+            {
+              "id": "l04-brauer-groups-azumaya",
+              "title": "Brauer Groups and Azumaya Algebras: Cohomological Obstructions",
+              "summary": "Azumaya algebras are twisted forms of matrix algebras, their Brauer group classifies Morita equivalence classes of commutative algebras under tensor product, and cohomological..."
+            },
+            {
+              "id": "l05-chevalley-groups-algebraic-groups",
+              "title": "Chevalley Groups and Algebraic Groups: Borel-Tits Theory",
+              "summary": "Chevalley constructed discrete groups from root data by taking integer points of algebraic groups defined over fields, Borel and Tits developed structure theory of anisotropic..."
+            },
+            {
+              "id": "l06-algebraic-k-theory-quillen",
+              "title": "Algebraic K-Theory: Quillen's Q-Construction and Localization",
+              "summary": "Quillen's algebraic K-theory spaces built from categories of projective modules compute K-groups of rings, localization sequences relate K-theory of ideals to quotients, and..."
+            },
+            {
+              "id": "l07-noncommutative-localization-ore",
+              "title": "Noncommutative Localization: Ore Conditions and Goldie Theory",
+              "summary": "Ore localization inverts multiplicative sets in noncommutative rings under Ore conditions for fraction rings, Goldie theory characterizes rings with semisimple quotient rings..."
+            },
+            {
+              "id": "l08-cohomological-dimension-duality-groups",
+              "title": "Cohomological Dimension and Duality Groups: Finiteness and Ends",
+              "summary": "Cohomological dimension measures projective length of resolutions over group rings, duality groups satisfy Poincaré duality with group ring coefficients, and finiteness..."
+            }
+          ]
         }
       ]
     }

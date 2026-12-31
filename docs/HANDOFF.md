@@ -426,6 +426,23 @@ docs/DEPTH_EXPANSION_PLAN.md.
   chemistry, green chemistry, analytical separations); then
   biology, computer science, statistics, economics at master's
   level, physics second-pass waves interleaved.
+- Progress 2026-12-31 (later still): chemistry m92 wave 3 modules
+  m09-m12 (organic synthesis strategy, supramolecular chemistry,
+  green/sustainable chemistry, analytical separations) drafted,
+  topped up and trimmed to contract prose counts, registered, and
+  narrated with Hadley -- 32 lessons; four segment rewrites in
+  plain prose (m09 l05 Reformatsky paragraph, m09 l06 Biginelli
+  paragraph and skills paragraph, m11 l06 carboxylation and
+  electrochemical paragraphs and check paragraph, m12 l04 MEKC
+  paragraph), then hear-back pass on every lesson, zero remaining
+  failures, all in ~/sm-audio under
+  chemistry/m92-masters-deepening/. Chemistry m92 stands at 96
+  narrated lessons across 12 modules; level remains planned. Next:
+  chemistry wave 4 (asymmetric catalysis frontiers, chemical
+  biology, atmospheric and environmental chemistry, nuclear and
+  radiochemistry); then biology, computer science, statistics,
+  economics at master's level, physics second-pass waves
+  interleaved.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

@@ -1377,6 +1377,194 @@
               "summary": "Hyphenated techniques omics separations chromatography mass spectrometry metabolomics proteomics analyses systems biology applications enable."
             }
           ]
+        },
+        {
+          "id": "m13-asymmetric-catalysis-frontiers-deepening",
+          "title": "Asymmetric Catalysis Frontiers Deepening",
+          "summary": "Graduate asymmetric catalysis frontiers at full depth: NHC organocatalysis Breslow intermediates acyl anion equivalents benzoin alpha hydroxy ketone couplings Stetter 1,4-diketone Michael additions acyl azolium conjugate additions annulations redox esterifications kinetic resolutions cooperative NHC palladium dual cycles, asymmetric phase transfer catalysis cinchona quaternary ammonium ion pairs interfacial anion extractions glycine imine alkylations amino acid manufactures chiral phosphate counteranions confined imidodiphosphate enzyme pocket acids electrophilic fluorinations beta ketoesters biphasic epoxidations enones, metallaphotoredox dual catalysis ruthenium iridium photocatalysts carboxylate radical decarboxylations nickel capture oxidative addition reductive elimination cycles alpha amino radical arylations acyl couplings enantioselective chiral nickel capture energy transfer triplet sensitizations, electrocatalytic asymmetric synthesis electrode potential control traceless electrons nickel cathodic low valent generation chiral ligand enantioselective radical couplings electrochemical hydrogenations metal hydrides proton reductions pinacol ketyl dimerizations paired electrolysis coproducts TEMPO mediated oxidations flow cell scale ups, dual catalytic systems cooperative amine enamine metal electrophile activations SOMO photoredox radical cation alpha alkylations photoredox enzyme artificial metalloenzyme protein scaffold hybrids Lewis acid amine Michael Mannich orthogonal catalyst compatibilities, axial chirality atropisomerism biphenyl restricted rotation ortho substituent barriers twisted enantiomers BINOL binaphthyl diol phosphoric acids BINAP ruthenium hydrogenations atroposelective oxidative couplings naphthols hindered biaryl constructions stable axis drug candidates racemization threshold measurements, enzymatic cascade catalysis multi enzyme one pot sequences intermediate telescoping cofactor NADH NADPH recycling glucose formate dehydrogenases whole cell fermentation engineered yeast artemisinic acid antimalarial manufacturing glycosyltransferase oligosaccharide cascades cell free syntheses transaminase amino acid cascades, and machine learning catalyst design descriptor Sterimol electronic encodings high throughput parallel reactor data sets active learning Bayesian optimization loops robotic experimentation generative ligand proposals synthetic accessibility filters deactivation stability predictions uncertainty quantification enantioselectivity models.",
+          "lessons": [
+            {
+              "id": "l01-nhc-organocatalysis-frontiers",
+              "title": "NHC Organocatalysis Frontiers",
+              "summary": "N-heterocyclic carbene organocatalysis uses carbene catalysts to reverse carbonyl polarity and control stereochemistry."
+            },
+            {
+              "id": "l02-phase-transfer-asymmetric-catalysis",
+              "title": "Asymmetric Phase Transfer Catalysis",
+              "summary": "Asymmetric phase transfer catalysis uses chiral ion pair catalysts to control reactions at liquid liquid interfaces."
+            },
+            {
+              "id": "l03-metallaphotoredox-asymmetric-catalysis",
+              "title": "Metallaphotoredox Asymmetric Catalysis",
+              "summary": "Metallaphotoredox dual catalysis merges photoredox radical generation with transition metal cross coupling cycles."
+            },
+            {
+              "id": "l04-electrocatalytic-asymmetric-synthesis",
+              "title": "Electrocatalytic Asymmetric Synthesis",
+              "summary": "Electrocatalytic asymmetric synthesis uses electrode potentials and chiral catalysts to replace chemical oxidants and reductants."
+            },
+            {
+              "id": "l05-dual-catalytic-systems",
+              "title": "Dual Catalytic Systems",
+              "summary": "Dual catalytic systems combine two independent catalysts that cooperate on one transformation."
+            },
+            {
+              "id": "l06-axial-chirality-atropisomerism",
+              "title": "Axial Chirality and Atropisomerism",
+              "summary": "Axial chirality arises from restricted rotation around single bonds in sterically hindered systems."
+            },
+            {
+              "id": "l07-enzymatic-cascade-catalysis",
+              "title": "Enzymatic Cascade Catalysis",
+              "summary": "Enzymatic cascade catalysis links multiple enzyme catalyzed steps into one pot synthetic sequences."
+            },
+            {
+              "id": "l08-machine-learning-catalyst-design",
+              "title": "Machine Learning Catalyst Design",
+              "summary": "Machine learning catalyst design uses data driven models to predict catalyst performance and discover new catalysts."
+            }
+          ]
+        },
+        {
+          "id": "m14-chemical-biology-deepening",
+          "title": "Chemical Biology Deepening",
+          "summary": "Graduate chemical biology at full depth: abiotic probes fluorescent labeling fluorogenic off on activations HaloTag chloroalkane SNAP benzylguanine self labeling tags pulse chase protein ages click azide strained alkyne bioconjugations super resolution STORM PALM photoactivatable single molecule tracking protease cleavage activated activity imaging, activity based protein profiling mechanism based warheads serine hydrolase fluorophosphonate probes catalytic serine covalent labeling affinity enrichments mass spectrometry identifications competitive proteome wide inhibitor engagement rankings kinase acyl phosphate lysine probes hyperreactive cysteine iodoacetamide redox profiling animal pharmacodynamic occupancy measurements, bioorthogonal chemistry click reactions CuAAC triazole copper toxicity ligand accelerations SPAAC cyclooctyne strain release metal free tetrazine inverse electron demand Diels Alder trans cyclooctene kinetics thousands per molar glycan metabolic azide sugar imaging animals click to release prodrug tumor activations pretargeted radioisotope deliveries, targeted protein degradation PROTACs bifunctional target E3 ligase linker ternary complex ubiquitination proteasome destruction event driven catalytic substoichiometric turnovers scaffolding function removals molecular glue cereblon immunomodulatory neo substrate transcription factor degradations linker exit vector geometry optimizations cooperativity selectivities, genetically encoded sensors FRET donor acceptor distance ratiometric readouts expression corrections GCaMP calcium calmodulin permuted GFP neuronal action potentials two photon microscopy kinase AKAR phosphorylation reporters target sequences organelle ATP glucose metabolite sensors dopamine serotonin neurotransmitter multiplexed circuit imaging, chemical genomics phenotypic screening high throughput 384 well miniaturizations robotic liquid handling Z prime robustness factors disease relevant phenotypic readouts chemoproteomic target identifications diversity oriented skeletal libraries fragment screens DNA encoded billion compound selections PAINS counter screens dose response orthogonal validations kinase selectivity panels off target engagements, nucleic acid chemistry tools SELEX aptamer iterative selections antibody like affinities antisense oligonucleotide RNase H hybrid degradations steric blocking translations nusinersen splice modulation CRISPR guide RNA Cas9 pairings chemical modification specificities base editors single nucleotide conversions locked nucleic acids bridged sugars phosphorothioate nuclease resistances Spiegelmer mirror image aptamers, and metabolomics chemical biology untargeted LC MS profiling polar nonpolar metabolite separations accurate mass formulas HMDB annotations isotope carbon 13 tracing flux pathway rate calculations metabolite identification authentic standard retention confirmations isomer differentiations drug signature target deconvolutions clinical biomarker panels pharmacodynamic monitoring.",
+          "lessons": [
+            {
+              "id": "l01-abiotic-probes-fluorescent-labeling",
+              "title": "Abiotic Probes and Fluorescent Labeling",
+              "summary": "Chemical probes label biomolecules inside living cells and reveal protein dynamics in real time."
+            },
+            {
+              "id": "l02-activity-based-protein-profiling",
+              "title": "Activity Based Protein Profiling",
+              "summary": "Activity based protein profiling maps active enzyme populations in complex proteomes with reactive probes."
+            },
+            {
+              "id": "l03-bioorthogonal-chemistry-click",
+              "title": "Bioorthogonal Chemistry and Click Reactions",
+              "summary": "Bioorthogonal chemistry performs selective reactions inside living systems without disturbing native biochemistry."
+            },
+            {
+              "id": "l04-targeted-protein-degradation-protacs",
+              "title": "Targeted Protein Degradation and PROTACs",
+              "summary": "Targeted protein degradation removes disease proteins by hijacking cellular disposal machinery."
+            },
+            {
+              "id": "l05-genetically-encoded-sensors",
+              "title": "Genetically Encoded Sensors",
+              "summary": "Genetically encoded sensors report intracellular signals with fluorescent proteins targeted to specific locations."
+            },
+            {
+              "id": "l06-chemical-genomics-screening",
+              "title": "Chemical Genomics and Phenotypic Screening",
+              "summary": "Chemical genomics screens small molecules against cellular phenotypes to discover drugs and probe biology."
+            },
+            {
+              "id": "l07-nucleic-acid-tools",
+              "title": "Nucleic Acid Chemistry Tools",
+              "summary": "Nucleic acid technologies manipulate DNA and RNA sequences for diagnostics therapeutics and synthetic biology."
+            },
+            {
+              "id": "l08-metabolomics-chemical-biology",
+              "title": "Metabolomics in Chemical Biology",
+              "summary": "Metabolomics measures small molecule networks that report cellular metabolic states and drug responses."
+            }
+          ]
+        },
+        {
+          "id": "m15-atmospheric-chemistry-deepening",
+          "title": "Atmospheric Chemistry Deepening",
+          "summary": "Graduate atmospheric chemistry at full depth: tropospheric ozone smog nitrogen dioxide photolysis atomic oxygen ozone photostationary cycles peroxy radical net production volatile organic hydroxyl oxidations ozone sensitivity nitrogen oxide volatile organic emission ratio regimes heat wave episodes nighttime titration crop stomatal uptake damages secondary organic aerosol condensations, stratospheric ozone depletion Chapman natural formation destruction ultraviolet oxygen splitting heating catalytic hydroxyl nitrogen oxide cycles chlorofluorocarbon chlorine radical catalytic chain lengths bromine reservoir species polar stratospheric cloud heterogeneous activations spring Antarctic hole reformations Montreal Protocol loading declines mid century recovery projections nitrous oxide agricultural emissions ultraviolet health ecosystem shieldings satellite column monitoring, aerosol formation particle growth sulfuric acid ammonia nucleation clusters critical sizes evaporation organic stabilization condensation low volatility vapor growths coagulation collisions cloud active sizes sulfate scattering cooling black carbon absorption warming cloud droplet seedings fine particle respiratory health marine iodine oxide coastal nucleation sea spray transport dust biological ice nuclei precipitation pathways, greenhouse gas cycle chemistry carbon dioxide ocean terrestrial photosynthesis fossil sink imbalances centuries persistence methane hydroxyl tropospheric oxidation formaldehyde carbon monoxide chains nine year lifetimes wetland livestock fossil sources nitrous oxide soil nitrification denitrification fertilizer emissions stratospheric ozone destruction atmospheric lifetime reservoir loss calculations global warming potential metrics permafrost thaw feedbacks satellite plume monitoring networks inventory validations, acid deposition ecosystem acidification sulfur dioxide sulfuric acid nitrogen oxide nitric acid cloud droplet rain long range transport boundary crossings soil base cation carbonate buffering granitic catchment sensitivities aluminum mobilization fish gill toxicity liming calcium carbonate lake neutralizations emission control European North American sulfur reductions recovery trajectories ammonia nitrogen eutrophication saturation species alterations cadmium lead metal leaching drinking water threats, water treatment chemistry coagulation aluminum iron destabilizations flocculation sedimentation rapid sand filtrations chlorine disinfection pathogen kills trihalomethane organic matter byproducts bromide mixtures dose contact tradeoffs regulation ultrafiltration ultraviolet Cryptosporidium inactivations advanced oxidation hydroxyl radicals ozone pharmaceutical removals activated carbon micropollutant adsorptions reverse osmosis desalination seawater potable reuse microfiltration trains, PFAS environmental fate per polyfluoroalkyl carbon fluorine bond persistence strengths fluorinated tail oil water repulsions polar head interface anchorings PFOA PFOS firefighting foam releases groundwater drinking well contaminations parts per trillion regulations fluorotelomer precursor terminal acid transformations dietary consumer product exposures serum biomonitoring ion exchange activated carbon treatments short chain breakthroughs supercritical water plasma mineralization destruction residuals, and microplastics chemical weathering primary microbead pellet manufacturing secondary fragmentation tire wear urban runoff dominance textile fiber laundry shedding ultraviolet photooxidation radical chain scissions embrittlements nanoplastic sub micrometer formations additive phthalate bisphenol leachings endocrine disruptions hydrophobic pollutant sorptions biofilm rafting invasive species transport nanoplastic detection field flow fractionation pyrolysis mass spectrometry monitoring protocol standardizations.",
+          "lessons": [
+            {
+              "id": "l01-tropospheric-ozone-smog-chemistry",
+              "title": "Tropospheric Ozone and Smog Chemistry",
+              "summary": "Tropospheric ozone forms from sunlight driven reactions of nitrogen oxides and volatile organic compounds in polluted air."
+            },
+            {
+              "id": "l02-stratospheric-ozone-depletion",
+              "title": "Stratospheric Ozone Depletion",
+              "summary": "Stratospheric ozone depletion results from catalytic destruction cycles activated by polar stratospheric clouds."
+            },
+            {
+              "id": "l03-aerosol-formation-growth",
+              "title": "Aerosol Formation and Particle Growth",
+              "summary": "Atmospheric aerosols form from gas to particle conversion and grow through condensation and coagulation processes."
+            },
+            {
+              "id": "l04-greenhouse-gas-cycle-chemistry",
+              "title": "Greenhouse Gas Cycle Chemistry",
+              "summary": "Greenhouse gas cycles connect emissions, atmospheric lifetimes, and radiative forcing for climate prediction."
+            },
+            {
+              "id": "l05-acid-deposition-ecosystems",
+              "title": "Acid Deposition and Ecosystem Acidification",
+              "summary": "Acid deposition damages ecosystems through sulfur and nitrogen acid inputs to soils and waters."
+            },
+            {
+              "id": "l06-water-treatment-chemistry",
+              "title": "Water Treatment Chemistry",
+              "summary": "Water treatment chemistry removes pathogens contaminants and hardness from drinking water supplies safely."
+            },
+            {
+              "id": "l07-pfas-environmental-fate",
+              "title": "PFAS Chemistry and Environmental Fate",
+              "summary": "Per and polyfluoroalkyl substances persist in the environment because carbon fluorine bonds resist degradation."
+            },
+            {
+              "id": "l08-microplastics-chemical-weathering",
+              "title": "Microplastics and Chemical Weathering",
+              "summary": "Microplastics fragment from larger plastics and weather chemically in oceans and soils worldwide."
+            }
+          ]
+        },
+        {
+          "id": "m16-nuclear-radiochemistry-deepening",
+          "title": "Nuclear Radiochemistry Deepening",
+          "summary": "Graduate nuclear radiochemistry at full depth: radioactive decay kinetics exponential laws half lives constants temperature chemical independence decay chains secular equilibrium parent daughter activities uranium radium radon becquerel curie activity dose rates carbon 14 dating fifty thousand year limits uranium lead potassium argon geological dating decay heat radioisotope generator spacecraft plutonium power supplies, nuclear fission chain reactions uranium 235 thermal neutron absorptions 200 mega electron volt releases two three neutron emissions multiplication factors critical mass moderators water thermalizations control rods absorptions delayed neutrons regulation fission product decay heats cooling necessities Chernobyl Fukushima accidents mixed oxide plutonium fuels breeder uranium 238 conversions fuel sustainability neutron activation trace element analyses, radiopharmaceuticals imaging therapy technetium 99m six hour half life gamma camera perfusion bone studies fluorine 18 glucose positron tomography cyclotron productions annihilation photon tumor metabolism tracings lutetium 177 dotatate peptide receptor prostate somatostatin targeted beta therapies actinium 225 alpha resistant cancer cell destructions chelator metal retentions vivo dosimetry personalizations generator elutions hospital radiopharmacy quality controls, alpha beta gamma radiation effects alpha helium nuclei short range intense ionization paper skin stoppings radon progeny lung inhalation alpha doses beta electron moderate penetrations clothing plastic shieldings bremsstrahlung dense stopping gamma photon charge free lead concrete exponential attenuations linear energy transfer track densities relative biological effectiveness DNA double strand damages ALARA occupational protection distance inverse square remote handling low dose linearity threshold hormesis debates linear no threshold regulatory conservatisms, nuclear waste management spent fuel decay heat decades cooling pools dry cask passive interim storages vitrification borosilicate glass immobilizations geological corrosion resistances ceramic waste forms leach rate determinations deep repository multiple barriers clay buffer tunnel sealings rock formations Onkalo Finland permanent disposal low intermediate high level classifications near surface burial reprocessing uranium recyclings proliferation policy tradeoffs, actinide lanthanide separations PUREX tributyl phosphate nitric acid uranium plutonium extract fission product raffinate mixed oxide fuel fabrication americium curium minor actinide long lived radiotoxicities trivalent similar ion separation difficulties soft nitrogen donor bis triazinyl pyridine covalent selectivity multistage cascade amplifications valence control plutonium stripping americium complexants transmutation fast reactor partitionings isotope dilution safeguards environmental sampling verifications, radiation detection dosimetry Geiger Muller gas avalanche countable pulse amplifications contamination dose rate surveys energy blind limitations scintillation sodium iodide photomultiplier pulse height gamma energy encodings semiconductor germanium charge collections liquid nitrogen cooling high resolution isotope mixture spectroscopies personal badge dosimeter integrations electronic real time alarm dosimeters helium 3 BF3 neutron capture proton converter moderations thermal detections dose record systems, and nuclear forensics attribution isotopic fingerprint production histories uranium enrichment 235 238 ratio alterations reactor plutonium vector characteristics impurity process feed signatures age dating daughter ingrowth purification clocks mass spectrometry precision ratios oxygen isotope conversion fingerprints morphology thermal histories particle size fabrication methods swipe sampling undeclared activity particle enrichment signatures reference library facility pattern matchings evidence convergence attributions safeguards nonproliferation investigations trafficking deterrence.",
+          "lessons": [
+            {
+              "id": "l01-radioactive-decay-kinetics",
+              "title": "Radioactive Decay Kinetics",
+              "summary": "Radioactive decay follows first order kinetics with characteristic half lives for each isotope."
+            },
+            {
+              "id": "l02-nuclear-fission-chain-reactions",
+              "title": "Nuclear Fission Chain Reactions",
+              "summary": "Nuclear fission splits heavy nuclei and releases neutrons that sustain chain reactions in reactors."
+            },
+            {
+              "id": "l03-radiopharmaceuticals-imaging-therapy",
+              "title": "Radiopharmaceuticals for Imaging and Therapy",
+              "summary": "Radiopharmaceuticals deliver radioactive labels to disease sites for diagnosis and targeted therapy."
+            },
+            {
+              "id": "l04-alpha-beta-gamma-radiation-effects",
+              "title": "Radiation Types and Biological Effects",
+              "summary": "Alpha beta and gamma radiation differ in ionization power penetration and biological damage mechanisms."
+            },
+            {
+              "id": "l05-nuclear-waste-management",
+              "title": "Nuclear Waste Management",
+              "summary": "Nuclear waste management isolates radioactive materials from the biosphere for hazardous lifetimes."
+            },
+            {
+              "id": "l06-actinide-lanthanide-separations",
+              "title": "Actinide Lanthanide Separations",
+              "summary": "Actinide lanthanide separations isolate minor actinides from fission products for waste reduction and fuel recycling."
+            },
+            {
+              "id": "l07-radiation-detection-dosimetry",
+              "title": "Radiation Detection and Dosimetry",
+              "summary": "Radiation detection instruments measure ionizing radiation through ionization scintillation and semiconductor responses."
+            },
+            {
+              "id": "l08-nuclear-forensics-attribution",
+              "title": "Nuclear Forensics and Attribution",
+              "summary": "Nuclear forensics identifies origin and history of nuclear materials through isotopic signatures."
+            }
+          ]
         }
       ]
     }

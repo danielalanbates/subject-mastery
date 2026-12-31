@@ -443,6 +443,21 @@ docs/DEPTH_EXPANSION_PLAN.md.
   radiochemistry); then biology, computer science, statistics,
   economics at master's level, physics second-pass waves
   interleaved.
+- Progress 2026-12-31 (later still): chemistry m92 wave 4 modules
+  m13-m16 (asymmetric catalysis frontiers, chemical biology,
+  atmospheric chemistry, nuclear/radiochemistry) drafted in plain
+  prose, topped up to contract counts, registered, and narrated
+  with Hadley -- 32 lessons; one segment rewrite (m13 l06 skills
+  paragraph), then hear-back pass on every lesson, zero remaining
+  failures, all in ~/sm-audio under
+  chemistry/m92-masters-deepening/. Disk dipped to 1.4 GB mid-wave;
+  renders returned 0 instantly until it recovered past ~2 GB --
+  poll df and retry, never kill other sessions. Chemistry m92
+  stands at 128 narrated lessons across 16 modules; level remains
+  planned. Accepted chemistry survey topics are now covered at
+  depth. Next: biology master's deepening wave 1, then computer
+  science, statistics, economics; chemistry and physics second-pass
+  waves interleaved.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

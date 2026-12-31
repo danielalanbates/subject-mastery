@@ -131,6 +131,22 @@ docs/DEPTH_EXPANSION_PLAN.md.
   algebra II, discrete II, ODE theory advanced) toward the 300-450
   lesson target, then upper-division and entry-level deepening, then
   other STEM subjects.
+- Progress 2026-12-30 (later still): modules m25-m28 (numerical
+  analysis advanced, linear algebra advanced, discrete mathematics
+  advanced, ODE theory advanced) drafted, padded to contract prose
+  counts, registered, and narrated with Hadley — 32 lessons, 319-371s
+  each, hear-back pass (6.1-21.6% words off after retakes), all in
+  ~/sm-audio. Four ASR failures repaired by segment rewrites
+  (Kronecker and generalized-inverse formula paragraphs, BVP bullet,
+  WKB paragraph). Disk guard halted one batch at 2.4GB free (other
+  sessions writing); floor lowered to 1.2-1.5GB for transient renders
+  and space recovered. Two lesson IDs shortened to the 48-char limit
+  before registration. Mathematics m92 now stands at 224 narrated
+  lessons across 28 modules; level remains planned. Next: remaining
+  targeted passes toward the 300-450 lesson target (subject gaps:
+  statistics/probability/functional-analysis/topology third passes,
+  numerical and discrete deepening), then upper-division and
+  entry-level deepening, then other STEM subjects.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

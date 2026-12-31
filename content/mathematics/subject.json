@@ -5251,6 +5251,194 @@
               "summary": "Rational approximations to irrationals organize beautifully through Farey mediants and continued fraction convergents."
             }
           ]
+        },
+        {
+          "id": "m17-complex-numbers-intro-deepening",
+          "title": "Complex Numbers Intro Deepening",
+          "summary": "Entry-level complex numbers intro at full depth: imaginary unit arithmetic through i powers component operations conjugate division and polynomial roots, complex plane modulus argument through Argand plotting distance polar conversions and quadrant corrections, polar exponential forms through Euler formula product quotient rules and argument normalization, De Moivre roots of unity through spaced root arguments regular polygons primitive generators and trigonometric solution families, conjugates operations magnitude through mirror reflections modulus laws triangle inequalities and Gaussian previews, complex powers roots applications intro through branch conventions principal values impedance additions and fractal iteration previews, complex equations systems through linear solves component splitting quadratic formulas modulus loci geometric descriptions, and engineering preview through phasors impedances resonance conditions circuit analysis and Fourier thinking.",
+          "lessons": [
+            {
+              "id": "l01-imaginary-unit-complex-arithmetic",
+              "title": "Imaginary Unit and Complex Arithmetic",
+              "summary": "Numbers of the form a plus bi, with real part a and imaginary part b, extend the reals so that every quadratic with real coefficients gains roots."
+            },
+            {
+              "id": "l02-complex-plane-modulus-argument",
+              "title": "Complex Plane Modulus and Argument",
+              "summary": "Plotting a plus bi as the point (a, b) turns complex arithmetic into geometry."
+            },
+            {
+              "id": "l03-polar-exponential-forms",
+              "title": "Polar and Exponential Forms",
+              "summary": "Polar form writes a complex number as modulus times a direction, turning multiplication into angle addition."
+            },
+            {
+              "id": "l04-de-moivre-roots-of-1",
+              "title": "De Moivre Theorem and Roots",
+              "summary": "Extracting roots of complex numbers requires dividing arguments among several evenly spaced answers."
+            },
+            {
+              "id": "l05-conjugates-operations-magnitude",
+              "title": "Conjugates Operations and Magnitude",
+              "summary": "The conjugate mirrors a complex number across the real axis, and it unlocks division, modulus algebra, and real quadratic factorization."
+            },
+            {
+              "id": "l06-complex-powers-roots-intro-applications",
+              "title": "Complex Powers Roots Applications Intro",
+              "summary": "Powers and roots of complex numbers drive alternating current analysis, signal processing, and fractal pictures."
+            },
+            {
+              "id": "l07-complex-equations-systems",
+              "title": "Complex Equations and Systems",
+              "summary": "Equations mixing a complex unknown with its conjugate need component splitting, while purely analytic equations follow polynomial rules."
+            },
+            {
+              "id": "l08-complex-numbers-engineering-preview",
+              "title": "Complex Numbers in Engineering Preview",
+              "summary": "Engineers use complex numbers daily for circuits, vibrations, and signals because rotation and scaling combine into single multiplications."
+            }
+          ]
+        },
+        {
+          "id": "m18-vectors-matrices-intro-deepening",
+          "title": "Vectors and Matrices Intro Deepening",
+          "summary": "Entry-level vectors and matrices intro at full depth: vectors components magnitude through component additions Pythagorean norms unit vectors and force resolutions, vector operations dot cross through angle orthogonality tests projections parallelogram areas plane normals and triple product volumes, matrix operations types through multiplication compatibility identity transposes symmetry classifications block partitions and sparse storage, linear systems row operations through augmented matrices echelon forms back substitution pivot classifications rank diagnostics and homogeneous nullspaces, transformations geometry matrices through basis column images rotations reflections shears compositions eigen-direction previews and graphics pipelines, determinants intro through two and three dimensional formulas signed area volumes singularity tests row property effects and cofactor expansions, matrix inverses linear equations preview through identity products two-by-two formulas augmented reductions sided inverses and conditioning warnings, and matrices applications graphics networks through homogeneous pipelines adjacency walk powers Markov steady states PageRank iterations and least squares previews.",
+          "lessons": [
+            {
+              "id": "l01-vectors-components-magnitude",
+              "title": "Vectors Components and Magnitude",
+              "summary": "A vector carries both magnitude and direction, unlike a scalar which carries magnitude alone."
+            },
+            {
+              "id": "l02-vector-operations-dot-cross",
+              "title": "Vector Operations Dot and Cross Products",
+              "summary": "Dot products measure alignment through component sums, while cross products in three dimensions measure perpendicular area direction."
+            },
+            {
+              "id": "l03-matrix-operations-types",
+              "title": "Matrix Operations and Types",
+              "summary": "Matrices organize arrays of numbers with operations mirroring arithmetic where dimensions allow."
+            },
+            {
+              "id": "l04-linear-systems-row-operations",
+              "title": "Linear Systems and Row Operations",
+              "summary": "Systems of linear equations solve systematically through row operations that preserve solution sets."
+            },
+            {
+              "id": "l05-transformations-geometry-matrices",
+              "title": "Transformations Geometry Through Matrices",
+              "summary": "Matrices act on vectors as geometric transformations: rotations, reflections, scalings, shears, and projections."
+            },
+            {
+              "id": "l06-determinants-intro",
+              "title": "Determinants Intro",
+              "summary": "The determinant assigns one number to a square matrix measuring area or volume scaling and singularity."
+            },
+            {
+              "id": "l07-inverses-linear-equations-preview",
+              "title": "Matrix Inverses and Linear Equations Preview",
+              "summary": "An inverse matrix undoes a transformation exactly, turning matrix equations into direct solves."
+            },
+            {
+              "id": "l08-matrices-applications-graphics-networks",
+              "title": "Matrices Applications Graphics and Networks",
+              "summary": "Matrices underpin computer graphics, network analysis, Markov chains, and data structures throughout computing."
+            }
+          ]
+        },
+        {
+          "id": "m19-limits-continuity-intro-deepening",
+          "title": "Limits and Continuity Intro Deepening",
+          "summary": "Entry-level limits and continuity intro at full depth: limits intuition epsilon definition through table graph approaches quantifier structures uniqueness arguments and sequential characterizations, limit laws computation through arithmetic laws substitution factoring rationalizing and indeterminate form preparations, continuity definitions types through limit-value equivalence removable jump infinite classifications polynomial rational continuity and composition preservation, intermediate value theorem through sign change root guarantees bisection refinements fixed point conversions and Darboux parallels, asymptotes holes removable singularities through factor cancellations degree comparisons horizontal slant asymptotes end behaviors and graphing workflows, trigonometric limits squeeze theorem through sector area bounds sin x over x specials scaling reductions and small angle approximations, one-sided infinite limits through directional approaches dominant terms growth hierarchies exponential polynomial comparisons and blowup sign charts, and limits applications rates preview through average instantaneous rates secant tangent limits difference quotients tolerance interpretations and numerical derivative warnings.",
+          "lessons": [
+            {
+              "id": "l01-limits-intuition-epsilon",
+              "title": "Limits Intuition and Epsilon Definition",
+              "summary": "A limit describes the value a function approaches as its input draws arbitrarily close to a point, regardless of the value exactly at that point."
+            },
+            {
+              "id": "l02-limit-laws-computation",
+              "title": "Limit Laws and Computation",
+              "summary": "Limit laws let students compute limits of combinations from limits of parts."
+            },
+            {
+              "id": "l03-continuity-definitions-types",
+              "title": "Continuity Definitions and Types",
+              "summary": "A function is continuous at a point when its limit there equals its function value, so graphs draw without lifting the pen."
+            },
+            {
+              "id": "l04-intermediate-value-theorem",
+              "title": "Intermediate Value Theorem",
+              "summary": "Continuous functions on closed intervals attain every value between endpoint outputs."
+            },
+            {
+              "id": "l05-asymptotes-holes-removable",
+              "title": "Asymptotes Holes and Removable Singularities",
+              "summary": "Rational function graphs organize around vertical asymptotes, horizontal asymptotes, holes, and slant asymptotes."
+            },
+            {
+              "id": "l06-trigonometric-limits-squeeze",
+              "title": "Trigonometric Limits and Squeeze Theorem",
+              "summary": "Special trigonometric limits anchor derivative rules for sine and cosine later."
+            },
+            {
+              "id": "l07-one-sided-infinite-limits",
+              "title": "One-Sided and Infinite Limits",
+              "summary": "Left and right limits may differ, and functions may grow without bound near points or at infinity."
+            },
+            {
+              "id": "l08-limits-applications-rates-preview",
+              "title": "Limits Applications and Rates Preview",
+              "summary": "Limits power instantaneous rates of change, tangent slopes, and error tolerances throughout applied mathematics."
+            }
+          ]
+        },
+        {
+          "id": "m20-probability-distributions-deepening",
+          "title": "Probability Distributions Deepening",
+          "summary": "Entry-level probability distributions at full depth: random variables discrete through outcome mappings mass cumulative functions supports indicators and dice convolutions, expectation variance depth through linearity indicator tricks variance identities Chebyshev bounds insurance pricing and conditional expectation previews, binomial Poisson models through trial success counts arrival rates limiting approximations waiting time dualities quality control and overdispersion diagnostics, normal distribution standardized through bell densities z score conversions empirical rule percentile translations and central limit intuitions, continuous pdf cdf through density areas cumulative accumulation interval integrals medians quantiles uniform exponential models and order statistics previews, joint independence covariance through joint tables marginal extractions factorization tests covariance correlation measures conditional slices and Anscombe caveats, law of large numbers sampling through average convergence variance shrinkage standard errors Chebyshev proofs Monte Carlo methods and polling margin sources, and inference preview hypothesis testing through point estimates confidence intervals null hypotheses p-value extremeness significance power effect sizes multiple comparison corrections and replication credibility reforms.",
+          "lessons": [
+            {
+              "id": "l01-random-variables-discrete",
+              "title": "Random Variables Discrete",
+              "summary": "A random variable assigns numbers to outcomes so probability averages compute meaningful quantities."
+            },
+            {
+              "id": "l02-expectation-variance-depth",
+              "title": "Expectation and Variance Depth",
+              "summary": "Expectation averages random variables weighted by probabilities, and variance measures spread around the mean."
+            },
+            {
+              "id": "l03-binomial-poisson-models",
+              "title": "Binomial and Poisson Models",
+              "summary": "Binomial distributions count successes in fixed independent trials, while Poisson distributions count arrivals in continuous spans."
+            },
+            {
+              "id": "l04-normal-distribution-standardized",
+              "title": "Normal Distribution and Standardization",
+              "summary": "The normal distribution models bell-shaped variation arising from many small additive effects."
+            },
+            {
+              "id": "l05-continuous-pdf-cdf",
+              "title": "Continuous Probability Density and Cumulative Functions",
+              "summary": "Continuous random variables spread probability over intervals through densities rather than point masses."
+            },
+            {
+              "id": "l06-joint-independence-covariance",
+              "title": "Joint Distributions Independence and Covariance",
+              "summary": "Pairs of random variables need joint distributions describing combined outcomes."
+            },
+            {
+              "id": "l07-law-of-large-numbers-sampling",
+              "title": "Law of Large Numbers and Sampling",
+              "summary": "Sample averages converge to true expectations as sample sizes grow, guaranteeing statistical reliability."
+            },
+            {
+              "id": "l08-inference-preview-hypothesis",
+              "title": "Inference Preview Hypothesis Testing",
+              "summary": "Statistical inference draws population conclusions from sample evidence through estimates and tests."
+            }
+          ]
         }
       ]
     }

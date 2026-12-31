@@ -1,7 +1,7 @@
 <!-- Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. help@batesai.org -->
 # Depth Expansion Plan: from survey catalog to full degree coverage
 
-Date: 2026-12-30. Status: mathematics m92 modules m01-m52 drafted, registered, and narrated (416 lessons, Hadley voice, hear-back pass), inside the 300-450 target band; level remains planned until remaining subjects/levels complete. Next: modules m53-m56 plus a final module to close the 450 upper target, then upper-division and entry-level deepening, then other STEM subjects.
+Date: 2026-12-30. Status: mathematics m92 modules m01-m57 drafted, registered, and narrated (456 lessons, Hadley voice, hear-back pass), past the 300-450 target band's upper end; level remains planned until remaining subjects/levels complete. Next: upper-division (u92) and entry-level (e92) deepening for mathematics, then other STEM subjects. The per-level publish rule still gates the live site until each level's full lesson set is complete under the publish contract.
 
 ## Why
 

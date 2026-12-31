@@ -2742,6 +2742,194 @@
               "summary": "Boundary value problems are solved stably by shooting methods that keep sensitivity growth bounded: multiple shooting splits intervals with continuity conditions, collocation..."
             }
           ]
+        },
+        {
+          "id": "m37-number-theory-advanced",
+          "title": "Number Theory Advanced",
+          "summary": "Advanced number theory: prime number theorem and zeta zeros, Dirichlet characters and Chebotarev density, sieve methods, algebraic number fields, cyclotomic fields and Iwasawa theory, modular forms, Diophantine approximation, and the circle method.",
+          "lessons": [
+            {
+              "id": "l01-prime-number-theorem-and-zeta",
+              "title": "Prime Number Theorem and the Riemann Zeta Function",
+              "summary": "The prime number theorem counts primes $\\pi(x) \\sim x/\\log x$ through the analytic properties of the Riemann zeta function: zeros of $\\zeta(s)$ govern error terms, the..."
+            },
+            {
+              "id": "l02-dirichlet-characters-and-chebotarev",
+              "title": "Dirichlet Characters, L-Functions, and Chebotarev Density",
+              "summary": "Dirichlet characters extend prime distribution to arithmetic progressions: orthogonality of characters isolates primes in residue classes, L-function nonvanishing gives..."
+            },
+            {
+              "id": "l03-sieve-methods",
+              "title": "Sieve Methods: Combinatorial Sieves and the Large Sieve",
+              "summary": "Sieve methods estimate numbers surviving imposed congruence exclusions: the combinatorial (Brun) sieve gives upper bounds and Selberg weights optimize them, the large sieve..."
+            },
+            {
+              "id": "l04-algebraic-number-fields",
+              "title": "Algebraic Number Fields: Rings of Integers, Ideals, and Class Groups",
+              "summary": "Algebraic number theory replaces integer arithmetic by arithmetic in number fields: rings of integers are Dedekind domains with ideal factorization replacing prime..."
+            },
+            {
+              "id": "l05-cyclotomic-fields-and-units",
+              "title": "Cyclotomic Fields: Units, Class Numbers, and Iwasawa Theory",
+              "summary": "Cyclotomic fields $\\mathbb{Q}(\\zeta_m)$ are the arithmetic laboratory for abelian extensions: their units and class numbers are explicitly computable (in principle), $p$-adic..."
+            },
+            {
+              "id": "l06-modular-forms-foundations",
+              "title": "Modular Forms Foundations: Eisenstein Series, Hecke Operators, and L-Functions",
+              "summary": "Modular forms are holomorphic functions on the upper half-plane transforming under $SL(2, \\mathbb{Z})$ (or congruence subgroups) with Fourier expansions encoding arithmetic:..."
+            },
+            {
+              "id": "l07-diophantine-approximation",
+              "title": "Diophantine Approximation: Continued Fractions, Roth's Theorem, and Geometry of Numbers",
+              "summary": "Diophantine approximation measures rational approximation quality of reals: continued fractions give best approximations with Hurwitz constants, Khinchin theory governs metric..."
+            },
+            {
+              "id": "l08-circle-method-additive-number-theory",
+              "title": "Circle Method and Additive Number Theory",
+              "summary": "The circle method counts representations of integers as sums of powers by integrating exponential sums over the unit circle: major arcs from rational poles produce singular..."
+            }
+          ]
+        },
+        {
+          "id": "m38-differential-geometry-iii",
+          "title": "Differential Geometry III",
+          "summary": "Third-pass differential geometry: index form and geodesic Morse theory, curvature comparison and the soul theorem, geodesic flow and Anosov dynamics, symplectic geometry, Lagrangian intersections, sub-Riemannian geometry, geometric flows, and spectral geometry.",
+          "lessons": [
+            {
+              "id": "l01-index-form-and-geodesic-morse-theory",
+              "title": "Index Form and Morse Theory for Geodesics",
+              "summary": "Morse theory on path spaces analyzes geodesics as critical points of energy: the index form on variation fields is a symmetric bilinear form whose negative index counts..."
+            },
+            {
+              "id": "l02-curvature-comparison-and-soul",
+              "title": "Curvature Comparison Theorems and the Soul Theorem",
+              "summary": "Comparison geometry bounds manifolds by model spaces of constant curvature: Rauch comparison controls Jacobi fields, Toponogov/Rauch-Hessian comparisons give triangle..."
+            },
+            {
+              "id": "l03-geodesic-flow-and-anosov-dynamics",
+              "title": "Geodesic Flow and Anosov Dynamics on Negatively Curved Manifolds",
+              "summary": "Geodesic flow on unit tangent bundles of negatively curved manifolds is Anosov: exponential divergence with stable/unstable foliations, ergodic with respect to Liouville..."
+            },
+            {
+              "id": "l04-symplectic-geometry-foundations",
+              "title": "Symplectic Geometry Foundations: Forms, Weinstein Neighborhood, and Compatible Metrics",
+              "summary": "Symplectic geometry studies manifolds with closed nondegenerate 2-forms: Darboux coordinates trivialize the local theory, Weinstein neighborhoods model Lagrangian embeddings,..."
+            },
+            {
+              "id": "l05-lagrangian-intersections-and-arnold",
+              "title": "Lagrangian Intersections and the Arnold Conjecture",
+              "summary": "Lagrangian submanifolds intersect under Hamiltonian perturbations in controlled ways: Arnold's conjecture bounds intersection numbers by topology (Betti numbers), Floer..."
+            },
+            {
+              "id": "l06-sub-riemannian-geometry",
+              "title": "Sub-Riemannian Geometry: Bracket-Generating Distributions and Nilpotent Models",
+              "summary": "Sub-Riemannian geometry equips manifolds with bracket-generating distributions and inner products only along horizontal directions: geodesics are controls minimizing length,..."
+            },
+            {
+              "id": "l07-geometric-flows-foundations",
+              "title": "Geometric Flows Foundations: Ricci Flow, Mean Curvature, and PDE Analysis",
+              "summary": "Geometric flows evolve metrics/geometries by curvature-driven PDEs: Ricci flow $\\partial_t g = -2\\mathrm{Ric}$ smooths and uniformizes, mean curvature flow shrinks surfaces..."
+            },
+            {
+              "id": "l08-spectral-geometry-and-heat-kernel",
+              "title": "Spectral Geometry: Heat Kernel Asymptotics and Isospectral Problems",
+              "summary": "Spectral geometry asks what Laplace eigenvalues determine about geometry: heat trace asymptotics encode dimension/volume/scalar curvature integrals, Weyl laws count..."
+            }
+          ]
+        },
+        {
+          "id": "m39-mathematical-physics",
+          "title": "Mathematical Physics",
+          "summary": "Mathematical physics: spectral theory of Schrodinger operators, semiclassical analysis, scattering theory, axiomatic quantum field theory, renormalization group mathematics, rigorous statistical mechanics, gauge theory PDE, and Bethe ansatz integrability.",
+          "lessons": [
+            {
+              "id": "l01-schrodinger-operators-spectral",
+              "title": "Spectral Theory of Schrodinger Operators",
+              "summary": "Schrodinger operators $H = -\\Delta + V$ on Euclidean space and manifolds have essential spectra from infinity, bound states decaying by Agmon estimates, and scattering channels..."
+            },
+            {
+              "id": "l02-semiclassical-analysis",
+              "title": "Semiclassical Analysis: Weyl Quantization and Egorov's Theorem",
+              "summary": "Semiclassical analysis studies operators with small parameter $h$ (Planck constant): pseudodifferential calculus quantizes classical observables, Egorov's theorem propagates..."
+            },
+            {
+              "id": "l03-scattering-theory",
+              "title": "Scattering Theory: Wave Operators, S-Matrix, and Levinson's Theorem",
+              "summary": "Scattering theory compares true dynamics $e^{-itH}$ with free dynamics $e^{-itH_0}$ as $t \\rightarrow \\pm\\infty$: wave operators exist and are complete, the scattering matrix..."
+            },
+            {
+              "id": "l04-quantum-field-theory-axioms",
+              "title": "Mathematical Quantum Field Theory: Wightman Axioms and Free Fields",
+              "summary": "Axiomatic quantum field theory characterizes relativistic quantum fields by spectral and locality axioms: Wightman functions satisfy covariance, spectrum, locality, and..."
+            },
+            {
+              "id": "l05-renormalization-group-mathematics",
+              "title": "Renormalization Group Mathematics: Wilson Flow and Constructive Field Theory",
+              "summary": "Renormalization controls ultraviolet divergences by scale decomposition: Wilsonian RG integrates momentum shells generating flow equations for effective actions, beta functions..."
+            },
+            {
+              "id": "l06-rigorous-statistical-mechanics",
+              "title": "Rigorous Statistical Mechanics: Cluster Expansions, Lee-Yang, and Phase Transitions",
+              "summary": "Rigorous statistical mechanics proves phase structure from microscopic Hamiltonians: cluster expansions converge at high temperature/small activity, Lee-Yang zeros locate phase..."
+            },
+            {
+              "id": "l07-gauge-theory-pde",
+              "title": "Gauge Theory PDE: Yang-Mills Connections and Uhlenbeck Compactness",
+              "summary": "Gauge theory PDE studies connections on principal bundles with curvature equations: Yang-Mills energy minimization, anti-self-dual instanton equations, Uhlenbeck compactness..."
+            },
+            {
+              "id": "l08-bethe-ansatz-and-yang-baxter",
+              "title": "Bethe Ansatz and Yang-Baxter Structure",
+              "summary": "Exactly solvable quantum systems diagonalize by Bethe ansatz: algebraic Bethe ansatz constructs eigenstates from $R$-matrices satisfying Yang-Baxter equations, coordinate Bethe..."
+            }
+          ]
+        },
+        {
+          "id": "m40-geometric-measure-theory",
+          "title": "Geometric Measure Theory",
+          "summary": "Geometric measure theory: Hausdorff measure and dimension, rectifiable sets and tangent planes, currents and flat chains, BV functions and finite perimeter sets, minimal surfaces, varifolds and monotonicity, calculus of variations, and fractal dimension scales.",
+          "lessons": [
+            {
+              "id": "l01-hausdorff-measure-and-dimension",
+              "title": "Hausdorff Measure and Fractal Dimension",
+              "summary": "Hausdorff measure generalizes length and area to sets of noninteger dimension: coverings by small balls define $s$-dimensional content, the critical exponent where measure..."
+            },
+            {
+              "id": "l02-rectifiable-sets-and-tangents",
+              "title": "Rectifiable Sets and Approximate Tangent Planes",
+              "summary": "Rectifiable sets are $m$-dimensional sets covered a.e. by Lipschitz images of $\\mathbb{R}^m$: approximate tangent planes exist a.e. (Rademacher/Federer), densities equal 1 a.e...."
+            },
+            {
+              "id": "l03-currents-and-flat-chains",
+              "title": "Currents and Flat Chains: Federer-Fleming Theory",
+              "summary": "Currents generalize submanifolds and chains to measure-theoretic objects supporting Stokes theorem: Federer-Fleming currents have mass, boundary, and compactness theorems,..."
+            },
+            {
+              "id": "l04-bv-functions-and-finite-perimeter",
+              "title": "BV Functions and Sets of Finite Perimeter",
+              "summary": "Functions of bounded variation generalize Sobolev functions to jumps and singularities: distributional derivatives are finite Radon measures, sets of finite perimeter have..."
+            },
+            {
+              "id": "l05-minimal-surfaces-parametric-theory",
+              "title": "Minimal Surfaces: Plateau Problem and Regularity Theory",
+              "summary": "Minimal surfaces minimize area (or stationary area) among spanning surfaces: Douglas-Rado solutions settle Plateau's problem parametrically, regularity theory from Bernstein..."
+            },
+            {
+              "id": "l06-varifolds-and-monotonicity",
+              "title": "Varifolds, Monotonicity Formulas, and Allard Regularity",
+              "summary": "Varifolds generalize currents by forgetting orientation: Grassmannian-valued measures support first variation (mean curvature) and monotonicity formulas; Allard regularity..."
+            },
+            {
+              "id": "l07-gmt-in-calculus-of-variations",
+              "title": "Geometric Measure Theory in the Calculus of Variations",
+              "summary": "GMT supplies compactness and lower semicontinuity for variational problems with geometric energies: direct methods in BV/currents, relaxation of nonconvex functionals to..."
+            },
+            {
+              "id": "l08-fractal-dimension-in-dynamics",
+              "title": "Fractal Dimension Scales: Box, Assouad, and Dimension in Dynamics",
+              "summary": "Dimension scales beyond Hausdorff measure quantify fractals at fine/coarse/local scales: box dimensions from neighborhood counts, Assouad dimension from local covering ratios..."
+            }
+          ]
         }
       ]
     }

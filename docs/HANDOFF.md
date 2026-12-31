@@ -352,6 +352,17 @@ docs/DEPTH_EXPANSION_PLAN.md.
   Next m83 wave 6: remaining entry topics (derivatives intro,
   integrals intro, differential equations intro, discrete structures
   applications); then other STEM subjects at all three levels.
+- Progress 2026-12-31 (later still): m83 wave 6 modules m21-m24
+  (derivatives intro, integrals intro, differential equations intro,
+  discrete structures applications) drafted at full length, topped
+  up to contract prose counts, registered, and narrated with Hadley
+  -- 32 lessons, hear-back pass first try on every lesson, zero hard
+  failures, all in ~/sm-audio under
+  mathematics/m83-entry-level-deepening/. Mathematics m83 stands at
+  192 narrated lessons across 24 modules; level remains planned.
+  Next: other STEM subjects deepening at all three levels per
+  DEPTH_EXPANSION_PLAN.md (physics, chemistry, biology, computer
+  science, statistics, economics), master's level first per subject.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

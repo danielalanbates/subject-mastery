@@ -341,6 +341,17 @@ docs/DEPTH_EXPANSION_PLAN.md.
   vectors matrices intro, limits continuity intro, probability
   distributions depth) or other STEM subjects per plan; then other
   STEM subjects at all three levels.
+- Progress 2026-12-31 (later still): m83 wave 5 modules m17-m20
+  (complex numbers intro, vectors/matrices intro, limits/continuity
+  intro, probability distributions depth) drafted at full length,
+  topped up to contract prose counts, registered, and narrated with
+  Hadley -- 32 lessons, hear-back pass first try on every lesson,
+  zero hard failures, all in ~/sm-audio under
+  mathematics/m83-entry-level-deepening/. Mathematics m83 stands at
+  160 narrated lessons across 20 modules; level remains planned.
+  Next m83 wave 6: remaining entry topics (derivatives intro,
+  integrals intro, differential equations intro, discrete structures
+  applications); then other STEM subjects at all three levels.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

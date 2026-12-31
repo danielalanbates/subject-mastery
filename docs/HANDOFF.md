@@ -317,6 +317,17 @@ docs/DEPTH_EXPANSION_PLAN.md.
   level remains planned. Next m83 wave 3: systems and conics,
   sequences series counting probability depth, proof reasoning,
   and sets relations functions; then other STEM subjects.
+- Progress 2026-12-31 (later still): m83 wave 3 modules m09-m12
+  (systems/conics, sequences/series, counting/probability depth,
+  proof/logic) drafted at full length, topped up to contract prose
+  counts, registered, and narrated with Hadley — 32 lessons,
+  319-359s each, hear-back pass first try on every lesson
+  (2.2-7.6% words off after retakes, zero hard failures), all in
+  ~/sm-audio under mathematics/m83-entry-level-deepening/.
+  Mathematics m83 stands at 96 narrated lessons across 12 modules;
+  level remains planned. Next m83 wave 4: sets relations functions,
+  combinatorics depth, graph theory intro, and number theory intro;
+  then other STEM subjects.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

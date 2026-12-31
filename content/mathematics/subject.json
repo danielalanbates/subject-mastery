@@ -4875,6 +4875,194 @@
               "summary": "Pythagorean identities relate squared sines cosines summing to one from unit circle coordinates, reciprocal identities invert ratios through secant cosecant cotangent..."
             }
           ]
+        },
+        {
+          "id": "m09-systems-conics-deepening",
+          "title": "Systems and Conics Deepening",
+          "summary": "Entry-level systems and conics at full depth: systems of three variables through planes intersections and elimination sequences, nonlinear systems intro through substitution graphical intersections and extraneous checks, parabolas as conics through focus directrix definitions and standard equations, ellipses through foci sums major minor axes and eccentricity, hyperbolas through foci differences branches asymptotes and standard equations, circles and conic identification through completing squares and discriminant classification, graphing conics with translations through feature inventories and plotting workflows, and systems with conics applications through intersections optimization and focal modeling contexts.",
+          "lessons": [
+            {
+              "id": "l01-systems-three-variables",
+              "title": "Systems of Three Variables: Planes Intersections and Elimination in 3D",
+              "summary": "Systems of three linear equations in three unknowns intersect planes in points lines or empty configurations, elimination reduces three equations to two-variable systems..."
+            },
+            {
+              "id": "l02-nonlinear-systems-intro",
+              "title": "Nonlinear Systems Intro: Substitution Intersections and Graphical Solutions",
+              "summary": "Nonlinear systems pair curves through equations whose intersections solve simultaneously, substitution expresses variables through radicals or squares into single equations,..."
+            },
+            {
+              "id": "l03-parabolas-conic-equations",
+              "title": "Parabolas as Conics: Focus Directrix Definitions and Standard Equations",
+              "summary": "Parabolas are conic sections equidistant from foci points and directrix lines, standard equations form vertex-centered square patterns, focal parameters measure focus-directrix..."
+            },
+            {
+              "id": "l04-ellipses-foci-equations",
+              "title": "Ellipses: Foci Sums, Major Minor Axes, and Standard Equations",
+              "summary": "Ellipses are point sets whose focal distance sums are constant, foci lie inside enclosing curves along major axes, vertices endpoints of major axes bound widths, co-vertices..."
+            },
+            {
+              "id": "l05-hyperbolas-foci-equations",
+              "title": "Hyperbolas: Foci Differences, Asymptotes, and Standard Equations",
+              "summary": "Hyperbolas are point sets whose focal distance differences are constant in absolute value, two branches open opposite directions away from centers, transverse axes connect..."
+            },
+            {
+              "id": "l06-circles-conic-identification",
+              "title": "Circles and Conic Identification: Completing Squares and Classifying Equations",
+              "summary": "Circles are ellipse special cases with equal axes centered standard equations, completing squares converts general second-degree equations into conics center forms,..."
+            },
+            {
+              "id": "l07-conic-graphing-translations",
+              "title": "Graphing Conics with Translations: Feature Plotting and Combined Shifts",
+              "summary": "Graphing conics systematically extracts centers vertices foci asymptotes from center forms, translations shift feature sets rigidly through center movements, feature plotting..."
+            },
+            {
+              "id": "l08-systems-conics-applications",
+              "title": "Systems with Conics Applications: Intersections Optimization and Modeling Contexts",
+              "summary": "Applied systems intersect lines with parabolas ellipses hyperbolas circles modeling geometric constraints, optimization through conic boundaries locates extrema on curves,..."
+            }
+          ]
+        },
+        {
+          "id": "m10-sequences-series-deepening",
+          "title": "Sequences and Series Deepening",
+          "summary": "Entry-level sequences and series at full depth: arithmetic series sums through pairing methods Gauss trick and sigma notation, geometric series sums through multiply-subtract derivations finite formulas and infinite convergence, sigma notation skills covering index shifts splitting sums telescoping previews and dummy variables, binomial theorem intro through Pascal triangle coefficients expansions and approximations, infinite series convergence intro through partial sum limits term tests geometric comparisons and alternating cancellations, arithmetic geometric modeling through diagnostic patterns annuities and dosing accumulations, series in finance covering compound interest annuities sinking funds present values and loan payments, and induction preview through domino reasoning base cases and inductive steps.",
+          "lessons": [
+            {
+              "id": "l01-arithmetic-series-sums",
+              "title": "Arithmetic Series: Partial Sums, Pairing Methods, and Gauss Trick",
+              "summary": "Arithmetic series sum equally spaced terms through pairing first last terms averaging counts, partial sum formulas multiply term counts by average endpoints, sigma notation..."
+            },
+            {
+              "id": "l02-geometric-series-sums",
+              "title": "Geometric Series: Ratio Sums, Finite Formulas, and Infinite Convergence",
+              "summary": "Geometric series sum constant-ratio terms through multiply-subtract derivations eliminating middles, finite formulas divide edge differences by ratio complements, infinite..."
+            },
+            {
+              "id": "l03-sigma-notation-series-manipulation",
+              "title": "Sigma Notation Skills: Index Shifts Splitting Sums and Telescoping Previews",
+              "summary": "Sigma notation manipulates sum indices through shifts splitting combining terms algebraically, constant multiples factor outside sums, sum splits separate addend sums, index..."
+            },
+            {
+              "id": "l04-binomial-theorem-intro",
+              "title": "Binomial Theorem Intro: Pascal Triangle Coefficients and Expansions",
+              "summary": "Binomial theorem expands powers of binomial sums through Pascal triangle coefficients counting term selections, binomial coefficients choose subsets sizes factorially,..."
+            },
+            {
+              "id": "l05-infinite-series-convergence-intro",
+              "title": "Infinite Series Convergence Intro: Partial Sums Limits and Divergence Tests Preview",
+              "summary": "Infinite series converge when partial sums approach limits through accumulating terms, divergent series terms fail vanishing causing divergence necessarily, geometric..."
+            },
+            {
+              "id": "l06-arithmetic-geometric-modeling",
+              "title": "Arithmetic Geometric Modeling: Choosing Series Models for Contexts",
+              "summary": "Modeling chooses arithmetic series for constant increment accumulations and geometric series for constant ratio accumulations, savings annuities sum deposits geometrically..."
+            },
+            {
+              "id": "l07-series-applications-finance",
+              "title": "Series in Finance: Compound Interest Annuities Sinking Funds and Present Value",
+              "summary": "Finance series accumulate compound interest through geometric multipliers, ordinary annuities sum level payments through future value formulas, sinking funds accumulate..."
+            },
+            {
+              "id": "l08-introduction-induction-preview",
+              "title": "Induction Preview: Domino Reasoning, Base Cases, and Inductive Steps",
+              "summary": "Mathematical induction proves statements for all natural numbers through base case verification plus step implications cascading like dominoes, inductive hypotheses assume..."
+            }
+          ]
+        },
+        {
+          "id": "m11-counting-probability-deepening",
+          "title": "Counting and Probability Deepening",
+          "summary": "Entry-level counting and probability at full depth: permutations in depth through arrangements restrictions bundles circular orders and identical items, combinations in depth through selections committees partitions Pascal identities and two-way counting proofs, conditional probability and Bayes through restricted sample spaces tree diagrams medical testing and base rates, expected value through fair games linearity indicators insurance premiums and house edges, probability distributions intro through tables cumulative distributions and binomial previews, counting with restrictions through addition principle complements inclusion-exclusion casework and pigeonhole, counting patterns and recurrences intro through Fibonacci tilings staircase routes and recursive decompositions, and probability models simulation through random sampling Monte Carlo estimation convergence rates and model criticism.",
+          "lessons": [
+            {
+              "id": "l01-permutations-arrangements-depth",
+              "title": "Permutations in Depth: Arrangements, Restrictions, and Circular Orders",
+              "summary": "Permutations count ordered arrangements through position choices depleting pools, factorial formulas compress descending products, restricted arrangements fix positions..."
+            },
+            {
+              "id": "l02-combinations-selections-depth",
+              "title": "Combinations in Depth: Selections, Committees, and Pascal Identities",
+              "summary": "Combinations count unordered subsets through permutation divisions removing order redundancies, binomial coefficients notation counts selections sizes factorially, committee..."
+            },
+            {
+              "id": "l03-conditional-probability-bayes",
+              "title": "Conditional Probability and Bayes: Restricted Sample Spaces and Updating Beliefs",
+              "summary": "Conditional probability restricts sample spaces to given events measuring probabilities within reduced universes, Bayes theorem updates prior beliefs through likelihood..."
+            },
+            {
+              "id": "l04-expected-value-games",
+              "title": "Expected Value: Fair Games, Averages of Random Outcomes, and Linearity",
+              "summary": "Expected value averages random outcomes weighted by probabilities defining fair game prices, linearity adds expectations without independence requirements, insurance premiums..."
+            },
+            {
+              "id": "l05-probability-distributions-intro",
+              "title": "Probability Distributions Intro: Tables Random Variables and Binomial Preview",
+              "summary": "Probability distributions assign probabilities to random variable values through tables summing one, discrete distributions list value probability pairs, cumulative..."
+            },
+            {
+              "id": "l06-counting-with-restrictions-addition",
+              "title": "Counting with Restrictions: Addition Principle, Complements, and Inclusion-Exclusion",
+              "summary": "Addition principle counts disjoint alternatives summing case counts, complement counting subtracts unwanted cases from totals, inclusion-exclusion corrects overlapping case..."
+            },
+            {
+              "id": "l07-generating-patterns-counting-recurrences",
+              "title": "Counting Patterns and Recurrences Intro: Fibonacci Tilings and Recursive Counting",
+              "summary": "Recursive counting defines counts through smaller cases predecessors relations, Fibonacci tilings count domino arrangements through last-tile cases, staircase climbing counts..."
+            },
+            {
+              "id": "l08-probability-models-simulation",
+              "title": "Probability Models and Simulation: Random Sampling Monte Carlo and Model Criticism",
+              "summary": "Simulation estimates probabilities through repeated random trials approximating theoretical values, random number generators produce uniform draws through algorithms previewed..."
+            }
+          ]
+        },
+        {
+          "id": "m12-proof-logic-deepening",
+          "title": "Proof and Logic Deepening",
+          "summary": "Entry-level proof and logic at full depth: direct proof structure through hypothesis assumption definition unfolding case splits and witness constructions, proof by contrapositive through implication negations biconditional chains and characterization equivalences, proof by contradiction through parity clashes classic irrationality infinitude proofs and nonconstructive existence, counterexamples and disproof through single instance falsification search heuristics quantifier scopes and vacuous truths, logic and quantifiers through truth tables connectives formalization De Morgan laws and validity soundness distinctions, induction proofs through base cases inductive steps strong induction and least counterexamples, definitions theorems structure through precise language hierarchical ranks proof presentation and near misses, and logic problems puzzles reasoning through knights knaves grid deductions fallacy detection and critical argument evaluation.",
+          "lessons": [
+            {
+              "id": "l01-direct-proof-structure",
+              "title": "Direct Proof: Assume Hypotheses Derive Conclusions and Writing Mathematics",
+              "summary": "Direct proofs assume hypotheses true deriving conclusions through logical steps chaining definitions and known theorems, proof structures state givens goals then justified..."
+            },
+            {
+              "id": "l02-proof-by-contrapositive",
+              "title": "Proof by Contrapositive: Negating Implications and Equivalent Forms",
+              "summary": "Contrapositive statements negate hypotheses conclusions swapping directions equivalently, implications prove through contrapositives whenever direct routes obstruct, negations..."
+            },
+            {
+              "id": "l03-proof-by-contradiction",
+              "title": "Proof by Contradiction: Assuming Negations and Deriving Absurdities",
+              "summary": "Contradiction proofs assume negated conclusions deriving false statements from hypotheses plus negations jointly, irrationality examples prove square roots irrational through..."
+            },
+            {
+              "id": "l04-counterexamples-disproof",
+              "title": "Counterexamples and Disproof: Falsifying Universal Claims with Single Instances",
+              "summary": "Counterexamples disprove universal statements through single instances violating claims while satisfying hypotheses, search strategies hunt small cases boundary values parity..."
+            },
+            {
+              "id": "l05-logic-quantifiers-truth-tables",
+              "title": "Logic and Quantifiers: Truth Tables Connectives and Statement Formalization",
+              "summary": "Propositional logic combines statements through and or not if then connectives with truth tables evaluating compounds, quantifiers for all there exists bind variables scopes,..."
+            },
+            {
+              "id": "l06-induction-proof-basics",
+              "title": "Induction Proofs: Base Cases Steps Strong Forms and Formula Verification",
+              "summary": "Induction proves natural number statements through verified bases plus successor implications cascading domino universally, strong induction assumes all predecessors proving..."
+            },
+            {
+              "id": "l07-definitions-theorems-structure",
+              "title": "Definitions Theorems and Mathematical Writing: Precise Language and Proof Presentation",
+              "summary": "Definitions fix meanings through equivalent conditions genus differentia forms, theorems state universal claims hypotheses conclusions packaged, lemmas corollaries propositions..."
+            },
+            {
+              "id": "l08-logic-problems-puzzles-reasoning",
+              "title": "Logic Problems and Puzzles: Knights Knaves Grid Deductions and Critical Reasoning",
+              "summary": "Logic puzzles assign truth values satisfying constraint statements deductively through case eliminations, knights knaves scenarios model truth tellers liars through consistency..."
+            }
+          ]
         }
       ]
     }

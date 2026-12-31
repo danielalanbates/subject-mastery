@@ -5063,6 +5063,194 @@
               "summary": "Logic puzzles assign truth values satisfying constraint statements deductively through case eliminations, knights knaves scenarios model truth tellers liars through consistency..."
             }
           ]
+        },
+        {
+          "id": "m13-sets-relations-functions-deepening",
+          "title": "Sets Relations and Functions Deepening",
+          "summary": "Entry-level sets relations and functions at full depth: sets and operations in depth through Venn diagrams power sets membership quantifiers and De Morgan set laws, relations types and properties through reflexive symmetric transitive classifications directed graphs and reachability, partial orders and lattices intro through posets Hasse diagrams least greatest elements and lattice joins meets, functions types injective surjective through definitions fibers bijections and cardinality comparisons, function composition and inverses depth through composition associativity inverse existence criteria left right inverse distinctions, binary operations and groups intro through operation tables axiom checks symmetry groups and closure properties, equivalence relations and congruence through partition classes quotient sets and modular congruence connections, and functions counting and bijections through finite counting arguments pigeonhole principles and Cantor previews.",
+          "lessons": [
+            {
+              "id": "l01-sets-operations-depth",
+              "title": "Sets in Depth: Power Sets, Cardinality, Unions Intersections and Venn Algebra",
+              "summary": "Sets in depth organize elements through roster builder descriptions with power sets collecting all subsets, cardinality counts elements finite sets measuring sizes, union..."
+            },
+            {
+              "id": "l02-relations-types-properties",
+              "title": "Relations and Their Properties: Reflexive Symmetric Transitive and Equivalence",
+              "summary": "Relations on sets are subsets pairs of Cartesian products with arrow diagrams matrices representations, reflexive relations relate every element itself, symmetric relations..."
+            },
+            {
+              "id": "l03-partial-orders-lattices-intro",
+              "title": "Partial Orders and Lattices Intro: Posets Hasse Diagrams and Suprema Infima",
+              "summary": "Partial orders are reflexive antisymmetric transitive relations ordering elements comparably, posets draw Hasse diagrams transitive reductions upward chains, chains totally..."
+            },
+            {
+              "id": "l04-functions-types-injective-surjective",
+              "title": "Function Types: Injective Surjective Bijective and Inverse Existence",
+              "summary": "Functions classify injective one-to-one surjectivity onto bijective both properties through output collisions coverages, horizontal line tests detect injectivity graphically,..."
+            },
+            {
+              "id": "l05-function-composition-inverses-depth",
+              "title": "Composition and Inverses in Depth: Chaining Rules and Undoing Mappings",
+              "summary": "Composition chains functions feeding outputs inputs through inner outer evaluations domain range compatibilities, inverses undo compositions reversing orders through..."
+            },
+            {
+              "id": "l06-binary-operations-groups-intro",
+              "title": "Binary Operations and Groups Intro: Closure Associativity Identities Inverses",
+              "summary": "Binary operations combine pairs elements into single elements sets closed under operations, groups additionally require associativity identity elements inverses universally,..."
+            },
+            {
+              "id": "l07-equivalence-relations-congruence",
+              "title": "Equivalence Relations and Congruence: Classes Partitions and Modular Arithmetic",
+              "summary": "Equivalence relations partition sets disjoint classes through reflexive symmetric transitive properties, congruence modulo n partitions integers remainder classes forming ring..."
+            },
+            {
+              "id": "l08-functions-counting-bijections",
+              "title": "Counting Functions and Bijections: Mappings Cardinalities and Pigeonhole Principles",
+              "summary": "Counting functions between finite sets multiplies codomain choices independence each domain element, injective functions count permutations subsets through depleted choices,..."
+            }
+          ]
+        },
+        {
+          "id": "m14-combinatorics-depth-deepening",
+          "title": "Combinatorics Depth Deepening",
+          "summary": "Entry-level combinatorics depth: binomial identities depth through Pascal hockey stick Vandermonde identities and coefficient extractions, stars and bars compositions through nonnegative solutions stars bars models weak compositions and separator arguments, inclusion-exclusion depth derangements through principle proofs fixed point derangements rook placements and mobius previews, generating functions intro through ordinary generating series coefficient extraction product forms and recurrence encodings, Catalan structures preview through ballot paths binary trees Dyck paths triangulation counts and recurrence characterizations, bijections counting proofs through correspondence arguments bijective proofs and involution principles, recurrence solving intro through characteristic equations homogeneous solutions particular forms Fibonacci closed forms and linear recurrences, and combinatorial probability advanced through urn models sampling without replacement hypergeometric distributions and occupancy problems.",
+          "lessons": [
+            {
+              "id": "l01-binomial-identities-depth",
+              "title": "Binomial Identities in Depth: Pascal Hockey-Stick Vandermonde and Sum Formulas",
+              "summary": "Binomial identities equate coefficient expressions through combinatorial two-way counting arguments, Pascal identity recurses through distinguished element include exclude..."
+            },
+            {
+              "id": "l02-stars-bars-compositions",
+              "title": "Stars and Bars: Distributions, Compositions, and Balls into Boxes",
+              "summary": "Stars bars counting distributes indistinguishable balls into distinct boxes through divider arrangements, compositions count ordered summand decompositions through cut..."
+            },
+            {
+              "id": "l03-inclusion-exclusion-depth-derangements",
+              "title": "Inclusion-Exclusion Depth: Derangements Mobius Previews and Union Formulas",
+              "summary": "Inclusion-exclusion alternates adding violating sets subtracting pairwise intersections adding triples continuing through all overlaps, derangements count fixed-point-free..."
+            },
+            {
+              "id": "l04-generating-functions-intro",
+              "title": "Generating Functions Intro: Series Encodings Coefficient Extractions and Products",
+              "summary": "Generating functions encode sequences as power series coefficients whose algebraic operations mirror combinatorial constructions, ordinary generating functions multiply through..."
+            },
+            {
+              "id": "l05-catalan-structures-preview",
+              "title": "Catalan Structures Preview: Dyck Paths Binary Trees and Recursive Decompositions",
+              "summary": "Catalan numbers count Dyck paths balanced parentheses binary trees triangulations recursively decomposing through first return splits, recurrence relations convolution sums..."
+            },
+            {
+              "id": "l06-bijections-counting-proofs",
+              "title": "Bijections and Counting Proofs: Double Counting and Bijective Arguments",
+              "summary": "Bijective proofs establish equalities exhibiting explicit correspondences between counted sets, double counting counts object incidences two ways equating totals, combinatorial..."
+            },
+            {
+              "id": "l07-recurrence-solving-intro",
+              "title": "Recurrence Solving Intro: Iteration Characteristic Equations and Particular Solutions",
+              "summary": "Recurrence solving iterates relations computing terms recursively tables values, linear recurrences characteristic equations roots determine closed forms exponentials, repeated..."
+            },
+            {
+              "id": "l08-combinatorial-probability-advanced",
+              "title": "Combinatorial Probability Advanced: Symmetry Arguments Random Permutations and Records",
+              "summary": "Combinatorial probability exploits symmetry equally likely permutations assignments simplifying computations, random permutation statistics cycles fixed points records..."
+            }
+          ]
+        },
+        {
+          "id": "m15-graph-theory-intro-deepening",
+          "title": "Graph Theory Intro Deepening",
+          "summary": "Entry-level graph theory intro: graphs degrees handshaking through vertex edge models degree sequences handshaking lemma graphic criteria and network translations, trails circuits Eulerian through trail circuit definitions bridge choices Euler theorems Hierholzer constructions and Konigsberg impossibilities, trees spanning structure through tree characterizations unique paths spanning constructions Kruskal Prim algorithms and traversal orders, planar graphs Euler formula through embeddings faces Euler characteristic planar bounds Kuratowski obstructions and map colorings, graph coloring chromatic through proper colorings chromatic numbers clique lower bounds bipartite criteria and greedy orderings, connectivity paths distance through bridges cut vertices components shortest paths Dijkstra BFS methods and block decompositions, matrix graph theory intro through adjacency powers walk counts incidence matrices Laplacian forms and spectral previews, and matching Hall intro through bipartite matchings augmenting paths Hall marriage theorem assignment problems and transversal systems.",
+          "lessons": [
+            {
+              "id": "l01-graphs-degrees-handshaking",
+              "title": "Graphs Degrees and Handshaking: Vertices Edges Adjacency and Degree Sequences",
+              "summary": "Graphs model pairwise relationships through vertices edges connecting pairs, degrees count incident edges vertices, handshaking lemma equates degree sums twice edge counts..."
+            },
+            {
+              "id": "l02-trails-circuits-eulerian",
+              "title": "Trails Circuits and Eulerian Graphs: Odd Vertices Route Conditions",
+              "summary": "Trails traverse edges without repetition possibly repeating vertices, circuits close trails returning starts, Eulerian circuits traverse every edge exactly once returning..."
+            },
+            {
+              "id": "l03-trees-spanning-structure",
+              "title": "Trees and Spanning Structure: Acyclic Connected Graphs and Minimum Spanning Trees",
+              "summary": "Trees are connected acyclic graphs with edges vertices minus one characterizing properties, leaves degree one endpoints pruning processes, spanning trees connect all vertices..."
+            },
+            {
+              "id": "l04-planar-graphs-euler-formula",
+              "title": "Planar Graphs: Embeddings Faces Euler Formula and Kuratowski Obstructions",
+              "summary": "Planar graphs draw without edge crossings plane embeddings dividing faces regions including outer infinite face, Euler formula vertices minus edges plus faces equals two..."
+            },
+            {
+              "id": "l05-graph-coloring-chromatic",
+              "title": "Graph Coloring: Chromatic Numbers Greedy Algorithms and Bipartite Tests",
+              "summary": "Graph coloring assigns adjacent vertices distinct colors proper colorings, chromatic numbers minimum colors needed proper colorings count, bipartite graphs exactly two..."
+            },
+            {
+              "id": "l06-connectivity-paths-distance",
+              "title": "Connectivity Paths and Distance: Bridges Components Cut Vertices and Shortest Routes",
+              "summary": "Connectivity asks vertex pair path existences graph components decompositions, bridges cut edges whose removal disconnects increasing components, cut vertices articulation..."
+            },
+            {
+              "id": "l07-matrix-graph-theory-intro",
+              "title": "Matrix Graph Theory Intro: Adjacency Powers Walks Incidence and Laplacian Previews",
+              "summary": "Adjacency matrices powers count walks lengths through matrix multiplication entries, incidence matrices encode vertex edge incidences sign orientations bipartite doubles,..."
+            },
+            {
+              "id": "l08-matching-hall-intro",
+              "title": "Matching Intro: Pairings Hall Condition and Assignment Problems",
+              "summary": "Matchings pair vertices disjoint edges covers selecting subsets vertices, maximum matchings maximize paired counts augmenting path algorithms improve greedily, Hall marriage..."
+            }
+          ]
+        },
+        {
+          "id": "m16-number-theory-intro-deepening",
+          "title": "Number Theory Intro Deepening",
+          "summary": "Entry-level number theory intro: divisibility primes fundamental theorem through prime definitions Euclid lemma factorization existence uniqueness gcd lcm exponent bookkeeping and totient previews, Euclidean algorithm Bezout identity through remainder descent termination coefficient back substitution modular inverses and linear combination characterizations, modular arithmetic congruences through residue classes operations cancellation caveats linear congruence solvability Euler Fermat exponent reductions and zero divisor obstructions, Chinese remainder Euler totient through simultaneous congruence uniqueness product moduli totient multiplicativity divisor sum identities and Garner reconstruction methods, primality testing certificates through Fermat pseudoprimes Miller-Rabin strong liars deterministic bases AKS concepts and Pratt certificates, RSA cryptography intro through key generation Euler correctness padding schemes signatures factoring hardness assumptions and quantum threats, Diophantine linear Pell intro through gcd solvability parametric families Pell units continued fraction solutions and lattice approximation connections, and Farey sequences continued fractions approximation through mediant neighbors Stern-Brocot enumeration convergent best approximations and periodicity characterizations.",
+          "lessons": [
+            {
+              "id": "l01-divisibility-primes-fundamental",
+              "title": "Divisibility Primes and Fundamental Theorem",
+              "summary": "Every composite integer breaks uniquely into primes, and that single fact organizes much of elementary number theory."
+            },
+            {
+              "id": "l02-euclidean-algorithm-bezout",
+              "title": "Euclidean Algorithm and Bezout Identity",
+              "summary": "Greatest common divisors can be found without factoring anything, using repeated remainders."
+            },
+            {
+              "id": "l03-modular-arithmetic-congruences",
+              "title": "Modular Arithmetic and Congruences",
+              "summary": "Congruences compare numbers by their remainders, turning divisibility into equations."
+            },
+            {
+              "id": "l04-chinese-remainder-phi-euler",
+              "title": "Chinese Remainder and Euler Totient",
+              "summary": "Simultaneous congruences with coprime moduli combine uniquely into one congruence modulo their product."
+            },
+            {
+              "id": "l05-primality-testing-certificates",
+              "title": "Primality Testing and Certificates",
+              "summary": "Deciding primality for giant integers needs clever tests because factoring is hard but compositeness witnesses are easy."
+            },
+            {
+              "id": "l06-fundamental-cryptography-rsa-intro",
+              "title": "RSA Cryptography Introduction",
+              "summary": "RSA encrypts messages by exponentiation modulo a product of two primes, relying on factoring hardness."
+            },
+            {
+              "id": "l07-diophantine-linear-congruence-solvability",
+              "title": "Diophantine Linear Equations and Pell Introduction",
+              "summary": "Integer solutions to linear equations are governed by gcd divisibility."
+            },
+            {
+              "id": "l08-farey-continued-fractions-approximation",
+              "title": "Farey Sequences and Continued Fractions",
+              "summary": "Rational approximations to irrationals organize beautifully through Farey mediants and continued fraction convergents."
+            }
+          ]
         }
       ]
     }

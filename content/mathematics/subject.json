@@ -3926,6 +3926,194 @@
               "summary": "Length spaces have distances realized as infima of curve lengths, geodesics are length-minimizing curves realizing distances, Hopf-Rinow theorems equate completeness with..."
             }
           ]
+        },
+        {
+          "id": "m05-axiomatic-geometry-deepening",
+          "title": "Axiomatic and Non-Euclidean Geometry Deepening",
+          "summary": "Upper-division geometry at full depth: Hilbert's axioms and independence models, hyperbolic geometry models, angle of parallelism and triangle defect, spherical and elliptic geometry, projective geometry and cross ratios, Möbius transformations and inversion, convex geometry and Minkowski theory, and geometric inequalities with the isoperimetric problem.",
+          "lessons": [
+            {
+              "id": "l01-hilbert-axioms-foundations",
+              "title": "Hilbert's Axioms: Foundations of Euclidean Geometry",
+              "summary": "Hilbert organized geometry into incidence, order, congruence, continuity, and parallel axioms, independence of axioms is shown by models, and consistency of Euclidean geometry..."
+            },
+            {
+              "id": "l02-hyperbolic-geometry-models",
+              "title": "Hyperbolic Geometry Models: Poincaré Disk, Half-Plane, and Beltrami-Klein",
+              "summary": "Hyperbolic geometry replaces the parallel postulate with multiple parallels through a point, Poincaré disk and half-plane models realize it conformally inside Euclidean..."
+            },
+            {
+              "id": "l03-angle-parallelism-defect",
+              "title": "Angle of Parallelism and Triangle Defect: Saccheri-Legendre Theory",
+              "summary": "In hyperbolic geometry the angle of parallelism is acute and decreases with distance, triangle angle sums fall short of pi by defect proportional to area, Saccheri..."
+            },
+            {
+              "id": "l04-spherical-elliptic-geometry",
+              "title": "Spherical and Elliptic Geometry: Antipodes and Great Circles",
+              "summary": "Spherical geometry lives on unit spheres with great circles as geodesics, angle sums exceed pi by excess proportional to area, elliptic geometry identifies antipodal points..."
+            },
+            {
+              "id": "l05-projective-geometry-foundations",
+              "title": "Projective Geometry: Cross Ratios, Duality, and Desargues Configurations",
+              "summary": "Projective geometry studies incidence in projective spaces obtained by closing affine spaces with points at infinity, cross ratios are the fundamental projective invariants of..."
+            },
+            {
+              "id": "l06-mobius-transformations-inversion",
+              "title": "Möbius Transformations and Inversion Geometry: Circle-Preserving Maps",
+              "summary": "Möbius transformations are fractional linear maps preserving circles and lines in the extended complex plane, inversions in circles generate them with reflections, and..."
+            },
+            {
+              "id": "l07-convex-geometry-minkowski",
+              "title": "Convex Geometry: Minkowski Theory and Support Functions",
+              "summary": "Convex bodies in Euclidean space are compact convex sets with nonempty interior, support functions encode widths in directions through maximization, Minkowski theorems..."
+            },
+            {
+              "id": "l08-geometric-inequalities-isoperimetric",
+              "title": "Geometric Inequalities: Isoperimetric Problem and Brunn-Minkowski",
+              "summary": "Isoperimetric inequalities bound perimeter below by area with circles extremal in the plane, Brunn-Minkowski inequalities bound volumes of Minkowski sums from below, and..."
+            }
+          ]
+        },
+        {
+          "id": "m06-combinatorics-coding-deepening",
+          "title": "Combinatorics and Coding Theory Deepening",
+          "summary": "Upper-division combinatorics at full depth: enumerative combinatorics and lattice paths, generating functions and recurrences, advanced graph theory with coloring planarity and Ramsey theory, coding theory bounds, linear codes and syndrome decoding, cyclic codes and BCH bounds, combinatorial designs and finite geometries, and extremal combinatorics with Erdős–Ko–Rado, Turán, and Sperner theorems.",
+          "lessons": [
+            {
+              "id": "l01-enumerative-combinatorics-counting",
+              "title": "Enumerative Combinatorics: Stars and Bars, Inclusion-Exclusion, and Lattice Paths",
+              "summary": "Enumerative combinatorics counts finite structures through binomial identities, stars and bars counts compositions and weak compositions, inclusion-exclusion principles correct..."
+            },
+            {
+              "id": "l02-generating-functions-recurrences",
+              "title": "Generating Functions: Ordinary and Exponential Series for Recurrences",
+              "summary": "Ordinary generating functions encode sequences as power series whose algebraic equations solve recurrences, exponential generating functions handle labeled structures through..."
+            },
+            {
+              "id": "l03-graph-theory-advanced",
+              "title": "Advanced Graph Theory: Coloring, Planarity, and Ramsey Numbers",
+              "summary": "Graph coloring assigns labels to vertices avoiding monochromatic edges with chromatic numbers bounded by degeneracy, planar graphs are characterized by Kuratowski minors..."
+            },
+            {
+              "id": "l04-coding-theory-bounds",
+              "title": "Bounds in Coding Theory: Hamming, Singleton, and Plotkin",
+              "summary": "Error-correcting codes are subsets of Hamming spaces with minimum distance guarantees, Hamming sphere-packing bounds limit code sizes through disjoint balls, Singleton bounds..."
+            },
+            {
+              "id": "l05-linear-codes-syndrome-decoding",
+              "title": "Linear Codes: Generator Matrices, Parity Checks, and Syndrome Decoding",
+              "summary": "Linear codes are subspaces of Hamming spaces with generator matrices encoding messages, parity-check matrices define codes as kernels with syndrome decoding correcting errors..."
+            },
+            {
+              "id": "l06-cyclic-codes-bch-intro",
+              "title": "Cyclic Codes: Polynomial Ideals, BCH Bounds, and Fourier Transforms",
+              "summary": "Cyclic codes are ideals in quotient rings F_q[x]/(x^n-1) invariant under cyclic shifts, generator polynomials divide x^n-1, BCH codes guarantee designed distances through..."
+            },
+            {
+              "id": "l07-combinatorial-designs-finite-geometries",
+              "title": "Combinatorial Designs: Steiner Systems and Finite Geometries",
+              "summary": "Block designs are sets with blocks satisfying balanced incidence counts, Steiner systems demand each t-subset in exactly one block, finite projective planes are symmetric..."
+            },
+            {
+              "id": "l08-extremal-combinatorics-erdos-ko-rado",
+              "title": "Extremal Combinatorics: Erdős–Ko–Rado, Turán, and Sperner Theorems",
+              "summary": "Extremal combinatorics determines maximum sizes of families avoiding configurations: Erdős–Ko–Rado fixes intersecting k-set families at binomial maxima, Turán's theorem..."
+            }
+          ]
+        },
+        {
+          "id": "m07-real-analysis-deepening",
+          "title": "Real Analysis Deepening",
+          "summary": "Upper-division real analysis at full depth: Lebesgue integral foundations, Lp spaces with Hölder and Minkowski inequalities, Fourier series in L2 with Parseval identity, Lebesgue differentiation theorem, uniform convergence of function series, improper integrals and convergence tests, power series and analytic functions, and the Riemann-Stieltjes integral.",
+          "lessons": [
+            {
+              "id": "l01-lebesgue-integral-foundations",
+              "title": "Lebesgue Integral Foundations: Measurable Functions and Convergence Theorems",
+              "summary": "Lebesgue integration defines integrals for nonnegative measurable functions through simple function approximation, monotone convergence lifts simple function identities to all..."
+            },
+            {
+              "id": "l02-lp-spaces-holder-minkowski",
+              "title": "Lp Spaces: Hölder and Minkowski Inequalities with Completeness",
+              "summary": "Lp spaces collect p-integrable functions with quasi-norms from integral powers, Hölder inequalities bound product integrals by norm products, Minkowski inequalities give..."
+            },
+            {
+              "id": "l03-fourier-series-l2-theory",
+              "title": "Fourier Series in L2: Parseval Identity and Completeness",
+              "summary": "Fourier series of L2 functions converge in norm through orthogonal projections onto trigonometric spans, Parseval identity equates L2 norms with coefficient square sums, and..."
+            },
+            {
+              "id": "l04-lebesgue-differentiation-theorem",
+              "title": "Lebesgue Differentiation Theorem: Averages Converge Almost Everywhere",
+              "summary": "Lebesgue differentiation theorem says averages over shrinking balls converge almost everywhere to function values for locally integrable functions, absolute continuity relates..."
+            },
+            {
+              "id": "l05-uniform-convergence-series-functions",
+              "title": "Uniform Convergence of Function Series: Weierstrass M-Test and Termwise Operations",
+              "summary": "Uniform convergence of series of functions is tested by Weierstrass M-test through summable majorants, termwise differentiation and integration are justified under uniform..."
+            },
+            {
+              "id": "l06-improper-integrals-convergence",
+              "title": "Improper Integrals and Convergence Tests: Comparison and Absolute Convergence",
+              "summary": "Improper Riemann integrals extend integration to unbounded domains and singular endpoints through limits, comparison tests bound integrands by known integrable functions,..."
+            },
+            {
+              "id": "l07-power-series-analytic-functions",
+              "title": "Power Series and Analytic Functions: Radius, Rearrangement, and Continuation",
+              "summary": "Power series converge absolutely inside disks of convergence determined by root and ratio tests, termwise operations preserve convergence inside open disks, analytic..."
+            },
+            {
+              "id": "l08-riemann-stieltjes-integral",
+              "title": "Riemann-Stieltjes Integral: Integration Against Integrators",
+              "summary": "Riemann-Stieltjes integrals integrate functions against monotone integrators through Riemann sums weighted by integrator increments, integration by parts swaps roles of..."
+            }
+          ]
+        },
+        {
+          "id": "m08-probability-deepening",
+          "title": "Probability Deepening",
+          "summary": "Upper-division probability at full depth: probability spaces and random variables, expectation variance and conditioning, laws of large numbers, central limit theorem proofs, conditional expectation and independence with Borel-Cantelli lemmas, moment generating functions and Chernoff bounds, random walks and Markov chains, and Poisson processes with exponential clocks.",
+          "lessons": [
+            {
+              "id": "l01-probability-spaces-random-variables",
+              "title": "Probability Spaces and Random Variables: Distributions and Densities",
+              "summary": "Probability spaces carry sigma-algebras with probability measures, random variables are measurable functions whose distributions are pushforward measures, and densities with..."
+            },
+            {
+              "id": "l02-expectation-variance-conditioning",
+              "title": "Expectation and Variance: Covariance, Conditioning, and Tower Properties",
+              "summary": "Expectation is Lebesgue integral with linearity and monotonicity properties, variance measures squared deviation through centered second moments, covariance quantifies linear..."
+            },
+            {
+              "id": "l03-laws-of-large-numbers",
+              "title": "Laws of Large Numbers: Weak and Strong Convergence of Averages",
+              "summary": "Weak law of large numbers proves averages converge in probability through Chebyshev variance bounds, strong law proves almost sure convergence through Borel-Cantelli and..."
+            },
+            {
+              "id": "l04-central-limit-theorem-proofs",
+              "title": "Central Limit Theorem: Characteristic Function Proofs and Rates",
+              "summary": "Central limit theorem says standardized sums of independent variables converge in distribution to standard normal, characteristic functions prove convergence through Lévy..."
+            },
+            {
+              "id": "l05-conditional-expectation-independence",
+              "title": "Conditional Expectation and Independence: Towers, Borel-Cantelli, and Martingale Seeds",
+              "summary": "Conditional expectation given variables reduces to averaging over level sets in discrete cases, independence of sigma-algebras means factorization of probabilities over..."
+            },
+            {
+              "id": "l06-moment-generating-chernoff-bounds",
+              "title": "Moment Generating Functions and Chernoff Bounds: Exponential Concentration",
+              "summary": "Moment generating functions encode moment sequences as exponential generating series, Chernoff bounds derive exponential tail estimates through Markov inequalities on..."
+            },
+            {
+              "id": "l07-random-walks-markov-chains",
+              "title": "Random Walks and Markov Chains: Transition Matrices and Stationarity",
+              "summary": "Markov chains evolve through transition kernels with memoryless future given present states, random walks on integers and lattices are translation-invariant examples,..."
+            },
+            {
+              "id": "l08-poisson-processes-exponential-clocks",
+              "title": "Poisson Processes: Exponential Interarrival Times and Memorylessness",
+              "summary": "Poisson processes count events in disjoint intervals independently with Poisson increments, exponential interarrival distributions follow from memorylessness characterizations,..."
+            }
+          ]
         }
       ]
     }

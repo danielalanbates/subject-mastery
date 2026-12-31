@@ -256,6 +256,20 @@ docs/DEPTH_EXPANSION_PLAN.md.
   m81 survey lacks; then entry-level deepening (m83), then other
   STEM subjects. Publish rule unchanged: planned nodes stay hidden
   until 100% narration for the level.
+- Progress 2026-12-31: m82 wave 2 modules m05-m08 (axiomatic
+  geometry, combinatorics/coding, real analysis, probability
+  deepening) drafted at full length, topped up to contract prose
+  counts, registered, and narrated with Hadley — 32 lessons,
+  322-348s each, hear-back pass (4.6-15.4% words off after retakes),
+  all in ~/sm-audio under mathematics/m82-upper-division-deepening/.
+  One ASR failure repaired by de-accenting the title and rewriting
+  one Key-ideas bullet in plain prose (m06 l08 extremal
+  combinatorics); prose counts unchanged (title and Key ideas are
+  outside the counted body). Mathematics m82 stands at 64 narrated
+  lessons across 8 modules; level remains planned. Next m82 wave 3:
+  new ODE and complex analysis modules plus number theory
+  deepening; then entry-level deepening (m83), then other STEM
+  subjects.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

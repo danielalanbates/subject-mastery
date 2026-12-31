@@ -238,6 +238,24 @@ docs/DEPTH_EXPANSION_PLAN.md.
   still gates the live site: m92 flips only at 100% narration for
   the level as published, so depth remains unpublished until the
   level's full lesson set is complete under the publish contract.
+- Progress 2026-12-30 (later still): upper-division deepening opened
+  as planned node m82-upper-division-deepening (contract requires
+  m<NN> module ids, so the plan's "u92" shorthand is m82 in code;
+  entry deepening will be m83). Wave 1 modules m01-m04 (group theory,
+  rings and fields, advanced linear algebra, metric spaces and
+  topology deepening) drafted at full length, topped up to contract
+  prose counts, registered, and narrated with Hadley — 32 lessons,
+  288-340s each, hear-back pass (3.6-15.4% words off after retakes),
+  all in ~/sm-audio under mathematics/m82-upper-division-deepening/.
+  One ASR failure repaired by segment rewrites (norm/trace opening
+  definitions in m02 l07); provenance words updated. Mathematics m82
+  stands at 32 narrated lessons across 4 modules; level remains
+  planned. Next m82 waves: axiomatic/non-Euclidean geometry and
+  combinatorics/coding deepening (expanding m81 survey), plus new
+  upper-division analysis, probability, ODE, and complex modules the
+  m81 survey lacks; then entry-level deepening (m83), then other
+  STEM subjects. Publish rule unchanged: planned nodes stay hidden
+  until 100% narration for the level.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

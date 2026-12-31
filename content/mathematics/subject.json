@@ -3731,6 +3731,203 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m82-upper-division-deepening",
+      "title": "Upper Division Deepening",
+      "level": "advanced",
+      "status": "planned",
+      "summary": "Mathematics at upper-division depth: survey topics expanded into full lesson sequences with proofs, computations, and notation.",
+      "modules": [
+        {
+          "id": "m01-group-theory-deepening",
+          "title": "Group Theory Deepening",
+          "summary": "Upper-division group theory at full depth: semidirect products and extensions, Sylow theorems applications, simple groups and composition series, free groups and presentations, group actions and Burnside counting, structure theorem for finite abelian groups, character theory introduction, and solvable and nilpotent groups.",
+          "lessons": [
+            {
+              "id": "l01-semidirect-products-extensions",
+              "title": "Semidirect Products and Group Extensions: Split and Non-Split",
+              "summary": "Semidirect products combine a normal subgroup with a complement acting by automorphisms, group extensions ask whether a group with given normal subgroup and quotient splits,..."
+            },
+            {
+              "id": "l02-sylow-theorems-applications",
+              "title": "Sylow Theorems Applications: Counting Subgroups and Simplicity",
+              "summary": "Sylow theorems guarantee p-subgroups of every possible p-power order, counting congruences restrict their numbers, and applications prove simplicity of alternating groups,..."
+            },
+            {
+              "id": "l03-simple-groups-composition-series",
+              "title": "Simple Groups and Composition Series: Jordan-Hölder Theory",
+              "summary": "Simple groups have no nontrivial normal subgroups, composition series factor groups into simple pieces independently of choices by Jordan-Hölder, and classification of finite..."
+            },
+            {
+              "id": "l04-free-groups-presentations",
+              "title": "Free Groups and Presentations: von Dyck Theory and Nielsen Moves",
+              "summary": "Free groups on a set of generators have the universal property for maps to groups, presentations encode generators and relations, von Dyck's theorem matches presentations to..."
+            },
+            {
+              "id": "l05-group-actions-applications",
+              "title": "Group Actions: Orbit-Stabilizer Applications and Burnside Counting",
+              "summary": "Group actions encode symmetry through orbit decompositions, orbit-stabilizer theorems equate orbit sizes with index counts, Burnside's lemma counts orbits by averaging fixed..."
+            },
+            {
+              "id": "l06-abelian-groups-structure",
+              "title": "Structure Theorem for Finite Abelian Groups: Invariant Factors and Elementary Divisors",
+              "summary": "Finite abelian groups decompose uniquely into cyclic p-groups, invariant factor decompositions give canonical cyclic summands with divisibility chains, and structure theorems..."
+            },
+            {
+              "id": "l07-character-theory-introduction",
+              "title": "Character Theory Introduction: Representations of Finite Groups",
+              "summary": "Representations of finite groups decompose into irreducibles, characters are traces of representation matrices, orthogonality relations diagonalize character tables, and..."
+            },
+            {
+              "id": "l08-solvable-nilpotent-groups",
+              "title": "Solvable and Nilpotent Groups: Derived and Lower Central Series",
+              "summary": "Derived series quotients measure solvability through commutator subgroups, lower central series measure nilpotency through iterated commutators, p-groups are nilpotent, and..."
+            }
+          ]
+        },
+        {
+          "id": "m02-rings-and-fields-deepening",
+          "title": "Rings and Fields Deepening",
+          "summary": "Upper-division ring and field theory at full depth: Euclidean domains and PID applications, polynomial factorization criteria, Galois correspondence computations, cyclotomic extensions and constructibility, finite fields structure, splitting fields and algebraic closures, norms and traces, and solvability by radicals criteria.",
+          "lessons": [
+            {
+              "id": "l01-euclidean-domains-pid-applications",
+              "title": "Euclidean Domains and PID Applications: Bézout Identity and Smith Normal Form",
+              "summary": "Euclidean domains admit division with remainder measured by a Euclidean function, principal ideal domains are exactly unique factorization domains where every ideal is..."
+            },
+            {
+              "id": "l02-polynomial-factorization-criteria",
+              "title": "Factorization in Polynomial Rings: Gauss Lemma and Eisenstein Criterion",
+              "summary": "Polynomial rings over unique factorization domains inherit factorization through Gauss's lemma on primitive polynomials, Eisenstein's criterion detects irreducibility through..."
+            },
+            {
+              "id": "l03-galois-correspondence-computations",
+              "title": "Galois Correspondence Computations: Fixed Fields and Degrees",
+              "summary": "Galois theory matches subgroups of Galois groups with intermediate fields through fixed field operations reversing inclusions, degrees multiply through towers, and primitive..."
+            },
+            {
+              "id": "l04-cyclotomic-extensions-constructibility",
+              "title": "Cyclotomic Extensions and Constructibility: Roots of Unity and Compass Geometry",
+              "summary": "Cyclotomic extensions adjoin roots of unity to rational numbers, their Galois groups are multiplicative units modulo n, and constructibility of regular polygons by straightedge..."
+            },
+            {
+              "id": "l05-finite-fields-structure",
+              "title": "Finite Fields: Multiplicative Groups and Frobenius Structure",
+              "summary": "Finite fields have prime power cardinality classified up to isomorphism, multiplicative groups are cyclic, Frobenius automorphisms generate Galois groups over prime fields, and..."
+            },
+            {
+              "id": "l06-splitting-fields-algebraic-closures",
+              "title": "Splitting Fields and Algebraic Closures: Existence and Universality",
+              "summary": "Splitting fields are smallest extensions containing all roots of a polynomial, algebraic closures adjoin roots of all polynomials simultaneously, and embedding theorems say..."
+            },
+            {
+              "id": "l07-norms-traces-field-extensions",
+              "title": "Norms and Traces of Field Extensions: Separability Criteria",
+              "summary": "Field norms are multiplicative determinants of multiplication maps, traces are additive sums of conjugate embeddings, transitivity formulas compose norms and traces through..."
+            },
+            {
+              "id": "l08-solvability-by-radicals-criteria",
+              "title": "Solvability by Radicals: Galois Group Criteria for Quintics",
+              "summary": "Radical extensions adjoin roots successively, an irreducible polynomial is solvable by radicals exactly when its Galois group is a solvable group, and the general quintic has..."
+            }
+          ]
+        },
+        {
+          "id": "m03-advanced-linear-algebra-deepening",
+          "title": "Advanced Linear Algebra Deepening",
+          "summary": "Upper-division linear algebra at full depth: Jordan canonical form, rational canonical form and companion matrices, spectral theorem for self-adjoint and normal operators, bilinear and quadratic forms with Sylvester's law, tensor products of vector spaces, dual spaces and adjoints, alternating forms and determinants, and matrix exponentials with linear differential equations.",
+          "lessons": [
+            {
+              "id": "l01-jordan-canonical-form",
+              "title": "Jordan Canonical Form: Generalized Eigenspaces and nilpotent Structure",
+              "summary": "Jordan canonical form decomposes linear operators into generalized eigenspaces with nilpotent Jordan blocks, dimensions of kernels of powers of shifted operators determine..."
+            },
+            {
+              "id": "l02-rational-canonical-form",
+              "title": "Rational Canonical Form: Companion Matrices and Invariant Factors",
+              "summary": "Rational canonical form views vector spaces as modules over polynomial rings, invariant factors chain divisibility conditions determining similarity classes over any field, and..."
+            },
+            {
+              "id": "l03-spectral-theorem-operators",
+              "title": "Spectral Theorem: Self-Adjoint and Normal Operators on Inner Product Spaces",
+              "summary": "Self-adjoint operators on finite-dimensional inner product spaces diagonalize in orthonormal bases with real eigenvalues, normal operators are exactly those unitarily..."
+            },
+            {
+              "id": "l04-bilinear-quadratic-forms",
+              "title": "Bilinear and Quadratic Forms: Classification and Sylvester's Law",
+              "summary": "Bilinear forms on vector spaces are represented by matrices under congruence transformations, quadratic forms from symmetric bilinear forms in characteristic not two are..."
+            },
+            {
+              "id": "l05-tensor-products-vector-spaces",
+              "title": "Tensor Products of Vector Spaces: Universal Multilinear Algebra",
+              "summary": "Tensor products linearize multilinear maps through universal properties, bases tensor to bases giving dimension multiplicativity, tensor products of linear maps act factorwise,..."
+            },
+            {
+              "id": "l06-dual-spaces-adjoints-transposes",
+              "title": "Dual Spaces and Adjoints: Transposes, Dual Bases, and Annihilators",
+              "summary": "Dual spaces of linear functionals carry transpose maps dual to operators, dual bases pair with bases through Kronecker deltas, annihilator subspaces measure orthogonality to..."
+            },
+            {
+              "id": "l07-alternating-forms-determinants",
+              "title": "Multilinear Algebra: Alternating Forms, Determinants, and Exterior Calculus",
+              "summary": "Alternating multilinear forms vanish on repeated arguments and change sign under swaps, determinants are the unique normalized alternating forms on matrices through Leibniz and..."
+            },
+            {
+              "id": "l08-matrix-exponential-odes",
+              "title": "Matrix Exponential and Linear Differential Equations: Exp, Log, and Flows",
+              "summary": "Matrix exponentials solve constant-coefficient linear differential systems by power series, logarithms invert exponentials near identity through branch choices, one-parameter..."
+            }
+          ]
+        },
+        {
+          "id": "m04-metric-spaces-topology-deepening",
+          "title": "Metric Spaces and Topology Deepening",
+          "summary": "Upper-division metric topology at full depth: completeness and contraction mappings, compactness in metric spaces, connectedness and path-connectedness, uniform convergence and Arzelà-Ascoli theory, Baire category applications, quotient metrics and gluing, product metrics and hyperspaces, and length spaces with Hopf-Rinow theory.",
+          "lessons": [
+            {
+              "id": "l01-completeness-contraction-mappings",
+              "title": "Completeness and Contraction Mappings: Banach Fixed Point Theorem Applications",
+              "summary": "Complete metric spaces contain limits of all Cauchy sequences, contraction mappings on complete spaces have unique fixed points with geometric convergence rates, and Picard..."
+            },
+            {
+              "id": "l02-compactness-metric-spaces",
+              "title": "Compactness in Metric Spaces: Total Boundedness and Sequential Compactness",
+              "summary": "Compact metric spaces are complete and totally bounded, sequential compactness equivalents characterization through subsequences, and Heine-Borel identifies compact subsets of..."
+            },
+            {
+              "id": "l03-connectedness-path-connectedness",
+              "title": "Connectedness and Path-Connectedness: Intermediate Value Phenomena",
+              "summary": "Connected spaces cannot be split into disjoint nonempty open pieces, path-connected spaces join points by continuous paths with stronger structure, intermediate value theorems..."
+            },
+            {
+              "id": "l04-uniform-convergence-function-spaces",
+              "title": "Uniform Convergence and Function Spaces: Arzelà-Ascoli Theory",
+              "summary": "Uniform convergence preserves continuity and strengthens pointwise convergence through sup-norm control, equicontinuity plus pointwise boundedness characterizes relatively..."
+            },
+            {
+              "id": "l05-baire-category-applications",
+              "title": "Baire Category Applications: Generic Properties in Complete Spaces",
+              "summary": "Complete metric spaces are Baire spaces where countable intersections of dense open sets are dense, residual sets are comeager complements of meager sets, and generic..."
+            },
+            {
+              "id": "l06-quotient-metrics-gluing",
+              "title": "Quotient Metrics and Gluing: Distance on Identified Spaces",
+              "summary": "Quotient pseudometrics descend metrics through identifications by infimizing path lengths over representatives, gluing metrics on glued spaces requires compatibility on..."
+            },
+            {
+              "id": "l07-product-metrics-hyperspaces",
+              "title": "Product Metrics and Hyperspaces: Hausdorff Distance on Compact Sets",
+              "summary": "Product metrics combine distances on factors through maximum or sum formulas inducing product topologies, hyperspaces of nonempty compact subsets carry Hausdorff metrics..."
+            },
+            {
+              "id": "l08-length-spaces-geodesics",
+              "title": "Length Spaces and Geodesics: Intrinsic Metrics and Hopf-Rinow Theory",
+              "summary": "Length spaces have distances realized as infima of curve lengths, geodesics are length-minimizing curves realizing distances, Hopf-Rinow theorems equate completeness with..."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

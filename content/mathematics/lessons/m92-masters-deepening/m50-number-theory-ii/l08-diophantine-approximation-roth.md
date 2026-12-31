@@ -1,0 +1,24 @@
+# Diophantine Approximation: Roth's Theorem and Metric Theory
+
+Diophantine approximation measures how well irrationals are approximated by rationals: Khinchin's theorem gives metric criteria almost everywhere, Dirichlet and continued fractions give classical bounds, and Roth's theorem proves algebraic irrationals are badly approximable at any exponent above two. This lesson develops approximation theory depth. Students know continued fractions from number theory modules, and metric and algebraic refinements are the new content.
+
+For a single irrational number, approximation exponent theory classifies numbers by how small denominators with large accuracy exist: rational approximations with error below one over q to the tau power. Dirichlet's theorem guarantees exponent two for all irrationals, Hurwitz improves the constant, and badly approximable numbers are exactly those with bounded continued fraction partial quotients. Khinchin's theorem says that for a given approximation function, almost all reals admit infinitely many approximations exactly when the associated series diverges, with the Duffin-Schaeffer conjecture resolved by Koukoulopoulos and Maynard for coprime denominator refinements. Simultaneous approximation in several variables has its own badly approximable theory through geometry of numbers. Students should verify Khinchin's criterion for the approximation function one over q squared times log q.
+
+Roth's theorem is the algebraic landmark: an algebraic irrational cannot be approximated with exponent above two plus epsilon for any epsilon. Schmidt's subspace theorem generalizes it to linear forms in algebraic numbers, with consequences across Diophantine equations. Faltings' theorem on rational points and Vojta's dictionary connect approximation exponents to heights and canonical bundles, and the Bombieri-Schmidt method simplified Roth's proof through auxiliary polynomials. Effective versions with explicit bounds remain difficult because Roth's argument uses the pigeonhole principle non-effectively through successive minima. Students should derive a Roth-type conclusion for algebraic numbers from the subspace theorem statement.
+
+The subspace theorem upgraded Roth from single numbers to systems. Schmidt's theorem bounds solutions of systems of linear forms in algebraic numbers with small heights, and it implies finiteness for S-unit equations, Thue equations, and integral points on curves of genus at least one in many cases. Quantitative versions by Evertse and Schlickewei bound the number of exceptional subspaces effectively, though the final height bounds remain ineffective. Vojta's heuristic dictionary translates approximation exponents into canonical divisor inequalities, predicting Roth-type results from second main theorem analogies. Students should derive finiteness for an S-unit equation from the subspace statement.
+
+Metric theory in several variables has distinct landmarks. The theory of badly approximable vectors relates to Lagrange spectra and winning sets in Schmidt games, Khinchin-type theorems hold for simultaneous approximation with possible logarithmic refinements, and the Littlewood conjecture straddles Diophantine approximation and dynamics through diagonal flows on homogeneous spaces. Schmidt games prove full Hausdorff dimension for badly approximable sets in parametric geometries of numbers. Students should verify the Lagrange spectrum lower bound for simultaneous approximation.
+
+Parametric geometry of numbers turns approximation into trajectories of diagonal flows, and Schmidt games prove dimension results for singular systems. Students should verify the Schmidt game winning strategy for badly approximable vectors in the plane.
+
+Effective Roth constants matter for explicit Diophantine solving, and recent work by Bombieri, Schmidt, and others has produced bounds with explicit albeit enormous constants through refined auxiliary polynomial constructions. Students should state one effective Roth-type bound and identify where effectivity is lost in the classical proof. Students should verify the Schmidt game dimension conclusion for badly approximable systems in higher dimensions as well. Students should double-check the dimension bookkeeping in that game argument too.
+
+For practice, students should compute approximation exponents for quadratic irrationals from continued fraction periodicity. They should apply Khinchin-Borel-Cantelli to verify metric approximation criteria. Finally, they should derive consequences of the subspace theorem for Diophantine equations like S-unit equations.
+
+## Key ideas
+- Approximation exponents classify irrationals by rational approximation quality.
+- Khinchin theorem gives almost everywhere metric criteria.
+- Badly approximable numbers have bounded partial quotients.
+- Roth theorem bounds algebraic approximation exponent by two.
+- Subspace theorem generalizes Roth to linear forms in algebraic numbers.

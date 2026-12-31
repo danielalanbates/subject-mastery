@@ -1,0 +1,24 @@
+# p-adic Hodge Theory: Filtered Modules and Period Rings
+
+p-adic Hodge theory compares p-adic Galois representations with linear algebra data through period rings: de Rham representations admit filtrations, crystalline representations admit Frobenius modules, and Fontaine's rings organize all comparisons. This lesson develops p-adic comparison headlines. Students know Galois representations and filtrations from algebra modules, and comparison theory is where p-adic arithmetic becomes computable.
+
+Fontaine's period rings Bcris, BdR, and Bst are large topological rings with Galois actions and Frobenius operators, constructed by completing Witt vectors of algebraic closures of finite fields. A representation is crystalline when its invariants in the crystalline period ring span a full-dimensional vector space over the base field; semistable representations allow monodromy; de Rham representations are those with full-dimensional invariants in BdR. The hierarchy runs crystalline inside semistable inside de Rham, with Hodge-Tate weights reading the filtration graded pieces. Weakly admissible filtered phi-modules are exactly the linear algebra objects corresponding to crystalline representations by Fontaine's theorem, with admissibility an inequality condition on subobjects generalizing slope conditions. Students should state weak admissibility and verify it for Tate twists of the trivial representation.
+
+Applications drive modern arithmetic geometry. The p-adic comparison theorems identify étale cohomology of varieties over p-adic fields with de Rham cohomology after tensoring, extending classical Hodge theory to characteristic p phenomena. Abelian varieties acquire Tate modules that are crystalline or semistable depending on reduction, and their l-adic realizations sit inside de Rham ones compatibly. Perfectoid spaces and almost mathematics simplify period ring arguments by tilting equivalences between characteristic zero and p settings. Prismatic cohomology recasts the whole comparison in derived algebraic geometry terms. Students should identify which comparison applies to a variety with good reduction and state the resulting filtration.
+
+Semistable comparison theory sharpens the picture. Hyodo-Kato cohomology computes the semistable reduction data, the monodromy operator measures failure of crystallinity, and the weight-monodromy conjecture relates monodromy filtration weights to Frobenius eigenvalues. Rapoport-Zink spaces parametrize p-divisible groups with quasi-isogenies and uniformize Shimura varieties at bad primes. Wach modules give integral models of trianguline representations and streamline deformation computations. Students should verify the monodromy-weight compatibility for the Tate module of a Tate curve over a discretely valued field.
+
+Perfectoid methods rewrote foundations after 2012. Tilting identifies perfectoid fields across characteristics, perfectoid Shimura varieties have canonical perfectoid reductions, and the Hodge-Tate comparison becomes an isomorphism of v-sheaves in Scholze's diamond framework. Prismatic cohomology packages integral comparison theorems into a single derived theory over the prism of Witt vectors. These frameworks turn Fontaine's period rings from ad hoc constructions into instances of general derived principles. Students should state the tilting equivalence for perfectoid fields and one arithmetic consequence.
+
+Integral comparison theorems refine the rational theory by controlling denominators. Breuil-Kisin modules classify finite flat group schemes, and prismatic refinements now give integral de Rham comparisons for proper smooth varieties in relative settings. Students should state one integral comparison theorem with its torsion hypotheses.
+
+De Rham comparison for curves recovers the fundamental exact sequence relating global units, differentials, and period invariants, and Coleman integration on curves is built directly from these period isomorphisms. Students should state the fundamental exact sequence for a p-adic field and identify the de Rham period dimension count. Students should also verify that the fundamental exact sequence remains exact after tensoring with period rings on both sides.
+
+For practice, students should compute Hodge-Tate weights for Tate twists and symmetric powers. They should verify weak admissibility slope inequalities for a rank-two filtered phi-module. Finally, they should apply the crystalline comparison to the Tate module of an abelian variety with good reduction.
+
+## Key ideas
+- Period rings Bcris, BdR, and Bst host Galois comparison data.
+- Crystalline, semistable, and de Rham form a strict hierarchy.
+- Weak admissibility characterizes crystalline linear algebra objects.
+- Hodge-Tate weights are filtration graded dimensions.
+- Comparisons identify étale and de Rham cohomology p-adically.

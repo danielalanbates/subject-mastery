@@ -1,0 +1,31 @@
+# The Double Layer and Impedance Spectroscopy
+
+Electrochemical impedance spectroscopy probes electrode interfaces frequency dependent responses equivalent circuit models parameterize. This lesson develops double layer structure Gouy Chapman Stern models capacitance potential dependence faradaic impedance Warburg diffusion elements and Nyquist plot interpretation. Students finish by fitting impedance spectra interfacial kinetic parameters.
+
+Electrical double layer charged electrode surface excess counterion layers solution side charge distributions interfacial potential drops Helmholtz compact layer specifically adsorbed ions Stern layer diffuse Gouy Chapman layer solution ions mobile distributions. Differential capacitance potential dependence minimum point zero charge capacitance curves ion adsorption specific anion cation asymmetries capacitance minimum determinations charge zero potentials locate. Gouy Chapman theory diffuse layer thickness Debye length ionic strength dependence screening lengths electrolyte concentration double layer compressions scales.
+
+Faradaic impedance charge transfer resistance parallel double layer capacitance semicircular Nyquist arcs diameter charge transfer resistances kinetics electrode measure arc diameters. Warburg impedance semi infinite diffusion 45 degree low frequency line diffusion tail phase angles diffusion coefficients ionic species concentration dependent impedances extract. Constant phase elements depressed semicircles surface heterogeneity roughness distributed time constants impedance element replacements ideal capacitor deviations account.
+
+Equivalent circuit modeling series parallel resistor capacitor elements interfacial process representations circuit fitting uniqueness degeneracy model selection criteria parsimony physical plausibility circuit element assignments validate. Bode impedance phase plots frequency magnitude representations time constant distributions relaxation processes spectra identify characteristic frequencies resistances capacitances extract Bode analyses complement Nyquist. Electrochemical impedance corrosion coatings battery resistance lithium transport solid electrolyte interphase film resistance charge transfer applications impedance diagnostics degradation monitor battery health characterize.
+
+Students should model double layer structures ionic strength dependence examples. Students should fit Nyquist semicircles charge transfer resistances. Students should extract diffusion coefficients Warburg tail analysis. Students should select equivalent circuits physical plausibility criteria.
+
+Students should check layers double electrical surface charged electrode distributions charge excess side solution drops potential interfacial Helmholtz compact specifically layer ions adsorbed Stern diffuse Gouy Chapman mobile ions layer solution distributions. Students should verify dependence potential capacitance differential curves capacitance point zero charge minimum determinations zero charge locate potentials point. Students should confirm theory Chapman Gouy thickness layer diffuse length Debye dependence strength ionic lengths screening scales concentration electrolyte compressions layer double. Students should recheck impedances faradaic capacitance layer double parallel resistance transfer charge arcs semicircular Nyquist resistances transfer charge diameter arcs semicircular measure kinetics electrode diameters arc. Students should examine elements impedance Warburg diffusion infinite semi line tail diffusion frequency low angles phase 45 degree coefficients diffusion dependent concentration species ionic impedances extract tails. Students should test elements phase constant semicircles depressed heterogeneity surface distributed replacements element impedance constants time deviations ideal capacitor account. Students should sanity-check models circuit equivalent representations elements circuit parallel series process interfacial fitting circuit criteria selection model plausibility physical uniqueness degeneracy assignments element circuit validate.
+
+Students should recheck interfaces through double layer audits. Students should verify resistances through Nyquist arc listings. Students should examine Warburg through diffusion tail listings. Students should sanity-check circuits through plausibility listings.
+
+Mott Schottky analysis has semiconductor capacitance flatband determinations worth applying. Semiconductor electrode Mott Schottky plots capacitance inverse square potential plots flat band potentials carrier densities semiconductor electrolyte junctions Mott Schottky analyses doping densities extract flatband. Scanning electrochemical microscopy SECM microelectrode probe imaging heterogeneous electron transfer mapping surface reactivity SECM probe approach curves kinetic imaging electrode activity spatially resolve microscopy electrochemical scanning techniques. Porous electrode transmission line impedance models distributed resistance capacitance pore networks battery electrode impedance transmission line modeling porous intercalation electrodes distributed time constants impedance spectra explain. Students should extract flatband potentials Mott Schottky semiconductor capacitance plots in examples.
+
+Students should recheck flatband through Schottky audits. Students should verify SECM through imaging listings. Students should examine pores through transmission listings. Students should test arcs through Nyquist listings. Students should confirm Warburg through diffusion listings. Students should sanity-check circuits through plausibility listings.
+
+Students should recheck impedance through semiconductor audits content. Students should verify Mott through flatband listings. Students should examine SECM through probe listings. Students should sanity-check porous through transmission listings.
+
+For practice, students should fit impedance spectra sample interfaces carefully. They should extract charge transfer resistances arcs. Finally, they should select equivalent circuits model systems.
+
+## Key ideas
+
+- The double layer screens electrode surface charge.
+- Debye length shrinks with ionic strength.
+- Nyquist semicircle diameters give charge transfer resistance.
+- Warburg tails measure diffusion coefficients.
+- Circuit models must stay physically plausible.

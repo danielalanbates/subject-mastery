@@ -414,6 +414,18 @@ docs/DEPTH_EXPANSION_PLAN.md.
   electrochemistry, polymer science, chemical kinetics); then
   biology, computer science, statistics, economics at master's
   level, physics second-pass waves interleaved.
+- Progress 2026-12-31 (later still): chemistry m92 wave 2 modules
+  m05-m08 (inorganic synthesis and spectroscopy, electrochemistry,
+  polymer science, chemical kinetics) drafted at full length,
+  topped up to contract prose counts, registered, and narrated
+  with Hadley -- 32 lessons, hear-back pass first try on every
+  lesson, zero hard failures, all in ~/sm-audio under
+  chemistry/m92-masters-deepening/. Chemistry m92 stands at 64
+  narrated lessons across 8 modules; level remains planned. Next:
+  chemistry waves 3+ (organic synthesis strategy, supramolecular
+  chemistry, green chemistry, analytical separations); then
+  biology, computer science, statistics, economics at master's
+  level, physics second-pass waves interleaved.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

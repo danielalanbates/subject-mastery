@@ -281,6 +281,17 @@ docs/DEPTH_EXPANSION_PLAN.md.
   Next m82 wave 4: PDE, differential geometry, algebraic
   topology/manifolds, and measure/Fourier deepening; then
   entry-level deepening (m83), then other STEM subjects.
+- Progress 2026-12-31 (later still): m82 wave 4 modules m13-m16
+  (PDE, differential geometry, algebraic topology, measure/Fourier
+  deepening) drafted at full length, topped up to contract prose
+  counts, registered, and narrated with Hadley — 32 lessons,
+  320-353s each, hear-back pass first try on every lesson
+  (4.5-19.9% words off after retakes, zero hard failures), all in
+  ~/sm-audio under mathematics/m82-upper-division-deepening/.
+  Mathematics m82 stands at 128 narrated lessons across 16 modules;
+  level remains planned. Next: entry-level deepening (m83), then
+  other STEM subjects. Publish rule unchanged: planned nodes stay
+  hidden until 100% narration for the level.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

@@ -4302,6 +4302,194 @@
               "summary": "C0-semigroups generate strongly continuous evolution families through generator resolvents, Hille-Yosida theorem characterizes generators by resolvent power bounds, mild..."
             }
           ]
+        },
+        {
+          "id": "m13-partial-differential-equations-deepening",
+          "title": "Partial Differential Equations Deepening",
+          "summary": "Upper-division PDE at full depth: classification and the method of characteristics, the wave equation with d'Alembert formula and energy, the heat equation with maximum principles and smoothing, Laplace and Poisson Dirichlet theory with Green functions and the Perron method, separation of variables and eigenfunction expansions, Fourier transform methods for PDEs, energy methods with Sobolev spaces and weak solutions, and nonlinear PDEs with Burgers shocks and entropy conditions.",
+          "lessons": [
+            {
+              "id": "l01-classification-characteristics-method",
+              "title": "PDE Classification and Characteristics: Hyperbolic Parabolic Elliptic Types and First-Order Theory",
+              "summary": "Partial differential equations classify by principal symbol inertia into hyperbolic parabolic and elliptic types, first-order equations are solved by characteristic flows..."
+            },
+            {
+              "id": "l02-wave-equation-dalembert-energy",
+              "title": "Wave Equation: d'Alembert Formula, Energy, and Finite Propagation",
+              "summary": "Wave equation solutions on the line are given by d'Alembert formulas averaging initial displacement and velocity along characteristics, energies are conserved through..."
+            },
+            {
+              "id": "l03-heat-equation-maximum-principle",
+              "title": "Heat Equation: Fundamental Solution, Maximum Principles, and Smoothing",
+              "summary": "Heat equation propagates initial temperature through Gaussian convolution with fundamental solutions spreading variance linearly in time, maximum principles bound solutions by..."
+            },
+            {
+              "id": "l04-laplace-poisson-dirichlet-theory",
+              "title": "Laplace and Poisson Equations: Dirichlet Problems, Green Functions, and Perron Method",
+              "summary": "Laplace equation solutions are harmonic with mean value and maximum properties, Poisson equations invert Laplacians through Newtonian potentials, Dirichlet problems are solved..."
+            },
+            {
+              "id": "l05-separation-variables-eigenfunction",
+              "title": "Separation of Variables: Eigenfunction Expansions for Bounded Domain Problems",
+              "summary": "Separation of variables seeks product solutions reducing PDEs to eigenvalue problems on factors, Sturm-Liouville eigenfunctions expand boundary data into series, Fourier..."
+            },
+            {
+              "id": "l06-fourier-transform-pde-methods",
+              "title": "Fourier Transform Methods for PDEs: Symbols, Dispersive Estimates, and Pseudodifferential Calculus",
+              "summary": "Fourier transform methods diagonalize constant-coefficient PDEs into multiplier algebraic problems, dispersion relations from symbols determine propagation and decay rates,..."
+            },
+            {
+              "id": "l07-energy-methods-weak-solutions",
+              "title": "Energy Methods and Weak Solutions: Sobolev Spaces, Lax-Milgram, and Galerkin Approximation",
+              "summary": "Weak formulations test PDEs against functions through integration by parts transferring derivatives, Sobolev spaces house weak derivatives with embedding theorems, Lax-Milgram..."
+            },
+            {
+              "id": "l08-nonlinear-pde-burgers-shocks",
+              "title": "Nonlinear PDEs: Burgers Equation, Shocks, Entropy Conditions, and Conservation Laws",
+              "summary": "Nonlinear first-order equations develop gradient blow-up into shocks where classical solutions cease, conservation laws select admissible weak solutions through entropy..."
+            }
+          ]
+        },
+        {
+          "id": "m14-differential-geometry-deepening",
+          "title": "Differential Geometry Deepening",
+          "summary": "Upper-division differential geometry at full depth: smooth manifolds with tangent spaces and vector fields, smooth maps with immersions submersions Sard theorem and transversality, Riemannian metrics with Levi-Civita connection and geodesics, curvature theory with sectional Ricci scalar and Gauss-Bonnet, Lie groups and homogeneous spaces with Haar measure, fiber bundles with connections curvature and characteristic classes, symplectic geometry with Hamiltonian flows and moment maps, and minimal surfaces with the Plateau problem and stability.",
+          "lessons": [
+            {
+              "id": "l01-manifolds-charts-tangent-spaces",
+              "title": "Smooth Manifolds: Atlases, Tangent Spaces, and Vector Fields",
+              "summary": "Smooth manifolds are spaces locally Euclidean glued through transition-compatible charts, tangent spaces linearize directions through derivations on germs, vector fields are..."
+            },
+            {
+              "id": "l02-smooth-maps-embeddings-sard",
+              "title": "Smooth Maps: Immersions, Submersions, Sard Theorem, and Transversality",
+              "summary": "Smooth maps between manifolds have differentials linearizing behavior, immersions inject tangents locally, submersions have surjective differentials with level set..."
+            },
+            {
+              "id": "l03-riemannian-metrics-geodesics",
+              "title": "Riemannian Geometry: Metrics, Levi-Civita Connection, and Geodesic Flow",
+              "summary": "Riemannian metrics assign inner products to tangent spaces varying smoothly, Levi-Civita connections give unique torsion-free metric-compatible covariant derivatives, geodesics..."
+            },
+            {
+              "id": "l04-curvature-gauss-bonnet",
+              "title": "Curvature: Sectional Ricci Scalar, Gauss-Bonnet, and Comparison Theorems",
+              "summary": "Curvature tensors measure failure of parallel transport around loops, sectional curvatures bound triangle defects and geodesic spreading, Ricci curvature traces sectional..."
+            },
+            {
+              "id": "l05-lie-groups-homogeneous-spaces",
+              "title": "Lie Groups and Homogeneous Spaces: Haar Measure, Symmetric Spaces, and Homogeneous Metrics",
+              "summary": "Lie groups are smooth groups with matrix group models in classical families, Lie algebras linearize group structure through tangent spaces at identity, exponential maps and..."
+            },
+            {
+              "id": "l06-fiber-bundles-connections-curvature",
+              "title": "Fiber Bundles and Connections: Curvature Forms, Gauge Theory, and Characteristic Classes",
+              "summary": "Fiber bundles generalize products with fibers glued through transition functions, principal bundles underlie associated vector bundles, connections define parallel transport..."
+            },
+            {
+              "id": "l07-symplectic-geometry-hamiltonian",
+              "title": "Symplectic Geometry: Hamiltonian Flows, Moment Maps, and Symplectic Reduction",
+              "summary": "Symplectic forms are closed nondegenerate two-forms pairing tangent directions, Hamiltonian vector fields generate flows preserving symplectic structures and energies, moment..."
+            },
+            {
+              "id": "l08-minimal-surfaces-plateau-problem",
+              "title": "Minimal Surfaces: Plateau Problem, Stability, and Bernstein Theorems",
+              "summary": "Minimal surfaces have vanishing mean curvature through area variation first forms, Plateau problem seeks least-area surfaces spanning boundary curves, stability is governed by..."
+            }
+          ]
+        },
+        {
+          "id": "m15-algebraic-topology-deepening",
+          "title": "Algebraic Topology Deepening",
+          "summary": "Upper-division algebraic topology at full depth: fundamental groups and covering spaces with deck transformations, singular homology with Mayer-Vietoris computations, homotopy groups and fibrations with long exact sequences, CW complexes with cell attachments and homotopy pushouts, cohomology with cup products and Poincare duality, orientability with fundamental classes intersection forms and cobordism, characteristic classes including Stiefel-Whitney Chern and Pontryagin classes, and Morse theory with handle decompositions.",
+          "lessons": [
+            {
+              "id": "l01-fundamental-group-covering-spaces",
+              "title": "Fundamental Group and Covering Spaces: Deck Transformations and Lifting Criteria",
+              "summary": "Fundamental groups classify loops up to homotopy through path concatenation, covering spaces unwrap holes through evenly covered neighborhoods, deck transformations permute..."
+            },
+            {
+              "id": "l02-singular-homology-chain-theory",
+              "title": "Singular Homology: Chains, Boundaries, and Mayer-Vietoris Computations",
+              "summary": "Singular homology assigns abelian groups to spaces through simplex chains with boundary operators squaring to zero, homology groups quotient cycles by boundaries,..."
+            },
+            {
+              "id": "l03-homotopy-groups-fibrations",
+              "title": "Homotopy Groups and Fibrations: Long Exact Sequences and Whitehead Theorems",
+              "summary": "Homotopy groups classify sphere maps into spaces through based homotopy classes with higher groups measuring Hopf invariants, long exact sequences of fibrations relate homotopy..."
+            },
+            {
+              "id": "l04-cw-complexes-cell-attachment",
+              "title": "CW Complexes: Cell Attachment, Skeletal Filtrations, and Homotopy Pushouts",
+              "summary": "CW complexes are built inductively attaching cells along boundary maps from spheres, skeletal filtrations support inductive arguments through cofiber sequences, cellular..."
+            },
+            {
+              "id": "l05-cohomology-cup-products",
+              "title": "Cohomology Theory: Cup Products, Poincare Duality, and Universal Coefficients",
+              "summary": "Singular cohomology groups are homology duals through homomorphisms into coefficient groups, cup products give graded rings measuring intersection structures, Poincare duality..."
+            },
+            {
+              "id": "l06-orientability-poincare-duality",
+              "title": "Orientability and Manifold Duality: Fundamental Classes, Intersection Forms, and Cobordism",
+              "summary": "Orientability of manifolds is detected through orientation local systems and twisted homology vanishing, fundamental classes represent whole-manifold cycles for closed oriented..."
+            },
+            {
+              "id": "l07-characteristic-classes-bundles",
+              "title": "Characteristic Classes: Stiefel-Whitney, Chern, and Pontryagin Classes",
+              "summary": "Characteristic classes are natural cohomology invariants of vector bundles vanishing on trivial bundles, Stiefel-Whitney classes over mod-two coefficients detect bundle..."
+            },
+            {
+              "id": "l08-morse-theory-critical-points",
+              "title": "Morse Theory: Critical Points, Handle decompositions, and Mountain Pass Geometry",
+              "summary": "Morse theory relates manifold topology to critical points of smooth functions through gradient flows, Morse inequalities bound Betti numbers by critical point counts, handle..."
+            }
+          ]
+        },
+        {
+          "id": "m16-measure-fourier-deepening",
+          "title": "Measure Theory and Fourier Analysis Deepening",
+          "summary": "Upper-division measure and Fourier analysis at full depth: measurable spaces and measure construction through Caratheodory extension, Lebesgue integration with Radon-Nikodym theorem and differentiation, product measures with Fubini-Tonelli theorems, Fourier transforms on Schwartz functions with inversion and Plancherel theory, convolution and approximate identities with summability methods, tempered distributions with weak derivatives and fundamental solutions, singular integrals with Calderon-Zygmund theory and Hardy spaces, and ergodic theory with Birkhoff averages and recurrence.",
+          "lessons": [
+            {
+              "id": "l01-measurable-spaces-measures-construction",
+              "title": "Measurable Spaces and Measure Construction: Sigma-Algebras, Caratheodory, and Extension Theorems",
+              "summary": "Sigma-algebras support measurable sets closed under countable operations, measures assign countably additive set functions, Caratheodory outer measure construction extends..."
+            },
+            {
+              "id": "l02-lebesgue-integration-radon-nikodym",
+              "title": "Lebesgue Integration: Radon-Nikodym Theorem, Absolute Continuity, and Differentiation",
+              "summary": "Lebesgue integration defines integrals for nonnegative measurable functions through simple approximations, L1 spaces complete integrable functions under norm convergence,..."
+            },
+            {
+              "id": "l03-product-measures-fubini-tonelli",
+              "title": "Product Measures: Fubini-Tonelli Theorems, Sections, and Sigma-Finite Hypotheses",
+              "summary": "Product measures on product sigma-algebras are built from factor measures through rectangle assignments, sections of measurable sets are measurable almost everywhere varying,..."
+            },
+            {
+              "id": "l04-fourier-transform-schwartz-plancherel",
+              "title": "Fourier Transform: Schwartz Functions, Inversion, and Plancherel Theory",
+              "summary": "Fourier transforms on Schwartz functions swap decay and smoothness through integration against exponentials, inversion formulas recover functions from transforms, Plancherel..."
+            },
+            {
+              "id": "l05-convolution-approximate-identities",
+              "title": "Convolution and Approximate Identities: Young Inequality and Summability Methods",
+              "summary": "Convolution of integrable functions produces continuous functions through translation integrals, Young inequalities bound L-p norms of convolutions, approximate identities..."
+            },
+            {
+              "id": "l06-tempered-distributions-fundamentals",
+              "title": "Tempered Distributions: Weak Derivatives, Fundamental Solutions, and Pseudodifferential Preview",
+              "summary": "Tempered distributions are continuous linear functionals on Schwartz space extending functions and derivatives distributionally, weak derivatives move differentiation onto test..."
+            },
+            {
+              "id": "l07-singular-integrals-calderon-zygmund",
+              "title": "Singular Integrals: Calderon-Zygmund Theory, Mihlin Multipliers, and Hardy Spaces",
+              "summary": "Singular integral operators with kernel cancellations act boundedly on L-p spaces through Calderon-Zygmund decompositions, Hilbert and Riesz transforms are canonical examples,..."
+            },
+            {
+              "id": "l08-ergodic-theory-recurrence-birkhoff",
+              "title": "Ergodic Theory: Birkhoff Averages, Recurrence, and Mixing Hierarchies",
+              "summary": "Ergodic theory studies long-time averages of dynamical systems through Birkhoff ergodic theorems equating time and space averages almost everywhere, Poincare recurrence forces..."
+            }
+          ]
         }
       ]
     }

@@ -388,6 +388,18 @@ docs/DEPTH_EXPANSION_PLAN.md.
   wave 3: quantum information/open systems, particle physics and
   cosmology, plasma/astrophysics advanced, optics/AMO advanced;
   then chemistry master's deepening.
+- Progress 2026-12-31 (later still): physics m92 wave 3 modules
+  m09-m12 (quantum information/open systems, particle physics and
+  cosmology, plasma/astrophysics advanced, optics/AMO advanced)
+  drafted at full length, topped up to contract prose counts,
+  registered, and narrated with Hadley -- 32 lessons, hear-back
+  pass first try on every lesson, zero hard failures, all in
+  ~/sm-audio under physics/m92-masters-deepening/. Physics m92
+  stands at 96 narrated lessons across 12 modules; level remains
+  planned. Accepted physics m92 survey topics are now covered at
+  depth; next physics waves deepen second passes (advanced QFT
+  topics, numerical relativity, materials frontiers) interleaved
+  with chemistry master's deepening wave 1.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

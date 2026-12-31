@@ -270,6 +270,17 @@ docs/DEPTH_EXPANSION_PLAN.md.
   new ODE and complex analysis modules plus number theory
   deepening; then entry-level deepening (m83), then other STEM
   subjects.
+- Progress 2026-12-31 (later): m82 wave 3 modules m09-m12 (ODE,
+  complex analysis, number theory, functional analysis deepening)
+  drafted at full length, topped up to contract prose counts,
+  registered, and narrated with Hadley — 32 lessons, 315-349s
+  each, hear-back pass first try on every lesson (4.6-12.7% words
+  off after retakes, zero hard failures), all in ~/sm-audio under
+  mathematics/m82-upper-division-deepening/. Mathematics m82 stands
+  at 96 narrated lessons across 12 modules; level remains planned.
+  Next m82 wave 4: PDE, differential geometry, algebraic
+  topology/manifolds, and measure/Fourier deepening; then
+  entry-level deepening (m83), then other STEM subjects.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

@@ -796,6 +796,203 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m92-masters-deepening",
+      "title": "Master's Deepening",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Biology at master's depth: survey topics expanded into full lesson sequences with mechanisms, derivations, and applications.",
+      "modules": [
+        {
+          "id": "m01-molecular-biology-deepening",
+          "title": "Molecular Biology Deepening",
+          "summary": "Graduate molecular biology at full depth: DNA replication replisome forks helicase unwinding leading lagging strand Okazaki fragments polymerase proofreading exonuclease mismatch repair MutS MutL recognition translesion bypass polymerases template switching fidelity one error per billion origin licensing ORC Cdc6 Cdt1 single firing controls telomere end replication telomerase extensions, transcription translation regulation transcription factor promoter enhancer recruitment polymerase initiation activator repressor logic chromatin looping CTCF insulators accessibility scales translational initiation scanning upstream reading frames microRNA repression attenuation leader peptide operon stalling eIF2 stress phosphorylation selective ATF4 integrated responses, protein folding quality control chaperone Hsp70 ATP cycles co-chaperone delivery chaperonin chambers ubiquitin E3 ligase tagging proteasome unfolding cleavages ER associated degradation stress responses IRE1 PERK ATF6 sensors amyloid prion aggregation diseases calnexin calreticulin glycoprotein cycles chaperone mediated autophagy KFERQ Hsc70 LAMP2A translocons, RNA processing splicing capping polymerase II transcripts spliceosome two transesterifications branch point lariat intron removals exon ligations alternative splicing RNA binding protein tissue programs microexon neuronal titin muscle isoforms ADAR adenosine inosine editing polyadenylation export quality control backsplicing circular RNA microRNA sponges, gene expression epigenetics DNA CpG methylation methyltransferase maintenance promoter repression demethylation reprogramming histone acetylation methylation reader writer eraser codes SWI SNF remodeling nucleosome positioning Polycomb repression inheritance daughter copying methyltransferase deacetylase inhibitor cancer therapies genomic imprinting parental allele silencing gamete marks growth disorders, CRISPR genome editing mechanisms guide RNA Cas9 PAM licensed cleavages double strand break repair end joining homology directed templates base editors cytosine adenine conversions nickase deaminase fusions prime editing pegRNA reverse transcription templated insertions deletions twin pegRNA efficiencies collateral Cas12 Cas13 diagnostics SHERLOCK pathogen detections off target high fidelity mitigations, ribosome structure function small subunit decoding large subunit peptide bond catalysis exit tunnels fidelity near cognate rejections kinetic proofreading GTP hydrolysis elongation translocation EF movement signal recognition particles cotranslational membrane insertions heterogeneous specialized ribosomes tissue stoichiometries profiling polysome loadings aminoglycoside macrolide antibiotic bindings decoding exit tunnels, and mRNA stability surveillance nonsense mediated decay premature stops exon junction complexes UPF1 pioneer rounds deadenylation CCR4 NOT decapping exonuclease digestions microRNA Argonaute slicing repression stress granule storages regeneration endonuclease Regnase stem loop cleavages ribosome collision no go decay AU rich element cytokine destabilizations signal induced stabilizations.",
+          "lessons": [
+            {
+              "id": "l01-dna-replication-repair-mechanisms",
+              "title": "DNA Replication and Repair Mechanisms",
+              "summary": "DNA replication copies genomes accurately while repair systems correct errors before they become mutations."
+            },
+            {
+              "id": "l02-transcription-translation-regulation",
+              "title": "Transcription and Translation Regulation",
+              "summary": "Gene expression regulation controls when and how much protein each gene produces in cells."
+            },
+            {
+              "id": "l03-protein-folding-quality-control",
+              "title": "Protein Folding and Quality Control",
+              "summary": "Protein folding quality control ensures newly synthesized chains reach correct three dimensional structures or are destroyed."
+            },
+            {
+              "id": "l04-rna-processing-splicing",
+              "title": "RNA Processing and Splicing Control",
+              "summary": "RNA processing converts primary transcripts into mature messenger RNAs through capping splicing and polyadenylation."
+            },
+            {
+              "id": "l05-gene-expression-epigenetics",
+              "title": "Gene Expression and Epigenetic Control",
+              "summary": "Epigenetic control maintains stable gene expression states through chromatin modifications inherited through cell divisions."
+            },
+            {
+              "id": "l06-crispr-genome-editing-mechanisms",
+              "title": "CRISPR Genome Editing Mechanisms",
+              "summary": "CRISPR systems use guide RNAs to direct nucleases to precise genomic targets for editing."
+            },
+            {
+              "id": "l07-ribosome-structure-function",
+              "title": "Ribosome Structure and Function",
+              "summary": "Ribosomes decode messenger RNA and catalyze peptide bond formation in every cell."
+            },
+            {
+              "id": "l08-mrna-stability-surveillance",
+              "title": "mRNA Stability and Surveillance",
+              "summary": "Messenger RNA stability surveillance systems destroy defective transcripts and regulate message lifetimes precisely."
+            }
+          ]
+        },
+        {
+          "id": "m02-cell-biology-deepening",
+          "title": "Cell Biology Deepening",
+          "summary": "Graduate cell biology at full depth: membrane trafficking secretory pathway COPII ER exit vesicles Golgi glycan processing sequential maturation SNARE v t pairing membrane fusions clathrin endocytosis adaptor cargo selection dynamin scissions endosome receptor sorting Rab GTPase compartment identities GEF GAP nucleotide cycles HOPS STX17 autophagosome lysosome fusions, cytoskeleton motor proteins actin polarized filament polymerization Arp2/3 branched nucleation myosin walking cargo microtubule tubulin dimer dynamic instability catastrophe rescue kinesin plus end processive stepping dynein minus end centrosome directed intermediate filament keratin neurofilament mechanical strengths intraflagellar transport trains kinesin 2 dynein 2 ciliary maintenance ciliopathy diseases cortical dynein spindle positioning oriented divisions, mitochondria energy transduction electron transport complexes I IV proton pumping NADH FADH2 oxygen terminal acceptors chemiosmotic proton motive force ATP synthase gamma rotation alpha beta catalysis circular maternal DNA inheritance encephalomyopathy diseases fusion fission DRP1 mitofusin OPA1 dynamics mitophagy quality removals ER mitochondria calcium contact site IP3 receptor dehydrogenase stimulations, endomembrane organelle biogenesis ER phospholipid synthesis membrane expansions COPII export balances Golgi cisternal maturation cis trans progression COPI retrograde enzyme recycling stack identities TFEB starvation lysosomal gene inductions autophagy co inductions peroxisome PTS import PEX translocation machinery P4 ATPase flippase phosphatidylserine leaflet asymmetries scramblase apoptosis randomizations seipin lipid droplet budding DGAT triacylglycerol synthesis, cell cycle checkpoints cyclin CDK D E B oscillators G1 S G2 M phase transitions ATR ATM DNA damage kinases Chk1 Chk2 effector CDK inhibitions spindle assembly checkpoint kinetochore Mad2 BubR1 APC Cdc20 anaphase permissions phosphatase Plk1 recovery signal silencing p53 p21 arrest PUMA apoptosis fate branchings, apoptosis cell death signaling intrinsic Bcl2 family BH3 Bax Bak pores cytochrome c apoptosome Apaf1 caspase 9 extrinsic Fas TNF death receptor adapter caspase 8 Bid mitochondrial amplifications executioner caspase 3 7 substrate hundreds cleavages DNA ladders phosphatidylserine blebbing phagocyte clearances Bcl2 anti apoptotic cancer evasions necroptosis RIPK3 MLKL necrosome pores inflammatory releases ferroptosis GPX4 glutathione lipid peroxidation protections, cell adhesion junctions tight claudin occludin paracellular seals blood brain barriers adherens cadherin homophilic catenin actin linkages tension strengthenenings desmosome desmoglein intermediate filament anchorings gap connexin channel ion metabolite passages cardiac synchronization calcium waves focal adhesion integrin matrix actin linkages FAK mechanotransduction stiffness stem fate sensings Par3 Par6 aPKC apical polarity Scribble basolateral tumor invasion defects, and autophagy lysosome systems phagophore nucleation ULK1 initiation PI3K phosphoinositide ATG LC3 lipidations engulfment closures selective p62 mitophagy ER phagy cargo receptors V ATPase acidifications pH 4.5 hydrolase digestions mTORC1 nutrient suppression integrations chaperone mediated KFERQ Hsc70 LAMP2A translocons age declines xenophagy galectin ubiquitin pathogen vacuole taggings Salmonella restrictions.",
+          "lessons": [
+            {
+              "id": "l01-membrane-trafficking-secretory-pathway",
+              "title": "Membrane Trafficking and the Secretory Pathway",
+              "summary": "Membrane trafficking moves proteins and lipids between organelles through vesicular transport accurately."
+            },
+            {
+              "id": "l02-cytoskeleton-motor-proteins",
+              "title": "Cytoskeleton and Motor Proteins",
+              "summary": "The cytoskeleton organizes cell shape movement and intracellular transport through dynamic filaments."
+            },
+            {
+              "id": "l03-mitochondria-energy-transduction",
+              "title": "Mitochondria and Energy Transduction",
+              "summary": "Mitochondria convert chemical energy into ATP through coupled oxidation and phosphorylation reactions."
+            },
+            {
+              "id": "l04-endomembrane-organelle-biogenesis",
+              "title": "Endomembrane Organelle Biogenesis",
+              "summary": "Endomembrane organelles form and renew themselves through membrane growth division and trafficking balance."
+            },
+            {
+              "id": "l05-cell-cycle-checkpoints-control",
+              "title": "Cell Cycle Checkpoints and Control",
+              "summary": "Cell cycle checkpoints ensure DNA replication and chromosome segregation happen accurately in order."
+            },
+            {
+              "id": "l06-apoptosis-cell-death-signaling",
+              "title": "Apoptosis and Cell Death Signaling",
+              "summary": "Apoptosis removes unwanted cells through controlled caspase protease cascades cleanly."
+            },
+            {
+              "id": "l07-cell-adhesion-junctions-signaling",
+              "title": "Cell Adhesion Junctions and Signaling",
+              "summary": "Cell junctions connect cells mechanically and coordinate signaling between neighbors precisely."
+            },
+            {
+              "id": "l08-autophagy-lysosome-systems",
+              "title": "Autophagy and Lysosome Systems",
+              "summary": "Autophagy delivers cytoplasmic contents to lysosomes for degradation and nutrient recycling during starvation."
+            }
+          ]
+        },
+        {
+          "id": "m03-genetics-genomics-deepening",
+          "title": "Genetics and Genomics Deepening",
+          "summary": "Graduate genetics genomics at full depth: genome organization chromatin nucleosome 147 base pair histone octamer wrappings linker compactions loop attachments active inactive compartments topologically associating domains CTCF cohesin loop extrusion boundaries enhancer rewiring misexpressions CENP A centromere identities telomerase repeat extensions chromosome territories nuclear pore lamina positionings Hi C contact ligation mappings, mutation variation mechanisms polymerase misincorporations oxidative 8 oxoguanine lesions cytosine deamination uracil mismatches transposon DNA cut paste retrotransposon RNA reverse transcription LINE Alu genome fractions microsatellite slippage expansions mismatch repair instability tumors mutational signatures carcinogen forensic attributions trio de novo germline quantifications paternal age effects EMS saturation mutagenesis forward screens, linkage mapping recombination meiotic crossover chiasmata exchanges homologs recombination frequency physical distance centimorgan map units lod score three significance thresholds multipoint simultaneous marker analyses quantitative trait locus intervals recombinant narrowing PRDM9 zinc finger hotspot specifications positional clonings pedigree intervals gene identifications crossover assurance homolog pairings repair template provisions, population genetics equilibria Hardy Weinberg p squared 2pq q squared null predictions random mating departures evolution signals drift finite sampling variances fixations zero one founder bottleneck shifts effective size reproductive variance heterozygosity losses conservation breedings selection coefficients beneficial fixations deleterious purifyings balancing sickle cell heterozygote malaria advantages migration gene flow homogenizations, genomics sequencing technologies Sanger dideoxy terminator electrophoretic peaks capillary validations next generation Illumina flow cell clustering synthesis cycles hundreds millions reads assemblies variant callings nanopore electrical nucleotide pore threadings PacBio circular consensus long read structural resolutions single cell transcriptome heterogeneity profilings alignment reference variant caller statistical modelings de novo long read telomere to telomere gap closures, genome wide association studies case control allele frequency scan five ten minus eight thresholds Manhattan chromosome peak displays linkage disequilibrium HapMap imputations fine mapping causal narrowings polygenic risk score percentile stratifications Mendelian randomization instrumental genotype causal inferences replication cohort winner curse corrections meta analyses power gains functional CRISPR enhancer colocalization eQTL prioritizations, synthetic biology design principles standardized DNA parts BioBrick promoter ribosome terminator modular assemblies orthogonal cross talk avoidances toggle switch mutual repression bistable memories repressilator autonomous oscillators periodic expressions metabolic pathway enzyme flux balancings dynamic toxic intermediate preventions kill switch auxotrophy containments synthetic amino acid dependencies layered defense cell free TX TL lysate prototypings paper based field diagnostics, and structural variation genome rearrangements copy number kilobase segmental duplications predisposed recombination errors non allelic homologous unequal crossing over deletions reciprocal duplications recurrent disorders inversion breakpoint orientations translocations nonhomologous exchanges balanced dosage enhancer hijacking oncogene activations chromothripsis shattering random reassembly crisis single events domain boundary CTCF deletion fusions ectopic misexpressions limb malformations BCR ABL fusion kinase imatinib targeted leukemia therapies.",
+          "lessons": [
+            {
+              "id": "l01-genome-organization-chromatin",
+              "title": "Genome Organization and Chromatin Architecture",
+              "summary": "Genome organization folds DNA into chromosomes through hierarchical chromatin packaging levels."
+            },
+            {
+              "id": "l02-mutation-variation-mechanisms",
+              "title": "Mutation and Variation Mechanisms",
+              "summary": "Mutation generates heritable DNA sequence variation that fuels evolution and disease."
+            },
+            {
+              "id": "l03-linkage-mapping-recombination",
+              "title": "Linkage Mapping and Recombination",
+              "summary": "Linkage mapping locates genes by measuring recombination frequencies between markers."
+            },
+            {
+              "id": "l04-population-genetics-equilibria",
+              "title": "Population Genetics Equilibria",
+              "summary": "Population genetics tracks allele frequency changes under selection drift mating and migration forces."
+            },
+            {
+              "id": "l05-genomics-sequencing-technologies",
+              "title": "Genomics and Sequencing Technologies",
+              "summary": "Sequencing technologies read genomes at scales from single molecules to populations."
+            },
+            {
+              "id": "l06-genome-wide-association-studies",
+              "title": "Genome Wide Association Studies",
+              "summary": "Genome wide association studies link common variants to disease risk across large cohorts."
+            },
+            {
+              "id": "l07-synthetic-biology-design",
+              "title": "Synthetic Biology Design Principles",
+              "summary": "Synthetic biology engineers cells with designed genetic circuits performing new functions."
+            },
+            {
+              "id": "l08-structural-variation-rearrangements",
+              "title": "Structural Variation and Genome Rearrangements",
+              "summary": "Structural variation rearranges large genome segments through deletions duplications inversions and translocations."
+            }
+          ]
+        },
+        {
+          "id": "m04-physiology-deepening",
+          "title": "Physiology Deepening",
+          "summary": "Graduate physiology at full depth: neuronal signaling synaptic transmission potassium leak resting potentials Goldman equations sodium voltage gated regenerative upstrokes potassium repolarizations refractory inactivations synaptic vesicle active zone dockings calcium synaptotagmin SNARE fusions ionotropic metabotropic receptor kinetics long term potentiation plasticities temporal spatial summations shunting vetoes myelin Schwann sheath saltatory Node Ranvier jumping demyelination multiple sclerosis slowings, muscle contraction calcium dynamics neuromuscular acetylcholine end plate potentials T tubule depolarization carryings ryanodine sarcoplasmic calcium releases troponin tropomyosin actin site exposures myosin power stroke ATP hydrolysis cycles sarcomere filament slidings calmodulin kinase smooth muscle phosphorylations cardiac plateau pacemaker sinoatrial autorhythmicities gap syncytium couplings fatigue phosphate acidification cross bridge impairments, cardiovascular hemodynamics cardiac output heart rate stroke volume products mean arterial pressure peripheral resistance multiplications venous return fillings Frank Starling output matchings arterial compliance Windkessel diastolic decays pulse wave stiffness velocities baroreceptor carotid sinus reflex heart rate vasomotor adjustments capillary Starling filtration reabsorptions lymphatic protein drainings skeletal muscle pump venous valves exercise hyperemias orthostatic pooling syncope compensations, renal osmoregulation acid base balance glomerular free filtrations proximal isosmotic reabsorptions loop countercurrent medullary gradient concentrations distal fine tunings ADH aquaporin collecting duct insertions aldosterone sodium potassium exchanges tubular hydrogen secretions bicarbonate regenerations ammonium acid excretions compensated respiratory chronic carbon dioxide retentions loop NKCC2 thiazide diuretic transporter inhibitions segment targets, respiratory gas exchange control alveolar ventilation carbon dioxide eliminations tidal minute dead space exclusions diffusion gradients ventilation perfusion matchings hemoglobin cooperative sigmoidal dissociations acid heat right shifts alkalosis fetal left shifts bicarbonate plasma chloride shift carbamino transport fractions medulla chemoreceptor cerebrospinal hydrogen sensings carotid oxygen peripheral altitude hypoxia ventilatory erythropoietin hematocrit acclimatizations obstructive apnea CPAP pneumatic splintings, endocrine hormone signaling peptide surface G protein receptors insulin tyrosine kinase enzyme linkages steroid membrane diffusion nuclear receptor bindings thyroid transcription epinephrine adrenergic amine signalings hypothalamic portal pituitary control hierarchies gonadotropin TSH ACTH amplifications cyclic AMP kinase A IP3 calcium second messenger cascades arrestin desensitization terminations negative feedback set points GnRH pulse frequency LH FSH decodings T4 T3 deiodinase peripheral conversions hypothyroidism metabolic slowings, immune system cellular defense innate Toll like pattern recognitions macrophage engulf cytokine inflammations neutrophil first arrivals complement opsonization lysis attacks dendritic antigen presentations lymph node MHC peptide displays T receptor specific recognitions clonal thousands fold expansions helper B antibody coordinations neutralization toxin tagging memory persistences secondary faster stronger vaccinations disease risk free protections NK missing self MHC stress ligand detections C3 convertase cascade membrane attack pore perforations deficiencies pyogenic infection predispositions, and digestive absorption nutrient uptake salivary amylase mouth starch beginnings gastric pepsin acid protein cleavages pancreatic duodenal enzymes bile salt fat emulsifications lipase efficiencies secretin cholecystokinin coordinations brush border surface completions sodium glucose coupled transporters amino acid uptakes chylomicron enterocyte lymphatic packagings portal liver deliveries microbiota fiber fermentations short chain fatty acids vitamin K B syntheses colon water electrolyte absorptions iron DMT1 ferroportin hepcidin homeostasis regulations fat soluble ADEK micelle dependences B12 pernicious anemia malabsorptions.",
+          "lessons": [
+            {
+              "id": "l01-neuronal-signaling-synaptic-transmission",
+              "title": "Neuronal Signaling and Synaptic Transmission",
+              "summary": "Neurons communicate through electrical action potentials and chemical synaptic transmission rapidly."
+            },
+            {
+              "id": "l02-muscle-contraction-calcium-dynamics",
+              "title": "Muscle Contraction and Calcium Dynamics",
+              "summary": "Muscle contraction converts calcium signals into mechanical work through filament sliding mechanisms."
+            },
+            {
+              "id": "l03-cardiovascular-hemodynamics-control",
+              "title": "Cardiovascular Hemodynamics and Control",
+              "summary": "Cardiovascular hemodynamics govern blood flow pressures and tissue perfusion through regulated circuits."
+            },
+            {
+              "id": "l04-renal-acid-base-balance",
+              "title": "Renal Osmoregulation and Acid Base Balance",
+              "summary": "Kidneys regulate water solutes and acid base balance to stabilize internal environments precisely."
+            },
+            {
+              "id": "l05-respiratory-gas-exchange-control",
+              "title": "Respiratory Gas Exchange and Control",
+              "summary": "Respiratory gas exchange moves oxygen and carbon dioxide between air blood and tissues efficiently."
+            },
+            {
+              "id": "l06-endocrine-hormone-signaling",
+              "title": "Endocrine Hormone Signaling Systems",
+              "summary": "Endocrine hormones coordinate metabolism growth and reproduction through blood borne chemical signals."
+            },
+            {
+              "id": "l07-immune-system-cellular-defense",
+              "title": "Immune System and Cellular Defense",
+              "summary": "The immune system defends bodies through innate barriers and adaptive lymphocyte responses coordinated."
+            },
+            {
+              "id": "l08-digestive-absorption-nutrient-uptake",
+              "title": "Digestive Absorption and Nutrient Uptake",
+              "summary": "Digestion breaks food polymers into absorbable nutrients transported into blood and lymph."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

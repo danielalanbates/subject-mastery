@@ -171,6 +171,20 @@ docs/DEPTH_EXPANSION_PLAN.md.
   remains planned. Next: remaining targeted passes toward the
   300-450 lesson target (further gap modules), then upper-division
   and entry-level deepening, then other STEM subjects.
+- Progress 2026-12-30 (later still): gap modules m37-m40 (number
+  theory advanced, differential geometry III, mathematical physics,
+  geometric measure theory) drafted at full length, topped up to
+  contract prose counts, registered, and narrated with Hadley — 32
+  lessons, 314-377s each, hear-back pass (6.5-23.7% words off after
+  retakes), all in ~/sm-audio. Seven ASR failures repaired by
+  segment rewrites (three number-theory formula paragraphs, soul
+  theorem bullet, MCF paragraph, De Giorgi paragraph, direct-methods
+  paragraph); provenance words updated. Mathematics m92 now stands
+  at 320 narrated lessons across 40 modules, inside the 300-450
+  target band; level remains planned pending remaining subjects and
+  levels. Next: further targeted passes toward the upper target,
+  then upper-division and entry-level deepening, then other STEM
+  subjects.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

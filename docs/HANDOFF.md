@@ -200,6 +200,18 @@ docs/DEPTH_EXPANSION_PLAN.md.
   levels. Next: further targeted passes toward the upper target,
   then upper-division and entry-level deepening, then other STEM
   subjects.
+- Progress 2026-12-30 (later still): fourth-pass modules m45-m48
+  (measure theory III, real analysis III, probability IV, statistics
+  IV) drafted at full length, topped up to contract prose counts,
+  registered, and narrated with Hadley — 32 lessons, 303-405s each,
+  hear-back pass (3.4-20.6% words off after retakes), all in
+  ~/sm-audio. One ASR failure repaired by segment rewrite (Clarkson
+  inequalities paragraph in m45 l03); provenance words updated.
+  Mathematics m92 now stands at 384 narrated lessons across 48
+  modules, inside the 300-450 target band; level remains planned
+  pending remaining subjects and levels. Next: further targeted
+  passes toward the upper target (450), then upper-division and
+  entry-level deepening, then other STEM subjects.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

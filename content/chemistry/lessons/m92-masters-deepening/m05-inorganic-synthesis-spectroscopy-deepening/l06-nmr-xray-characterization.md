@@ -1,0 +1,31 @@
+# NMR and X-ray Crystallography Characterization
+
+Structural characterization methods determine coordination geometries bond lengths crystal structures inorganic compounds precisely. This lesson develops paramagnetic NMR Evans method solution moments X-ray diffraction data collection refinement and powder diffraction phase identification. Students finish by selecting combining characterization methods structure determination problems.
+
+Paramagnetic NMR shifts contact pseudocontact mechanisms unpaired electron hyperfine interactions spectral broadening relaxation rate enhancements paramagnetic complexes spectra interpret line widths shifts quantify. Evans method solution magnetic moment NMR chemical shift referencing solvent inert standard susceptibility magnetic moment solution measurements determine paramagnetic electron counts solution. Diamagnetic NMR ligand proton carbon spectra coordination shifts symmetry equivalence counts solution structure fluxional behavior isomer ratios quantify.
+
+Single crystal X-ray diffraction structure solution phase problem heavy atom Patterson direct methods electron density maps atomic coordinates refine least squares refinement bond lengths angles precision crystallographic R factors agreement indicate refinement quality. Disorder solvent thermal motion anisotropic displacement parameters crystal packing hydrogen bond network interpretations disorder modeling occupancy refinement crystallographic cautions. Powder X-ray diffraction fingerprint phase identification mixtures polymorphs preferred orientation quantitative phase analysis Rietveld refinement lattice parameters phase fractions refine.
+
+Neutron diffraction hydrogen atom positions magnetic structure determinations neutron scattering hydrogen nuclei locations precise X ray weak hydrogen electron density complementary neutron hydrogen positions locate. Electron diffraction gas phase structures molecular beam geometry metal vapor complex structures gas electron diffraction bond lengths measure. EXAFS XANES X-ray absorption local coordination environment element specific distances coordination numbers oxidation state edge energy calibrations absorption spectroscopy local structure analyze.
+
+Students should select characterization methods structure problems inorganic samples examples. Students should determine solution moments Evans method measurements. Students should interpret crystallographic refinement quality indicators structures. Students should distinguish powder diffraction phase identification applications.
+
+Students should check shifts paramagnetic NMR mechanisms contact pseudocontact hyperfine electron unpaired interactions enhancements relaxation broadening spectral lines quantify widths shifts paramagnetic complexes interpret spectra. Students should verify Evans solution moments method referencing standard inert solvent shift chemical NMR susceptibility measurements moment magnetic solution counts electron paramagnetic determine. Students should confirm spectra diamagnetic NMR ligand carbon proton shifts coordination counting equivalence symmetry structures solution behavior fluxional ratios isomer quantify. Students should recheck solutions diffraction crystal single phase problem methods Patterson atom heavy direct density electron maps coordinates atomic refinement squares least lengths bond angles precision factors R crystallographic quality refinement agreement indicate. Students should examine disorders crystal modeling occupancy solvent motion thermal parameters displacement anisotropic networks bond hydrogen interpretations packing crystal cautions crystallographic disorder. Students should test identifications phase fingerprint diffraction powder mixtures polymorphs analysis phase quantitative orientation preferred parameters lattice refinement Rietveld fractions phase refine. Students should sanity-check absorptions X-ray EXAFS XANES environments coordination local element specific numbers coordination distances oxidation calibrations energy edge spectroscopy absorption analyses structure local XANES EXAFS.
+
+Students should recheck structures through diffraction method audits. Students should verify moments through Evans solution listings. Students should examine refinement through R factor quality listings. Students should sanity-check phases through powder fingerprint listings.
+
+Rietveld refinement powder patterns have quantitative phase analysis applications worth applying. Powder diffraction Rietveld refinement profile fitting lattice parameters phase fractions crystallite sizes powder pattern full profile refinements quantitative phase analyses mixtures determine. Pair distribution function analysis amorphous local structures total scattering PDF amorphous materials local coordination atomic pair distances PDF methods disordered structures reveal short range order. Twinning crystal specimens multiple orientation domains diffraction pattern overlaps twin law refinements twinned crystal structure solutions twin refinements require crystallographer interventions. Students should perform Rietveld quantitative phase analyses powder diffraction data in examples.
+
+Students should recheck refinement through profile audits. Students should verify PDF through local structure listings. Students should examine twins through domain listings. Students should test diffusions through powder listings. Students should confirm moments through Evans listings. Students should sanity-check absorptions through EXAFS listings.
+
+Students should recheck characterization through diffraction audits content. Students should verify Rietveld through phase listings. Students should examine PDF through amorphous listings. Students should sanity-check twins through refinement listings.
+
+For practice, students should choose methods sample structure problems carefully. They should interpret refinement indicators crystal reports. Finally, they should plan powder diffraction phase analyses.
+
+## Key ideas
+
+- Paramagnetic NMR shifts report electron counts.
+- Evans method measures solution magnetic moments.
+- X-ray refinement quality shows in R factors.
+- Powder diffraction identifies crystalline phases.
+- EXAFS gives element specific local structure.

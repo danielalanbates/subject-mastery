@@ -4114,6 +4114,194 @@
               "summary": "Poisson processes count events in disjoint intervals independently with Poisson increments, exponential interarrival distributions follow from memorylessness characterizations,..."
             }
           ]
+        },
+        {
+          "id": "m09-ordinary-differential-equations-deepening",
+          "title": "Ordinary Differential Equations Deepening",
+          "summary": "Upper-division ODE at full depth: Picard-Lindelof existence and uniqueness, constant-coefficient linear equations and resonance, linear systems and matrix exponentials, Lyapunov stability theory, phase plane analysis with limit cycles and index theory, Laplace transform methods, Sturm-Liouville boundary value theory, and Frobenius series solutions with special functions.",
+          "lessons": [
+            {
+              "id": "l01-picard-lindelof-existence-uniqueness",
+              "title": "Existence and Uniqueness: Picard-Lindelof and Continuous Dependence",
+              "summary": "Picard-Lindelof theory proves local existence and uniqueness for first-order systems through contraction mappings on function spaces, Peano existence uses compactness when..."
+            },
+            {
+              "id": "l02-linear-ode-constant-coefficients",
+              "title": "Linear Equations with Constant Coefficients: Characteristic Roots and Resonance",
+              "summary": "Constant-coefficient linear equations are solved by exponential trial functions whose exponents satisfy characteristic polynomials, distinct real roots give exponential modes,..."
+            },
+            {
+              "id": "l03-systems-matrix-exponential",
+              "title": "Linear Systems and Matrix Exponentials: Flows, Diagonalization, and Jordan Form",
+              "summary": "Linear systems x prime equals A x are solved by matrix exponentials of coefficient matrices, flows compose through exponential laws, diagonalizable matrices decouple into..."
+            },
+            {
+              "id": "l04-stability-lyapunov-functions",
+              "title": "Stability Theory: Lyapunov Functions, Linearization, and Basins of Attraction",
+              "summary": "Stability theory classifies long-time behavior of equilibria through Lyapunov functions decreasing along trajectories, linearization decides hyperbolic equilibria by eigenvalue..."
+            },
+            {
+              "id": "l05-phase-plane-nonlinear-systems",
+              "title": "Phase Plane Analysis: Nullclines, Limit Cycles, and Index Theory",
+              "summary": "Phase plane analysis portraits trajectories through nullclines and vector fields, Poincare-Bendixson theory constrains planar omega-limit sets to equilibria, periodic orbits,..."
+            },
+            {
+              "id": "l06-laplace-transform-methods",
+              "title": "Laplace Transform Methods: Convolution, Transfer Functions, and Inversion",
+              "summary": "Laplace transforms convert linear constant-coefficient equations into algebraic equations through derivative rules, convolution theorem handles forcing through impulse..."
+            },
+            {
+              "id": "l07-boundary-value-sturm-liouville",
+              "title": "Boundary Value Problems: Sturm-Liouville Theory and Eigenfunction Expansions",
+              "summary": "Sturm-Liouville theory solves two-point boundary value problems through self-adjoint operators with discrete spectra, eigenfunction expansions represent forcing response as..."
+            },
+            {
+              "id": "l08-series-solutions-frobenius-method",
+              "title": "Series Solutions: Frobenius Method, Singular Points, and Special Functions",
+              "summary": "Frobenius methods solve linear equations near singular points through power series with indicial exponents, regular singular points guarantee convergent Frobenius series,..."
+            }
+          ]
+        },
+        {
+          "id": "m10-complex-analysis-deepening",
+          "title": "Complex Analysis Deepening",
+          "summary": "Upper-division complex analysis at full depth: holomorphic functions and Cauchy-Riemann equations, Cauchy integral theorem and formula, Taylor and Laurent expansions with singularity classification, residue calculus and contour integration, conformal mappings and the Riemann sphere, analytic continuation and reflection principles, harmonic functions and maximum principles, and entire function rigidity through Liouville and Picard theorems.",
+          "lessons": [
+            {
+              "id": "l01-holomorphic-cauchy-riemann",
+              "title": "Holomorphic Functions: Cauchy-Riemann Equations and Complex Differentiability",
+              "summary": "Holomorphic functions are complex differentiable with derivative limits independent of approach, Cauchy-Riemann equations split real and imaginary parts into coupled harmonic..."
+            },
+            {
+              "id": "l02-cauchy-integral-theorem-formula",
+              "title": "Cauchy Integral Theorem and Formula: Contour Integrals and Derivative Values",
+              "summary": "Cauchy integral theorem says contour integrals of holomorphic functions over closed paths in simply connected domains vanish, Cauchy integral formula recovers function values..."
+            },
+            {
+              "id": "l03-taylor-laurent-expansions",
+              "title": "Taylor and Laurent Expansions: Singularities, Principal Parts, and Convergence Rings",
+              "summary": "Taylor expansions represent holomorphic functions by power series around centers inside domains, Laurent expansions add principal parts with negative powers in annuli around..."
+            },
+            {
+              "id": "l04-residues-contour-integration",
+              "title": "Residue Calculus: Contour Integration, Real Integrals, and Argument Principle",
+              "summary": "Residue calculus evaluates contour integrals as sums of residues at enclosed singularities, rational and exponential-trigonometric real integrals reduce to contour sums through..."
+            },
+            {
+              "id": "l05-conformal-mappings-riemann-sphere",
+              "title": "Conformal Mappings: Mobius Transformations, Riemann Sphere, and Domain Models",
+              "summary": "Conformal maps preserve angles and oriented infinitesimal shapes through nonzero complex derivatives, Mobius transformations act as automorphisms of the Riemann sphere..."
+            },
+            {
+              "id": "l06-analytic-continuation-reflection",
+              "title": "Analytic Continuation: Identity Theorem, Monodromy, and Reflection Principles",
+              "summary": "Analytic continuation extends local power series along paths through overlapping disks, identity theorem says holomorphic functions agreeing on limit-point sets coincide on..."
+            },
+            {
+              "id": "l07-harmonic-functions-maximum-principle",
+              "title": "Harmonic Functions: Laplace Equation, Mean Value Property, and Maximum Principles",
+              "summary": "Harmonic functions solve Laplace equation with vanishing Laplacians through real parts of holomorphic functions locally, mean value properties average over balls and spheres,..."
+            },
+            {
+              "id": "l08-entire-functions-liouville-picard",
+              "title": "Entire Functions: Liouville, Picard Theorems, and Casorati-Weierstrass Behavior",
+              "summary": "Entire functions are holomorphic on the whole plane with Taylor series of infinite radius, Liouville theorem forces bounded entire functions to be constant through Cauchy..."
+            }
+          ]
+        },
+        {
+          "id": "m11-number-theory-deepening",
+          "title": "Number Theory Deepening",
+          "summary": "Upper-division number theory at full depth: primes and unique factorization, congruences and the Chinese remainder theorem with Euler theorem, quadratic reciprocity and Gauss sums with cyclotomic fields, continued fractions and Diophantine approximation with Pell equations, the Riemann zeta function and prime number theorem, algebraic number fields with ideals and class groups, elliptic curves and the Mordell-Weil theorem, and RSA plus elliptic curve cryptography.",
+          "lessons": [
+            {
+              "id": "l01-primes-fundamental-theorem-arithmetic",
+              "title": "Primes and Unique Factorization: Fundamental Theorem of Arithmetic and Euclid Proofs",
+              "summary": "Fundamental theorem of arithmetic says every integer above one factors uniquely into primes up to order, Euclid arguments prove infinitely many primes through constructed..."
+            },
+            {
+              "id": "l02-congruences-chinese-remainder-euler",
+              "title": "Congruences and the Chinese Remainder Theorem: Euler Theorem and Discrete Logarithms",
+              "summary": "Congruence arithmetic reduces integers modulo m with well-defined operations, Chinese remainder theorem identifies solution sets for coprime moduli with product moduli, Euler..."
+            },
+            {
+              "id": "l03-quadratic-reciprocity-gauss-sums",
+              "title": "Quadratic Reciprocity: Legendre Symbols, Gauss Sums, and Cyclotomic Fields",
+              "summary": "Quadratic reciprocity laws relate Legendre symbols for distinct odd primes through sign corrections, Gauss sums evaluate character sums over finite fields into square roots of..."
+            },
+            {
+              "id": "l04-continued-fractions-diophantine-approx",
+              "title": "Continued Fractions and Diophantine Approximation: Convergents, Hurwitz Theorem, and Pell Equation",
+              "summary": "Continued fractions expand reals through recursively inverted remainders, convergents give best rational approximations with error bounds, Hurwitz theorem guarantees infinitely..."
+            },
+            {
+              "id": "l05-zeta-function-prime-number-theorem",
+              "title": "Riemann Zeta Function: Euler Product, Functional Equation, and Prime Number Theorem",
+              "summary": "Riemann zeta function sums inverse powers analytic continued beyond convergence half-planes, Euler products factor zeta values over primes connecting series to primes,..."
+            },
+            {
+              "id": "l06-algebraic-number-fields-class-group",
+              "title": "Algebraic Number Fields: Rings of Integers, Ideals, and Class Groups",
+              "summary": "Algebraic number fields extend rationals by algebraic integers with rings of integers as maximal orders, ideal factorization into prime ideals restores unique factorization..."
+            },
+            {
+              "id": "l07-elliptic-curves-mordell-weil",
+              "title": "Elliptic Curves: Group Law, Mordell-Weil Theorem, and Rank Computations",
+              "summary": "Elliptic curves are smooth cubic curves with rational points forming abelian groups through chord-tangent laws, Mordell-Weil theorem says rational points are finitely..."
+            },
+            {
+              "id": "l08-rsa-elliptic-curve-cryptography",
+              "title": "Cryptography: RSA, Diffie-Hellman, and Elliptic Curve Systems",
+              "summary": "RSA encryption relies on factorization hardness of semiprime moduli with trapdoor exponentiation, Diffie-Hellman key exchange exploits discrete logarithm difficulty in finite..."
+            }
+          ]
+        },
+        {
+          "id": "m12-functional-analysis-deepening",
+          "title": "Functional Analysis Deepening",
+          "summary": "Upper-division functional analysis at full depth: Banach spaces and contraction fixed points, bounded linear operators and adjoints with compact operators, Hahn-Banach extension and separation theorems, uniform boundedness and open mapping principles, Hilbert spaces with orthogonal projections and Riesz representation, spectral theory and functional calculus, weak topologies with Alaoglu theorem and reflexivity, and C0-semigroups with Hille-Yosida generation.",
+          "lessons": [
+            {
+              "id": "l01-banach-spaces-contraction-mappings",
+              "title": "Banach Spaces: Completeness, Contractions, and Fixed Point Theorems",
+              "summary": "Banach spaces are complete normed vector spaces where Cauchy sequences converge, contraction mappings on complete metric spaces have unique fixed points reached by iteration,..."
+            },
+            {
+              "id": "l02-bounded-operators-adjoints",
+              "title": "Bounded Linear Operators: Operator Norms, Adjoints, and Transposes",
+              "summary": "Bounded linear operators between Banach spaces have operator norms measuring worst-case amplification, adjoints transpose operators to dual spaces preserving spectra, compact..."
+            },
+            {
+              "id": "l03-hahn-banach-separation-theorems",
+              "title": "Hahn-Banach Theorems: Extension, Separation, and Duality Consequences",
+              "summary": "Hahn-Banach extension theorem extends dominated linear functionals to whole spaces preserving bounds, geometric separation separates convex sets from points through continuous..."
+            },
+            {
+              "id": "l04-uniform-boundedness-open-mapping",
+              "title": "Uniform Boundedness and Open Mapping: Baire Category Consequences for Operators",
+              "summary": "Uniform boundedness principle says pointwise bounded operator families are norm bounded through Baire category arguments, open mapping theorem says surjective bounded operators..."
+            },
+            {
+              "id": "l05-hilbert-space-projections-riesz",
+              "title": "Hilbert Spaces: Inner Products, Orthogonal Projections, and Riesz Representation",
+              "summary": "Hilbert spaces are complete inner product spaces where projections onto closed subspaces decompose vectors orthogonally, Riesz representation identifies duals with spaces..."
+            },
+            {
+              "id": "l06-spectral-theory-compact-operators",
+              "title": "Spectral Theory: Compact Operators, Self-Adjoint Diagonalization, and Functional Calculus",
+              "summary": "Spectral theory decomposes compact self-adjoint operators into eigenvalue sequences with orthonormal eigenbases, Riesz functional calculus separates spectral subsets through..."
+            },
+            {
+              "id": "l07-weak-topologies-duality",
+              "title": "Weak Topologies: Weak and Weak-Star Convergence, Reflexivity, and Alaoglu Theorem",
+              "summary": "Weak topologies coarsen norm topologies through dual functionals, weak convergence tests against all functionals, weak-star convergence tests dual sequences against points,..."
+            },
+            {
+              "id": "l08-semigroups-evolution-equations",
+              "title": "Semigroups and Evolution Equations: Hille-Yosida Generation and Mild Solutions",
+              "summary": "C0-semigroups generate strongly continuous evolution families through generator resolvents, Hille-Yosida theorem characterizes generators by resolvent power bounds, mild..."
+            }
+          ]
         }
       ]
     }

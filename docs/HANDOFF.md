@@ -376,6 +376,18 @@ docs/DEPTH_EXPANSION_PLAN.md.
   nonlinear dynamics/chaos, quantum information, particle physics
   and cosmology; then chemistry, biology, computer science,
   statistics, economics at master's level.
+- Progress 2026-12-31 (later still): physics m92 wave 2 modules
+  m05-m08 (quantum field theory, general relativity, condensed
+  matter advanced, nonlinear dynamics/chaos) drafted at full
+  length, topped up to contract prose counts, registered, and
+  narrated with Hadley -- 32 lessons, hear-back pass on all but one
+  (m07 l01 crystal structure segment 2 needed a plain-prose rewrite,
+  then passed; zero remaining failures), all in ~/sm-audio under
+  physics/m92-masters-deepening/. Physics m92 stands at 64 narrated
+  lessons across 8 modules; level remains planned. Next physics
+  wave 3: quantum information/open systems, particle physics and
+  cosmology, plasma/astrophysics advanced, optics/AMO advanced;
+  then chemistry master's deepening.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

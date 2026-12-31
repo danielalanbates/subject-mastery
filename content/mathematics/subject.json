@@ -3118,6 +3118,194 @@
               "summary": "Coupled oscillator networks synchronize phases under coupling: Kuramoto mean-field models exhibit order-parameter transitions by coupling/disorder, Winfree phase models,..."
             }
           ]
+        },
+        {
+          "id": "m45-measure-theory-iii",
+          "title": "Measure Theory III",
+          "summary": "Third-pass measure theory: weak convergence of measures, metric measure spaces, Lp duality and reflexivity, vector measures and Bochner integration, martingale convergence structure, Choquet theory and extreme points, nonmeasurable sets and the axiom of choice, and Gaussian measures on Banach spaces.",
+          "lessons": [
+            {
+              "id": "l01-weak-convergence-of-measures",
+              "title": "Weak Convergence of Measures: Prokhorov and Skorokhod Representation",
+              "summary": "Weak convergence compares probability measures by integrals against bounded continuous functions: Prokhorov's theorem characterizes relatively compact families by tightness,..."
+            },
+            {
+              "id": "l02-metric-measure-spaces",
+              "title": "Metric Measure Spaces: Doubling, Poincare Inequalities, and Differentiation",
+              "summary": "Metric measure spaces generalize Euclidean measure theory to doubling measures on metric spaces: doubling conditions force polynomial growth bounds, Poincaré inequalities..."
+            },
+            {
+              "id": "l03-lp-duality-and-reflexivity",
+              "title": "Lp Duality, Uniform Convexity, and Weak Compactness in Banach Spaces",
+              "summary": "$L^p$ geometry determines duality and compactness: Clarkson inequalities give uniform convexity for $1 < p < \\infty$, Radon-Nikodym properties characterize representability of..."
+            },
+            {
+              "id": "l04-vector-measures-bochner",
+              "title": "Vector Measures and Bochner Integration",
+              "summary": "Vector-valued integration extends measure theory to Banach-valued functions: Bochner integrals require strong measurability (a.e. limits of simple functions), Pettis integrals..."
+            },
+            {
+              "id": "l05-martingale-convergence-structure",
+              "title": "Martingale Convergence and Doob Decomposition Theory",
+              "summary": "Measure-theoretic martingale theory structures adapted processes: Doob decomposition splits submartingales into martingale plus predictable compensator, upcrossing inequalities..."
+            },
+            {
+              "id": "l06-choquet-theory-extreme-points",
+              "title": "Choquet Theory: Extreme Points and Integral Representations",
+              "summary": "Choquet theory represents points of convex sets as barycentric integrals over extreme boundary: Krein-Milman generates closed convex hulls by extreme points, Choquet integral..."
+            },
+            {
+              "id": "l07-nonmeasurable-sets-axiom-choice",
+              "title": "Nonmeasurable Sets and Axiom of Choice Phenomena",
+              "summary": "Nonmeasurable sets expose foundations of measure: Vitali sets in $\\mathbb{R}$ fail Lebesgue measurability using AC, Bernstein sets meet every perfect set without containing..."
+            },
+            {
+              "id": "l08-gaussian-measures-banach",
+              "title": "Gaussian Measures on Banach Spaces and Abstract Wiener Spaces",
+              "summary": "Gaussian measures on infinite-dimensional spaces concentrate on Cameron-Martin spaces: abstract Wiener spaces $(B, H, \\mu)$ pair Banach ambient with Hilbert Cameron-Martin..."
+            }
+          ]
+        },
+        {
+          "id": "m46-real-analysis-iii",
+          "title": "Real Analysis III",
+          "summary": "Third-pass real analysis: Baire category applications, quantitative approximation theory, almost everywhere Fourier convergence and Carleson, absolute continuity and the Lusin property, Henstock-Kurzweil gauge integrals, convex functions and Alexandrov differentiability, Sobolev space foundations, and potential theory with harmonic measure and the Wiener criterion.",
+          "lessons": [
+            {
+              "id": "l01-baire-category-applications",
+              "title": "Baire Category Applications: Generic Regularity and Uniform Boundedness",
+              "summary": "Baire category says complete metric spaces are residual unions of dense opens: generic continuous functions are nowhere differentiable, Banach-Steinhaus uniform boundedness..."
+            },
+            {
+              "id": "l02-quantitative-approximation-theory",
+              "title": "Quantitative Approximation Theory: Jackson and Bernstein Inequalities",
+              "summary": "Approximation theory quantifies convergence rates: Jackson theorems bound best approximation by smoothness moduli, Bernstein inequalities control polynomial derivatives by..."
+            },
+            {
+              "id": "l03-fourier-ae-convergence-carleson",
+              "title": "Fourier Series Almost-Everywhere Convergence: Carleson-Hunt Theory",
+              "summary": "Almost-everywhere convergence of Fourier series for $L^p$ functions was Kolmogorov's negative $L^1$ result, Hunt's $L^p$ ($p > 1$) positive theorem, and Carleson's $L^2$ deep..."
+            },
+            {
+              "id": "l04-absolute-continuity-lusin",
+              "title": "Absolute Continuity and the Lusin (N) Property",
+              "summary": "Absolute continuity $\\int_E |f'| = |f(E)|$ for intervals characterizes absolutely continuous functions (fundamental theorem), the Lusin (N) property (null sets map to null..."
+            },
+            {
+              "id": "l05-henstock-kurzweil-integral",
+              "title": "Henstock-Kurzweil Integral: Gauge Integrals and ACG Functions",
+              "summary": "The Henstock-Kurzweil (gauge) integral integrates all derivatives of everywhere-differentiable functions: tagged partitions with gauge $\\delta(x)$ fine enough recover..."
+            },
+            {
+              "id": "l06-convex-functions-alexandrov",
+              "title": "Convex Functions: Alexandrov Differentiability and Subgradients",
+              "summary": "Convex functions on $\\mathbb{R}^n$ are locally Lipschitz, twice differentiable a.e. (Alexandrov theorem) with Hessian measures, subgradients form monotone graph operators..."
+            },
+            {
+              "id": "l07-sobolev-spaces-foundations",
+              "title": "Sobolev Spaces Foundations: Embeddings and ACL Characterization",
+              "summary": "Sobolev spaces $W^{1,p}$/$H^s$ measure weak differentiability: absolutely continuous on lines (ACL) characterization, Rellich compactness and Sobolev embedding sharp exponents,..."
+            },
+            {
+              "id": "l08-potential-theory-harmonic-measure",
+              "title": "Potential Theory: Harmonic Measure, Wiener Criterion, and Boundary Behavior",
+              "summary": "Potential theory studies harmonic functions beyond PDE minima: harmonic measure represents solutions by boundary integrals, Wiener's criterion tests boundary regularity by..."
+            }
+          ]
+        },
+        {
+          "id": "m47-probability-iv",
+          "title": "Probability IV",
+          "summary": "Fourth-pass probability: stochastic PDE foundations, empirical processes and Donsker classes, Stein's method for normal approximation, Gibbs measures and mixing, Hawkes self-exciting processes, stochastic thermodynamics and fluctuation theorems, diffusions on manifolds, and stochastic filtering with the Zakai equation.",
+          "lessons": [
+            {
+              "id": "l01-stochastic-pde-foundations",
+              "title": "Stochastic PDE Foundations: Mild Solutions and Space-Time White Noise",
+              "summary": "Stochastic partial differential equations put random forcing inside evolution equations, and their foundations begin with a regularity shock: space-time white noise is so rough..."
+            },
+            {
+              "id": "l02-empirical-processes-donsker",
+              "title": "Empirical Processes: Donsker Classes and Uniform Central Limit Theorems",
+              "summary": "Empirical process theory lifts the central limit theorem from single statistics to whole function classes at once: the empirical process indexed by a class of functions..."
+            },
+            {
+              "id": "l03-steins-method-normal-approximation",
+              "title": "Stein's Method: Exchangeable Pairs and Normal Approximation Bounds",
+              "summary": "Stein's method turns normal approximation into a differential equation: for a random variable W with mean zero and variance one, the distance between its law and the standard..."
+            },
+            {
+              "id": "l04-gibbs-measures-mixing",
+              "title": "Gibbs Measures and Mixing: Dobrushin Uniqueness and Cluster Expansions",
+              "summary": "Gibbs measures describe equilibrium configurations of interacting particle systems through local conditional probabilities given by energy differences, and mixing theory asks..."
+            },
+            {
+              "id": "l05-hawkes-processes-self-exciting",
+              "title": "Hawkes Processes: Self-Exciting Point Processes and Branching Structure",
+              "summary": "Hawkes processes are self-exciting point processes where each event raises the future event rate through a triggering kernel, producing clustered event streams in seismology,..."
+            },
+            {
+              "id": "l06-stochastic-thermodynamics-fluctuation",
+              "title": "Stochastic Thermodynamics: Fluctuation Theorems and Entropy Production",
+              "summary": "Stochastic thermodynamics tracks entropy itself as a fluctuating trajectory-level quantity for small driven systems, and the fluctuation theorems state exact symmetry relations..."
+            },
+            {
+              "id": "l07-diffusions-on-manifolds",
+              "title": "Diffusions on Manifolds: Intrinsic Brownian Motion and Curvature",
+              "summary": "Brownian motion on a Riemannian manifold is defined intrinsically by the Laplace-Beltrami generator, avoiding coordinate artifacts, and its convergence rates are governed by..."
+            },
+            {
+              "id": "l08-stochastic-filtering-zakai",
+              "title": "Stochastic Filtering: Kushner-Stratonovich and Zakai Equations",
+              "summary": "Nonlinear filtering estimates the hidden state of a diffusion from noisy observations, and the conditional distribution evolves by the Kushner-Stratonovich equation,..."
+            }
+          ]
+        },
+        {
+          "id": "m48-statistics-iv",
+          "title": "Statistics IV",
+          "summary": "Fourth-pass statistics: local asymptotic normality and Hajek-Le Cam minimax theory, semiparametric efficiency and adaptation, high-dimensional debiased and post-selection inference, functional data analysis, spatial statistics with Gaussian processes and SPDE methods, sequential analysis and change points, missing data identification and sensitivity, and kernel methods with RKHS learning theory.",
+          "lessons": [
+            {
+              "id": "l01-lan-hajek-lecam-minimax",
+              "title": "Local Asymptotic Normality and Hajek-Le Cam Minimax Theory",
+              "summary": "Local asymptotic normality says that smooth parametric models look like Gaussian shift experiments under microscopic parameter perturbations, and the Hajek-Le Cam convolution..."
+            },
+            {
+              "id": "l02-semiparametric-efficiency-adaptation",
+              "title": "Semiparametric Efficiency: Profile Likelihood and Adaptive Estimation",
+              "summary": "Semiparametric models split parameters into a finite-dimensional interest parameter and an infinite-dimensional nuisance component, and efficiency theory identifies the best..."
+            },
+            {
+              "id": "l03-high-dimensional-debiased-inference",
+              "title": "High-Dimensional Inference: Debiased Estimation and Post-Selection",
+              "summary": "When dimension grows with or beyond sample size, regularized estimators like the lasso are biased by shrinkage and lack usable limit distributions directly."
+            },
+            {
+              "id": "l04-functional-data-analysis",
+              "title": "Functional Data Analysis: Principled Inference for Random Curves",
+              "summary": "Functional data analysis treats each observation as a whole curve and builds Karhunen-Loeve expansions in Hilbert spaces of functions: functional principal components..."
+            },
+            {
+              "id": "l05-spatial-statistics-gaussian-processes",
+              "title": "Spatial Statistics: Gaussian Processes, SPDE Methods, and Point Processes",
+              "summary": "Spatial statistics models data indexed by locations with correlation decaying in distance: Gaussian processes with Matern covariance provide the smooth field theory, the..."
+            },
+            {
+              "id": "l06-sequential-changepoint-analysis",
+              "title": "Sequential Analysis and Change Points: CUSUM, Shiryaev-Roberts, and Multiscale Detection",
+              "summary": "Sequential analysis designs procedures that decide as data arrive, and change-point methodology detects shifts in mean, variance, or distribution with retrospective..."
+            },
+            {
+              "id": "l07-missing-data-identification-sensitivity",
+              "title": "Missing Data: Identification, Sensitivity, and Double Robustness",
+              "summary": "Missing data mechanisms determine what is identifiable: missing completely at random permits complete-case analysis, missing at random given observed covariates permits..."
+            },
+            {
+              "id": "l08-kernel-methods-rkhs-learning",
+              "title": "Kernel Methods and RKHS Learning: Minimax Rates and Mean Embeddings",
+              "summary": "Kernel methods perform linear modeling in reproducing kernel Hilbert spaces induced by positive definite kernels, and learning theory asks how fast kernel ridge regression..."
+            }
+          ]
         }
       ]
     }

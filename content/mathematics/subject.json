@@ -2554,6 +2554,194 @@
               "summary": "Dimension four topology splits categories: Freedman classifies simply connected topological 4-manifolds by intersection forms and Kirby-Siebenmann, Donaldson gauge theory..."
             }
           ]
+        },
+        {
+          "id": "m33-numerical-analysis-iii",
+          "title": "Numerical Analysis III",
+          "summary": "Third-pass numerical analysis: boundary integral equations and fast multipole methods, uncertainty quantification numerics, numerical inverse problems, data assimilation, geometric integration, verified numerics, wave propagation, and multilevel methods.",
+          "lessons": [
+            {
+              "id": "l01-boundary-integral-equations-and-fmm",
+              "title": "Boundary Integral Equations and the Fast Multipole Method",
+              "summary": "Boundary integral formulations convert elliptic boundary value problems into integral equations on the boundary alone: layer potentials represent solutions, jump relations..."
+            },
+            {
+              "id": "l02-uncertainty-quantification-numerics",
+              "title": "Uncertainty Quantification Numerics: Collocation, Sparse Grids, and Multilevel Monte Carlo",
+              "summary": "Computational models with uncertain inputs (random coefficients, uncertain geometry, noisy data) need numerical uncertainty quantification: generalized polynomial chaos expands..."
+            },
+            {
+              "id": "l03-inverse-problems-numerics",
+              "title": "Numerical Inverse Problems: Regularization Discretization and Bayesian Inversion",
+              "summary": "Inverse problems reconstruct unknown inputs from indirect noisy observations: Tikhonov regularization trades fit against stability, discrete and continuous regularization must..."
+            },
+            {
+              "id": "l04-data-assimilation-numerics",
+              "title": "Data Assimilation Numerics: Variational Analysis and Ensemble Kalman Methods",
+              "summary": "Data assimilation merges forecasts with observations: 3D-Var solves a static quadratic problem at each analysis time, 4D-Var fits initial conditions over a window to the whole..."
+            },
+            {
+              "id": "l05-geometric-integration",
+              "title": "Geometric Integration: Symplectic and Variational Integrators",
+              "summary": "Structure-preserving integration discretizes flows so that the numerical map inherits the geometry of the continuous system: symplectic methods preserve phase-space volume and..."
+            },
+            {
+              "id": "l06-verified-numerics-and-interval-methods",
+              "title": "Verified Numerics: Interval Arithmetic, Taylor Models, and Rigorous Enclosures",
+              "summary": "Verified computing replaces floating-point approximations by mathematical enclosures: interval arithmetic propagates ranges with directed rounding, Taylor models combine..."
+            },
+            {
+              "id": "l07-wave-propagation-numerics",
+              "title": "Numerical Wave Propagation: Dispersion, Absorbing Layers, and High-Order Schemes",
+              "summary": "Wave simulation adds dispersion error and domain truncation to the usual discretization concerns: numerical phase speeds differ from physical ones, reflections from artificial..."
+            },
+            {
+              "id": "l08-multigrid-and-domain-decomposition",
+              "title": "Multilevel Methods: Multigrid Theory and Domain Decomposition",
+              "summary": "Multigrid solves elliptic systems in optimal complexity by smoothing error on fine grids and correcting smooth components on coarse grids; algebraic multigrid constructs these..."
+            }
+          ]
+        },
+        {
+          "id": "m34-discrete-mathematics-iii",
+          "title": "Discrete Mathematics III",
+          "summary": "Third-pass discrete mathematics: flag algebras, advanced additive combinatorics, absorption and random greedy methods, graph minor structure theory, list decoding, combinatorial geometry, matching theory, and permutation patterns.",
+          "lessons": [
+            {
+              "id": "l01-flag-algebras-and-extremal-densities",
+              "title": "Flag Algebras and Extremal Graph Densities",
+              "summary": "Flag algebras turn extremal graph theory into semidefinite programming: densities of small subgraphs in large graphs satisfy linear inequalities from subgraph sampling, and..."
+            },
+            {
+              "id": "l02-additive-combinatorics-advanced",
+              "title": "Advanced Additive Combinatorics: Structure Theorems and Density Bounds",
+              "summary": "Additive combinatorics studies sumsets, difference sets, and arithmetic patterns in integers and finite fields: Freiman's theorem classifies small doubling sets,..."
+            },
+            {
+              "id": "l03-absorption-and-random-greedy-methods",
+              "title": "Absorption Method and Random Greedy Processes",
+              "summary": "Modern extremal combinatorics proves spanning structures exist by absorbing leftovers: random greedy processes build most of a configuration, and pre-built absorbers swallow..."
+            },
+            {
+              "id": "l04-graph-minor-structure-theory",
+              "title": "Graph Minor Structure Theory: Robertson-Seymour and Grid Minors",
+              "summary": "Graph minor theory decomposes graphs excluding a fixed minor into almost-embeddable pieces: the Robertson-Seymour theorem guarantees finite obstruction sets, the grid minor..."
+            },
+            {
+              "id": "l05-list-decoding-and-advanced-codes",
+              "title": "List Decoding and Advanced Error-Correcting Codes",
+              "summary": "List decoding asks for all codewords within a given radius of a received word, and modern constructions (folded Reed-Solomon, multiplicity codes) approach the list-decoding..."
+            },
+            {
+              "id": "l06-combinatorial-geometry",
+              "title": "Combinatorial Geometry: Incidences, Distances, and Arrangement Theorems",
+              "summary": "Combinatorial geometry studies configurations of points and lines in the plane: Sylvester-Gallai forces ordinary lines, Szemerédi-Trotter bounds point-line incidences, and the..."
+            },
+            {
+              "id": "l07-matching-and-factor-theory",
+              "title": "Matching and Factor Theory: Edmonds' Theorems and Algorithmic Structure",
+              "summary": "Matching theory characterizes when graphs have perfect matchings and spanning factors: Tutte's theorem gives an obstruction criterion, Edmonds' blossom algorithm finds maximum..."
+            },
+            {
+              "id": "l08-permutation-patterns-and-classes",
+              "title": "Permutation Patterns and Permutation Classes",
+              "summary": "Permutation pattern theory counts permutations avoiding given patterns, organizes them into classes closed under pattern involvement, and connects enumeration to generating..."
+            }
+          ]
+        },
+        {
+          "id": "m35-linear-algebra-iii",
+          "title": "Linear Algebra III",
+          "summary": "Third-pass advanced linear algebra: matrix function theory, tensor decompositions, spectral graph algorithms, discrete Hodge theory, semidefinite programming, Lanczos theory, structured matrices, and random projections.",
+          "lessons": [
+            {
+              "id": "l01-matrix-functions-theory",
+              "title": "Matrix Functions: Calculus, Logarithms, and Sign Function Algorithms",
+              "summary": "Matrix functions generalize scalar functions to operators: $f(A)$ defined by polynomial interpolation on the spectrum agrees with Jordan-form calculus, contour integrals, and..."
+            },
+            {
+              "id": "l02-tensor-decompositions-numerical",
+              "title": "Tensor Decompositions: CP, Tucker Models, and Uniqueness",
+              "summary": "Tensor decompositions generalize matrix factorization to multiway arrays: CP decomposition writes a tensor as a sum of rank-one terms, Tucker decomposition factorizes modes..."
+            },
+            {
+              "id": "l03-spectral-graph-algorithms",
+              "title": "Spectral Graph Algorithms: Nonbacktracking Operators and Bethe Hessian",
+              "summary": "Spectral methods on graphs evolved beyond adjacency/Laplacian eigenvectors: the nonbacktracking (Hashimoto) matrix captures walk structure without immediate reversals, the..."
+            },
+            {
+              "id": "l04-discrete-hodge-theory",
+              "title": "Discrete Hodge Theory on Simplicial Complexes",
+              "summary": "Discrete Hodge theory transposes Hodge decomposition to finite simplicial complexes: boundary operators and their adjoints give Laplacians whose kernels are homology, Hodge..."
+            },
+            {
+              "id": "l05-semidefinite-programming-linear-algebra",
+              "title": "Semidefinite Programming: PSD Cone Geometry and Duality",
+              "summary": "Semidefinite programming optimizes linear functions over positive semidefinite matrices: self-dual cone geometry with nonsmooth boundaries, Schur complement reductions of..."
+            },
+            {
+              "id": "l06-lanczos-theory-deep",
+              "title": "Lanczos Theory: Convergence Bounds, Ghosts, and Restarted Methods",
+              "summary": "The Lanczos algorithm builds orthonormal Krylov bases for symmetric eigenproblems by three-term recurrence, with Kaniel-Paige theory bounding eigenvalue convergence by..."
+            },
+            {
+              "id": "l07-structured-matrices-displacement-rank",
+              "title": "Structured Matrices: Toeplitz Systems and Displacement Rank",
+              "summary": "Structured matrices (Toeplitz, Hankel, circulant) admit fast algorithms far below dense cost: displacement structure generalizes the theory by low-rank displacements under..."
+            },
+            {
+              "id": "l08-random-projections-and-sketching",
+              "title": "Random Projections and Matrix Sketching: Johnson-Lindenstrauss Theory",
+              "summary": "Random projections preserve geometry and accelerate linear algebra: Johnson-Lindenstrauss embeddings reduce dimension while preserving pairwise distances, Gaussian/uniform..."
+            }
+          ]
+        },
+        {
+          "id": "m36-ode-theory-iii",
+          "title": "ODE Theory III",
+          "summary": "Third-pass ODE theory: averaging and normal forms, codimension-two bifurcations, piecewise-smooth systems, integrable systems, optimal control numerics, stochastic differential equations, homoclinic theory, and multiple shooting numerics.",
+          "lessons": [
+            {
+              "id": "l01-averaging-and-normal-forms",
+              "title": "Averaging and Normal Form Theory for ODEs",
+              "summary": "Averaging replaces rapidly oscillating dynamics by slow effective equations, near-identity transformations eliminate nonresonant nonlinearities order by order into Birkhoff..."
+            },
+            {
+              "id": "l02-codimension-two-bifurcations",
+              "title": "Codimension-Two Bifurcations and Global Continuation",
+              "summary": "Codimension-two bifurcations organize pairs of simultaneous degeneracies: Bogdanov-Takens points unfold homoclinic curves and Hopf curves, cusp points organize folds, and..."
+            },
+            {
+              "id": "l03-piecewise-smooth-dynamical-systems",
+              "title": "Piecewise-Smooth Dynamical Systems: Filippov Solutions and Grazing Bifurcations",
+              "summary": "Piecewise-smooth systems switch vector fields across discontinuity surfaces: Filippov convexification defines solutions sliding along switches, grazing and sliding bifurcations..."
+            },
+            {
+              "id": "l04-integrable-ode-and-action-angle",
+              "title": "Integrable ODE Systems and Action-Angle Variables",
+              "summary": "Liouville-integrable Hamiltonian systems admit action-angle coordinates linearizing flows on invariant tori: $n$ commuting integrals foliate phase space by tori, generating..."
+            },
+            {
+              "id": "l05-optimal-control-numerics",
+              "title": "Optimal Control Numerics: Transcription, Shooting, and Riccati Equations",
+              "summary": "Optimal control numerics compute extremal trajectories by discretizing the control problem (direct collocation), solving boundary value problems from Pontryagin conditions..."
+            },
+            {
+              "id": "l06-stochastic-differential-equations",
+              "title": "Stochastic Differential Equations: Itô Calculus and Numerical Schemes",
+              "summary": "Stochastic differential equations model diffusion-driven dynamics: Itô integrals define solutions with martingale corrections, Stratonovich equations obey classical calculus,..."
+            },
+            {
+              "id": "l07-homoclinic-theory-and-melnikov",
+              "title": "Homoclinic Theory: Stable Manifolds, Melnikov Functions, and Chaos Criteria",
+              "summary": "Homoclinic orbits connecting saddle equilibria organize global dynamics: stable/unstable manifolds intersect transversally creating Smale horseshoes and symbolic dynamics,..."
+            },
+            {
+              "id": "l08-multiple-shooting-and-bvp-numerics",
+              "title": "Multiple Shooting and Boundary Value Problem Numerics",
+              "summary": "Boundary value problems are solved stably by shooting methods that keep sensitivity growth bounded: multiple shooting splits intervals with continuity conditions, collocation..."
+            }
+          ]
         }
       ]
     }

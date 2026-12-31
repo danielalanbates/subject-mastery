@@ -472,6 +472,19 @@ docs/DEPTH_EXPANSION_PLAN.md.
   (developmental biology, neuroscience, microbiology/virology,
   ecology/evolution advanced); then computer science, statistics,
   economics at master's level.
+- Progress 2026-12-31 (later still): biology m92 wave 2 modules
+  m05-m08 (developmental biology, neuroscience,
+  microbiology/virology, ecology/evolution advanced) drafted in
+  plain prose, topped up to contract counts, registered, and
+  narrated with Hadley -- 32 lessons, hear-back pass first try on
+  every lesson, zero hard failures, all in ~/sm-audio under
+  biology/m92-masters-deepening/. Disk dipped to 0.2 GB mid-wave
+  (one ENOSPC writing a failed record); renders returned 0 until
+  recovery -- poll df and retry. Biology m92 stands at 64 narrated
+  lessons across 8 modules; level remains planned. Next: biology
+  waves 3+ (plant biology advanced, marine biology, biochemistry
+  advanced, immunology advanced); then computer science,
+  statistics, economics at master's level.
 - Narration loop that works: dump speech_segments for the failing
   segment (tts messages are 1-based), rewrite formula-dense sentences
   in plain prose, recount with write_lessons.prose_words, update

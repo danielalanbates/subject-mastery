@@ -5439,6 +5439,194 @@
               "summary": "Statistical inference draws population conclusions from sample evidence through estimates and tests."
             }
           ]
+        },
+        {
+          "id": "m21-derivatives-intro-deepening",
+          "title": "Derivatives Intro Deepening",
+          "summary": "Entry-level derivatives intro at full depth: derivative definition limit through difference quotients secant tangent convergences power differentiations corners continuity implications and second derivative previews, derivative rules power sum product quotient through power linearity product area growth quotient structures higher derivatives logarithmic previews and domain tracking, chain rule composition through inside outside layering Leibniz cancellation recognition peelings tree diagrams reverse substitution previews and missing factor diagnostics, derivatives exponential logarithmic trigonometric through self derivative logarithmic reciprocals sine cosine cycles base conversions inverse trig catalogs hyperbolic previews and chain combinations, implicit differentiation through treating y as function chain factors algebra isolation circle tangents vertical tangents parametric previews and level curve boundaries, related rates applications through constraint differentiation diagram variables instantaneous substitutions ladder shadow tank models and unit dimensional balances, monotonicity extrema optimization intro through derivative sign charts critical points first second derivative tests closed interval endpoint competitions concavity classifications and modeling domain constraints, and curve sketching derivative applications through inventory workflows successive derivative motion readings marginal economic optima Newton iteration previews linear approximation errors and technology verification overlays.",
+          "lessons": [
+            {
+              "id": "l01-derivative-definition-limit",
+              "title": "Derivative Definition as Limit",
+              "summary": "The derivative measures instantaneous rate of change as the limiting slope of secants collapsing to a point."
+            },
+            {
+              "id": "l02-derivative-rules-power-sum-product",
+              "title": "Derivative Rules Power Sum Product Quotient",
+              "summary": "Differentiation rules turn derivative computation into algebra from basic patterns."
+            },
+            {
+              "id": "l03-chain-rule-composition",
+              "title": "Chain Rule and Composition",
+              "summary": "The chain rule differentiates nested functions by multiplying inner and outer derivatives."
+            },
+            {
+              "id": "l04-derivatives-exp-log-trig",
+              "title": "Derivatives of Exponential Logarithmic Trigonometric Functions",
+              "summary": "Exponential, logarithmic, and trigonometric functions have signature derivative rules anchoring calculus applications."
+            },
+            {
+              "id": "l05-implicit-differentiation",
+              "title": "Implicit Differentiation",
+              "summary": "Many equations define functions implicitly where explicit solving is painful or impossible."
+            },
+            {
+              "id": "l06-related-rates-applications",
+              "title": "Related Rates and Applications",
+              "summary": "Related rates problems connect changing quantities through constraint equations differentiated over time."
+            },
+            {
+              "id": "l07-monotonicity-extrema-optimization",
+              "title": "Monotonicity Extrema and Optimization Intro",
+              "summary": "Derivative signs reveal increasing decreasing behavior and locate maxima minima for optimization."
+            },
+            {
+              "id": "l08-curve-sketching-optimization-applications",
+              "title": "Curve Sketching and Derivative Applications",
+              "summary": "Combining derivative signs, concavity, asymptotes, and intercepts produces complete function sketches."
+            }
+          ]
+        },
+        {
+          "id": "m22-integrals-intro-deepening",
+          "title": "Integrals Intro Deepening",
+          "summary": "Entry-level integrals intro at full depth: antiderivatives basic rules through reversal verification constant families power exponential trig reciprocal rules initial condition fixing and separable equation previews, definite integral Riemann sums through partition rectangle approximations refinement convergence signed areas additivity accumulation interpretations integral means and trapezoid comparisons, fundamental theorem calculus through accumulation derivative recovery endpoint difference evaluations net change interpretations continuity hypotheses and science catalog applications, substitution integration through inner derivative recognition du conversions definite bound transformations constant factor adjustments chain reversal patterns and trigonometric substitution previews, integration by parts intro through product rule reversal u dv selection priorities tabular iterations cyclic algebra recovery definite boundary evaluations reduction previews and Fourier coefficient contexts, integral applications area volume through top minus bottom areas intersection bounds disk washer revolutions variable force work hydrostatic previews centroid moments and shell method introductions, approximate integration numerical through left right midpoint trapezoid Simpson rules composite weights error orders mesh refinements Richardson extrapolation previews and adaptive subdivision strategies, and improper integrals intro through infinite interval endpoint limits singularity splits p-integral thresholds comparison limit tests gamma factorial extensions and absolute conditional convergence distinctions.",
+          "lessons": [
+            {
+              "id": "l01-antiderivatives-basic-rules",
+              "title": "Antiderivatives and Basic Rules",
+              "summary": "An antiderivative reverses differentiation, recovering functions whose derivatives match given rates."
+            },
+            {
+              "id": "l02-definite-integral-riemann-sums",
+              "title": "Definite Integrals and Riemann Sums",
+              "summary": "Definite integrals measure accumulated area under curves through limiting rectangle sums."
+            },
+            {
+              "id": "l03-fundamental-theorem-calculus",
+              "title": "Fundamental Theorem of Calculus",
+              "summary": "The fundamental theorem links differentiation and accumulation as inverse operations."
+            },
+            {
+              "id": "l04-substitution-u-substitution",
+              "title": "Substitution Integration Technique",
+              "summary": "Substitution simplifies integrals by recognizing inner functions whose derivatives appear as factors."
+            },
+            {
+              "id": "l05-integration-parts-intro",
+              "title": "Integration by Parts Intro",
+              "summary": "Integration by parts trades products for simpler integrals through a reverse product rule formula."
+            },
+            {
+              "id": "l06-integral-applications-area-volume",
+              "title": "Integral Applications Area and Volume",
+              "summary": "Integrals compute areas between curves, volumes of revolution, arc lengths previews, and accumulated quantities broadly."
+            },
+            {
+              "id": "l07-approximate-integration-numerical",
+              "title": "Approximate Integration Numerical Methods",
+              "summary": "Numerical quadrature estimates integrals through function samples when antiderivatives resist or data is tabular."
+            },
+            {
+              "id": "l08-improper-integrals-intro",
+              "title": "Improper Integrals Intro",
+              "summary": "Improper integrals extend integration over infinite intervals or unbounded functions through limiting processes."
+            }
+          ]
+        },
+        {
+          "id": "m23-differential-equations-intro-deepening",
+          "title": "Differential Equations Intro Deepening",
+          "summary": "Entry-level differential equations intro at full depth: ODE concepts order separation through order linearity classifications variable separation integration proportional growth decay cooling models existence uniqueness theorem previews direction fields and blowup behaviors, first order linear integrating factors through standard form normalization exponential factor derivations product derivative conversions particular forcing responses slope field connections variation undetermined coefficient previews and transient steady decompositions, exponential models growth decay half life through proportionality sign classifications doubling halving logarithm computations parameter fitting finance compounding disguises radiometric dating calibrations logistic saturation corrections and decay chains, second order constant coefficient through characteristic quadratic roots distinct repeated complex case families Euler oscillation conversions initial condition constant pairs Wronskian independence tests damping regime classifications spring RLC circuit analogues and resonance forcing warnings, systems ODEs intro through coupled variable rates predator prey interactions equilibrium simultaneous zero solves nullcline sign partitions phase portrait arrows stability classifications Jacobian eigenvalue previews trace determinant diagrams bifurcation chaos previews and epidemic compartment thresholds, slope fields numerical intro through tangency trajectory readings Euler tangent marching steps halving refinement accuracy local global error distinctions Runge Kutta previews adaptive steppers stiffness limitations and analytic comparison validations, Laplace transform intro preview through exponential weighting integral definitions basic transform pairs derivative initial value rules inverse partial fraction methods transfer function ratios convolution correspondences shift delay theorems impulse step inputs and circuit impedance previews, and ODE applications modeling through formulation solving validation refinement cycles compartment flow diagrams mixing tank pharmacokinetic epidemic cooling models dimensional homogeneity checks residual pattern diagnostics sensitivity analyses cross validation uncertainty propagation and simulation analytic convergence comparisons.",
+          "lessons": [
+            {
+              "id": "l01-ode-concepts-order-separation",
+              "title": "Ordinary Differential Equations Concepts and Separation",
+              "summary": "Differential equations relate functions to their derivatives, encoding rates of change directly."
+            },
+            {
+              "id": "l02-first-order-linear-integrating-factor",
+              "title": "First Order Linear Equations Integrating Factors",
+              "summary": "Linear first order equations y prime plus p(x) y equals q(x) solve systematically through integrating factors."
+            },
+            {
+              "id": "l03-exponential-models-growth-decay",
+              "title": "Exponential Models Growth Decay and Half Life",
+              "summary": "Exponential differential equations model proportional change across populations, radioactivity, finance, and cooling."
+            },
+            {
+              "id": "l04-second-order-constant-coefficient",
+              "title": "Second Order Constant Coefficient Equations",
+              "summary": "Homogeneous second order linear equations with constant coefficients solve through characteristic roots."
+            },
+            {
+              "id": "l05-systems-odes-intro",
+              "title": "Systems of Ordinary Differential Equations Intro",
+              "summary": "Coupled equations form systems where variables evolve together through interaction rates."
+            },
+            {
+              "id": "l06-slope-fields-numerical-intro",
+              "title": "Slope Fields and Numerical Methods Intro",
+              "summary": "Slope fields visualize solution curves before analytic solving, and numerical methods approximate solutions step by step."
+            },
+            {
+              "id": "l07-laplace-intro-preview",
+              "title": "Laplace Transform Intro Preview",
+              "summary": "Laplace transforms convert differential equations into algebraic equations in s domain."
+            },
+            {
+              "id": "l08-ode-applications-modeling",
+              "title": "Differential Equations Applications and Modeling",
+              "summary": "Modeling translates phenomena into differential equations whose solutions predict behavior."
+            }
+          ]
+        },
+        {
+          "id": "m24-discrete-structures-applications-deepening",
+          "title": "Discrete Structures Applications Deepening",
+          "summary": "Entry-level discrete structures applications at full depth: logic applications circuits inference through gate realizations NAND completeness Karnaugh minimization quantifier specification formalizations inference rule validations countermodel refutations multiplexer decoder catalogs SAT solver Hoare verification previews and finite automata connections, Boolean algebra logic minimization through duality identities absorption consensus canonical minterm maxterm forms prime implicant essential cover selections Petrick Quine McCluskey Espresso methods multi level factoring binary decision diagram previews and logic synthesis automation, sets models databases relations through relational schemas tuple sets primary foreign key integrity selection projection join operations functional dependencies normal form decompositions entity relationship diagrams referential action policies junction many to many resolutions transaction ACID properties index optimizer previews and SQL declarative implementation connections, graphs applications networks routing through shortest path Dijkstra Bellman Ford spanning tree Kruskal Prim maximum flow min cut models coloring assignments Eulerian Hamiltonian traversals centrality rankings PageRank eigenvector importance epidemic threshold robustness attack analyses link state distance vector protocol previews and congestion control mechanisms, trees applications search sorting through binary search tree orderings balanced AVL red black height guarantees heap priority queue operations inorder preorder postorder traversals Huffman prefix coding frequency merges expression tree evaluations segment Fenwick union find trie structure previews and rotation balance mechanics tracings, counting applications cryptography intro through key space multiplication birthday square root collision thresholds hash pigeonhole compression forces one time pad perfect secrecy stream block cipher previews modular exponentiation RSA numeric examples security bit equivalences password entropy reductions authentication factor multiplications salting defenses and exhaustive search doubling cost analyses, recurrences algorithms analysis intro through subproblem size recurrences recursion tree level cost summations master theorem case classifications characteristic equation Fibonacci closed forms particular forcing solutions substitution induction validations telescoping generating function previews Akra Bazzi unequal split generalizations quicksort probabilistic analyses Strassen previews parallel work depth distinctions and lower bound adversary optimality arguments, and discrete models real world applications capstone through question structure model selection graphs trees logic counting fit justifications representation assumption explicitness complexity feasibility estimations approximation intractable optima settlements simulation analytic validations stakeholder framing success criteria definitions tradeoff Pareto front readings sensitivity robustness reviews honest limitation disclosures documentation maintainer continuation enablements and multi model integration scenario workflows.",
+          "lessons": [
+            {
+              "id": "l01-logic-applications-circuits",
+              "title": "Logic Applications Circuits and Inference",
+              "summary": "Propositional and predicate logic underpin digital circuits, program correctness, and database queries."
+            },
+            {
+              "id": "l02-boolean-algebra-logic-minimization",
+              "title": "Boolean Algebra and Logic Minimization",
+              "summary": "Boolean algebra manipulates switching expressions through identities analogous to ring laws."
+            },
+            {
+              "id": "l03-sets-models-databases-relations",
+              "title": "Sets Models Databases and Relations Applications",
+              "summary": "Set theory models collections in databases through relations as tables with keys and constraints."
+            },
+            {
+              "id": "l04-graphs-applications-networks",
+              "title": "Graphs Applications Networks and Routing",
+              "summary": "Graph models represent networks where vertices hold entities and edges carry connections or costs."
+            },
+            {
+              "id": "l05-trees-applications-search-sorting",
+              "title": "Trees Applications Search and Sorting Structures",
+              "summary": "Tree structures organize hierarchical data enabling logarithmic search and efficient sorting."
+            },
+            {
+              "id": "l06-counting-applications-cryptography-intro",
+              "title": "Counting Applications and Cryptography Intro",
+              "summary": "Counting principles secure cryptographic systems where key spaces resist exhaustive search."
+            },
+            {
+              "id": "l07-recurrences-algorithms-analysis",
+              "title": "Recurrences and Algorithm Analysis Intro",
+              "summary": "Recurrence relations express problem sizes through smaller subproblems, driving divide and conquer analysis."
+            },
+            {
+              "id": "l08-discrete-models-real-world-applications",
+              "title": "Discrete Models Real World Applications Capstone",
+              "summary": "Discrete structures unify logic sets graphs trees counting recurrences across computing and science applications."
+            }
+          ]
         }
       ]
     }

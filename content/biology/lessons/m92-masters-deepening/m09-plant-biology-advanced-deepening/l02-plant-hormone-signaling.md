@@ -1,0 +1,27 @@
+# Plant Hormone Signaling Networks
+
+Plant hormones coordinate growth, development, and stress responses across distant organs, yet plants have no glands or circulating blood to distribute them. This lesson develops how each major hormone is perceived, how perception releases transcription factors from repression, and how opposing hormones balance one another to set developmental outcomes. Students finish by explaining how a single hormone can promote opposite effects in different tissues, and why the ratio between two hormones often matters more than the amount of either one alone.
+
+Auxin illustrates the release from repression principle most clearly. At rest, repressor proteins called Aux IAA proteins bind auxin response factors and silence auxin responsive genes. When auxin rises, it binds a receptor complex formed by transport inhibitor response proteins and the Aux IAA repressors themselves, marking the repressors for degradation. Freed response factors then switch on genes for cell expansion, including proton pumps that acidify the cell wall and loosen it for growth. Directional transport by polar efflux carriers moves auxin from cell to cell, creating gradients that bend shoots toward light and initiate leaf primordia at stem tips.
+
+Cytokinin signals through a two component phosphorelay borrowed from bacterial sensing systems. Receptor histidine kinases in the membrane detect cytokinin and pass a phosphate through intermediate proteins to transcription factors in the nucleus. Active factors switch on genes for cell division and chloroplast maturation, and they delay senescence in leaves. The classic organ culture result still frames the field: callus tissue forms shoots when cytokinin outweighs auxin, roots when auxin outweighs cytokinin, and undifferentiated growth when the two are balanced. Ratio sensing, not absolute concentration, decides organ identity at the whole tissue level.
+
+Gibberellin controls stem elongation and seed germination by removing a different repressor family. In its absence, DELLA proteins restrain growth promoting transcription factors. Gibberellin binds its receptor and recruits the DELLA proteins to an ubiquitin ligase for destruction, freeing growth programs within the hour. In germinating barley seeds, gibberellin from the embryo reaches the aleurone layer and induces enzymes that digest stored starch into sugars for the growing seedling. Abscisic acid opposes this program during drought and dormancy. Abscisic acid receptors inhibit phosphatases that normally keep stress kinases off, the kinases then close stomata by driving ion loss from guard cells, and the same pathway maintains seed dormancy against premature germination.
+
+Ethylene needs no receptor activation in the usual sense, because its receptors actively suppress the response when ethylene is absent. Binding ethylene switches the receptors off, releasing a kinase cascade that stabilizes the EIN3 transcription factor and turns on ripening, senescence, and stress genes. The resulting triple response in seedlings grown in darkness, a short thickened stem with a pronounced hook, protected the shoot tip while pushing through soil. In fruit, ethylene forms a self amplifying loop in climacteric species such as tomato and banana, so one ripe fruit accelerates its neighbors through the shared gas. Blocking ethylene perception therefore delays ripening across an entire storage room.
+
+Students should explain auxin perception as hormone induced destruction of repressors. Students should trace the cytokinin phosphorelay from membrane receptor to nuclear transcription factors in order. Students should contrast DELLA removal by gibberellin with kinase release by abscisic acid. Students should predict the organ outcome of raising the cytokinin to auxin ratio in cultured tissue.
+
+Students should check that auxin gradients follow polar efflux carrier placement in membranes. Students should verify that DELLA proteins disappear after gibberellin treatment of elongating stems. Students should confirm that stomatal closure follows kinase activation rather than direct hormone binding in guard cells. Students should recheck ethylene receptor suppression in air before ripening begins. Students should examine the self amplifying ethylene loop in climacteric fruit. Students should test whether ratio changes or absolute levels predict shoot formation in culture. Students should sanity check hormone effects against tissue specific gene expression patterns.
+
+Students should apply these networks to a droughted field crop. They should separate abscisic acid driven stomatal closure from growth reduction by gibberellin restraint. They should verify predictions against leaf water status and stomatal conductance records. Finally, they should state which hormone measurement would most improve the diagnosis.
+
+For practice, students should diagram auxin perception from receptor binding to repressor degradation. They should calculate how a changed hormone ratio shifts organ formation in callus culture. Finally, they should explain why one ripe tomato accelerates ripening in a sealed crate.
+
+## Key ideas
+
+- Auxin frees transcription factors by destroying their repressors.
+- Cytokinin relays its signal by phosphate through the cell.
+- Gibberellin removes DELLA restraints on growth programs.
+- Abscisic acid releases kinases that close stomata under drought.
+- Ethylene receptors suppress ripening until the gas switches them off.

@@ -1,0 +1,27 @@
+# Photosynthesis Regulation and Carbon Fixation
+
+Photosynthesis converts light energy into chemical energy, and plants tune that conversion minute by minute so carbon fixation matches the light available, the water supply, and the demand from growing tissues. This lesson develops how chloroplasts balance light capture against overheating, how the Calvin cycle is switched on by light linked signals, and how carbon concentrating mechanisms let some plants fix carbon efficiently even when carbon dioxide is scarce. Students finish by explaining why a leaf can waste absorbed light safely at midday and use nearly all of it on a cloudy morning.
+
+Light harvesting begins with antenna pigments that funnel excitation energy into reaction centers. When light arrives faster than the Calvin cycle can accept products, the excess threatens to create reactive oxygen species that damage pigments and membranes. Plants respond within minutes by rearranging antenna complexes so more energy is dissipated as heat, a protective process called non photochemical quenching. The buildup of acidity inside the thylakoid space drives this rearrangement and also tightens control over electron flow into the chain. Regulation here is therefore both protective waste disposal and a signal that coordinates the whole photosynthetic apparatus.
+
+The Calvin cycle itself is switched on by light through a network of redox signals carried by ferredoxin and thioredoxin. In darkness most of its key enzymes rest in inactive oxidized forms, which prevents wasteful cycling when no products arrive. Illumination reduces thioredoxin, which in turn activates fructose bisphosphate aldolase, sedoheptulose bisphosphatase, and phosphoribulokinase, the enzyme that regenerates the carbon dioxide acceptor. Light also raises the magnesium concentration and the alkalinity inside the chloroplast stroma, conditions that favor carboxylation by the enzyme Rubisco. When light fades these signals reverse quickly, so the cycle idles safely overnight.
+
+Rubisco is abundant but slow, and it mistakes oxygen for carbon dioxide a measurable share of the time. Each mistaken reaction with oxygen triggers photorespiration, a salvage pathway that recovers most of the carbon at a steep energy cost. Warm, dry conditions make the problem worse because stomata close to save water, internal carbon dioxide falls, and oxygen competes more successfully. Plants that evolved in hot climates solve the problem spatially or temporally. Maize and sugarcane pump carbon dioxide into specialized bundle sheath cells where Rubisco works in a carbon dioxide rich compartment. Pineapple and agave separate uptake from fixation in time, opening stomata at night and fixing carbon into organic acids stored until dawn.
+
+Carbon fixation also depends on the supply of nitrogen, phosphorus, and sulfur because the photosynthetic machinery is largely protein. Leaves adjust Rubisco content to match the nitrogen available in a process called photosynthetic acclimation. Under low light a plant invests more in light capture pigments, while under high light it invests more in Rubisco and electron transport capacity. Sink demand matters equally, because sugars that cannot be exported accumulate and feedback inhibit fixation. A fast growing sink such as a filling grain or a developing fruit therefore pulls photosynthesis upward through the whole plant.
+
+Students should explain non photochemical quenching as protective heat dissipation rather than lost efficiency. Students should trace the thioredoxin cascade from light reactions to Calvin cycle activation in order. Students should compare spatial and temporal carbon concentrating mechanisms using maize and pineapple as contrasting examples. Students should predict how stomatal closure on a hot afternoon shifts the balance between carboxylation and oxygenation.
+
+Students should check that thylakoid acidity buildup drives antenna rearrangement within minutes. Students should verify that phosphoribulokinase activity returns only when the stroma is illuminated. Students should confirm that photorespiration recovers carbon at extra energy cost. Students should recheck that Rubisco content tracks leaf nitrogen during acclimation. Students should examine sink demand feedback from accumulating sugars. Students should test whether bundle sheath cells maintain high carbon dioxide around Rubisco. Students should sanity check midday quenching against morning efficiency measurements.
+
+Students should apply these mechanisms to gas exchange records from a hot field day. They should separate the effects of light, stomatal conductance, and internal carbon dioxide on fixation rates. They should verify predictions against fluorescence measurements of electron transport. Finally, they should state which single measurement would most improve the diagnosis.
+
+For practice, students should diagram the thioredoxin activation cascade from ferredoxin reduction to phosphoribulokinase activity. They should calculate the energy cost of photorespiration for one oxygenation event. Finally, they should explain why a cloud passing over a field raises efficiency even though less light arrives.
+
+## Key ideas
+
+- Excess light is dumped as heat before it can damage the leaf.
+- Light switches the Calvin cycle on through thioredoxin signals.
+- Rubisco oxygenation triggers costly photorespiration salvage.
+- Some plants concentrate carbon dioxide in space or in time.
+- Photosynthesis acclimates to nitrogen supply and sink demand.

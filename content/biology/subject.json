@@ -1179,6 +1179,194 @@
               "summary": "Conservation genetics manages genetic diversity in threatened species for long term adaptation."
             }
           ]
+        },
+        {
+          "id": "m09-plant-biology-advanced-deepening",
+          "title": "Plant Biology Advanced Deepening",
+          "summary": "Graduate plant biology at full depth: photosynthesis regulation and carbon fixation, hormone signaling networks, water transport and sap flow, mineral nutrition and root interfaces, flowering control and photoperiodism, plant immunity and defense signaling, secondary metabolism and chemical ecology, and genome duplication in crop improvement.",
+          "lessons": [
+            {
+              "id": "l01-photosynthesis-regulation",
+              "title": "Photosynthesis Regulation and Carbon Fixation",
+              "summary": "Plants tune carbon fixation to light, water, and sink demand through quenching, redox switches, and carbon concentrating mechanisms."
+            },
+            {
+              "id": "l02-plant-hormone-signaling",
+              "title": "Plant Hormone Signaling Networks",
+              "summary": "Auxin, cytokinin, gibberellin, abscisic acid, and ethylene networks set growth and stress outcomes through repressor release and ratio sensing."
+            },
+            {
+              "id": "l03-water-transport-sap-flow",
+              "title": "Water Transport and Sap Flow Mechanics",
+              "summary": "Evaporation pulls cohesive water columns through xylem while stomata balance carbon gain against cavitation risk."
+            },
+            {
+              "id": "l04-mineral-nutrition-roots",
+              "title": "Mineral Nutrition and Root Interfaces",
+              "summary": "Roots, exudates, mycorrhizal fungi, and legume nodules acquire mineral nutrients that soils lock away from plants."
+            },
+            {
+              "id": "l05-flowering-photoperiodism",
+              "title": "Flowering Control and Photoperiodism",
+              "summary": "Leaves measure night length and send florigen to the apex, with cold memory and sugar status refining flowering time."
+            },
+            {
+              "id": "l06-plant-immunity-defense",
+              "title": "Plant Immunity and Defense Signaling",
+              "summary": "Surface pattern receptors and intracellular effector detectors layer defense, priming distant tissues against later attack."
+            },
+            {
+              "id": "l07-secondary-metabolism-ecology",
+              "title": "Secondary Metabolism and Chemical Ecology",
+              "summary": "Defensive and signaling compounds mediate herbivore, parasite, and competitor interactions shaped by coevolution."
+            },
+            {
+              "id": "l08-polyploidy-crop-improvement",
+              "title": "Genome Duplication and Crop Improvement",
+              "summary": "Genome duplication reshapes fertility, gene dosage, and crop performance from watermelon sterility to wheat resilience."
+            }
+          ]
+        },
+        {
+          "id": "m10-marine-biology-deepening",
+          "title": "Marine Biology Deepening",
+          "summary": "Graduate marine biology at full depth: ocean circulation and water masses, phytoplankton ecology and bloom dynamics, coral symbiosis and bleaching, deep sea adaptation and hydrothermal vents, marine microbes and the carbon pump, fisheries ecology and stock assessment, estuaries and nursery habitats, and ocean acidification under climate stress.",
+          "lessons": [
+            {
+              "id": "l01-ocean-circulation-water-masses",
+              "title": "Ocean Circulation and Water Masses",
+              "summary": "Wind gyres and density driven overturning move heat and nutrients, with fronts concentrating marine life."
+            },
+            {
+              "id": "l02-phytoplankton-blooms",
+              "title": "Phytoplankton Ecology and Bloom Dynamics",
+              "summary": "Nutrient supply, stratification, grazing, and iron set bloom timing, composition, and toxicity across ocean provinces."
+            },
+            {
+              "id": "l03-coral-symbiosis-bleaching",
+              "title": "Coral Reef Symbiosis and Bleaching",
+              "summary": "Coral and algal symbionts exchange carbon and nutrients until heat stress forces expulsion and starvation risk."
+            },
+            {
+              "id": "l04-deep-sea-vents-extremes",
+              "title": "Deep Sea Adaptation and Hydrothermal Vents",
+              "summary": "Chemosynthetic microbes and symbiotic vent animals adapt enzymes and membranes to pressure, heat, and chemical energy."
+            },
+            {
+              "id": "l05-marine-microbes-carbon-pump",
+              "title": "Marine Microbes and the Carbon Pump",
+              "summary": "Bacteria, viruses, grazers, and particles decide how much surface carbon the biological pump stores at depth."
+            },
+            {
+              "id": "l06-fisheries-stock-assessment",
+              "title": "Fisheries Ecology and Stock Assessment",
+              "summary": "Catch at age data, life history speed, and environmental variability govern sustainable harvest and recovery."
+            },
+            {
+              "id": "l07-estuaries-tidal-nurseries",
+              "title": "Estuaries, Tides, and Nursery Habitats",
+              "summary": "Tidal marsh edges shelter juvenile fish and shellfish whose nursery success supplies offshore adult fisheries."
+            },
+            {
+              "id": "l08-ocean-acidification-climate",
+              "title": "Ocean Acidification and Climate Stress",
+              "summary": "Absorbed carbon dioxide erodes carbonate availability, squeezing calcifiers hardest where cold upwelling reaches the surface."
+            }
+          ]
+        },
+        {
+          "id": "m11-biochemistry-advanced-deepening",
+          "title": "Biochemistry Advanced Deepening",
+          "summary": "Graduate biochemistry at full depth: enzyme catalysis and transition states, protein folding energy landscapes, membrane biochemistry and lipid signaling, cofactors and redox biochemistry, metabolomics and flux analysis, post translational modification networks, nucleic acid biochemistry and repair, and structural biology by cryo electron microscopy.",
+          "lessons": [
+            {
+              "id": "l01-enzyme-catalysis-mechanisms",
+              "title": "Enzyme Catalysis and Transition States",
+              "summary": "Transition state stabilization, acid base relays, covalent intermediates, and cofactors explain enzymatic rate enhancement."
+            },
+            {
+              "id": "l02-protein-folding-landscapes",
+              "title": "Protein Folding Energy Landscapes",
+              "summary": "Funneled landscapes guide rapid folding while kinetic partitioning into aggregates explains amyloid disease pathways."
+            },
+            {
+              "id": "l03-membrane-lipid-signaling",
+              "title": "Membrane Biochemistry and Lipid Signaling",
+              "summary": "Phosphoinositide codes, lipid messengers, nanodomains, and leaflet asymmetry turn membranes into signaling surfaces."
+            },
+            {
+              "id": "l04-cofactors-redox-biochemistry",
+              "title": "Cofactors and Redox Biochemistry",
+              "summary": "Flavins, hemes, and metal clusters extend enzymes into electron transfer, oxygen chemistry, and nitrogen fixation."
+            },
+            {
+              "id": "l05-metabolomics-flux-analysis",
+              "title": "Metabolomics and Flux Analysis",
+              "summary": "Isotope tracers and flux models measure pathway motion that metabolite concentrations alone cannot reveal."
+            },
+            {
+              "id": "l06-modification-networks",
+              "title": "Post Translational Modification Networks",
+              "summary": "Writers, erasers, and readers of protein modifications integrate signals through competing and priming marks."
+            },
+            {
+              "id": "l07-nucleic-acid-repair",
+              "title": "Nucleic Acid Biochemistry and Repair",
+              "summary": "Excision, mismatch correction, recombination, and end joining repair DNA with pathway choice written into mutation signatures."
+            },
+            {
+              "id": "l08-cryo-electron-microscopy",
+              "title": "Structural Biology by Cryo Electron Microscopy",
+              "summary": "Vitrified specimens, particle averaging, classification, and tomography reveal structures from purified proteins to intact cells."
+            }
+          ]
+        },
+        {
+          "id": "m12-immunology-advanced-deepening",
+          "title": "Immunology Advanced Deepening",
+          "summary": "Graduate immunology at full depth: innate sensing and inflammasome activation, antigen presentation and T cell selection, B cell affinity maturation and memory, cytokine networks and immune polarization, mucosal immunity and the microbiome, hypersensitivity, allergy and autoimmunity, tumor immunology and checkpoint therapy, and vaccinology with herd immunity dynamics.",
+          "lessons": [
+            {
+              "id": "l01-innate-sensing-inflammasome",
+              "title": "Innate Sensing and Inflammasome Activation",
+              "summary": "Germline sensors detect microbes and damage, assembling inflammasomes that mature cytokines and trigger pyroptosis."
+            },
+            {
+              "id": "l02-antigen-presentation-selection",
+              "title": "Antigen Presentation and T Cell Selection",
+              "summary": "Class one and class two loading routes plus thymic selection build the licensed T cell repertoire."
+            },
+            {
+              "id": "l03-b-cell-affinity-maturation",
+              "title": "B Cell Affinity Maturation and Memory",
+              "summary": "Germinal center mutation and selection improve antibodies while class switching and memory preserve improved specificities."
+            },
+            {
+              "id": "l04-cytokine-networks-polarization",
+              "title": "Cytokine Networks and Immune Polarization",
+              "summary": "Helper polarization programs cross repress and plastically convert, making cytokine blockade a network intervention."
+            },
+            {
+              "id": "l05-mucosal-immunity-microbiome",
+              "title": "Mucosal Immunity and Microbiome Dialogue",
+              "summary": "Secretory antibody, antigen sampling, and microbial metabolites negotiate tolerance and defense at gut barriers."
+            },
+            {
+              "id": "l06-hypersensitivity-autoimmunity",
+              "title": "Hypersensitivity, Allergy, and Autoimmunity",
+              "summary": "Four hypersensitivity mechanisms explain allergy and autoimmunity, and therapy succeeds when matched to mechanism."
+            },
+            {
+              "id": "l07-tumor-immunology-checkpoints",
+              "title": "Tumor Immunology and Checkpoint Therapy",
+              "summary": "Checkpoint brakes restrain antitumor T cells, and their blockade restores responses at the cost of self reactive toxicity."
+            },
+            {
+              "id": "l08-vaccinology-herd-immunity",
+              "title": "Vaccinology and Herd Immunity Dynamics",
+              "summary": "Vaccine platforms, protection correlates, and contact networks together determine population protection thresholds."
+            }
+          ]
         }
       ]
     }

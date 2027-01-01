@@ -1,0 +1,27 @@
+# Bootstrap Theory and Consistency
+
+The nonparametric bootstrap resamples observations with replacement to mimic sampling variability, and bootstrap theory establishes when resampled distributions correctly approximate estimator distributions. This lesson develops Efron's plug in principle treating empirical distributions as populations, bootstrap consistency conditions through smooth functional derivatives, and failure modes for nonsmooth statistics like maxima where ordinary bootstrap breaks. Students finish by explaining why resampling discrete empirical distributions works at all, and which estimators require m out of n or wild variants instead.
+
+Plug in principle replaces unknown distributions by empirical ones everywhere functionals appear. Bootstrap samples drawn from the empirical distribution generate bootstrap statistics whose conditional distributions estimate sampling distributions of original estimators around empirical values. Smooth functionals of means inherit consistency through delta method arguments reducing bootstrap central limit theorems to weak convergence of empirical processes. Studentized bootstrap statistics converge faster, second order accuracy improving coverage errors from order one over root n down to order one over n in favorable cases. Bias correction and acceleration constants in BCa intervals refine percentile accuracy through skewness adjustments estimated by jackknife quantities.
+
+Failure modes mark theory boundaries precisely. Sample maximum bootstrap distributions fail because resampled maxima never exceed observed maxima while true maxima explore unobserved tails beyond, the classic inconsistency motivating m out of n subsampling with vanishing fractions. Nonsmooth estimators at kink points and parameters on boundaries likewise break ordinary bootstrap consistency through non Gaussian limits resampling cannot reproduce. Wild bootstrap multiplies residuals by external random signs, preserving heteroskedasticity structures iid resampling destroys. Block bootstrap resamples dependent segments for time series, tuning block lengths against dependence decay competing biases.
+
+Subsampling and permutation methods broaden validity. Subsample estimators recompute statistics on smaller random subsets whose distributions scaled appropriately approximate limits under minimal assumptions, consistency extending to nonsmooth cases ordinary bootstrap misses. Permutation distributions test exchangeability sharp nulls exactly, related machinery sharing resampling logic with different targets. Computational practice chooses variants by estimator smoothness diagnostics and dependence structure declared in inputs, never by habit. Bootstrap validity is thus a theorem about the statistic, not a generic property of resampling software.
+
+Regression resampling variants preserve design structures selectively. Pairs bootstrap resamples observation rows jointly, valid under random covariate designs with heteroskedasticity intact. Residual bootstrap fixes covariates and resamples centered residuals with recentering and rescaling corrections, efficient under homoskedastic correctly specified models and fragile otherwise. Wild bootstrap multiplies residuals by Rademacher signs, preserving heteroskedasticity while breaking dependence assumptions only where designed. Choice among variants is a model assumption declaration, and applied work reports variant sensitivity when conclusions hinge on the choice.
+
+Students should trace plug in resampling from empirical distributions to bootstrap statistics. Students should derive studentized second order accuracy gains over percentile intervals. Students should explain maximum statistic bootstrap inconsistency through support truncation. Students should contrast wild bootstrap heteroskedasticity preservation against iid resampling. Students should contrast pairs against residual resampling design assumptions.
+
+Students should check that bootstrap distributions center at empirical estimates correctly. Students should verify that studentized intervals improve coverage order measurably. Students should confirm that resampled maxima cannot exceed observed sample maxima. Students should recheck block length sensitivity in dependent series. Students should examine subsampling consistency under nonsmooth functionals. Students should test whether wild weights preserve heteroskedastic patterns. Students should sanity check bootstrap variances against simulated sampling variances.
+
+Students should apply these mechanisms to a median ratio estimator with heavy tails. They should separate bootstrap consistency conditions from computational resampling counts. They should verify predictions against simulated sampling distributions. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram plug in resampling from empirical distribution to bootstrap statistic. They should calculate BCa acceleration from jackknife values. Finally, they should explain why maxima break ordinary bootstrap consistency.
+
+## Key ideas
+
+- Plug in resampling mimics sampling variability from empirical distributions.
+- Smooth functionals inherit bootstrap consistency through delta methods.
+- Studentization improves coverage to second order accuracy.
+- Maxima and boundary parameters break ordinary bootstrap.
+- Wild and block variants preserve heteroskedasticity and dependence.

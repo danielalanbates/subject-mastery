@@ -1,0 +1,27 @@
+# James Stein and Empirical Bayes Shrinkage
+
+James Stein showed that the sample mean of three or more normal means is inadmissible under squared error, and shrinking estimates toward a common center improves total risk for every true configuration simultaneously. This lesson develops shrinkage factors derived from Stein's unbiased risk estimates, empirical Bayes interpretations estimating prior variance from the ensemble of means, and modern hierarchical models generalizing shrinkage to structured groups with covariates. Students finish by explaining why borrowing strength across parameters helps even when parameters are unrelated, and when shrinkage imports bias that decision makers must price.
+
+Stein's estimator scales the sample mean vector by a factor depending on its squared length relative to dimension and noise variance. For dimension at least three, the positive part shrinkage estimator dominates the sample mean in total squared error risk for every mean vector, a result overturning marginal UMVU optimality intuition from single parameter theory. Risk improvement depends on the unknown squared norm of the true means, estimated unbiasedly through Stein's lemma relating divergence terms to observable quantities. Shrinkage intensity therefore adapts: strong signals shrink little, weak diffuse signals shrink heavily toward zero or toward an estimated common mean.
+
+Empirical Bayes reframes shrinkage as prior estimation. Means modeled as draws from a normal prior with unknown center and variance yield posterior means shrinking observations toward the ensemble center by factors determined by estimated prior variance. Fay Herriot area level models institutionalize this for small area estimation in census and survey practice, borrowing strength across regions with noisy direct estimates. Hierarchical Bayes places hyperpriors instead of maximizing marginal likelihood, propagating hyperparameter uncertainty into posterior intervals. Tweedie formulas connect marginal distributions of observations to posterior means generally, unifying normal examples into exponential family empirical Bayes.
+
+Modern shrinkage extends beyond exchangeable groups. Horseshoe priors shrink noise coefficients aggressively while leaving large signals nearly untouched, powering sparse regression in genomics where most effects are null. James Stein phenomenon in high dimensions motivates regularized estimators throughout machine learning, where ridge penalties are shrinkage by another name under Gaussian priors. Grouped shrinkage with covariates models prior means as regressions, shrinking toward structured predictions rather than common centers. Decision makers must still price imported bias: shrunken estimates understate extremes systematically, a cost acceptable for ensemble prediction and unacceptable for ranking individuals without correction.
+
+The Stein paradox deserves slow reading because it violates marginal intuition legitimately. Each coordinate estimator remains admissible alone, yet the joint estimator is inadmissible because total risk sums coordinate risks and shrinkage trades small losses on large coordinates for larger gains across the ensemble. Parallel universes arguments clarify the scope: domination holds for the vector estimand under summed loss, not for individual coordinates reviewed separately. Decision makers summarizing shrinkage benefits must therefore state the loss aggregation their stakeholders actually bear, ensemble prediction error or per unit accuracy.
+
+Students should derive Stein shrinkage factors from unbiased risk estimates. Students should explain domination of sample means in dimensions three and higher. Students should trace empirical Bayes prior estimation from ensemble marginal likelihoods. Students should contrast horseshoe shrinkage preserving large signals against uniform normal shrinkage. Students should explain summed loss aggregation scoping Stein domination claims.
+
+Students should check that shrinkage intensity adapts to signal norm estimates. Students should verify that total risk improves for every true mean configuration. Students should confirm that positive part corrections preserve risk gains. Students should recheck Fay Herriot borrowing strength in small areas. Students should examine bias imported into extreme parameter estimates. Students should test whether covariate structured priors outperform common center shrinkage. Students should sanity check posterior intervals against hyperparameter uncertainty propagation.
+
+Students should apply these mechanisms to a multi site trial analysis. They should separate ensemble risk gains from site individual bias costs. They should verify predictions against cross validated shrinkage factors. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram shrinkage factors against signal norm for stated dimensions. They should calculate empirical Bayes posterior means from estimated prior variance. Finally, they should explain why unrelated parameters still borrow strength.
+
+## Key ideas
+
+- Stein shrinkage dominates sample means in dimension three plus.
+- Unbiased risk estimates set data driven shrinkage intensity.
+- Empirical Bayes estimates priors from the ensemble itself.
+- Hierarchical priors propagate hyperparameter uncertainty honestly.
+- Horseshoe priors spare large signals while shrinking noise.

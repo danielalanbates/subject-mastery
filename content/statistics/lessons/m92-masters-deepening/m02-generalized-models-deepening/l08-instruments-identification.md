@@ -1,0 +1,27 @@
+# Structural Models and Identification with Instruments
+
+Instrumental variables identify causal effects when confounders remain unobserved, exploiting exogenous variation that shifts treatment without directly affecting outcomes except through treatment. This lesson develops two stage least squares consistency under relevance and exclusion restrictions, weak instrument pathologies biasing estimates toward OLS in finite samples, and structural equation frameworks where identification travels through exclusion restrictions across equations. Students finish by explaining why a strong first stage can still fail exclusion, and how overidentification tests probe but never prove instrument validity.
+
+Two stage least squares projects treatment onto instrument space first, then regresses outcomes on predicted treatment. Consistency requires instruments correlate with endogenous regressors and affect outcomes only through those regressors. Wald ratios of reduced form to first stage coefficients express single instrument estimates transparently, with heterogeneous effects interpreting estimates as local average treatment effects for compliers whose treatment status instruments move. Monotonicity assumptions sign compliance responses so weighted averages avoid negative weights. LATE interpretation disciplines policy extrapolation: complier effects need not equal population average effects when treatment response heterogeneity correlates with compliance.
+
+Weak instruments undermine inference quietly. First stage F statistics below conventional thresholds signal bias toward OLS and distorted test sizes, with Montiel Olea Pflueger effective F statistics refining single endogenous variable diagnostics. LIML and Fuller estimators resist many weak instrument pathologies better than 2SLS in finite samples. Anderson Rubin confidence sets invert weak instrument robust tests, remaining valid under irrelevant instruments at width costs reflecting genuine information scarcity. Many empirical literatures accumulated weak instrument findings before diagnostics standardized, a cautionary archive motivating first stage reporting requirements in journal guidelines.
+
+Structural models generalize single equation identification. Simultaneous equation systems identify parameters through exclusion restrictions across equations, order and rank conditions characterizing underidentification traps. Dynamic panels exploit lagged instruments for predetermined regressors with Nickell bias corrections competing against GMM implementations. Front door criteria identify effects through mediator chains when unobserved confounding blocks direct adjustment, extending graphical identification beyond adjustment and instruments. Sensitivity analysis for exclusion violations through plausible exogeneity priors now accompanies credible applications, quantifying how much direct instrument effect would overturn conclusions.
+
+Applied designs showcase instrument archetypes. Mendelian randomization uses genetic variants as instruments for exposures, inheriting randomization at conception with pleiotropy as the exclusion threat modern robust methods probe. Randomized judge assignment instruments incarceration leniency in criminal justice studies, where monotonicity and exclusion arguments carry institutional detail. Lottery wins, draft lotteries, and distance to schooling each supply natural experiments whose credibility rests on narratives reviewers can audit independently of coefficient magnitudes.
+
+Students should derive two stage least squares through projection onto instrument space. Students should interpret local average treatment effects for complier subpopulations under monotonicity. Students should diagnose weak instruments through first stage F statistics and effective variants. Students should explain Anderson Rubin inversion maintaining validity under weak identification. Students should evaluate Mendelian randomization and judge leniency instrument archetypes critically.
+
+Students should check that first stage coefficients establish relevance measurably. Students should verify that reduced form ratios match two stage estimates. Students should confirm that weak instrument bias pulls estimates toward OLS values. Students should recheck overidentification tests against heterogeneous effects. Students should examine LIML behavior under many weak instruments. Students should test whether exclusion violations of stated magnitudes overturn conclusions. Students should sanity check complier populations against policy target populations.
+
+Students should apply these mechanisms to a compulsory schooling returns study. They should separate instrument relevance evidence from exclusion argument quality. They should verify predictions against weak instrument robust confidence sets. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram instrument treatment outcome paths with exclusion restrictions. They should calculate Wald ratios from stated reduced form coefficients. Finally, they should explain why relevance is testable while exclusion is argued.
+
+## Key ideas
+
+- Instruments shift treatment without direct outcome paths.
+- Two stage least squares projects through instrument space.
+- LATE weights effects by complier populations only.
+- Weak instruments bias toward OLS despite asymptotics.
+- Exclusion restrictions are argued, not proven, by data.

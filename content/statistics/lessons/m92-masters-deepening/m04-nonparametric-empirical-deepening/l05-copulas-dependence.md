@@ -1,0 +1,27 @@
+# Copulas and Dependence Modeling
+
+Copulas separate marginal distributions from dependence structure, decomposing joint distributions so margins can be modeled flexibly while dependence is captured by copula functions on unit squares. This lesson develops Sklar's theorem guaranteeing unique copulas for continuous margins, tail dependence coefficients measuring joint extremes beyond correlation, and vine constructions assembling high dimensional dependence from pair copulas. Students finish by explaining why Gaussian copulas underestimated joint crash risk in mortgage models, and how tail dependence changes portfolio conclusions correlation cannot state.
+
+Sklar's theorem represents joint distributions as copulas applied to marginal distribution functions, copulas themselves being joint distributions on the unit square with uniform margins. Conditional distribution transforms through probability integral values reduce dependence modeling to uniforms, margins estimated separately then copula fitted on transformed ranks. Rank based pseudo observations make estimation robust to marginal misspecification within limits, pseudo likelihood methods calibrating dependence parameters after margin fitting. Empirical copulas converge under Donsker conditions from empirical process theory, inference carrying margin estimation uncertainty through adjustment terms.
+
+Correlation summarizes linear dependence incompletely for risk purposes. Tail dependence coefficients limit joint exceedance probabilities as thresholds approach extremes, positive for Student t and Clayton families and zero for Gaussian copulas at any finite correlation. Gaussian copula pricing of mortgage securities concentrated defaults through zero tail dependence assumptions contradicting crisis experience, the canonical cautionary modeling failure of the 2008 crisis literature. Survival Clayton and Gumbel families place tail weight in joint losses or gains asymmetrically. Archimedean generators build tractable families from Laplace transforms, vine arrays compose pairwise copulas into high dimensional structures for portfolios beyond tractable closed forms.
+
+Dependence diagnostics resist single numbers. Kendall tau and Spearman rho map copula parameters monotonically for elliptical families while tail coefficients capture extremes separately. Empirical tail dependence estimators converge slowly, threshold choices trading bias against variance visibly in stability plots. Conditional exceedance probabilities at stated quantiles communicate joint risk to decision makers more directly than coefficients. Model selection among copula families by information criteria on pseudo observations remains fragile at extremes where data thin, stress testing frameworks therefore reporting scenario losses across dependence assumptions rather than point estimates from preferred fits.
+
+Two step estimation sequence matters for inference. Inference functions for margins first estimate marginals parametrically or semiparametrically, then copula parameters fit pseudo observations, with asymptotic variances adjusting for first step estimation. Full maximum likelihood jointly estimates margins and dependence, gaining efficiency when parametric margins are correct and losing robustness when they are not. Semiparametric copula estimation with empirical margins avoids parametric margin assumptions while empirical copula processes supply uniform convergence theory for inference on dependence functionals.
+
+Students should apply Sklar decomposition separating margins from copula dependence. Students should trace probability integral transforms converting observations to pseudo uniforms. Students should contrast tail dependence coefficients against linear correlation summaries. Students should explain vine composition assembling high dimensional copulas pairwise. Students should explain two step estimation adjusting copula inference for margin estimation.
+
+Students should check that copula margins remain uniform under true dependence. Students should verify that tail dependence limits estimate joint exceedance rates. Students should confirm that Gaussian copulas give zero tail dependence at finite correlation. Students should recheck pseudo observation estimation effects on copula parameters. Students should examine asymmetric tail placement across Clayton and Gumbel families. Students should test whether empirical tail coefficients stabilize across thresholds. Students should sanity check joint exceedance predictions against observed crisis frequencies.
+
+Students should apply these mechanisms to a credit portfolio loss model. They should separate marginal default calibration from dependence assumptions in loss tail forecasts. They should verify predictions against stress scenario losses across copula families. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram Sklar decomposition from margins and copula to joint distribution. They should calculate tail dependence limits for stated copula families. Finally, they should explain why correlation cannot state joint crash risk.
+
+## Key ideas
+
+- Sklar separates margins from copula dependence uniquely.
+- Probability integral transforms expose copula uniforms.
+- Tail dependence measures joint extremes beyond correlation.
+- Gaussian copulas lack tail dependence at finite correlation.
+- Vines compose high dimensional dependence pairwise.

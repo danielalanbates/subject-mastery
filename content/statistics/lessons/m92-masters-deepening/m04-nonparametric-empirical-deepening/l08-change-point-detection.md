@@ -1,0 +1,27 @@
+# Change Point Detection in Sequences
+
+Change point detection locates times where distributional parameters shift abruptly within sequences, separating alarmingly persistent noise from genuine regime changes through penalized likelihood and binary segmentation. This lesson develops CUSUM statistics accumulating deviations from segment means with threshold calibrations, PELT pruned exact search optimizing penalized segmentations over all change counts, and wild binary segmentation handling short segments amid long null stretches. Students finish by explaining why scanning every candidate split inflates false alarms, and how penalty choices decide the detected number of regimes.
+
+Likelihood ratio segmentation divides sequences into segments with constant parameters, cost functions measuring within segment fit. Dynamic programming finds exact penalized optima over all segmentations, complexity quadratic naively and pruned to near linear by PELT pruning rules discarding dominated candidates under penalty conditions. Binary segmentation recursively splits at maximal CUSUM locations, computationally simple yet designed for single changes per segment, missing paired short segments whose opposing shifts mask each other. Wild binary segmentation randomizes intervals so short segments appear as isolated changes in some subproblems, restoring detection power with aggregation rules. Penalty calibration by BIC variants trades false positives against missed regimes explicitly.
+
+CUSUM processes accumulate standardized deviations supporting sequential monitoring. Page Hinkley procedures signal drift from running means with thresholds set by false alarm targets, operational in manufacturing quality control since the nineteen fifties. MOSUM moving sums localize changes with window bandwidths trading detection delay against localization precision. Offline segmentation and online detection impose different objectives: retrospective accuracy versus detection delay with false alarm constraints, algorithm families diverging accordingly. Asymptotic distributions under null sequences calibrate thresholds through Gumbel extreme value limits for maxima of Brownian bridges.
+
+Mean shifts are the entry problem, variance and distributional changes the general case. Energy statistics based segmentation detects multivariate distribution changes without parametric assumptions through pairwise distance contrasts. Kernel change point methods embed distributions in reproducing kernel Hilbert spaces, MMD statistics scanning candidate splits. Post selection inference after segmentation remains delicate, confidence intervals for segment parameters conditioning on detected locations through selective inference techniques. Practitioners report segmentation stability across penalties and methods as robustness evidence rather than single authoritative changepoint lists.
+
+Penalty selection deserves the same scrutiny as segmentation itself. BIC penalties grow logarithmically with sample size per change, modified BIC variants penalize segment shortness to curb spurious splits in short segments. Slope heuristics estimate penalty constants from data driven complexity curves, an empirical calibration practitioners favor when theoretical penalties misfire under dependence. Online detectors complement offline segmenters by signalling changes with controlled delay and false alarm rates, Page CUSUM recursions updating without access to future observations at all.
+
+Students should formulate segmentation as penalized likelihood optimization over change counts. Students should trace PELT pruning discarding dominated segmentation candidates safely. Students should explain binary segmentation masking paired short segments oppositely shifted. Students should contrast offline segmentation accuracy against online detection delay objectives. Students should explain penalty calibration through BIC variants and slope heuristics.
+
+Students should check that CUSUM maxima localize single mean shifts consistently. Students should verify that pruning rules preserve exact penalized optima. Students should confirm that wild intervals expose short segments binary segmentation misses. Students should recheck penalty sensitivity of detected change counts. Students should examine kernel embedding distances detecting distributional changes beyond means. Students should test whether threshold calibrations control false alarms under null simulations. Students should sanity check segment parameters against post selection interval constructions.
+
+Students should apply these mechanisms to a network latency regime investigation. They should separate genuine regime shifts from gradual drift masquerading as changes. They should verify predictions against multi method segmentations and stability analyses. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram CUSUM accumulation for a mean shifted sequence. They should calculate penalized costs for stated segmentations. Finally, they should explain why scanning all splits inflates false alarm rates.
+
+## Key ideas
+
+- Segmentation optimizes penalized likelihood over change locations.
+- CUSUM maxima localize single shifts within segments.
+- Pruned exact search scales optimal segmentation efficiently.
+- Wild intervals recover short segments binary methods miss.
+- Penalty choices explicitly trade false alarms against misses.

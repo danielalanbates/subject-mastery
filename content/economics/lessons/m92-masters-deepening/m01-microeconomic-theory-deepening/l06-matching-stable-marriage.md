@@ -1,0 +1,27 @@
+# Matching Theory and Stable Marriage
+
+Matching theory studies assignment where both sides choose partners through preferences, and stable marriage results guarantee stable pairings exist while revealing how proposing side advantages distribute. This lesson develops Gale Shapley deferred acceptance constructing stable matchings algorithmically, lattice structure ordering all stable outcomes between proposer optimal and receiver optimal extremes, and many to one clearinghouses operating deferred acceptance in residency and school assignment. Students finish by explaining why hospitals and residents need the same algorithm with opposite proposers, and how kidney exchange chains extend matching beyond bilateral pairing.
+
+Deferred acceptance works by proposals down preference lists with tentative engagements. One side proposes in order while receivers hold best offers and reject others, rejected proposers advancing down lists until everyone held in matches terminates. Termination with complete lists follows from finite proposals, stability follows because any blocking pair would have proposed and been rejected only for better held offers. Proposer optimal stable matching favors proposing side maximally within stable set, a dominance lattice structure lattice theorists characterize completely. Strategy proofness holds for receivers under proposer optimal mechanisms, while proposers can manipulate lists beneficially, the incentive asymmetry mechanism designers exploit when choosing who proposes.
+
+The rural hospitals theorem fixes many matchings invariably: unmatched participants and hospital assignments forced across all stable outcomes remain identical. Core concepts from cooperative game theory extend stability to coalitional blocking, matching cores nonempty under substitutability conditions generalizing marriage markets. Many to one matching with responsive preferences underlies school choice and medical residencies centralized clearinghouses operating deferred acceptance at national scale annually. Fairness debates in school assignment question stability priority tradeoffs, mechanisms like strategy proof top trading cycles distributing priorities differently.
+
+Kidney exchange extends matching to cycles and chains. Incompatible patient donor pairs swap organs through cycles of length bounded for simultaneity and chains initiated by altruistic donors relaxing cycle constraints. Market thickness through paired donation registries thickens exchange networks improving match rates with pool size. Dynamic matching with waiting patients arriving over time studies optimal delay versus thickness tradeoffs. House allocation and object allocation variants assign indivisible goods without prices, serial dictatorship and probabilistic serial mechanisms balancing envy and efficiency criteria differently.
+
+Labor market matching generalizes the framework with frictions. Directed search models let workers choose submarkets by wage posting distributions, equilibria balancing queue lengths against offered pay. Random search matching functions aggregate hires from unemployment and vacancies, the Mortensen Pissarides framework macroeconomics adopted for unemployment dynamics. These models replace centralized stability with decentralized meeting technologies, welfare analysis turning on congestion externalities searchers impose each other.
+
+Students should execute deferred acceptance steps constructing stable matchings from preference lists. Students should explain proposer optimal dominance within stable matching lattices. Students should apply rural hospitals invariance across stable assignments. Students should trace kidney exchange chains extending bilateral swaps through altruistic initiation. Students should contrast centralized stability against decentralized search matching frictions.
+
+Students should check that tentative engagements terminate with complete preference exhaustion bounded. Students should verify that blocking pairs cannot survive deferred acceptance termination. Students should confirm that receivers face strategy proof incentives under proposer optimal mechanisms. Students should recheck hospital assignments forced invariant across stable outcomes. Students should examine core nonemptiness under substitutable preferences. Students should test whether exchange pool thickness raises match rates empirically. Students should sanity check clearinghouse outcomes against stability audits.
+
+Students should apply these mechanisms to a residency matching reform proposal. They should separate stability guarantees from proposer advantage distributions in welfare assessment. They should verify predictions against outcome disparities by proposing side. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram deferred acceptance rounds for a four by four example. They should calculate stable matchings count in a lattice example. Finally, they should explain why proposing side identity determines distribution within stability.
+
+## Key ideas
+
+- Deferred acceptance constructs stable matchings by tentative proposals.
+- Proposing side obtains its optimal stable outcome.
+- Stability lattice spans proposer to receiver optimal extremes.
+- Rural hospitals invariances fix forced assignments across outcomes.
+- Exchange chains extend matching through altruistic donors.

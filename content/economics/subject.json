@@ -796,6 +796,203 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m92-masters-deepening",
+      "title": "Master's Deepening",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Economics at master's depth: survey topics expanded into full lesson sequences with proofs, mechanisms, and evidence.",
+      "modules": [
+        {
+          "id": "m01-microeconomic-theory-deepening",
+          "title": "Microeconomic Theory Deepening",
+          "summary": "Graduate microeconomic theory at full depth: general equilibrium and welfare theorems, mechanism design and the revelation principle, auction theory and revenue equivalence, information economics with screening and signaling, principal agent contract theory, matching theory and stable marriage, social choice and impossibility theorems, and behavioral economics with prospect theory.",
+          "lessons": [
+            {
+              "id": "l01-general-equilibrium-welfare",
+              "title": "General Equilibrium and Welfare Theorems",
+              "summary": "Fixed point existence and both welfare theorems delimit exactly when decentralized markets deliver efficient allocations."
+            },
+            {
+              "id": "l02-mechanism-design-revelation",
+              "title": "Mechanism Design and Revelation Principle",
+              "summary": "The revelation principle reduces mechanism design to truthful direct mechanisms with Groves and Myerson payment structures."
+            },
+            {
+              "id": "l03-auction-theory-revenue",
+              "title": "Auction Theory: Revenue Equivalence",
+              "summary": "Revenue equivalence ties formats sharing allocations, while asymmetry, affiliation, and collusion break the tie practically."
+            },
+            {
+              "id": "l04-screening-signaling",
+              "title": "Information Economics: Screening and Signaling",
+              "summary": "Signaling separates types by costly actions while screening menus sort hidden types through self selection."
+            },
+            {
+              "id": "l05-principal-agent-contracts",
+              "title": "Principal Agent Contract Theory",
+              "summary": "Output contingent contracts balance risk sharing against effort incentives distorted by multitask measurement."
+            },
+            {
+              "id": "l06-matching-stable-marriage",
+              "title": "Matching Theory and Stable Marriage",
+              "summary": "Deferred acceptance constructs stable matchings whose lattice structure distributes advantage to the proposing side."
+            },
+            {
+              "id": "l07-social-choice-impossibility",
+              "title": "Social Choice and Impossibility Theorems",
+              "summary": "Arrow and Gibbard Satterthwaite prove fairness criteria conflict unavoidably outside restricted preference domains."
+            },
+            {
+              "id": "l08-prospect-theory-behavioral",
+              "title": "Behavioral Economics: Prospect Theory",
+              "summary": "Reference dependence, loss aversion, and probability weighting rebuild choice theory around framed outcomes."
+            }
+          ]
+        },
+        {
+          "id": "m02-macroeconomic-theory-deepening",
+          "title": "Macroeconomic Theory Deepening",
+          "summary": "Graduate macroeconomic theory at full depth: DSGE foundations from RBC to New Keynesian models, Taylor rules and the Taylor principle, the fiscal theory of the price level, heterogeneous agent New Keynesian models, sovereign debt and default cycles, the zero lower bound and liquidity trap policy, optimal monetary policy under commitment, and financial frictions with macroprudential policy.",
+          "lessons": [
+            {
+              "id": "l01-dsge-foundations",
+              "title": "DSGE Models: RBC and New Keynesian Foundations",
+              "summary": "Optimizing agents, Calvo pricing, and policy rules generate business cycles through jointly propagating shocks."
+            },
+            {
+              "id": "l02-taylor-rule-policy",
+              "title": "Monetary Policy Rules and Taylor Principle",
+              "summary": "Systematic rate responses above one for one pin determinate equilibria while passive regimes invite sunspots."
+            },
+            {
+              "id": "l03-fiscal-price-level",
+              "title": "Fiscal Theory of the Price Level",
+              "summary": "Intertemporal budget arithmetic determines price levels under passive monetary and active fiscal regimes."
+            },
+            {
+              "id": "l04-heterogeneous-agent-models",
+              "title": "Heterogeneous Agent New Keynesian Models",
+              "summary": "Uninsurable risk and constraints make distribution dynamics a first order monetary transmission channel."
+            },
+            {
+              "id": "l05-sovereign-debt-default",
+              "title": "Sovereign Debt and Default Cycles",
+              "summary": "Reputation, output costs, and rollover coordination jointly sustain and break sovereign borrowing equilibria."
+            },
+            {
+              "id": "l06-zero-lower-bound",
+              "title": "Zero Lower Bound and Liquidity Trap Policy",
+              "summary": "Pinned nominal rates invert transmission through deflation expectations that guidance and fiscal policy counteract."
+            },
+            {
+              "id": "l07-optimal-monetary-policy",
+              "title": "Optimal Monetary Policy under Commitment",
+              "summary": "Ramsey commitment trades discretionary flexibility for history dependent credibility that lowers stabilization costs."
+            },
+            {
+              "id": "l08-financial-frictions-macroprudential",
+              "title": "Financial Frictions and Macroprudential Policy",
+              "summary": "Balance sheet amplification loops assign leverage externalities to prudential tools distinct from rate policy."
+            }
+          ]
+        },
+        {
+          "id": "m03-econometrics-deepening",
+          "title": "Econometrics Deepening",
+          "summary": "Graduate econometrics at full depth: panel data econometrics, GMM and moment conditions theory, weak instruments and LIML, regression discontinuity design theory, synthetic control methods, modern difference in differences estimators, causal forests and heterogeneous effects, and structural estimation with indirect inference.",
+          "lessons": [
+            {
+              "id": "l01-panel-data-econometrics",
+              "title": "Panel Data Econometrics",
+              "summary": "Within transformations, correlated effects, and dynamic GMM estimators exploit panel heterogeneity structures."
+            },
+            {
+              "id": "l02-gmm-moment-theory",
+              "title": "GMM and Moment Conditions Theory",
+              "summary": "Moment matching with optimal weighting and overidentification tests unifies estimation under conditional restrictions."
+            },
+            {
+              "id": "l03-weak-instruments-liml",
+              "title": "Weak Instruments and LIML",
+              "summary": "Weak identification biases conventional IV while LIML and Anderson Rubin methods preserve robust inference."
+            },
+            {
+              "id": "l04-regression-discontinuity",
+              "title": "Regression Discontinuity Design Theory",
+              "summary": "Cutoff jumps identify local effects whose manipulation and extrapolation limits diagnostics must audit."
+            },
+            {
+              "id": "l05-synthetic-control",
+              "title": "Synthetic Control Methods",
+              "summary": "Donor weighted counterfactuals estimate single unit treatment effects with permutation style inference."
+            },
+            {
+              "id": "l06-modern-difference-in-differences",
+              "title": "Difference in Differences and Modern Estimators",
+              "summary": "Staggered adoption corrections replace two way fixed effects with clean cohort comparison estimators."
+            },
+            {
+              "id": "l07-causal-forests-heterogeneity",
+              "title": "Causal Forests and Heterogeneous Effects",
+              "summary": "Honest forests estimate conditional effects with calibration tests disciplining heterogeneity claims."
+            },
+            {
+              "id": "l08-structural-estimation",
+              "title": "Structural Estimation and Indirect Inference",
+              "summary": "Simulated moments and indirect inference fit structural models whose identification travels through assumptions."
+            }
+          ]
+        },
+        {
+          "id": "m04-financial-economics-deepening",
+          "title": "Financial Economics Deepening",
+          "summary": "Graduate financial economics at full depth: asset pricing factor models and arbitrage, term structure and affine models, option pricing and stochastic volatility, market microstructure and liquidity, capital structure theory, behavioral finance anomalies, climate risk in asset pricing, and high frequency trading with market design.",
+          "lessons": [
+            {
+              "id": "l01-factor-asset-pricing",
+              "title": "Asset Pricing Factor Models and Arbitrage",
+              "summary": "Diversification and no arbitrage imply factor pricing whose empirical ranks demand replication discipline."
+            },
+            {
+              "id": "l02-term-structure-affine",
+              "title": "Term Structure and Affine Models",
+              "summary": "Affine latent factor models price yield curves with risk neutral restrictions weakly identifying premia."
+            },
+            {
+              "id": "l03-option-pricing-volatility",
+              "title": "Option Pricing and Stochastic Volatility",
+              "summary": "Replication pricing extends through stochastic volatility and jumps that smiles diagnose from market surfaces."
+            },
+            {
+              "id": "l04-market-microstructure",
+              "title": "Market Microstructure and Liquidity",
+              "summary": "Adverse selection, inventory, and fragmentation determine spreads, impact, and liquidity provision costs."
+            },
+            {
+              "id": "l05-capital-structure-theory",
+              "title": "Corporate Finance: Capital Structure Theory",
+              "summary": "Tax shields, distress, information, and agency theories jointly explain observed financing mixes."
+            },
+            {
+              "id": "l06-behavioral-finance-anomalies",
+              "title": "Behavioral Finance: Anomalies",
+              "summary": "Biases plus arbitrage limits sustain predictable patterns that publication gradually erodes."
+            },
+            {
+              "id": "l07-climate-risk-pricing",
+              "title": "Climate Risk in Asset Pricing",
+              "summary": "Physical damages, transition repricing, and discounting jointly determine climate exposures in asset values."
+            },
+            {
+              "id": "l08-high-frequency-market-design",
+              "title": "High Frequency Trading and Market Design",
+              "summary": "Latency rents and liquidity withdrawal motivate speed bumps and batch auction redesigns of continuous trading."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

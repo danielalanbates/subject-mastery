@@ -1,0 +1,27 @@
+# Social Choice and Impossibility Theorems
+
+Social choice theory aggregates individual preferences into collective decisions, and impossibility theorems prove democratic desiderata conflict so deeply that voting rules must sacrifice at least one appealing property. This lesson develops Arrow's theorem excluding dictatorial rules under unrestricted domain and independence conditions, Gibbard Satterthwaite manipulation inevitability for nondictatorial voting rules with three outcomes, and Sen liberal paradox exposing conflicts between Pareto efficiency and protected personal spheres. Students finish by explaining why no voting system can satisfy every fairness condition simultaneously, and how domain restrictions rescue possibility in structured preference environments.
+
+Arrow's conditions demand a social welfare function mapping every profile of individual rankings to a complete transitive social ranking. Unanimity, independence of irrelevant alternatives, and nondictatorship together prove unsatisfiable with three or more alternatives, decades of proofs converging on pivotal voter arguments. Independence is the contested axiom empirically, since pairwise agenda effects documented in voting experiments violate its spirit while scoring rules violate its letter. Domain restrictions to single peaked preferences restore majority rule possibility through Black's median voter theorem, escaping Arrow by limiting admissible profiles. Political economy therefore reads Arrow as a menu forced tradeoff among fairness criteria rather than a counsel of despair.
+
+Gibbard Satterthwaite shifts from rankings to outcomes: any surjective, strategy proof voting rule over at least three alternatives is dictatorial. Strategic voting is therefore unavoidable outside dictatorial or restricted domain rules, a theorem explaining campaign behavior and spoiler effects structurally rather than cynically. Randomization escapes determinism constraints, random dictatorship and probabilistic rules satisfying weakened strategyproofness with lottery fairness properties debated. Mechanism design connections are direct, voting as preference elicitation under manipulation constraints treated in mechanism lessons earlier in this module.
+
+Sen's liberal paradox pits minimal liberty rights over personal sphere choices against Pareto unanimity when preferences interlock through nosy externalities. Gibbard constructions show decisive rights assignments cycle collectively even without dictatorship, rights frameworks needing consistency conditions beyond pairwise protections. Capability approaches in welfare economics respond by evaluating functionings sets rather than utility aggregation alone. Constitutional design choices among voting rules, rights structures, and domain restrictions are thereby revealed as choosing which impossibility horn to accept, a framing governance analysis uses explicitly.
+
+Agenda control exploits cycling majorities concretely. Condorcet cycles let sequences of pairwise votes reach any outcome, McKelvey's chaos theorem proving agenda setters can steer collective choices arbitrarily far from median preferences by ordering votes strategically. Legislative institutions respond structurally: germaneness rules, committee gatekeeping, and amendment procedures restrict agendas to recover stability theory predicts institutions supply endogenously. Structure induced equilibrium results therefore complete Arrow's lesson institutionally, showing democratic stability purchased through procedures that themselves distribute power unevenly.
+
+Students should state Arrow conditions and pivotal voter proof structure. Students should explain single peaked domain restrictions restoring majority possibility. Students should derive manipulation inevitability from strategyproofness and surjectivity. Students should trace Sen paradox conflicts between rights and Pareto unanimity. Students should explain agenda control steering outcomes through vote ordering under cycles.
+
+Students should check that Arrow profiles satisfy unrestricted domain hypotheses. Students should verify that scoring rules violate independence of irrelevant alternatives. Students should confirm that median voter results hold under single peaked profiles. Students should recheck manipulation gains under nondictatorial rules examples. Students should examine randomized rules escaping deterministic impossibility bounds. Students should test whether domain restrictions hold in observed electorates. Students should sanity check rights assignments against Sen cycle constructions.
+
+Students should apply these mechanisms to a constitutional voting rule choice. They should separate impossibility tradeoffs from implementation defects in rule failures. They should verify predictions against manipulation incentives observed in elections. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram pivotal voter argument steps for a three person profile. They should calculate cycles arising under majority rule profiles. Finally, they should explain why fairness criteria conflict unavoidably.
+
+## Key ideas
+
+- Arrow conditions cannot jointly hold for welfare functions.
+- Single peaked domains restore majority rule possibility.
+- Strategyproof nondictatorial voting is impossible with three outcomes.
+- Rights conflict Pareto unanimity in Sen paradox constructions.
+- Constitutional choice selects which impossibility horn to accept.

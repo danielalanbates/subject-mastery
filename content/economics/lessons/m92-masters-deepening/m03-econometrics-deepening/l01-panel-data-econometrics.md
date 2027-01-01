@@ -1,0 +1,27 @@
+# Panel Data Econometrics
+
+Panel data follow units over time, letting fixed effects absorb time invariant heterogeneity, first differences remove unit levels, and dynamic panel methods confront Nickell bias from lagged dependent variables with short time dimensions. This lesson develops within transformation equivalence between fixed effects and demeaning estimators, correlated random effects Mundlak devices relaxing exogeneity alternatives, and Arellano Bond GMM instrumenting differenced equations with lagged levels. Students finish by explaining why fixed effects sacrifice between unit variation, and when random effects efficiency claims collapse under Hausman comparisons.
+
+Fixed effects regression demeans variables within units, eliminating additive unit intercepts whether correlated with regressors or not. Consistency requires strict exogeneity conditional on unit effects, ruling feedback from current shocks to future regressors. First difference estimators difference consecutive periods, equivalent under some error structures and more robust than within when serial correlation patterns favor differencing. Between estimators regress unit means exploiting cross sectional variation fixed effects discard, efficiency comparisons depending on variance components and correlation structures. Hybrid Mundlak specifications include unit means as regressors, testing correlated effects restrictions through coefficient significance on means.
+
+Dynamic panels add lagged outcomes, biasing fixed effects estimates downward in short panels proportionally to one over T by Nickell calculations. Anderson Hsiao instrument lagged differences with second lags, Arellano Bond systemizes moment conditions instrumenting differenced equations with all valid lags while Blundell Bond system GMM adds level equations under stationarity restrictions. Instrument proliferation weakens Hansen tests and biases two step standard errors, disciplined by collapsing instruments and limiting lags practice now requires. Long panels instead tolerate bias corrections through analytical or jackknife adjustments trading variance for bias orders.
+
+Clustered inference respects within unit dependence automatically. Cluster robust variances allow arbitrary serial correlation within units while cross unit independence anchors asymptotics in number of clusters, few clusters demanding wild bootstrap corrections. Two way clustering extends to unit and time dependence in macro panels with many common shocks. Event study panels around policy adoption dates layer estimator problems treated in difference in differences lessons later, anticipation and dynamic effects violating single coefficient summaries. Panel methods therefore proceed design first: exogeneity source, dynamics presence, cluster count, then estimator menu.
+
+Chamberlain Mundlak devices generalize correlated effects flexibly. Modeling unit effects as projections on entire regressor histories relaxes fixed effects orthogonality assumptions partially, allowing time varying coefficients and random slopes estimation with Mundlak terms included. Correlated random effects probit and survival implementations substitute within between decompositions operationally, reporting both components separately for interpretation discipline. Hausman style comparisons between fixed and random estimates remain specification diagnostics rather than automatic estimator selectors, since efficiency losses at moderate correlation levels can favor biased small random effects estimates in mean squared error.
+
+Students should derive within transformation eliminating unit fixed effects algebraically. Students should explain Mundlak correlated random effects testing through unit mean regressors. Students should trace Nickell bias arising from lagged outcomes in short panels. Students should construct Arellano Bond instruments from lagged levels for differenced equations. Students should explain Chamberlain projections modeling unit effects on regressor histories.
+
+Students should check that fixed effects absorb time invariant unobservables completely. Students should verify that Hausman comparisons detect correlated effects restrictions. Students should confirm that first differences remove unit levels under serial correlation costs. Students should recheck instrument collapse effects on Hansen test power. Students should examine cluster count thresholds for asymptotic approximations. Students should test whether system GMM stationarity restrictions hold in samples. Students should sanity check dynamic estimates against bias corrected alternatives.
+
+Students should apply these mechanisms to a firm productivity panel analysis. They should separate unobserved heterogeneity control from dynamic feedback handling. They should verify predictions against alternative panel estimators jointly. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram within transformation removing unit means. They should calculate Nickell bias magnitudes for stated T values. Finally, they should explain why long panels tolerate fixed effects bias better.
+
+## Key ideas
+
+- Within transformations eliminate additive unit heterogeneity.
+- Correlated effects devices test random effects exogeneity.
+- Short dynamic panels bias fixed effects by Nickell calculations.
+- GMM lag instruments address dynamic feedback endogeneity.
+- Cluster counts govern panel inference reliability.

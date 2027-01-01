@@ -1,0 +1,27 @@
+# General Equilibrium and Welfare Theorems
+
+General equilibrium theory proves that competitive markets coordinate decentralized decisions into efficient allocations under stated conditions, and the welfare theorems make that claim precise in both directions. This lesson develops existence through fixed point arguments on excess demand, the first welfare theorem from price taking alone, and the second theorem from separating hyperplane convexity supporting efficient allocations as market equilibria. Students finish by explaining why efficiency needs no convexity while decentralization does, and which missing markets break the theorems in practice.
+
+An Arrow Debreu economy lists agents with preferences, endowments, and technologies, trading contingent claims over states of nature at prices announced before uncertainty resolves. Excess demand aggregates individual offers at candidate prices, and Walras law forces value balanced excess demand to zero identically. Continuity and homogeneity permit fixed point arguments on the price simplex ensuring market clearing prices exist when demand behaves. Boundary conditions preventing infinite desired consumption at zero prices complete existence in textbook treatments. Sonnenschein Mantel Debreu results then warn that aggregate excess demand inherits almost no structure from individual rationality beyond Walras law, limiting comparative statics claims in general.
+
+The first welfare theorem needs remarkably little: if every agent price takes and optimizes, and markets clear, then equilibrium allocations are Pareto efficient whenever local nonsatiation holds. One proof by contradiction assumes a dominating feasible allocation, values it above endowments at equilibrium prices, and contradicts optimality choices summing to market clearance. Externalities, public goods, and incomplete markets violate the hypotheses rather than the logic, redirecting policy analysis toward those failures. The theorem's power is its poverty of assumptions, and its policy misuse consists in forgetting them.
+
+The second welfare theorem decentralizes any Pareto optimal allocation as an equilibrium after lump sum redistribution of endowments. Convexity of preferences and technologies becomes essential because supporting prices must separate the feasible set from preferred sets at the target allocation through hyperplanes. Transfer policies implementing the redistribution are informationally demanding, since lump sum taxes require observing abilities markets cannot price. Negishi weights characterize efficient allocations as weighted welfare maxima, mapping transfer requirements into social weights. Existence plus both theorems together frame modern welfare economics: efficiency from markets given endowments, distribution determined by transfers markets cannot perform.
+
+Incomplete markets break span completeness that Arrow Debreu assumes. When contingent claims against aggregate risk are missing, equilibria constrained efficient only relative to available trades, and pecuniary externalities through prices make even constrained efficiency fail generically. Macroeconomic incomplete markets models build directly on this gap. Policy debates therefore locate failures precisely: missing insurance markets, externalities, or market power each void specific theorem hypotheses rather than refuting competitive logic wholesale. Graduate welfare analysis begins by naming the violated hypothesis before prescribing interventions.
+
+Students should prove first welfare efficiency from price taking and market clearing alone. Students should trace fixed point existence through excess demand properties on price simplexes. Students should explain second theorem supporting prices requiring convexity separations. Students should analyze incomplete markets restricting constrained efficiency definitions.
+
+Students should check that Walras law holds identically at every price vector. Students should verify that dominating allocations contradict equilibrium optimality by valuation. Students should confirm that supporting hyperplanes separate preferred sets under convexity. Students should recheck Sonnenschein arbitrariness limiting aggregate comparative statics. Students should examine missing contingent claims generating constrained inefficiency. Students should test whether lump sum transfers decentralize targeted allocations in models. Students should sanity check existence boundaries against zero price demand conditions.
+
+Students should apply these mechanisms to a carbon emissions market design review. They should separate externality hypothesis failures from equilibrium existence concerns. They should verify predictions against welfare calculations under stated missing markets. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram excess demand clearing in a two good exchange economy. They should calculate supporting prices for a stated efficient allocation. Finally, they should explain why the first theorem needs less convexity than the second.
+
+## Key ideas
+
+- Fixed points on excess demand establish equilibrium existence.
+- Walras law constrains aggregate demand identically.
+- First theorem efficiency follows from price taking alone.
+- Second theorem decentralization needs convexity for supporting prices.
+- Incomplete markets restrict efficiency to constrained notions.

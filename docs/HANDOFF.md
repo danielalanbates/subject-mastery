@@ -491,3 +491,16 @@ docs/DEPTH_EXPANSION_PLAN.md.
   provenance words, --retry-failed. Phonon worker occasionally fails
   to start immediately after a prior job; it starts cleanly by hand —
   retry once.
+- Progress 2027-01-01: biology m92 wave 3 modules m09-m12 (plant biology
+  advanced, marine biology, biochemistry advanced, immunology advanced) drafted
+  in plain prose at contract prose counts, registered under the planned m92
+  node, and self-reviewed -- 32 lessons. Independent verification by a separate
+  agent re-read every lesson and flagged 5 garbled passages, 3 misleading
+  claims, and 3 orphan filler paragraphs; all were fixed and re-checked (the
+  final two checklist lines corrected and grep-confirmed). tools/verify.sh
+  passes (122 player tests, pipeline tests, content contract, privacy scan) and
+  web/tests/e2e_playwright.py passes 96/96 on a fixture dist. Level remains
+  planned: narration with Hadley and the segment hear-back pass are still
+  needed before publishing, and audio masters are not in this workspace. Next:
+  narrate biology wave 3 when the masters are available; then biology waves 4+,
+  computer science, statistics, economics master's deepening.

@@ -1,0 +1,27 @@
+# Whole Cell Models and Genome Scale Simulation
+
+Whole cell models attempt the boldest computation in biology: simulate every molecular process in a living cell from genome sequence to division, gene by gene and reaction by reaction. This lesson develops how the first whole cell model of Mycoplasma genitalium integrated twenty eight submodels across metabolism, transcription, and replication, how genome scale metabolic models constrain flux through stoichiometry alone, and why data scarcity, not computation, limits prediction. Students finish by explaining why a model can reproduce growth rates while remaining ignorant of mechanism, and how whole cell simulation differs from pathway modeling in kind rather than size.
+
+Genome scale metabolic models are the mature branch of the enterprise. They encode every known metabolic reaction as stoichiometric constraints and use flux balance analysis to predict growth optimal flux distributions without kinetic parameters. Gene essentiality predictions from these models agree well with knockout screens for central metabolism, which made them practical tools for strain design in biotechnology. Their strength is also their blindness: optimality assumptions replace regulation, so predictions fail exactly where cells choose suboptimal strategies for stress survival or future environments.
+
+Whole cell models remove the optimality crutch by simulating mechanisms directly. The Mycoplasma model couples fourteen hundred gene products through submodels for chromosome replication, transcription and translation, metabolism, and cell division, exchanging state at fixed time steps. It predicted gene essentiality and cell cycle timing characteristics from first principles, and exposed how many cellular parameters remain simply unmeasured. Subsequent models of Escherichia coli and yeast trade completeness for tractability, focusing simulation resources on processes where data exist. The integration architecture, with shared state and scheduled submodel calls, is now the reusable legacy whatever the organism.
+
+Data scarcity defines the frontier. Kinetic parameters for most enzymes under in vivo crowded conditions are unknown within orders of magnitude, protein abundances vary through the cycle, and metabolite compartmentation blurs concentrations that models require. Machine learning surrogates increasingly fill gaps by predicting parameters from sequence and condition, though they import prediction error into simulation foundations. The honest assessment from model builders is that whole cell simulation currently explains more than it prospectively designs for its target organism, while pathway and genome scale models already design strains that work in fermenters today.
+
+Validation against minimal genome experiments sharpens the test. When synthetic biologists deleted gene sets from Mycoplasma to find the smallest viable genome, whole cell simulations predicted which deletions the cell would tolerate and which would prove essential. Agreement was strong for metabolic genes and weakest for genes of unknown function, precisely where simulation inherited ignorance from annotation. Whole cell modeling thus doubles as a discovery instrument, scoring every gene by how badly the cell needs it under simulated conditions.
+
+Students should contrast stoichiometric flux balance constraints against mechanistic whole cell submodel coupling. Students should trace state exchange timing across submodels in the Mycoplasma whole cell architecture. Students should explain optimality assumptions failing under stress survival strategies in metabolic models. Students should identify unmeasured kinetic parameters as the binding constraint on whole cell prediction. Students should explain essentiality prediction against minimal genome deletion experiments as model validation.
+
+Students should check that gene essentiality predictions from metabolic models match knockout screens for central pathways. Students should verify that submodel time step coupling preserves mass balance across modules. Students should confirm that stress conditions violate growth optimality assumptions measurably. Students should recheck protein abundance variation through the cell cycle against constant parameter assumptions. Students should examine machine learned parameter estimates against direct kinetic assays. Students should test whether whole cell models predict division timing distributions. Students should sanity check simulated growth rates against measured doubling times.
+
+Students should apply these mechanisms to a strain design proposal based on flux balance optimization. They should separate stoichiometric feasibility from regulatory achievability in the design. They should verify predictions against fermentation trial outcomes. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram whole cell submodels with state variables exchanged between them. They should calculate flux balance predictions for a minimal pathway knockout. Finally, they should explain why reproducing growth is weaker evidence than predicting a knockout phenotype.
+
+## Key ideas
+
+- Flux balance models predict growth from stoichiometry alone.
+- Whole cell models couple mechanistic submodels by shared state.
+- Optimality assumptions fail under stress survival strategies.
+- Unmeasured in vivo kinetics limit whole cell prediction.
+- Pathway models already design working production strains.

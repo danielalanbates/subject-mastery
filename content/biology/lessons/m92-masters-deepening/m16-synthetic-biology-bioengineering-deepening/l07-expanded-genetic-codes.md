@@ -1,0 +1,25 @@
+# Xenobiology and Expanded Genetic Codes
+
+Xenobiology asks what chemistry life could run on besides the standard twenty amino acids and DNA RNA inheritance, probing alternative base pairs, unnatural amino acids, and mirror biochemistry. This lesson develops how engineered orthogonal translation systems add unnatural amino acids at reassigned codons, how synthetic base pairs extend information storage, and why mirror life remains a thought experiment whose risks are debated seriously precisely because building it might work. Students finish by explaining why expanding the code gives biocontainment teeth, and what would have to be true for mirror biology to escape every sensor biology owns.
+
+Genetic code expansion assigns blank codons to new chemistry. Amber suppression systems evolve orthogonal transfer RNA synthetase pairs that charge a nonstandard amino acid onto a blank codon without touching host aminoacylation. Hundreds of unnatural amino acids now enter proteins site specifically, installing photocrosslinkers, spectroscopic probes, post translational modification mimics, and bioorthogonal handles for conjugation. Quadruplet codons extend the blank space beyond stops, though decoding efficiency and host fitness costs limit payload size. Every expansion converts codon reassignment from containment proposal into working laboratory method.
+
+Synthetic base pairs expand information itself. Hydrophobic unnatural pairs replicate inside semi synthetic organisms when nucleotide transporters import triphosphates the host cannot synthesize, storing extra bits beyond A T G C pairs. Replicability required polymerase acceptance engineering across generations, a result that satisfied strict definitions of unnatural inheritance. Xenonucleic acids with alternative sugar backbones pair informationally with DNA and evolve under selection in vitro, showing heredity does not require ribose. Each expansion trades naturalness for capability, with containment growing stronger as chemistry diverges from wild biology. Dependency on supplied unnatural triphosphates doubles as containment, since semi synthetic organisms starve without feedstock that wild environments do not provide, a property production designs now exploit deliberately.
+
+Mirror life inverts chirality: D proteins, L sugars, mirror ribosomes. Synthesis of a mirror ribosome would enable mirror polymerases as stepping stones, yet full mirror cell construction extrapolates decades of chemistry. The hazard argument is ecological: mirror biomolecules resist enzymatic degradation, predation, and immune recognition tuned by eons of left handed protein exposure, so a mirror microbe could in principle invade niches unchecked. Counterarguments stress metabolic mismatches, nutrient handedness constraints including L amino acid food webs, and formidable construction barriers. Governance debates have nonetheless moved mirror life from speculation to explicit risk assessment agendas, an unusual journey for a hypothetical organism.
+
+Students should explain orthogonal amber suppression incorporating unnatural amino acids site specifically. Students should contrast quadruplet decoding efficiency limits against stop codon reassignment yields. Students should trace synthetic base pair replication requirements for transporters and polymerase acceptance. Students should explain mirror chirality evading enzymatic degradation and immune recognition theoretically. Students should explain unnatural triphosphate dependency doubling as biocontainment.
+
+Students should check that orthogonal synthetases ignore host amino acids measurably. Students should verify that unnatural pair retention persists across generations with precursor supply. Students should confirm that xenonucleic acids template synthesis of natural counterparts in vitro. Students should recheck quadruplet decoding rates against triplet competition. Students should examine fitness costs of expanded code capacity in production strains. Students should test whether mirror peptides resist protease digestion as predicted. Students should sanity check unnatural amino acid incorporation fidelity by mass spectrometry.
+
+Students should apply these mechanisms to a biocontained production organism proposal. They should separate code expansion benefits from fitness and containment claims. They should verify predictions against evolution stability assays. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram orthogonal suppression from blank codon through engineered synthetase to full length product. They should calculate information capacity gain from one synthetic base pair. Finally, they should explain why code divergence strengthens containment.
+
+## Key ideas
+
+- Blank codons accept unnatural amino acids through orthogonal pairs.
+- Quadruplet codons expand capacity at efficiency cost.
+- Synthetic base pairs store information beyond natural letters.
+- Alternative backbones support heredity without ribose.
+- Mirror life hazard debates turn on chirality mismatches.

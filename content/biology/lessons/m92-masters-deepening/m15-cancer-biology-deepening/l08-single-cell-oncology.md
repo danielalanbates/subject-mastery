@@ -1,0 +1,25 @@
+# Single Cell Oncology and Liquid Biopsy
+
+Single cell sequencing resolves tumors into their constituent cell states and clones, while liquid biopsy reads tumor DNA shed into blood, together replacing the single sample average that hid resistance reservoirs and metastatic lineages. This lesson develops how single cell DNA and RNA sequencing reconstruct subclonal architecture and state hierarchies, how circulating tumor DNA tracking detects relapse months before imaging, and how minimal residual disease assays stratify cure probability. Students finish by explaining why a negative scan can hide billions of tumor cells, and how a blood test can date a relapse before symptoms exist.
+
+Single cell DNA sequencing exposes clonal structure that bulk sequencing averages away. Copy number profiles from hundreds of cells per tumor reveal subclones with distinct drivers, while allele dropout and amplification bias demand careful modeling to distinguish true heterogeneity from measurement noise. Single cell RNA sequencing maps cell states, cycles, and microenvironmental programs at resolution bulk profiles blur, identifying rare resistant states before therapy selects them. Joint DNA and RNA measurement in the same cells links genotype to phenotype directly, showing which clones occupy which states. Spatial variants preserve neighborhood context that dissociation destroys.
+
+Liquid biopsy exploits tumor DNA shed into plasma. Circulating tumor DNA carries truncal driver mutations, copy number shifts, and methylation patterns that identify tissue of origin when the primary is occult. Serial measurements track tumor burden with lead times of months over imaging, since shedding rises before lesions reach radiographic visibility. Clonal hematopoiesis mutations from aging blood stem cells contaminate white cell derived DNA in plasma and must be filtered by paired leukocyte sequencing, a confounder early assays missed. Sensitivity limits near one molecule in a million define the frontier, where counting statistics govern claim reliability.
+
+Minimal residual disease testing converts sensitivity into clinical decisions. Post treatment circulating DNA detection predicts relapse with high specificity across colorectal and lung cohorts, identifying patients whose imaging clear status hides disseminated survivors. Trial designs now randomize MRD positive patients to adjuvant escalation and MRD negative patients to de escalation, testing whether molecular status should override stage based rules. False negatives from low shedding tumors and sanctuary sites such as brain behind the blood brain barrier bound the approach honestly. Molecular remission and radiographic remission are different claims, and liquid biopsy measures the former. Serial fragment size and methylation patterns in circulating DNA add tissue and state information beyond mutation counts, since tumor derived fragments run shorter and carry cancer specific methylation that mutation panels alone cannot resolve.
+
+Students should explain subclonal reconstruction from single cell copy number profiles against bulk averaging. Students should contrast joint genotype phenotype measurement against separate bulk DNA and RNA assays. Students should trace circulating tumor DNA lead time over imaging from shedding kinetics. Students should explain clonal hematopoiesis contamination requiring paired leukocyte filtering in liquid biopsy. Students should explain fragment and methylation features resolving tumor signal beyond mutations.
+
+Students should check that allele dropout rates bound single cell genotype certainty statistically. Students should verify that rare resistant states appear in pretreatment single cell maps. Students should confirm that circulating DNA rises months before radiographic relapse in cohorts. Students should recheck hematopoiesis derived mutations in plasma of healthy donors. Students should examine MRD positive recurrence rates against imaging negative status. Students should test whether brain sanctuary relapses escape plasma detection. Students should sanity check variant molecule counts against Poisson sampling limits.
+
+Students should apply these mechanisms to an imaging negative patient with rising circulating DNA. They should separate molecular relapse from assay artifact in the signal. They should verify predictions against repeat draws and leukocyte controls. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram subclone reconstruction from single cell copy number segments. They should calculate detection probability from shed molecules per blood volume. Finally, they should explain why molecular remission extends beyond what imaging can certify.
+
+## Key ideas
+
+- Single cell profiles expose subclones bulk averages erase.
+- Joint DNA RNA assays link genotype to state.
+- Circulating DNA detects relapse months before imaging.
+- Leukocyte filtering removes hematopoiesis contamination artifacts.
+- Minimal residual status predicts relapse beyond scans.

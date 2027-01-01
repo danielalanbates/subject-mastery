@@ -1,0 +1,27 @@
+# Membrane Protein Structures
+
+Membrane proteins mediate every flux across cell boundaries yet long resisted structure determination because removing them from bilayers destabilizes the folds that lipids maintain. This lesson develops how detergent extraction and lipidic cubic phase crystallization coax membrane proteins into crystals, how single particle cryo electron microscopy freed the field from crystals entirely, and how lipid interactions, conformational states, and detergent artifacts shape interpretation. Students finish by explaining why a membrane protein structure is always partly a structure of its environment, and why nanodisc reconstitution changed what counts as native.
+
+Extraction begins the trouble. Detergents strip bilayer lipids and replace them with micelles that mimic hydrophobic thickness imperfectly, often destabilizing oligomers and loops. Lipidic cubic phase crystallization embeds proteins in continuous bilayer sheets that preserve lateral pressure, enabling landmark G protein coupled receptor structures that detergent crystals refused. Thermostabilizing mutations, fusion partners replacing flexible loops, and antibody fiducials expanded crystallizable targets through conformational selection. Each trick biases the ensemble toward crystallizable states, a caveat structural reports now state explicitly.
+
+Cryo electron microscopy removed the crystal requirement and brought its own environment problem. Particles in vitreous ice often prefer air water interface orientations, biasing views and limiting reconstruction. Nanodiscs and saposin based particles reconstitute proteins in defined lipid bilayers of chosen composition, restoring annular lipids that modulate function. Structures in nanodiscs versus detergent micelles differ in transporter states and channel gates measurably, proving that environment is a variable rather than a constant. Defined lipid composition experiments now map which annular lipids are structural, which are regulatory, and which are passengers.
+
+Conformational selection dominates interpretation. Transporters alternate access states, channels gate, and G protein coupled receptors populate active and inactive ensembles whose populations ligands redistribute. Cryo electron microscopy classification separates these states from single datasets, while crystallography often traps one state per crystal form. Time resolved methods now mix ligands milliseconds before freezing to capture transition intermediates. The field's center of gravity has shifted from one structure per protein to state diagrams with lipid, ligand, and voltage axes.
+
+Specific lipid binding sites resolve the environment question from the other direction. Structures now show cholesterol occupying defined grooves on G protein coupled receptors, phosphoinositide lipids wedged at channel interfaces gating ion flux, and cardiolipin molecules bound inside respiratory complexes at conserved folds. These lipids are cofactors by any functional definition, exchanged slowly and conserved across homologs, while the surrounding annular shell exchanges freely. Distinguishing structural lipids from bulk bilayer therefore converts membrane environment from artifact concern into medicinal chemistry opportunity, since lipid sites offer druggable pockets invisible in detergent structures.
+
+Students should explain detergent destabilization against lipidic cubic phase bilayer preservation in crystallization. Students should trace nanodisc reconstitution effects on transporter and channel states against micelle structures. Students should contrast crystal trapped single states against classification separated ensembles. Students should explain environment as a structural variable for membrane protein interpretation. Students should distinguish conserved structural lipid cofactors from freely exchanging annular shell lipids.
+
+Students should check that thermostabilizing mutations shift conformational equilibria measurably. Students should verify that nanodisc lipid composition alters gating behavior in channels. Students should confirm that preferred orientation limits reconstruction completeness at the air water interface. Students should recheck ligand stabilized states against functional assays. Students should examine annular lipid retention in purified complexes. Students should test whether time resolved freezing captures transition intermediates predicted kinetically. Students should sanity check state populations against electrophysiology records.
+
+Students should apply these mechanisms to a transporter drug binding dispute. They should separate environment artifacts from genuine binding poses in the disagreement. They should verify predictions against transport assays in defined lipids. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram detergent micelle against nanodisc bilayer environments for one transporter. They should calculate state population shifts from ligand binding energies. Finally, they should explain why membrane structures must report their lipid environment.
+
+## Key ideas
+
+- Detergents destabilize what bilayer lipids maintain.
+- Cubic phase crystallization preserves lateral bilayer pressure.
+- Nanodiscs restore defined lipid environments for microscopy.
+- Classification separates transporter and channel states.
+- Environment is a variable, not a constant, in membrane structures.

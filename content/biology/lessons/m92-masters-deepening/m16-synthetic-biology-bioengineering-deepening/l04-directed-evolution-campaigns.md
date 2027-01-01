@@ -1,0 +1,27 @@
+# Directed Evolution and Protein Engineering Campaigns
+
+Directed evolution improves proteins by mimicking natural selection in the laboratory: diversify a gene library, select for desired function, and iterate, with screening throughput usually deciding success more than library cleverness. This lesson develops library construction strategies from error prone replication through site saturation and recombination, selection architectures that couple genotype to phenotype for enrichment, and machine learning guidance that concentrates search between rounds. Students finish by explaining why the best screen beats the best library, and how a selection scheme quietly defines the protein you actually evolve.
+
+Library design trades diversity against screening capacity. Error prone polymerase chain reaction introduces one to three mutations per gene on average, preserving foldability while sampling local neighborhoods. Site saturation mutagenesis tests every amino acid at chosen positions, ideal when structural knowledge identifies hotspots. DNA shuffling recombines evolved variants to accumulate beneficial mutations and purge deleterious ones, historically delivering improved cellulases and antibodies. Computational design now pre filters libraries toward stable, diverse candidates, shrinking screening burden. The governing constraint is arithmetic: a library of a billion variants screened at a thousand per second still needs weeks, so enrichment steps precede precise assays.
+
+Selection architecture couples genotype to phenotype physically. Phage and yeast display link displayed protein variants to their encoding genes for iterative affinity enrichment. Growth coupled selections inside cells convert enzyme activity into survival, screening millions simultaneously inside fermentations. Compartmentalized droplets in water in oil emulsions isolate single cell reactions for fluorescence sorting at kilohertz rates in microfluidics. Each architecture imposes its own biases: display selects binding and stability, growth selection selects total pathway flux including host effects, droplet sorting selects whatever fluorescence reports. Campaign outcomes inherit scheme biases exactly.
+
+Machine learning guidance sharpens iteration. Models trained on each round's sequence function data predict which library members merit screening, focusing synthesis on promising regions and estimating uncertainty for exploration. Active learning cycles alternate model prediction with measured batches, reaching improved variants in fewer rounds than blind screening. Epistasis caution applies: additive models miss interacting mutations that shuffling discovers, and model extrapolation beyond measured sequence neighborhoods fails silently. The mature workflow combines computational focusing with unbiased selection rounds that correct model blind spots.
+
+Continuous evolution systems remove the round structure entirely. Phage assisted continuous evolution links target activity to phage production in a flowing lagoon, selecting continuously over thousands of generations without manual library steps. Orthogonal replication systems confine evolution to engineered plasmids while host genomes stay untouched, accelerating specialization of polymerase and binding functions. Continuous formats excel at tuning activities gradually, while discrete rounds with sequencing checkpoints retain control that runaway selection in lagoons can lose.
+
+Students should explain library diversity generation strategies against screening capacity arithmetic. Students should contrast display enrichment against growth coupled selection biases. Students should trace droplet compartmentalization enabling high throughput fluorescence sorting. Students should explain machine learning guidance focusing subsequent library rounds with uncertainty. Students should contrast continuous lagoon evolution against discrete round checkpoints.
+
+Students should check that mutation rates near one to three per gene preserve foldable fractions. Students should verify that display rounds enrich binders predictably across iterations. Students should confirm that growth selection escapers arise without target activity improvement. Students should recheck droplet sorting throughput against assay false positive rates. Students should examine model extrapolation failures beyond measured neighborhoods. Students should test whether recombination accumulates beneficial mutations beyond single round gains. Students should sanity check enriched pool diversity against bottleneck sizes.
+
+Students should apply these mechanisms to a stalled enzyme improvement campaign. They should separate library quality failures from selection scheme bias in outcomes. They should verify predictions against enrichment trajectories and activity assays. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram one evolution round from mutagenesis through selection to sequencing. They should calculate screening time from library size and sorter throughput. Finally, they should explain why selection design defines the evolved protein.
+
+## Key ideas
+
+- Library diversity must match screening throughput arithmetic.
+- Display, growth, and droplet selections each impose biases.
+- Compartmentalization links genotype to phenotype at scale.
+- Recombination accumulates beneficial mutations across winners.
+- Machine learning focuses rounds but extrapolates poorly.

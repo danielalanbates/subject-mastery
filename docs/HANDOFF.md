@@ -504,3 +504,16 @@ docs/DEPTH_EXPANSION_PLAN.md.
   needed before publishing, and audio masters are not in this workspace. Next:
   narrate biology wave 3 when the masters are available; then biology waves 4+,
   computer science, statistics, economics master's deepening.
+- Progress 2027-01-01 (later): biology m92 wave 4 modules m13-m16 (systems
+  biology and networks, structural biology and biophysics, cancer biology,
+  synthetic biology and bioengineering) drafted in plain prose at contract
+  prose counts, registered under the planned m92 node, and self-reviewed --
+  32 lessons, bringing biology m92 to 128 written lessons across 16 modules.
+  Independent verification by a separate agent re-read every lesson, found no
+  blocking defects and six minor wording items; all six were fixed and
+  grep-confirmed. tools/verify.sh passes and web/tests/e2e_playwright.py
+  passes 96/96 on a fixture dist. Level remains planned: narration with
+  Hadley and the segment hear-back pass are still needed before publishing,
+  and audio masters are not in this workspace. Next: computer science,
+  statistics, economics master's deepening; biology deepening beyond sixteen
+  modules only if the survey scope grows.

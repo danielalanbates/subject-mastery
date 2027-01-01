@@ -791,6 +791,203 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m92-masters-deepening",
+      "title": "Master's Deepening",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Computer Science at master's depth: survey topics expanded into full lesson sequences with mechanisms, proofs, and applications.",
+      "modules": [
+        {
+          "id": "m01-advanced-algorithms-deepening",
+          "title": "Advanced Algorithms Deepening",
+          "summary": "Graduate algorithms at full depth: approximation algorithms and hardness of approximation, randomized algorithms and derandomization, online algorithms and competitive analysis, streaming algorithms and sketching, parallel algorithm models and work depth, algorithmic game theory and mechanism design, string algorithms and suffix structures, and parameterized complexity.",
+          "lessons": [
+            {
+              "id": "l01-approximation-algorithms",
+              "title": "Approximation Algorithms and Hardness of Approximation",
+              "summary": "Approximation ratios formalize guaranteed closeness to optimal, with PCP barriers pinning where improvements provably stop."
+            },
+            {
+              "id": "l02-randomized-algorithms",
+              "title": "Randomized Algorithms and Derandomization",
+              "summary": "Las Vegas and Monte Carlo methods trade certainty for efficiency, with amplification and derandomization bounding the coin cost."
+            },
+            {
+              "id": "l03-online-algorithms",
+              "title": "Online Algorithms and Competitive Analysis",
+              "summary": "Competitive analysis grades irrevocable online decisions against clairvoyant optima, pricing ignorance in worst case ratios."
+            },
+            {
+              "id": "l04-streaming-algorithms-sketches",
+              "title": "Streaming Algorithms and Sketching",
+              "summary": "Sketches answer frequency and cardinality queries in sublinear memory where exact streaming answers provably need linear space."
+            },
+            {
+              "id": "l05-parallel-work-depth-models",
+              "title": "Parallel Algorithm Models and Work Depth",
+              "summary": "Work and depth accounting predicts parallel scaling ceilings, processor saturation, and intrinsically sequential barriers."
+            },
+            {
+              "id": "l06-algorithmic-game-theory",
+              "title": "Algorithmic Game Theory and Mechanism Design",
+              "summary": "VCG payments and equilibrium analysis design rule systems where strategic agents make honesty or selfishness predictable."
+            },
+            {
+              "id": "l07-string-algorithms-suffixes",
+              "title": "String Algorithms and Suffix Structures",
+              "summary": "Suffix structures and automata index text for logarithmic search, linear scanning, and transform based alignment."
+            },
+            {
+              "id": "l08-parameterized-complexity",
+              "title": "Parameterized Complexity and Fixed Parameter Tractability",
+              "summary": "Kernelization and treewidth dynamic programming restore tractability when the governing parameter stays small."
+            }
+          ]
+        },
+        {
+          "id": "m02-programming-languages-deepening",
+          "title": "Programming Languages Deepening",
+          "summary": "Graduate programming languages at full depth: operational semantics and reduction, type soundness and progress preservation, dependent types in practice, effect systems and handlers, abstract interpretation and static analysis, program synthesis from examples, garbage collection and memory semantics, and language design for concurrent and distributed programs.",
+          "lessons": [
+            {
+              "id": "l01-operational-semantics",
+              "title": "Operational Semantics and Reduction",
+              "summary": "Small step and big step semantics define language meaning as rewriting systems with substitution discipline under binders."
+            },
+            {
+              "id": "l02-type-soundness",
+              "title": "Type Soundness and Progress Preservation",
+              "summary": "Progress and preservation combine into soundness, the theorem that well typed programs cannot go wrong."
+            },
+            {
+              "id": "l03-dependent-types",
+              "title": "Dependent Types in Practice",
+              "summary": "Types mentioning values carry length and sortedness invariants in signatures, erased from runtime where proofs do not compute."
+            },
+            {
+              "id": "l04-effects-and-handlers",
+              "title": "Effect Systems and Handlers",
+              "summary": "Effect annotations declare permitted operations while handlers reinterpret suspended computations across interpretations."
+            },
+            {
+              "id": "l05-abstract-interpretation",
+              "title": "Abstract Interpretation and Static Analysis",
+              "summary": "Sound overapproximation through abstract domains and widening proves runtime error absence at false alarm prices."
+            },
+            {
+              "id": "l06-program-synthesis",
+              "title": "Program Synthesis from Examples",
+              "summary": "Search over DSL programs against examples and constraints synthesizes verified code where domains stay narrow."
+            },
+            {
+              "id": "l07-garbage-collection",
+              "title": "Garbage Collection and Memory Semantics",
+              "summary": "Tracing, generational, and concurrent collectors reclaim heap reachability under memory model publication rules."
+            },
+            {
+              "id": "l08-concurrent-language-design",
+              "title": "Language Design for Concurrent and Distributed Programs",
+              "summary": "Ownership, session types, and structured concurrency encode race and protocol discipline in language guarantees."
+            }
+          ]
+        },
+        {
+          "id": "m03-distributed-systems-deepening",
+          "title": "Distributed Systems Deepening",
+          "summary": "Graduate distributed systems at full depth: consensus and Paxos Raft, replication consistency and causal models, Byzantine fault tolerance and threshold signatures, distributed transactions and isolation, network congestion control at scale, software defined networking and programmable data planes, edge and fog computing systems, and formal methods for distributed protocols.",
+          "lessons": [
+            {
+              "id": "l01-consensus-paxos-raft",
+              "title": "Consensus and Paxos Raft Deep Dive",
+              "summary": "Quorum intersection and log invariants make replicated agreement safe under crashes, partitions, and membership change."
+            },
+            {
+              "id": "l02-replication-consistency",
+              "title": "Replication Consistency and Causal Models",
+              "summary": "Linearizable, causal, and session consistency models trade ordering strength against availability and latency."
+            },
+            {
+              "id": "l03-byzantine-fault-tolerance",
+              "title": "Byzantine Fault Tolerance and Threshold Signatures",
+              "summary": "Honest quorum intersection and threshold signatures keep consensus correct under lying replicas at higher replica cost."
+            },
+            {
+              "id": "l04-distributed-transactions",
+              "title": "Distributed Transactions and Isolation",
+              "summary": "Two phase commit, isolation anomalies, and deterministic execution define atomicity behavior across shards and services."
+            },
+            {
+              "id": "l05-congestion-control",
+              "title": "Network Congestion Control at Scale",
+              "summary": "AIMD, delay based, and model driven controllers probe capacity with loss, delay, and pacing signals."
+            },
+            {
+              "id": "l06-software-defined-networking",
+              "title": "Software Defined Networking and Programmable Data Planes",
+              "summary": "Match action pipelines and programmable data planes compile central intents into line rate forwarding state."
+            },
+            {
+              "id": "l07-edge-computing-systems",
+              "title": "Edge and Fog Computing Systems",
+              "summary": "Latency and bandwidth physics place tiers of computation from devices through edge gateways to cloud control."
+            },
+            {
+              "id": "l08-distributed-protocol-verification",
+              "title": "Formal Methods for Distributed Protocols",
+              "summary": "Model checking, invariant proofs, and runtime monitors verify protocol behavior across interleavings tests cannot schedule."
+            }
+          ]
+        },
+        {
+          "id": "m04-databases-data-systems-deepening",
+          "title": "Databases and Data Systems Deepening",
+          "summary": "Graduate database systems at full depth: query optimization and cost based planning, transaction processing and index architectures, columnar storage and OLAP engines, stream processing and complex event detection, graph databases and query languages, learned indexes and AI assisted databases, data replication and sharding at scale, and privacy preserving analytics with differential privacy.",
+          "lessons": [
+            {
+              "id": "l01-query-optimization",
+              "title": "Query Optimization and Cost Based Planning",
+              "summary": "Histograms, subset search, and adaptive reoptimization choose join plans whose estimates dominate execution reality."
+            },
+            {
+              "id": "l02-transaction-index-architectures",
+              "title": "Transaction Processing and Index Architectures",
+              "summary": "B trees, LSM trees, and MVCC versions organize durable indexed access under concurrent transactions and recovery."
+            },
+            {
+              "id": "l03-columnar-olap-engines",
+              "title": "Columnar Storage and OLAP Engines",
+              "summary": "Column encodings, zone maps, and vectorized disaggregated execution accelerate analytical scans over row stores."
+            },
+            {
+              "id": "l04-stream-processing",
+              "title": "Stream Processing and Complex Event Detection",
+              "summary": "Event time windows, watermarks, and checkpointed state evaluate continuous queries over unbounded streams."
+            },
+            {
+              "id": "l05-graph-databases",
+              "title": "Graph Databases and Query Languages",
+              "summary": "Adjacency storage and pattern matching serve traversal shaped queries whose deep hops defeat relational joins."
+            },
+            {
+              "id": "l06-learned-indexes",
+              "title": "Learned Indexes and AI Assisted Databases",
+              "summary": "Predictive models approximate key positions and cardinalities with bounded correction and distribution shift hazards."
+            },
+            {
+              "id": "l07-replication-sharding-scale",
+              "title": "Data Replication and Sharding at Scale",
+              "summary": "Consistent hashing and online splitting distribute load while hot partitions cap effective cluster capacity."
+            },
+            {
+              "id": "l08-differential-privacy-analytics",
+              "title": "Privacy Preserving Analytics and Differential Privacy",
+              "summary": "Calibrated noise and composition budgets bound query leakage about any individual with provable guarantees."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,27 @@
+# Formal Methods for Distributed Protocols
+
+Distributed protocols fail in interleavings no tester schedules by hand, so formal verification explores reachable state spaces mechanically to prove safety invariants hold under every message order the network permits. This lesson develops how TLA plus and message sequence specifications describe protocol state machines, how model checking finds counterexample traces at bounded scale, and how proof and runtime verification divide assurance labor in production systems. Students finish by explaining why a three node model check catches bugs cluster testing cannot, and what guarantees remain unproved after verification succeeds.
+
+Specifications in TLA plus describe protocol state as variables with next state actions, letting engineers state invariants such as leader completeness and log matching safety directly. PlusCal and similar structured front ends compile pseudocode into TLA actions amenable to TLC model checking, which enumerates reachable states exhaustively at small configurations. Counterexamples arrive as concrete interleaving traces replayable in debuggers, converting abstract race conditions into inspectable schedules. Amazon engineers credited TLA modeling with finding design bugs in Dynamo style systems and EBS operations that reviews and testing had missed for years.
+
+Scale bounds verification claims honestly. Model checking three to five replicas explores interleavings exhaustively while state explosion blocks larger configurations, so inductive proof invariants extend small model findings to arbitrary sizes. Invariant proofs in systems such as IronFleet verify implementations in Dafny down to machine code semantics, catching refinement gaps between specification and implementation that model checking alone cannot reach. Runtime verification closes the remaining gap by monitoring production invariants continuously, alerting when deployed behavior violates verified properties through unmodeled faults. Assurance therefore layers: design verification, implementation proof, exhaustive small checks, and live monitoring.
+
+Concurrency theory underpins the tooling. Linearizability checking decides whether recorded histories admit linearization points, turning black box testing into decidable verification for observed executions. Jepsen style adversarial testing injects partitions and clock skews around linearizability checkers, producing counterexample histories for commercial stores. Linearizability checkers thereby expose anomalies that unit tests structurally cannot schedule. Formal methods thus distribute across design time, build time, and runtime, each layer catching schedules the others cannot enumerate.
+
+Refinement checking connects specification to code mechanically. Trace refinements between abstract specification actions and implementation events prove each implementation step simulates a specification step, preserving invariants across translation layers. Systems such as verified file systems and consensus implementations carry these proofs into production artifacts, where ticket closures cite proof obligations discharged rather than tests passed. The cost accounting is explicit: proof maintenance tracks specification evolution, and teams adopt verification where failure costs, from data loss to safety incidents, repay the investment.
+
+Students should explain protocol specification as state variables with actions and invariants. Students should trace model checking counterexample traces exposing specific interleaving failures. Students should contrast bounded exhaustive checking against inductive invariant proofs scaling. Students should explain runtime verification monitoring invariants beyond modeled fault assumptions. Students should explain trace refinement preserving invariants from specification to implementation.
+
+Students should check that small configuration models exhaust reachable interleavings completely. Students should verify that counterexample traces replay deterministically in debuggers. Students should confirm that invariant proofs extend model findings to arbitrary replicas. Students should recheck linearizability verdicts on recorded execution histories. Students should examine state explosion bounds limiting model checker configurations. Students should test whether adversarial partition injection finds violations testing missed. Students should sanity check refinement gaps between verified specifications and implementations.
+
+Students should apply these mechanisms to a consensus implementation review. They should separate design invariant failures from implementation divergence in defect reports. They should verify predictions against model traces and production monitors. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram state transitions for a three replica election protocol. They should calculate reachable state growth across replica counts. Finally, they should explain why exhaustive small models catch bugs testing misses.
+
+## Key ideas
+
+- Specifications state protocol invariants over explicit state.
+- Model checking enumerates interleavings exhaustively at small scale.
+- Counterexample traces make races inspectable and replayable.
+- Inductive proofs extend small model assurance to deployments.
+- Runtime monitors catch behavior outside modeled faults.

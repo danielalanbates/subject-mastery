@@ -517,3 +517,16 @@ docs/DEPTH_EXPANSION_PLAN.md.
   and audio masters are not in this workspace. Next: computer science,
   statistics, economics master's deepening; biology deepening beyond sixteen
   modules only if the survey scope grows.
+- Progress 2027-01-01 (later still): computer science master's deepening
+  opened as planned node m92-masters-deepening; wave 1 modules m01-m04
+  (advanced algorithms, programming languages, distributed systems, databases
+  and data systems) drafted in plain prose at contract prose counts,
+  registered, and self-reviewed -- 32 lessons. Independent verification by a
+  separate agent re-read every lesson and flagged twelve defects (factual
+  errors on paging ratios, sketch merging, suffix automata, and congestion
+  causality; garbles; one stranded paragraph); all were fixed and
+  grep-confirmed. tools/verify.sh passes and web/tests/e2e_playwright.py
+  passes 96/96 on a fixture dist. Level remains planned: narration with
+  Hadley and the segment hear-back pass are still needed before publishing.
+  Next: computer science waves 2+, then statistics and economics master's
+  deepening.

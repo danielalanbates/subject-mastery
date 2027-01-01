@@ -1,0 +1,27 @@
+# Distributed Transactions and Isolation
+
+Distributed transactions span shards and services where atomic commit, isolation levels, and partition behavior decide whether multi node updates appear atomic or fractured. This lesson develops two phase commit blocking behavior under coordinator failure, isolation anomalies from phantom reads to write skew under weak levels, and deterministic transaction execution avoiding coordination through predeclared read write sets. Students finish by explaining why a coordinator crash can freeze committed money in limbo, and which anomalies each isolation level actually permits.
+
+Two phase commit separates prepare voting from global commit through a coordinator. Participants log prepared intentions, then apply commit decisions broadcast after all votes arrive. Coordinator failure between phases blocks participants holding locks until recovery resolves the outcome, the availability price of atomicity under uncertainty. Three phase commit attempts nonblocking termination with presumptive abort states, succeeding only under tighter synchrony assumptions networks rarely grant. Presumed abort optimizations when participants forget prepared transactions after timeouts trade rare blocking for common case speed. Financial systems historically accepted blocking semantics because correctness outranked availability for money movement.
+
+Isolation levels define permitted anomalies in usable terms. Read committed prevents dirty reads while allowing non repeatable reads and phantoms. Repeatable read adds snapshot stability for read items in most implementations while write skew survives where predicates span gaps. Serializable isolation forbids every anomaly equivalent to some serial order, historically implemented by locking predicate ranges or validating read sets at commit through optimistic concurrency. Snapshot isolation dominates practice while permitting write skew anomalies that application invariants must handle through explicit constraints. Formal histories characterize anomalies as cycles in dependency graphs, giving reviewers precise rejection criteria.
+
+Deterministic databases invert coordination by executing transactions in predetermined order through a sequencer epoch. Clients declare read write sets through stored procedures ahead of execution, letting replicas replay identical orders without consensus per transaction. Calvin style deterministic ordering achieves serializable replication with throughput from batching, at costs in procedure expressiveness. Spanner style systems instead synchronize clocks tightly and wait out uncertainty windows for external consistency, instead of predeclared ordering. Cross shard atomicity decomposes further into saga patterns with compensating actions where availability outranks atomicity and business logic tolerates semantic rollback.
+
+Distributed deadlock detection closes the transaction story. Wait for graphs spanning shards detect cycles through distributed probes, wound wait and wait die timestamp orderings prevent cycles by priority based preemption, and timeout based abortion serves as pragmatic backstop. Global deadlock detectors trade message overhead against detection latency, cyclic waits on partitioned networks converting detection into timeout policy. Transaction managers therefore combine prevention for hot paths, detection for correctness, and bounded wait as the operational safety net beneath both.
+
+Students should trace two phase commit voting through participant blocking under coordinator failure. Students should contrast read committed anomalies against serializable dependency cycle prevention. Students should explain write skew surviving snapshot isolation through predicate gaps. Students should describe deterministic transaction ordering eliminating per transaction consensus costs. Students should explain distributed deadlock detection through wait for graph probes.
+
+Students should check that prepared participants block until coordinator recovery resolves outcomes. Students should verify that phantom reads violate repeatable read expectations. Students should confirm that optimistic validation aborts conflicting serializable transactions. Students should recheck write skew counterexamples under snapshot isolation. Students should examine deterministic sequencer epochs ordering stored procedure batches. Students should test whether saga compensations restore business invariants after partial failure. Students should sanity check isolation claims against anomaly injection tests.
+
+Students should apply these mechanisms to a payments architecture across regions. They should separate atomicity requirements from availability tolerances per transaction type. They should verify predictions against partition fault injection exercises. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram two phase commit message flows with one coordinator failure. They should calculate blocking exposure windows from timeout settings. Finally, they should explain why atomic commit can freeze participants.
+
+## Key ideas
+
+- Two phase commit blocks participants when coordinators fail.
+- Isolation levels permit specific anomaly classes precisely.
+- Snapshot isolation still allows write skew anomalies.
+- Optimistic validation enforces serializability by aborts.
+- Deterministic ordering trades expressiveness for coordination removal.

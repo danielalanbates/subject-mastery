@@ -1,0 +1,25 @@
+# Randomized Algorithms and Derandomization
+
+Randomized algorithms trade certainty for efficiency, succeeding with high probability in time where deterministic methods struggle, and derandomization asks when coins can be replaced by deterministic choices without losing speed. This lesson develops Las Vegas and Monte Carlo algorithm types, how probability amplification by repetition controls error, and concrete victories from primality testing to hashing and streaming sketches. Students finish by explaining why flipping coins can test primality of thousand digit numbers instantly, and when randomness is a convenience rather than a necessity.
+
+Algorithm taxonomy splits by error type. Las Vegas algorithms always return correct answers with random running time, as randomized quicksort demonstrates by expected logarithmic squared comparisons regardless of input order. Monte Carlo algorithms run in fixed time with controllable error probability, as Miller Rabin primality testing shows: composite numbers almost always expose a witness, and twenty rounds push error below one in a trillion. Amplification by independent repetition multiplies confidence exponentially, so error budgets are engineering choices rather than intrinsic limits. Workers must still distinguish guarantee types when composing randomized components, because expected time and bounded error compose differently.
+
+Random sampling powers streaming and sketching methods that deterministic summaries cannot match. Count distinct elements in a data stream with a Flajolet Martin sketch from the maximum leading zero run in hashed elements using logarithmic space, while later HyperLogLog refinements replace maxima with harmonic means over many registers for tighter accuracy. Linear sketches recover heavy hitters from compressed measurements by random projections. Load balancing by power of two choices samples two bins and picks the less loaded, achieving exponential improvement over single choice with trivial cost. Randomness buys space and simplicity that deterministic exactness charges heavily for, which is why large scale systems randomize internally even when users never see coins.
+
+Derandomization studies whether pseudorandom generators can fool the specific tests an algorithm runs. Hardness conjectures connect worst case circuit lower bounds to pseudorandomness: if certain problems require large circuits, then Nisan Wigderson generators fool randomized polynomial time, implying BPP equals P. Conditional derandomization is proven; unconditional results cover special cases such as isolation lemma based matching algorithms transformed deterministically through limited independence. The Nisan Wigderson generator illustrates the constructive side, stretching short seeds into long pseudorandom streams by evaluating a presumed hard function on overlapping subsets, so fooling the tests used by a given algorithm reduces to the hardness of that one function. Practice sits between: systems run randomized algorithms with trusted coin sources while theory keeps asking whether the coins were ever necessary.
+
+Students should contrast Las Vegas always correct random time against Monte Carlo bounded time probabilistic error. Students should explain error amplification by repetition driving composite detection confidence. Students should trace two choices load balancing exponential gains over single random placement. Students should explain circuit hardness conjectures connecting derandomization to pseudorandom generator security.
+
+Students should check that quicksort pivot randomization restores expected performance on sorted inputs. Students should verify that Miller Rabin witnesses expose composites with overwhelming probability. Students should confirm that repetition drives error below stated budgets exponentially. Students should recheck sketch space against distinct count accuracy tradeoffs. Students should examine limited independence families replacing full random sampling in derandomized variants. Students should test whether hard inputs exist against pseudorandom generators fooling specific tests. Students should sanity check load distributions under two choices against simulation.
+
+Students should apply these mechanisms to a streaming analytics pipeline. They should separate error probability budgets from space budgets in algorithm selection. They should verify predictions against measured sketch accuracies. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram Miller Rabin witness testing with error amplification by repetition. They should calculate rounds needed for a stated error budget from single round bounds. Finally, they should explain why randomized quicksort never returns a wrong answer.
+
+## Key ideas
+
+- Las Vegas methods randomize time while Monte Carlo methods randomize error.
+- Repetition amplifies confidence exponentially at linear cost.
+- Sketches compress streams using randomized summaries.
+- Two choices load balancing beats single choice exponentially.
+- Derandomization ties coin necessity to circuit lower bounds.

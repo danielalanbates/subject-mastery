@@ -1,0 +1,25 @@
+# Privacy Preserving Analytics and Differential Privacy
+
+Differential privacy gives mathematical bounds on what queries reveal about any individual, letting analysts publish statistics with quantified leakage budgets instead of hopeful anonymization. This lesson develops the epsilon definition bounding output distribution shifts when one record changes, Laplace and Gaussian noise mechanisms calibrated to sensitivity, and composition accounting that tracks privacy budgets across query releases. Students finish by explaining why removing names never anonymized anyone, and how a privacy budget depletes with every answered query whether analysts notice or not.
+
+The definition constrains mechanism outputs probabilistically. For neighboring datasets differing in one person, the probability ratio of any output stays within exponential of epsilon, so presence or absence of a single record barely changes observable results. Epsilon values below one offer strong guarantees with visible noise, while values in the tens offer weak bounds marketing departments sometimes still label private. Delta parameter permits catastrophic failure probability epsilon delta relaxations used by Gaussian mechanisms, demanding reviewers read both parameters before accepting claims. Privacy semantics are worst case over outputs, unlike average case intuition anonymization arguments relied on. Contribution bounding defines the privacy unit operationally, clipping each user influence to a fixed cap so event level noise scales honestly to user level guarantees.
+
+Mechanisms add calibrated noise by query sensitivity. Laplace noise scales to L1 sensitivity for numeric queries, counting queries needing noise proportional to one over epsilon per unit sensitivity. Gaussian mechanisms serve L2 sensitivity privately with delta accounting. Exponential mechanism extends private selection to categorical outputs such as argmax queries. Interactive query answering spends budget per question until exhausted, forcing query prioritization; non interactive releases spend once on a synthetic dataset serving many downstream analyses within budget. Local privacy pushes noise to client devices, sacrificing utility for trustlessness in telemetry collection.
+
+Composition accounting makes budgets operational. Basic composition sums epsilons across releases, advanced composition improves bounds with sqrt scaling under delta relaxation, and Rényi differential privacy tracks tighter accountants through training iterations in private machine learning. Privacy budgets become organizational resources allocated across teams, queries, and time windows with ledger enforcement in query gateways. Synthetic data generation under privacy constraints, such as copula and GAN based synthesizers with DP training, trades fidelity against budget in auditable ways. Reidentification attacks against supposedly anonymized releases provide the empirical backdrop: linkage across auxiliary datasets defeats k anonymity systematically, which differential privacy bounds by construction.
+
+Students should define neighboring datasets and epsilon ratio bounds on output distributions. Students should trace Laplace calibration from query sensitivity to noise scale. Students should contrast interactive budget spending against non interactive synthetic data release. Students should explain composition accounting tracking cumulative privacy losses across releases. Students should explain contribution bounding defining privacy units through per user caps.
+
+Students should check that single record changes barely move output distributions measurably. Students should verify that sensitivity grows with query complexity proportionally. Students should confirm that budget ledgers exhaust under repeated querying. Students should recheck reidentification attacks defeating k anonymity assumptions. Students should examine Rényi accounting tightening composition bounds. Students should test whether synthetic data preserves marginal statistics within budgets. Students should sanity check epsilon claims against empirical membership inference attacks.
+
+Students should apply these mechanisms to a public data release proposal. They should separate privacy budget adequacy from utility degradation in release approval. They should verify predictions against attack simulations and utility benchmarks. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram neighboring datasets differing in one record through a noisy query. They should calculate Laplace noise scale from sensitivity and epsilon values. Finally, they should explain why anonymization without noise fails under linkage attacks.
+
+## Key ideas
+
+- Epsilon bounds output shifts from any single record.
+- Noise scales with query sensitivity inversely to epsilon.
+- Composition sums privacy losses across releases.
+- Interactive budgets deplete with every query answered.
+- Synthetic data spends budget once for many analyses.

@@ -1,0 +1,27 @@
+# Circuit Engineering and Part Abstraction
+
+Synthetic biology treats genetic regulatory elements as engineering parts with input output specifications, composing them into circuits that compute, toggle, and oscillate inside cells. This lesson develops how part characterization under shared measurement standards makes composition predictable, how logic gates and memory elements are built from transcriptional repression cascades, and why cellular context, retroactivity, and evolution erode designs that work on paper. Students finish by explaining why connecting two well characterized parts can break both, and how insulation strategies recover predictability.
+
+Part abstraction begins with standardized measurement. Promoter strength measured as ribosome flux under reference conditions lets designers predict expression from catalogs rather than rediscovering each part empirically. Insulator sequences and ribosome binding site calculators tune translation initiation across wide dynamic ranges. Repressor libraries characterized by transfer functions, input dose against output expression curves, compose into cascades whose behavior multiplies predictably when loading effects stay small. The engineering wager is that context independence can be approached closely enough for design to outrun trial and error.
+
+Digital logic inside cells uses cascading repressors. Networks of NOT gates built from pairwise repressor promoter sets implement AND, OR, and XOR functions with cyan fluorescent outputs in Escherichia coli, and memory emerges from mutual repression toggles flipped by transient inducers. Analog computation exploits graded dose responses for proportional control in metabolic pathways. Multi input circuits integrating environmental sensors drive therapeutic payloads only where disease signals coincide, logic that no single promoter achieves. Circuit depth, however, accumulates leak and delay until noise swamps the intended computation.
+
+Context breaks composition through retroactivity. Downstream binding sites sequester transcription factors shared with upstream promoters, changing effective free concentrations and distorting transfer functions measured in isolation. Growth burden couples circuit activity to host physiology, since expressed proteins consume ribosomes and slow division, feeding back on part behavior. Insulation devices including sequestration sponges, orthogonal polymerase systems, and feedback controllers that regulate resource allocation restore independence at the cost of design complexity. Evolutionary stability closes the loop: circuits imposing burden select mutants that delete them within generations, so production systems couple circuit retention to essential host functions.
+
+CRISPR based parts widened the programmable repertoire. Catalytically dead Cas9 guided by RNA acts as a repressor at one target or an activator when fused to recruitment domains, with retargeting requiring only a new guide sequence rather than new protein engineering. RNA toehold switches fold translation initiation regions into sensor responsive structures that open only on binding trigger RNAs, enabling cell free diagnostics and layered logic in bacteria. Programmability through sequence complementarity scales circuit construction in ways protein only parts cannot match, though guide RNA burden and off target binding reintroduce context effects at scale.
+
+Students should explain standardized part measurement enabling predictive composition across catalogs. Students should trace repressor cascade logic implementing Boolean computation inside cells. Students should contrast analog graded control against digital gate switching in circuit function. Students should explain retroactivity loading distorting transfer functions upon composition. Students should contrast guide RNA programmable repression against fixed protein repressor parts.
+
+Students should check that characterized transfer functions predict cascade outputs within measured error. Students should verify that downstream sequestration shifts upstream promoter activity measurably. Students should confirm that toggle memory persists across generations without inducer. Students should recheck burden effects of circuit expression on host growth rates. Students should examine orthogonal polymerase insulation against host resource competition. Students should test whether essential gene coupling stabilizes circuit retention evolutionarily. Students should sanity check logic truth tables against induced input combinations.
+
+Students should apply these mechanisms to a therapeutic logic circuit failing in vivo. They should separate context loading effects from part specification errors in failure. They should verify predictions against burden and context variant measurements. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram a two input AND gate built from repressor cascades. They should calculate output leak through three cascaded NOT gates. Finally, they should explain why composing characterized parts can break both parts.
+
+## Key ideas
+
+- Standardized part measurements make composition predictable.
+- Repressor cascades implement logic and memory in cells.
+- Retroactivity lets downstream loads distort upstream parts.
+- Resource burden couples circuit behavior to host physiology.
+- Evolution deletes burdensome circuits without counter selection.

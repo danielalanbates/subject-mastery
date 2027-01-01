@@ -1367,6 +1367,194 @@
               "summary": "Vaccine platforms, protection correlates, and contact networks together determine population protection thresholds."
             }
           ]
+        },
+        {
+          "id": "m13-systems-biology-networks-deepening",
+          "title": "Systems Biology and Networks Deepening",
+          "summary": "Graduate systems biology at full depth: network motifs and regulatory architecture, dynamical modeling of gene regulation, feedback control and robustness, single cell heterogeneity and noise, multi omics integration, biosensors and reporter systems, whole cell models and genome scale simulation, and causal inference in biological networks.",
+          "lessons": [
+            {
+              "id": "l01-network-motifs-regulatory-architecture",
+              "title": "Network Motifs and Regulatory Architecture",
+              "summary": "Feedforward and feedback motifs recur across regulatory networks, shaping filtering, pulsing, stability, and commitment by wiring alone."
+            },
+            {
+              "id": "l02-dynamical-modeling-gene-regulation",
+              "title": "Dynamical Modeling of Gene Regulation",
+              "summary": "Differential equation models convert regulatory wiring into quantitative predictions whose parameter identifiability experiments must earn."
+            },
+            {
+              "id": "l03-feedback-and-robustness",
+              "title": "Feedback Control and Robustness",
+              "summary": "Feedback and distributed control buffer pathway flux against perturbation, buying robustness at prices in energy, speed, and evolvability."
+            },
+            {
+              "id": "l04-single-cell-heterogeneity-noise",
+              "title": "Single Cell Heterogeneity and Noise",
+              "summary": "Transcriptional bursting and extrinsic state differences make genetically identical cells measurably unequal, with heterogeneity itself functional."
+            },
+            {
+              "id": "l05-multiomics-integration",
+              "title": "Multi Omics Integration in Systems Biology",
+              "summary": "Transcript, protein, phospho, and metabolite layers integrated under perturbation separate causal drivers from correlated echoes."
+            },
+            {
+              "id": "l06-biosensors-reporters",
+              "title": "Biosensors and Reporter Systems in Living Cells",
+              "summary": "Genetically encoded fluorescent sensors and reporters turn living cells into real time instruments for their own chemistry."
+            },
+            {
+              "id": "l07-whole-cell-models",
+              "title": "Whole Cell Models and Genome Scale Simulation",
+              "summary": "Whole cell simulations couple mechanistic submodels cell wide, while flux balance models already design production strains."
+            },
+            {
+              "id": "l08-causal-network-inference",
+              "title": "Causal Inference in Biological Networks",
+              "summary": "Perturbation screens and invariant prediction convert correlative omics networks into causal edges safe to intervene on."
+            }
+          ]
+        },
+        {
+          "id": "m14-structural-biology-biophysics-deepening",
+          "title": "Structural Biology and Biophysics Deepening",
+          "summary": "Graduate structural biology at full depth: X-ray crystallography methods, NMR spectroscopy of biomolecules, single molecule biophysics, molecular dynamics simulation, protein design and engineering, intrinsically disordered proteins, membrane protein structures, and structure prediction with its limits.",
+          "lessons": [
+            {
+              "id": "l01-x-ray-crystallography-methods",
+              "title": "X-Ray Crystallography Methods",
+              "summary": "Crystal diffraction amplitudes plus recovered phases yield atomic models whose refinement free sets guard against overfitting."
+            },
+            {
+              "id": "l02-nmr-spectroscopy-biomolecules",
+              "title": "NMR Spectroscopy of Biomolecules",
+              "summary": "Chemical shifts, distance restraints, and relaxation measurements determine solution structures, dynamics, and disordered ensembles."
+            },
+            {
+              "id": "l03-single-molecule-biophysics",
+              "title": "Single Molecule Biophysics",
+              "summary": "Watching one molecule at a time exposes steps, substeps, forces, and disorder that ensemble kinetics average away."
+            },
+            {
+              "id": "l04-molecular-dynamics-simulation",
+              "title": "Molecular Dynamics Simulation",
+              "summary": "Force field trajectories and enhanced sampling simulate molecular motion, validated prospectively against experiment or not at all."
+            },
+            {
+              "id": "l05-protein-design-engineering",
+              "title": "Protein Design and Engineering",
+              "summary": "Backbone specified design searches sequence space for folds and functions nature never sampled, validated by screening."
+            },
+            {
+              "id": "l06-disordered-protein-biology",
+              "title": "Intrinsically Disordered Proteins",
+              "summary": "Disordered ensembles bind specifically through fuzzy multivalent contacts and organize compartments by phase separation."
+            },
+            {
+              "id": "l07-membrane-protein-structures",
+              "title": "Membrane Protein Structures",
+              "summary": "Lipid environments shape membrane protein states, from micelle artifacts through nanodiscs to structural lipid cofactors."
+            },
+            {
+              "id": "l08-structure-prediction-limits",
+              "title": "Structure Prediction and Its Limits",
+              "summary": "Coevolution and learned geometry priors predict most folds, while complexes, ligands, mutations, and dynamics remain experimental."
+            }
+          ]
+        },
+        {
+          "id": "m15-cancer-biology-deepening",
+          "title": "Cancer Biology Deepening",
+          "summary": "Graduate cancer biology at full depth: oncogenes and tumor suppressor networks, genomic instability and driver evolution, cancer metabolism rewiring, tumor microenvironment and angiogenesis, metastasis and dissemination mechanics, cancer stem cells and phenotypic plasticity, therapeutic resistance mechanisms, and single cell oncology with liquid biopsy.",
+          "lessons": [
+            {
+              "id": "l01-oncogenes-suppressors",
+              "title": "Oncogenes and Tumor Suppressor Networks",
+              "summary": "Oncogene activation needs one hit and suppressor loss needs two, with pathway cooperation completing transformation."
+            },
+            {
+              "id": "l02-genomic-instability-drivers",
+              "title": "Genomic Instability and Driver Evolution",
+              "summary": "Mutator phenotypes, missegregation, and telomere crisis accelerate tumor evolution whose phylogenies sequencing reconstructs."
+            },
+            {
+              "id": "l03-cancer-metabolism",
+              "title": "Cancer Metabolism Rewiring",
+              "summary": "Tumors rewire carbon flux for biomass, and oncometabolite mutations fuse metabolism to epigenetic reprogramming."
+            },
+            {
+              "id": "l04-tumor-microenvironment",
+              "title": "Tumor Microenvironment and Angiogenesis",
+              "summary": "Angiogenesis, fibroblast matrix, and immune metabolic suppression build tumor organs that defeat dish based predictions."
+            },
+            {
+              "id": "l05-metastasis-mechanics",
+              "title": "Metastasis and Dissemination Mechanics",
+              "summary": "Invasion, circulatory filtration, niche matching, and dormancy explain why metastases are rare yet lethal."
+            },
+            {
+              "id": "l06-cancer-plasticity",
+              "title": "Cancer Stem Cells and Phenotypic Plasticity",
+              "summary": "Stem like states are reversible cell states therapy selects and induces, regenerating hierarchy from differentiated survivors."
+            },
+            {
+              "id": "l07-therapeutic-resistance",
+              "title": "Therapeutic Resistance Mechanisms",
+              "summary": "Gatekeeper mutations, bypass tracks, and lineage switches escape targeted therapy from preexisting subclonal reservoirs."
+            },
+            {
+              "id": "l08-single-cell-oncology",
+              "title": "Single Cell Oncology and Liquid Biopsy",
+              "summary": "Single cell profiling and circulating DNA tracking expose subclones and molecular relapse that imaging cannot see."
+            }
+          ]
+        },
+        {
+          "id": "m16-synthetic-biology-bioengineering-deepening",
+          "title": "Synthetic Biology and Bioengineering Deepening",
+          "summary": "Graduate synthetic biology at full depth: circuit engineering and part abstraction, metabolic engineering and cell factories, engineered living therapeutics, directed evolution campaigns, genome writing and synthetic genomics, biomaterials from engineered proteins, xenobiology and expanded genetic codes, and biosafety, biosecurity, and governance.",
+          "lessons": [
+            {
+              "id": "l01-genetic-circuit-design",
+              "title": "Circuit Engineering and Part Abstraction",
+              "summary": "Characterized parts compose into logic inside cells until retroactivity, burden, and evolution erode predictability."
+            },
+            {
+              "id": "l02-metabolic-engineering-factories",
+              "title": "Metabolic Engineering and Cell Factories",
+              "summary": "Balanced enzyme dosage, dynamic regulation, and host evolution raise titers that toxicity and export physically cap."
+            },
+            {
+              "id": "l03-engineered-living-therapeutics",
+              "title": "Engineered Living Therapeutics",
+              "summary": "Sense and respond microbes deliver drugs locally under layered biocontainment that regulators assess as living doses."
+            },
+            {
+              "id": "l04-directed-evolution-campaigns",
+              "title": "Directed Evolution and Protein Engineering Campaigns",
+              "summary": "Diversify, select, and iterate with screening architecture and machine guidance deciding achievable protein improvement."
+            },
+            {
+              "id": "l05-synthetic-genomics",
+              "title": "Genome Writing and Synthetic Genomics",
+              "summary": "Minimal genomes, synthetic chromosomes, and recoded organisms are written and booted as designed genetic systems."
+            },
+            {
+              "id": "l06-engineered-biomaterials",
+              "title": "Biomaterials from Engineered Proteins",
+              "summary": "Repeat and designed proteins assemble into fibers, gels, cages, and living materials with sequence dialed properties."
+            },
+            {
+              "id": "l07-expanded-genetic-codes",
+              "title": "Xenobiology and Expanded Genetic Codes",
+              "summary": "Blank codons and synthetic base pairs expand chemistry, while mirror life debates run ahead of construction feasibility."
+            },
+            {
+              "id": "l08-biosafety-governance",
+              "title": "Biosafety, Biosecurity, and Governance",
+              "summary": "Containment levels, synthesis screening, and dual use review layer governance over genome writing capabilities."
+            }
+          ]
         }
       ]
     }

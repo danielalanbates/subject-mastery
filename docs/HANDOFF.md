@@ -543,3 +543,16 @@ docs/DEPTH_EXPANSION_PLAN.md.
   planned: narration with Hadley and the segment hear-back pass are still
   needed before publishing. Next: economics master's deepening, statistics
   waves 2+, computer science wave 2.
+- Progress 2027-01-01 (later still): economics master's deepening opened as
+  planned node m92-masters-deepening; wave 1 modules m01-m04 (microeconomic
+  theory, macroeconomic theory, econometrics, financial economics) drafted
+  in plain prose at contract prose counts, registered, and self-reviewed --
+  32 lessons. Independent verification by a separate agent re-read every
+  lesson and flagged four garbled words and several reversed-logic passages
+  (Leeper regime labels, helicopter equivalence conditions, forward guidance
+  puzzle direction, signaling versus moral hazard conflation); all were fixed
+  and grep-confirmed. tools/verify.sh passes; web/tests/e2e_playwright.py
+  passes 96/96 on a fixture dist (first run 95/96, rerun 96/96 with no code
+  change between runs). Level remains planned: narration with Hadley and the
+  segment hear-back pass are still needed before publishing. Next: economics
+  waves 2+, statistics waves 2+, computer science wave 2.

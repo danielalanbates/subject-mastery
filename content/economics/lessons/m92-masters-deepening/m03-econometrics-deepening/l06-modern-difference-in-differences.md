@@ -1,0 +1,27 @@
+# Difference in Differences and Modern Estimators
+
+Difference in differences compares outcome changes between treated and untreated groups, and modern estimators correct two way fixed effects biases under staggered adoption with heterogeneous treatment timing. This lesson develops parallel trends assumptions as untestable identifying restrictions, Goodman Bacon decompositions exposing forbidden comparisons in staggered designs, and Callaway SantAnna group time estimators aggregating cohort effects from clean comparisons only. Students finish by explaining why two way fixed effects can weight treated units negatively, and how event study pretrends should be read as diagnostics rather than proofs.
+
+The canonical two by two design differences treated changes against control changes, eliminating unit levels and common time shocks under parallel counterfactual trends. Identification rests on trends that would have parallel absent treatment, untestable directly and probed through pre treatment event study coefficients. Anticipation effects violate no anticipation components when agents adjust before adoption dates. Composition changes through attrition or migration contaminate group comparisons unless balanced panel restrictions hold. Staggered adoption generalizes treatment timing across cohorts, estimator choice becoming consequential rather than cosmetic.
+
+Goodman Bacon showed two way fixed effects under staggered timing averages cohort comparisons weighted by sizes and variances, including already treated units as controls for later cohorts. Forbidden comparisons subtract evolving treatment effects of early cohorts from later estimates, negative weights arising under dynamic effects heterogeneity. Sun Abraham interaction weighted estimators and Borusyak Jaravel Spiess imputation approaches estimate cohort effects from clean not yet treated comparisons, aggregating explicitly. Callaway SantAnna group time average treatment effects condition on adoption cohort and calendar time, doubly robust implementations combining outcome regression with propensity weighting. Stacked event study designs cleaning comparison windows replicate similar robustness by construction.
+
+Pretrend testing gained sophistication alongside estimators. Joint pretests powered weakly against trend violations that matter for post estimates, equivalence testing frameworks bounding plausible violations through sensitivity analysis in Rambachan Roth HonestDiD procedures. Conditional parallel trends given covariates extend assumptions credibility through observable selection arguments. Triple differences add differencing dimensions where group specific shocks threaten designs. Applied reporting standards now require estimator naming, comparison group definition, pretrend sensitivity bounds, and dynamic effects paths, replacing single coefficient two way fixed effects tables the literature outgrew.
+
+Continuous and dose varying treatments extend modern corrections. Differences in differences with treatment intensity variation identify dose response slopes under parallel trends across dose levels, negative weighting pathologies surviving in two way forms estimators must avoid. Recent literature derives robust dose response estimators paralleling binary cases, aggregation weights stated explicitly per dose. Applied designs with binary adoption remain the modal case, continuous extensions mattering in policy dosage settings such as tax rate changes and benefit generosity reforms.
+
+Students should derive two by two difference in differences under parallel trends assumptions. Students should trace Goodman Bacon weight decompositions exposing forbidden comparisons. Students should construct Callaway SantAnna group time effects from clean comparisons. Students should apply sensitivity bounds for parallel trends violations in event studies. Students should explain dose response identification under continuous treatment variation.
+
+Students should check that pre treatment coefficients jointly support parallel trends plausibly. Students should verify that negative weighting arises under stated effect heterogeneity patterns. Students should confirm that not yet treated comparisons avoid contamination. Students should recheck anticipation windows contaminating pre periods. Students should examine HonestDiD bounds under stated trend deviations. Students should test whether stacked designs replicate imputation estimates. Students should sanity check dynamic paths against cohort specific estimates.
+
+Students should apply these mechanisms to a staggered minimum wage literature replication. They should separate estimator bias corrections from genuine effect heterogeneity across cohorts. They should verify predictions against modern estimator aggregations. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram Goodman Bacon comparison weights across cohorts. They should calculate group time effects from stated cohort estimates. Finally, they should explain why already treated units contaminate two way fixed effects.
+
+## Key ideas
+
+- Parallel trends identify effects from differential changes.
+- Staggered timing contaminates two way fixed effects weights.
+- Clean comparison estimators aggregate group time effects.
+- Pretrends are diagnostics requiring sensitivity bounds.
+- Dynamic heterogeneity demands cohort specific estimation.

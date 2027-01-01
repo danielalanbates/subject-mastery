@@ -1,0 +1,27 @@
+# Structural Estimation and Indirect Inference
+
+Structural estimation fits economic models by matching simulated moments to data moments, indirect inference binding auxiliary statistics between actual and simulated samples when likelihoods are intractable. This lesson develops simulated method of moments weighting simulated sample moments against empirical counterparts, two step versus continuously updated objectives under simulation noise, and identification through exclusion of parameters the data cannot see separately. Students finish by explaining why structural parameters borrow credibility from model assumptions, and how sensitivity to distributional choices must be reported alongside point estimates.
+
+Simulated method of moments replaces likelihood evaluations with simulation draws from candidate parameter values. Sample moments from data compare against simulated moments averaged over artificial histories, weighting matrices account simulation noise scaled by draws count. Optimization over parameters minimizes discrepancies, standard errors adjusting simulation variance inflation factors analysts control by draw numbers. Nested fixed point estimation in dynamic discrete choice models solves agent optimization inner loops per parameter iteration, Rust's bus engine replacement application founding the computational template. Acceleration methods and smoothing fixed points govern feasibility at scale. Tolerance choices in inner loops propagate estimation errors that outer optimization diagnostics must quantify rather than assume away.
+
+Indirect inference matches auxiliary model statistics between real data and simulations from structural candidates. Binding functions map structural parameters to auxiliary estimates, inverted numerically so simulated auxiliaries reproduce observed values. Auxiliary choice determines efficiency and identification robustness, limited information estimators trading variance against misspecification resilience. Bayesian indirect inference propagates auxiliary uncertainty through posteriors when simulation noise and auxiliary sampling combine. Sensitivity to auxiliary specification belongs in reports because different binding functions extract different parameter information from identical datasets legitimately.
+
+Identification in structural models travels through functional form assumptions reduced form regressions cannot test. Distributional specifications for preference shocks, information structures, and market conduct determine counterfactual predictions extrapolating beyond observed variation. Counterfactual policy simulations inherit credibility ceilings from those assumptions, sensitivity across specifications mapping assumption driven conclusion ranges. Estimators balancing flexibility against identification discipline occupy the modern frontier, semiparametric structural bounds replacing point identification where assumptions weaken. Structural work therefore publishes identification sources alongside estimates as prominently as standard errors.
+
+Dynamic games push structural estimation further. Entry games with multiple equilibria require estimation methods selecting equilibria through focal rules or bounds identification incomplete models deliver. Markov chain Monte Carlo methods sample structural posteriors when likelihoods integrate over latent states, simulation based inference scaling through particle filters. Computational advances widened feasible model classes, assumption transparency obligations growing proportionally with model complexity practitioners can now fit.
+
+Students should minimize simulated moment discrepancies over structural parameter spaces. Students should trace binding functions mapping auxiliaries between data and simulations. Students should explain nested fixed point computation in dynamic choice estimation. Students should analyze identification sources through functional form assumptions explicitly. Students should explain equilibrium selection assumptions in dynamic game estimation.
+
+Students should check that simulated moments converge as draw counts grow. Students should verify that binding functions invert auxiliaries uniquely locally. Students should confirm that weighting matrices account simulation noise inflation. Students should recheck fixed point convergence tolerances in nested estimation. Students should examine auxiliary specification sensitivity of structural estimates. Students should test whether weak identification sets widen counterfactual ranges. Students should sanity check simulated moments against observed data moments at estimates.
+
+Students should apply these mechanisms to a retirement savings policy counterfactual study. They should separate model based extrapolation from experimental identification sources. They should verify predictions against auxiliary fit diagnostics. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram indirect inference binding from structural parameters to auxiliaries. They should calculate simulation noise inflation from stated draw counts. Finally, they should explain why structural credibility depends on stated assumptions.
+
+## Key ideas
+
+- Simulated moments match data moments through parameter search.
+- Binding functions invert auxiliary statistics between samples.
+- Nested fixed points solve agent optimization inside estimation.
+- Simulation noise inflates variances until draws accumulate.
+- Functional form assumptions carry identification and extrapolation.

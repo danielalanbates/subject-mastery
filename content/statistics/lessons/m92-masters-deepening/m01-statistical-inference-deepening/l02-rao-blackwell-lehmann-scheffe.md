@@ -1,0 +1,27 @@
+# Rao Blackwell and Lehmann Scheffe
+
+Rao Blackwell improvement replaces any unbiased estimator by its conditional expectation given a sufficient statistic, strictly reducing variance unless the estimator already depends only on the summary. This lesson develops conditional expectation variance decomposition proving the improvement, Lehmann Scheffé completeness promoting the result to unique best unbiased estimation, and practical limits where sufficiency is unavailable or conditional expectations resist computation. Students finish by explaining why conditioning never hurts unbiased estimation, and why completeness upgrades improvement into optimality.
+
+Variance decomposition drives the theorem. For any unbiased estimator W and sufficient statistic T, the conditional expectation given T is also unbiased for the same parameter because sufficiency makes conditional distributions parameter free. The law of total variance splits W's variance into expected conditional variance plus variance of the conditional expectation, so conditioning deletes the first nonnegative term. Equality holds only when W is almost surely a function of T already. Improvement is therefore strict generically, a free lunch paid for by sufficiency availability alone. Classic applications include estimating binomial proportions conditioned on totals and Poisson rates conditioned on sums.
+
+Lehmann Scheffé adds completeness. A complete sufficient statistic admits exactly one unbiased estimator of any estimable function given the summary, namely the conditional expectation, which is then uniformly minimum variance unbiased. Normal sample mean and variance inherit UMVU status through completeness of their joint sufficient pair. Estimable functions are precisely those admitting unbiased estimators at all, and completeness characterizes uniqueness within them. The theorem converts factorization certificates into optimality certificates in one step, which is why textbook exercises chain the two results routinely.
+
+Limits bound applicability honestly. Sufficient statistics may not exist outside exponential families and transformation models, forcing approximate conditioning through asymptotic sufficiency or estimator classes beyond unbiasedness. Conditional expectations over continuous summaries can resist closed forms, motivating Monte Carlo Rao Blackwellization in particle filters and Bayesian computations where analytic integration fails. Biased estimators sometimes dominate unbiased ones in mean squared error, the James Stein phenomenon treated later in this module, so UMVU optimality is optimality within a restricted class rather than globally. The theorems remain decision tools: condition when sufficiency exists, and recognize when bias variance tradeoffs argue otherwise.
+
+Conditional inference extends the same logic beyond point estimation. Fisher's conditionality principle argues that inference should condition on ancillary statistics measuring accomplished precision, such as observed margins in contingency tables, because unconditional repetitions average over precisions the experimenter actually observed. Relevant subsets sharpen the point: when a confidence procedure's conditional coverage varies with an ancillary, unconditional guarantees can mislead every realized case. Rao Blackwell conditioning and conditional inference thus share a moral, that sufficiency and ancillarity together describe what the data establish versus what the design merely promised.
+
+Students should decompose variance into conditional and between summary components algebraically. Students should prove unbiasedness preservation under conditional expectation given sufficiency. Students should apply Lehmann Scheffé uniqueness through completeness arguments. Students should explain Monte Carlo conditioning approximating Rao Blackwell improvement computationally. Students should explain conditionality on ancillary precision statistics in inference.
+
+Students should check that conditional expectations preserve target expectations exactly. Students should verify that variance reduction vanishes only for summary measurable estimators. Students should confirm that complete summaries admit unique unbiased conditional estimators. Students should recheck estimability boundaries for non estimable functions. Students should examine biased estimators beating UMVU in mean squared error. Students should test whether analytic conditioning remains feasible for chosen families. Students should sanity check improvements against simulated estimator variances.
+
+Students should apply these mechanisms to a survey estimator design. They should separate conditioning gains from sufficiency availability in estimator selection. They should verify predictions against simulated sampling distributions. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram variance decomposition for a conditioned estimator. They should calculate variance reduction from stated conditional variances. Finally, they should explain why completeness upgrades conditioning to optimality.
+
+## Key ideas
+
+- Conditioning unbiased estimators on sufficiency reduces variance.
+- Total variance decomposition proves improvement is strict generically.
+- Completeness makes conditioned estimators uniquely optimal unbiased.
+- Estimable functions delimit where unbiasedness exists at all.
+- Bias variance tradeoffs bound UMVU claims outside its class.

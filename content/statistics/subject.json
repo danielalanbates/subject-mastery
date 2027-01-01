@@ -791,6 +791,203 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m92-masters-deepening",
+      "title": "Master's Deepening",
+      "level": "masters",
+      "status": "planned",
+      "summary": "Statistics at master's depth: survey topics expanded into full lesson sequences with proofs, mechanisms, and applications.",
+      "modules": [
+        {
+          "id": "m01-statistical-inference-deepening",
+          "title": "Statistical Inference Deepening",
+          "summary": "Graduate statistical inference at full depth: sufficiency and factorization, Rao Blackwell and Lehmann Scheffe, exponential families and completeness, Wilks theorem and likelihood ratio asymptotics, Bayesian asymptotics and Bernstein von Mises, decision theory with admissibility and minimax, James Stein shrinkage and empirical Bayes, and confidence by inversion with pivotal quantities.",
+          "lessons": [
+            {
+              "id": "l01-sufficiency-factorization",
+              "title": "Sufficiency and Factorization",
+              "summary": "Factorization certifies sufficient summaries preserving likelihood information exactly, with ancillarity measuring accomplished precision."
+            },
+            {
+              "id": "l02-rao-blackwell-lehmann-scheffe",
+              "title": "Rao Blackwell and Lehmann Scheffe",
+              "summary": "Conditioning on sufficient statistics reduces variance, and completeness promotes conditioned estimators to unique UMVU status."
+            },
+            {
+              "id": "l03-exponential-families-completeness",
+              "title": "Exponential Families and Completeness",
+              "summary": "Natural parameters and log normalizers unify conjugacy, completeness, and variance functions across regular families."
+            },
+            {
+              "id": "l04-wilks-likelihood-asymptotics",
+              "title": "Wilks Theorem and Likelihood Ratio Asymptotics",
+              "summary": "Likelihood ratio statistics converge to chi squared under regularity, with Bartlett and boundary corrections governing calibration."
+            },
+            {
+              "id": "l05-bayesian-asymptotics",
+              "title": "Bayesian Asymptotics and Bernstein von Mises",
+              "summary": "Posteriors concentrate and become asymptotically normal around efficient estimates in regular models, reconciling Bayesian and classical intervals."
+            },
+            {
+              "id": "l06-decision-theory-minimax",
+              "title": "Decision Theory: Admissibility and Minimax",
+              "summary": "Risk pointwise comparisons define admissibility and minimax insurance through least favorable prior duality."
+            },
+            {
+              "id": "l07-james-stein-shrinkage",
+              "title": "James Stein and Empirical Bayes Shrinkage",
+              "summary": "Stein shrinkage dominates sample means in dimension three and higher, with empirical Bayes estimating prior strength from ensembles."
+            },
+            {
+              "id": "l08-confidence-inversion-pivots",
+              "title": "Confidence by Inversion and Pivotal Quantities",
+              "summary": "Inverting tests and pivots constructs confidence sets whose coverage guarantees inherit test calibration exactly or conservatively."
+            }
+          ]
+        },
+        {
+          "id": "m02-generalized-models-deepening",
+          "title": "Generalized Models Deepening",
+          "summary": "Graduate generalized models at full depth: GLM theory with links variance and IRLS, mixed models and variance components, survival analysis with hazards and Cox models, quantile and robust regression, semiparametric models and estimating equations, count data with overdispersion and zero inflation, measurement error and missing data mechanisms, and structural identification with instruments.",
+          "lessons": [
+            {
+              "id": "l01-glm-theory-irls",
+              "title": "GLM Theory: Links, Variance, IRLS",
+              "summary": "Variance functions, links, and IRLS weights specify generalized linear models with canonical concavity and separation pathologies."
+            },
+            {
+              "id": "l02-mixed-models-variance",
+              "title": "Mixed Models and Variance Components",
+              "summary": "Random effects shrink group predictions through BLUPs while REML estimates variance components without fixed effects bias."
+            },
+            {
+              "id": "l03-survival-cox-models",
+              "title": "Survival Analysis: Hazards and Cox Models",
+              "summary": "Censoring, Kaplan Meier curves, and Cox partial likelihood estimate hazard effects with competing risks changing estimands."
+            },
+            {
+              "id": "l04-quantile-robust-regression",
+              "title": "Quantile and Robust Regression",
+              "summary": "Pinball loss and bounded influence estimation recover distributional effects and outlier resistance mean regression misses."
+            },
+            {
+              "id": "l05-semiparametric-estimating-equations",
+              "title": "Semiparametric Models and Estimating Equations",
+              "summary": "Optimal instruments project scores in tangent spaces while doubly robust methods survive single nuisance failures."
+            },
+            {
+              "id": "l06-count-data-overdispersion",
+              "title": "Count Data Models: Overdispersion and Zero Inflation",
+              "summary": "Gamma mixing, hurdle, and zero inflation families model count overdispersion and structural zeros mechanistically."
+            },
+            {
+              "id": "l07-measurement-error-missing",
+              "title": "Measurement Error and Missing Data Mechanisms",
+              "summary": "Classical error attenuates by reliability while MCAR MAR MNAR mechanisms decide which missing data corrections are identified."
+            },
+            {
+              "id": "l08-instruments-identification",
+              "title": "Structural Models and Identification with Instruments",
+              "summary": "Instrumental variables identify local causal effects under relevance exclusion and monotonicity with weak instrument diagnostics."
+            }
+          ]
+        },
+        {
+          "id": "m03-stochastic-processes-deepening",
+          "title": "Stochastic Processes Deepening",
+          "summary": "Graduate stochastic processes at full depth: martingales and optional stopping, Brownian motion and stochastic calculus, Poisson and point processes, Markov chain mixing times, spectral analysis of time series, state space models and Kalman filtering, long memory and fractional processes, and extreme value theory for dependent series.",
+          "lessons": [
+            {
+              "id": "l01-martingales-stopping",
+              "title": "Martingales and Optional Stopping",
+              "summary": "Martingale fairness plus integrability conditions govern optional stopping, convergence, and concentration guarantees."
+            },
+            {
+              "id": "l02-brownian-stochastic-calculus",
+              "title": "Brownian Motion and Stochastic Calculus",
+              "summary": "Nondifferentiable Brownian paths support Itô calculus through quadratic variation corrections and adapted integration."
+            },
+            {
+              "id": "l03-poisson-point-processes",
+              "title": "Poisson Processes and Point Processes",
+              "summary": "Memoryless interarrivals, thinning, compensators, and Hawkes branching structure event sequence models."
+            },
+            {
+              "id": "l04-markov-chain-mixing",
+              "title": "Markov Chain Mixing Times",
+              "summary": "Spectral gaps, conductance bottlenecks, and couplings bound worst case convergence times to stationarity."
+            },
+            {
+              "id": "l05-spectral-time-series",
+              "title": "Spectral Analysis of Time Series",
+              "summary": "Spectral densities partition variance by frequency with Whittle fitting and tapering controlling periodogram leakage."
+            },
+            {
+              "id": "l06-state-space-kalman",
+              "title": "State Space Models and Kalman Filtering",
+              "summary": "Kalman prediction update cycles and nonlinear filter approximations track latent states through noisy observations."
+            },
+            {
+              "id": "l07-long-memory-fractional",
+              "title": "Long Memory and Fractional Processes",
+              "summary": "Fractional differencing produces hyperbolic autocorrelation decay whose estimation confounds with structural breaks."
+            },
+            {
+              "id": "l08-extreme-value-series",
+              "title": "Extreme Value Theory for Time Series",
+              "summary": "GEV block maxima and generalized Pareto exceedances extrapolate tail risk under clustering dependence."
+            }
+          ]
+        },
+        {
+          "id": "m04-nonparametric-empirical-deepening",
+          "title": "Nonparametric and Empirical Processes Deepening",
+          "summary": "Graduate nonparametric theory at full depth: kernel density estimation, empirical processes and Donsker theory, bootstrap theory and consistency, smoothing splines and penalized splines, copulas and dependence modeling, functional data analysis, data depth and robust multivariate outliers, and change point detection in sequences.",
+          "lessons": [
+            {
+              "id": "l01-kernel-density-theory",
+              "title": "Kernel Density Estimation Theory",
+              "summary": "Kernel smoothing balances bias against variance with bandwidth rates degrading exponentially in dimension."
+            },
+            {
+              "id": "l02-empirical-processes-donsker",
+              "title": "Empirical Processes and Donsker Theory",
+              "summary": "Entropy conditions govern uniform laws and Gaussian limits for empirical processes over function classes."
+            },
+            {
+              "id": "l03-bootstrap-theory",
+              "title": "Bootstrap Theory and Consistency",
+              "summary": "Plug in resampling mimics sampling distributions for smooth functionals and fails instructively at maxima and boundaries."
+            },
+            {
+              "id": "l04-smoothing-splines",
+              "title": "Smoothing Splines and Penalized Splines",
+              "summary": "Penalized curvature fits trade fidelity against roughness with effective degrees of freedom tracing complexity."
+            },
+            {
+              "id": "l05-copulas-dependence",
+              "title": "Copulas and Dependence Modeling",
+              "summary": "Sklar decomposition separates margins from dependence with tail coefficients exposing joint extreme risk."
+            },
+            {
+              "id": "l06-functional-data-analysis",
+              "title": "Functional Data Analysis",
+              "summary": "Curve observations expand into eigenfunctions with registration separating phase variation from amplitude."
+            },
+            {
+              "id": "l07-multivariate-depth-outliers",
+              "title": "Data Depth and Robust Multivariate Outliers",
+              "summary": "Data depth ranks multivariate points equivariantly while high breakdown estimators resist contamination fractions."
+            },
+            {
+              "id": "l08-change-point-detection",
+              "title": "Change Point Detection in Sequences",
+              "summary": "Penalized segmentation and CUSUM scanning locate regime shifts with penalty choices trading false alarms against misses."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

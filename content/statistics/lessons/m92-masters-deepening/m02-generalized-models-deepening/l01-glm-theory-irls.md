@@ -1,0 +1,27 @@
+# GLM Theory: Links, Variance, IRLS
+
+Generalized linear models extend regression to non normal responses through three components: a variance function from an exponential family, a link connecting means to linear predictors, and iteratively reweighted least squares solving the resulting score equations. This lesson develops how canonical links simplify likelihood geometry to concave maximization, how IRLS weights combine variance and link derivative information, and how deviance residuals measure fit componentwise. Students finish by explaining why logistic regression coefficients cannot live on the response scale, and when IRLS fails to converge while Newton methods succeed.
+
+The three component specification separates distributional choice from mean modeling. Exponential family variance functions assign Bernoulli variance mu times one minus mu, Poisson variance mu, and gamma variance proportional to mu squared, each determining score contributions per observation. Link functions g of mu equal linear predictors eta, with canonical links equating eta to natural parameters so score equations match sufficient statistics directly to predictors. Logit, log, and identity links exemplify the menu, non canonical choices trading interpretability against canonical convexity. Offset terms shift predictors by known exposures, rates modeling incarnating counts per person time inside log links.
+
+IRLS solves score equations by Fisher scoring, replacing observed information with expected information for stability. Each iteration forms working responses and weights from current means, then solves weighted least squares for updated coefficients. Weights w equal one over V mu times derivative of mu with respect to eta squared, encoding how link steepness amplifies information. Convergence is usually fast near optima yet stepwise fitting pathologies arise with separation in logistic models, where coefficients diverge and standard errors inflate without bound. Firth penalization repairs separation bias through Jeffreys prior penalties, a standard remedy now built into production implementations.
+
+Deviance decomposes fit into saturated comparisons. Deviance residuals attribute lack of fit per observation by comparing observed contributions against saturated model maxima, and scaled deviance tests compare nested models under dispersion estimated from Pearson statistics. Overdispersion scales standard errors multiplicatively in quasi likelihood extensions, preserving coefficient estimates while widening intervals honestly. Link misspecification diagnostics through added variable and Pregibon style plots detect wrong functional forms that residual variance checks miss. Model criticism therefore proceeds componentwise: distribution, link, and variance choices audited separately before joint fit statistics are trusted.
+
+Quasi likelihood frees mean modeling from full distributional commitment. Specifying only mean and variance functions yields estimating equations whose solutions remain consistent under misspecification of higher moments, with sandwich covariances correcting standard errors empirically. Binary and count regressions in production routinely report quasi likelihood fits because variance functions capture the mean variance relationship stakeholders act on while distributional tails remain unmodeled. The discipline is honesty about scope: quasi likelihood certifies estimating equations, not likelihood ratio machinery that needs genuine densities.
+
+Students should specify GLM components independently from variance functions links and predictors. Students should trace IRLS weights from variance and link derivatives through working responses. Students should explain canonical link concavity simplifying maximization geometry. Students should diagnose separation failures inflating logistic coefficients without bound. Students should explain quasi likelihood consistency under distributional misspecification.
+
+Students should check that canonical score equations match sufficient statistics to predictors. Students should verify that IRLS weights follow variance link derivative formulas. Students should confirm that deviance residuals localize lack of fit per observation. Students should recheck dispersion scaling effects on standard errors. Students should examine Firth penalization correcting separation bias. Students should test whether non canonical links lose concavity guarantees. Students should sanity check fitted means against observed response ranges.
+
+Students should apply these mechanisms to a dose response dataset showing divergence. They should separate separation pathology from genuine large effects in coefficient magnitudes. They should verify predictions against penalized refits and profile intervals. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram IRLS iterations from starting means to convergence. They should calculate weights for stated means under logit and log links. Finally, they should explain why canonical links maximize concavely.
+
+## Key ideas
+
+- Variance functions links and predictors specify GLMs independently.
+- Canonical links equate predictors to natural parameters.
+- IRLS weights combine variance and link derivative information.
+- Separation diverges logistic fits without penalization.
+- Deviance residuals localize fit failures per observation.

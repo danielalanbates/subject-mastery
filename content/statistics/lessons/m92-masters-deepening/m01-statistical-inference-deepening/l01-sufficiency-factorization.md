@@ -1,0 +1,25 @@
+# Sufficiency and Factorization
+
+A sufficient statistic squeezes all information the sample carries about a parameter into a compact summary, and the factorization theorem gives an algebraic test for when that compression loses nothing. This lesson develops how factorization separates parameter dependent factors from data only factors, how likelihood depends on the data only through sufficient summaries, and how ancillary statistics complement sufficiency by measuring what the data cannot say. Students finish by explaining why the sample mean suffices for a normal mean with known variance, and why minimal sufficiency matters when two summaries both claim completeness.
+
+Fisher's factorization theorem states that a statistic T is sufficient for parameter theta exactly when the joint density factors as g of T and theta times h of the full data. The h factor may depend on data arbitrarily but must not involve theta, so conditional distribution of data given T carries no parameter information. Verification proceeds by exhibiting the factorization, as with Poisson samples where the total count suffices because the conditional multinomial distribution is free of the rate parameter. Gamma samples suffice through their sum for the scale parameter with shape known, jointly with the sum of logs when shape is also unknown, while order statistics suffice for uniform endpoints under the joint density indicator form. Each application converts intuition about summaries into an algebraic certificate reviewers can check mechanically.
+
+Likelihood proportionality follows immediately: the likelihood as a function of theta depends on data only through g of T and theta, so maximum likelihood estimation and likelihood ratio testing can proceed from summaries without loss. This invariance explains why sufficient reductions preserve inferential content exactly, not approximately. Basu's theorem adds independence: a complete sufficient statistic is independent of any ancillary statistic, a result that powers pivotal quantities and similar regions constructions. Ancillarity itself formalizes statistics whose distributions are parameter free yet carry information about precision, such as residuals measuring error scale in location problems.
+
+Minimal sufficiency refines the notion by seeking the coarsest sufficient summary, one that is a function of every other sufficient statistic. Likelihood equivalence classes define minimal sufficiency through the likelihood ratio criterion: two samples yield the same minimal sufficient statistic exactly when their likelihood ratio is constant in theta. Normal samples with both parameters unknown have the sample mean and variance as complete minimal sufficient pair. Curved exponential families exhibit pathologies where minimal sufficient statistics have distributions depending on parameters in awkward ways, reminding practitioners that compression optimality and usability are separate virtues. Factorization remains the working tool; minimality arguments guide data reduction choices in designed studies.
+
+Students should apply factorization to verify sufficiency algebraically for concrete families. Students should explain conditional parameter freeness characterizing sufficient summaries. Students should trace likelihood proportionality through sufficient reductions without information loss. Students should apply Basu independence between complete sufficient and ancillary statistics.
+
+Students should check that h factors in verified factorizations carry no parameter dependence. Students should verify that conditional distributions given sufficient statistics are parameter free. Students should confirm that likelihood ratios preserve order equivalence classes. Students should recheck ancillary independence under completeness assumptions. Students should examine minimal pairs for two parameter normal problems. Students should test whether summaries satisfy factorization on boundary parameter values. Students should sanity check sufficiency claims against conditional simulation from summaries.
+
+Students should apply these mechanisms to a designed experiment data reduction. They should separate sufficient compression benefits from ancillary precision information lost. They should verify predictions against likelihood computations on full versus reduced data. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram factorization components for Poisson and normal samples. They should calculate likelihood ratios showing sufficiency invariance. Finally, they should explain why conditioning on sufficient statistics removes parameter information.
+
+## Key ideas
+
+- Factorization separates parameter factors from data only factors.
+- Sufficient summaries preserve likelihood information exactly.
+- Conditional distributions given sufficiency are parameter free.
+- Basu independence links completeness with ancillarity.
+- Minimal sufficiency coarsens summaries without losing likelihood.

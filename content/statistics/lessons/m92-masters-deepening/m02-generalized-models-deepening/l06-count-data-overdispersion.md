@@ -1,0 +1,27 @@
+# Count Data Models: Overdispersion and Zero Inflation
+
+Count outcomes violate Poisson equidispersion routinely through unobserved heterogeneity, clustering, and structural zeros, demanding negative binomial, hurdle, and zero inflated families matched to generating mechanisms. This lesson develops gamma mixing deriving negative binomial variance quadratics, hurdle decompositions separating participation from intensity, and zero inflation mixtures distinguishing structural from sampling zeros. Students finish by explaining why a Poisson fit can be unbiased for means yet disastrous for probabilities, and how excess zeros change substantive interpretation entirely.
+
+Poisson regression equates conditional mean and variance, a restriction real count data break through overdispersion from omitted covariates, contagion, and clustering. Negative binomial models mix Poisson rates with gamma frailties, producing variance mu plus mu squared over theta with dispersion parameter theta governing excess spread. NB1 and NB2 variance forms parameterize heterogeneity differently, quasi likelihood accommodating either through estimating equations. Pearson dispersion statistics and Cameron Trivedi regression tests detect overdispersion directionally, but residual patterns against fitted means diagnose structure better than global ratios. Standard errors requiring correction under equidispersion failure is the minimal lesson; probability predictions failing is the expensive one.
+
+Hurdle models split participation from positive intensity. Bernoulli components model crossing zero while truncated count distributions model positives, suiting processes like purchases or healthcare visits where the zero hurdle is a distinct decision stage. Zero inflation mixtures instead allow sampling zeros from the count component plus structural zeros from an inflated process, suiting ecology abundance data where suitable sites still miss species by chance. Vuong tests compare non nested hurdle against inflation specifications through likelihood ratio distributions for distinguishable models. Interpretation flips between frameworks: hurdle zeros are all real non participants, inflation zeros mix two populations needing separate covariate stories.
+
+Exposure offsets and zero truncation complete applied practice. Log person time offsets convert counts to rates with varying follow up, zero truncated samples from case only registries need conditional likelihood corrections, and finite mixture extensions capture unobserved subpopulation heterogeneity beyond gamma mixing. Conway Maxwell Poisson families flex variance both directions from equidispersion through a shape parameter, suiting underdispersed counts from capped instruments. Model choice follows mechanism narratives about zeros and heterogeneity, with information criteria arbitrating only secondarily when likelihoods compete on identical responses.
+
+Longitudinal counts add dependence to dispersion. Repeated measures per subject correlate counts within units, handled by negative binomial mixed models with subject frailties or GEE working correlations with sandwich variances. Zero inflated longitudinal variants separate chronic non users from intermittent participants over follow up waves, where transition patterns between hurdle states carry clinical meaning. Marginal mean models through GEE answer population rate questions robustly, while subject specific mixed models answer conditional progression questions, the marginal conditional distinction recurring from earlier lessons in this module.
+
+Students should derive negative binomial variance from gamma Poisson mixing calculations. Students should contrast hurdle participation decomposition against zero inflation mixture populations. Students should trace overdispersion diagnostics through Pearson statistics and residual patterns. Students should modify Poisson means for probability predictions under dispersion failure. Students should contrast marginal GEE count models against subject specific mixed models.
+
+Students should check that gamma mixing reproduces quadratic variance functions. Students should verify that hurdle positive parts use truncated likelihoods correctly. Students should confirm that inflation probabilities separate structural zeros covariate wise. Students should recheck exposure offsets scaling rate interpretations. Students should examine Vuong comparisons between hurdle and inflation fits. Students should test whether dispersion parameters remain stable across subsets. Students should sanity check predicted zero frequencies against observed counts.
+
+Students should apply these mechanisms to hospital utilization modeling. They should separate access hurdle effects from intensity effects among users. They should verify predictions against zero counts and tail frequencies jointly. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram gamma mixing from Poisson rates to negative binomial marginals. They should calculate variance inflation from stated dispersion parameters. Finally, they should explain why unbiased means can accompany disastrous probabilities.
+
+## Key ideas
+
+- Gamma heterogeneity generates negative binomial overdispersion.
+- Hurdle models separate participation from positive intensity.
+- Zero inflation mixes structural and sampling zeros.
+- Dispersion failures corrupt probabilities before means.
+- Mechanism narratives arbitrate hurdle versus inflation choices.

@@ -1,0 +1,27 @@
+# State Space Models and Kalman Filtering
+
+State space models separate latent states evolving by Markov transitions from noisy observations, and Kalman filtering recurses posterior state distributions optimally for linear Gaussian systems. This lesson develops prediction and update cycles propagating means and covariances through time, extended and unscented filters approximating nonlinear dynamics, and particle filters carrying full posterior distributions for non Gaussian systems. Students finish by explaining why filtering uncertainty shrinks with observation informativeness, and how smoothing revises history with future data the filter had not seen.
+
+A linear Gaussian state space model propagates latent states by matrix transitions with process noise, emitting observations through loading matrices with measurement noise. Kalman prediction advances posterior means through dynamics while growing covariances by process noise. Update steps weight innovations by Kalman gains balancing prediction uncertainty against observation noise, posterior covariances shrinking where sensors inform strongly. Steady state gains emerge for time invariant systems, Riccati equations characterizing limiting covariances. Initialization with diffuse priors handles unknown starting states through exact diffuse filtering corrections.
+
+Nonlinear dynamics break closed form Gaussian recursions. Extended Kalman filters linearize transitions and observation functions around current estimates, Jacobian approximations degrading under strong curvature. Unscented transforms propagate sigma points through nonlinearities capturing mean and covariance transformations more robustly. Particle filters represent posteriors by weighted samples resampled against degeneracy, sequential Monte Carlo scaling to high dimensions poorly without localization tricks. Rao Blackwellized filters marginalize linear components analytically, sampling only nonlinear states for efficiency. Each approximation trades fidelity against computability explicitly monitored through innovation diagnostics.
+
+Smoothing revises filtered history using later observations. Rauch Tung Striebel smoothers run backward recursions combining filtered estimates with future information, producing posterior trajectories for retrospective analysis. EM algorithms estimate system parameters by alternating smoother expectations with complete data maximization steps. Structural time series decompositions into trend, seasonal, and cycle components institutionalize these models in official statistics software. Electroencephalogram source tracking, navigation fusion, and macroeconomic nowcasting all run descendants of the same recursion, differing in noise modeling rather than logic. Fixed lag smoothers compromise between filtering immediacy and smoothing completeness for operational systems that must publish recent history under delay bounds.
+
+Innovation diagnostics police filter assumptions continuously. One step prediction errors should be white and matched to predicted covariances, with standardized innovations tested for autocorrelation and variance calibration in production monitors. Divergence episodes where filters lock onto wrong trajectories from linearization errors or underestimated noise announce themselves through innovation inflation before catastrophic track loss. Adaptive filtering that inflates covariances under diagnostic failure recovers robustness at accuracy costs, a safety valve navigation and tracking systems keep permanently armed.
+
+Students should derive Kalman prediction updates propagating means and covariances through time. Students should trace innovation weighting through Kalman gains balancing uncertainties. Students should contrast extended linearization against unscented sigma point propagation. Students should explain particle resampling degeneracy in sequential Monte Carlo filtering. Students should explain innovation whiteness diagnostics policing filter calibration.
+
+Students should check that posterior covariances shrink under informative observations. Students should verify that steady state gains solve Riccati limits. Students should confirm that smoother estimates revise filtered history coherently. Students should recheck diffuse initialization handling unknown starting states. Students should examine EM parameter convergence from smoothed expectations. Students should test whether linearization errors inflate innovation sequences diagnostically. Students should sanity check filter estimates against simulated latent trajectories.
+
+Students should apply these mechanisms to a navigation sensor fusion deployment. They should separate process noise misspecification from measurement noise misestimation. They should verify predictions against held out ground truth trajectories. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram predict update cycles over three time steps. They should calculate Kalman gains from stated covariances. Finally, they should explain why future data revises filtered history through smoothing.
+
+## Key ideas
+
+- Latent states evolve while observations emit noisily.
+- Prediction grows uncertainty that updates then shrink.
+- Kalman gains weight innovations by relative uncertainty.
+- Nonlinear filters approximate through linearization or particles.
+- Smoothers revise history with future observations.

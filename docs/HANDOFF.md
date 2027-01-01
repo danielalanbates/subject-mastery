@@ -530,3 +530,16 @@ docs/DEPTH_EXPANSION_PLAN.md.
   Hadley and the segment hear-back pass are still needed before publishing.
   Next: computer science waves 2+, then statistics and economics master's
   deepening.
+- Progress 2027-01-01 (later still): statistics master's deepening opened as
+  planned node m92-masters-deepening; wave 1 modules m01-m04 (statistical
+  inference, generalized models, stochastic processes, nonparametric and
+  empirical processes) drafted in plain prose at contract prose counts,
+  registered, and self-reviewed -- 32 lessons. Independent verification by a
+  separate agent re-read every lesson and flagged ten items (garbled words,
+  two substantive misstatements on Stratonovich adaptiveness and Bernstein
+  von Mises covariances, and phrasing issues); all substantive items were
+  fixed and grep-confirmed. tools/verify.sh passes and
+  web/tests/e2e_playwright.py passes 96/96 on a fixture dist. Level remains
+  planned: narration with Hadley and the segment hear-back pass are still
+  needed before publishing. Next: economics master's deepening, statistics
+  waves 2+, computer science wave 2.

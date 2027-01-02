@@ -1174,6 +1174,194 @@
               "summary": "STRIDE modeling, formal proofs, build provenance, and adversarial testing combine into assurance evidence skeptical reviewers can inspect."
             }
           ]
+        },
+        {
+          "id": "m09-vision-graphics-deepening",
+          "title": "Computer Vision and Graphics Deepening",
+          "summary": "Computer vision and graphics at graduate depth: camera models and image formation, local features and matching, optical flow, stereo depth, structure from motion and visual SLAM, neural radiance fields and Gaussian splatting, physically based rendering, and GPU rasterization pipelines.",
+          "lessons": [
+            {
+              "id": "l01-image-formation-camera-models",
+              "title": "Image Formation and Camera Models",
+              "summary": "Pinhole projection, lens distortion, calibration, and sensor sampling chain scene radiance into pixels with depth collapsed along rays."
+            },
+            {
+              "id": "l02-feature-detection-matching",
+              "title": "Feature Detection and Descriptor Matching",
+              "summary": "Structure-tensor corners, scale-space descriptors, ratio filtering, and RANSAC verification turn images into matchable landmark correspondences."
+            },
+            {
+              "id": "l03-optical-flow-motion",
+              "title": "Optical Flow and Motion Estimation",
+              "summary": "Brightness constancy with windowed pooling and pyramid warping estimates dense motion, bounded by aperture ambiguity and occlusions."
+            },
+            {
+              "id": "l04-stereo-depth-estimation",
+              "title": "Stereo and Dense Depth Estimation",
+              "summary": "Rectified disparity triangulation recovers depth with quadratic error growth, complemented by active sensors and monocular learned priors."
+            },
+            {
+              "id": "l05-structure-from-motion-slam",
+              "title": "Structure from Motion and Visual SLAM",
+              "summary": "Incremental reconstruction, rotation synchronization, and bundle adjustment jointly estimate poses and structure, with metric sensors fixing scale."
+            },
+            {
+              "id": "l06-nerf-gaussian-splatting",
+              "title": "Neural Radiance Fields and 3D Gaussian Splatting",
+              "summary": "Volumetric radiance fields integrate density along rays while Gaussian primitives splat differentiably for real-time novel-view rendering."
+            },
+            {
+              "id": "l07-physically-based-rendering",
+              "title": "Physically Based Rendering and Path Tracing",
+              "summary": "Monte Carlo path tracing solves the rendering equation with BRDF sampling, importance weighting, and variance-reduction strategies."
+            },
+            {
+              "id": "l08-rasterization-graphics-pipelines",
+              "title": "Rasterization and GPU Graphics Pipelines",
+              "summary": "Programmable vertex-to-fragment pipelines transform, clip, rasterize, and shade primitives with z-buffer visibility on GPU hardware."
+            }
+          ]
+        },
+        {
+          "id": "m10-language-modeling-deepening",
+          "title": "Language Modeling and NLP Deepening",
+          "summary": "Natural language processing at graduate depth: tokenization and subword segmentation, distributional word embeddings, sequence models from recurrence to attention, transformer architecture, pretraining scaling laws, fine-tuning and preference alignment, retrieval-augmented generation, and evaluation with contamination controls.",
+          "lessons": [
+            {
+              "id": "l01-tokenization-subword-segmentation",
+              "title": "Tokenization and Subword Segmentation",
+              "summary": "BPE, WordPiece, and unigram segmentations learned from corpora shape vocabulary efficiency, fertility gaps, and byte-level coverage."
+            },
+            {
+              "id": "l02-word-embeddings-distributional-semantics",
+              "title": "Word Embeddings and Distributional Semantics",
+              "summary": "SGNS and GloVe factorize co-occurrence statistics into geometric embeddings whose linearity, anisotropy, and biases demand careful interpretation."
+            },
+            {
+              "id": "l03-sequence-models-attention-origins",
+              "title": "Sequence Modeling: Recurrence to Attention",
+              "summary": "Recurrent gating solved vanishing gradients sequentially until encoder-decoder attention removed fixed-vector bottlenecks with parallel access."
+            },
+            {
+              "id": "l04-transformer-architecture-depth",
+              "title": "Transformer Architecture in Depth",
+              "summary": "Scaled multi-head attention, rotary positions, pre-norm residuals, and KV-sharing variants position transformers on quality-memory frontiers."
+            },
+            {
+              "id": "l05-pretraining-scaling-laws",
+              "title": "Pretraining and Scaling Laws",
+              "summary": "Power-law loss scaling and Chinchilla allocations forecast compute-optimal training, modulated by data curation, repetition, and dedup effects."
+            },
+            {
+              "id": "l06-finetuning-peft-alignment",
+              "title": "Fine-Tuning, Parameter-Efficient Adaptation, and Alignment",
+              "summary": "Instruction tuning, LoRA adapters, RLHF, and DPO adapt pretrained models toward tasks and preferences with proxy-gaming risks."
+            },
+            {
+              "id": "l07-retrieval-augmented-generation",
+              "title": "Retrieval-Augmented Generation Systems",
+              "summary": "Hybrid retrieval into context grounds generation in corpora, with reranking, attribution checks, and stage-decomposed evaluation keeping evidence honest."
+            },
+            {
+              "id": "l08-language-evaluation-contamination",
+              "title": "Language Model Evaluation and Contamination",
+              "summary": "Benchmark leakage, elicitation sensitivity, and judge biases distort capability measurement, requiring contamination audits and calibrated protocols."
+            }
+          ]
+        },
+        {
+          "id": "m11-robotics-deepening",
+          "title": "Robotics Deepening",
+          "summary": "Robotics at graduate depth: manipulator kinematics and dynamics, Kalman state estimation, configuration-space motion planning, SLAM and localization, grasping and compliant manipulation, PID LQR and predictive control, reinforcement learning with sim-to-real transfer, and multi-robot fleet coordination.",
+          "lessons": [
+            {
+              "id": "l01-kinematics-dynamics-manipulators",
+              "title": "Robot Kinematics and Manipulator Dynamics",
+              "summary": "Chained transforms, Jacobians, singularities, and Newton-Euler dynamics connect joint configurations to Cartesian poses and required torques."
+            },
+            {
+              "id": "l02-state-estimation-kalman-filtering",
+              "title": "State Estimation and Kalman Filtering for Robots",
+              "summary": "Kalman prediction-update recursions and nonlinear variants fuse motion with sensors, bounded by observability and covariance consistency diagnostics."
+            },
+            {
+              "id": "l03-motion-planning-configuration-space",
+              "title": "Motion Planning in Configuration Space",
+              "summary": "Configuration obstacles fattened by robot geometry challenge grid search, roadmaps, and RRT families trading completeness against dimensional reach."
+            },
+            {
+              "id": "l04-robotics-slam-localization",
+              "title": "Localization and SLAM for Mobile Robots",
+              "summary": "Occupancy grids, augmented-state filters, and pose-graph optimization jointly map and localize robots with loop closures bounding drift."
+            },
+            {
+              "id": "l05-manipulation-grasping",
+              "title": "Manipulation and Grasping",
+              "summary": "Force-closure grasps synthesized from geometry and learning execute through impedance control absorbing contact uncertainty compliantly."
+            },
+            {
+              "id": "l06-control-pid-lqr-mpc",
+              "title": "Control: PID, LQR, and Model Predictive Control",
+              "summary": "PID loops, Riccati-optimal feedback, and receding-horizon predictive control regulate constrained robot motion at matched timescales."
+            },
+            {
+              "id": "l07-robot-learning-reinforcement",
+              "title": "Robot Learning and Reinforcement Learning",
+              "summary": "Reinforcement learning in simulators transfers to hardware through domain randomization, system identification, and safety-shielded exploration."
+            },
+            {
+              "id": "l08-multi-robot-coordination",
+              "title": "Multi-Robot Systems and Fleet Coordination",
+              "summary": "Auction allocation, consensus formation control, and dropout-robust fleet architectures coordinate teams under realistic communication limits."
+            }
+          ]
+        },
+        {
+          "id": "m12-quantum-computing-deepening",
+          "title": "Quantum Computing Deepening",
+          "summary": "Quantum computing at graduate depth: qubits and measurement, entanglement and Bell inequalities, circuit models and universal gate sets, oracle algorithms, Grover search and amplitude amplification, Fourier transforms and phase estimation, Shor period finding, and surface-code error correction.",
+          "lessons": [
+            {
+              "id": "l01-qubits-superposition-measurement",
+              "title": "Qubits, Superposition, and Measurement",
+              "summary": "Complex amplitudes over basis states sampled by measurement define qubits, with relative phase driving interference and no-cloning forbidding copies."
+            },
+            {
+              "id": "l02-entanglement-bell-inequalities",
+              "title": "Entanglement and Bell Inequalities",
+              "summary": "Entangled tensor-product states violate CHSH bounds without signaling, certified by loophole-free tests and quantified by entropy measures."
+            },
+            {
+              "id": "l03-quantum-circuits-universal-gates",
+              "title": "Quantum Circuits and Universal Gate Sets",
+              "summary": "Unitary gate sequences with Euler decompositions and Solovay-Kitaev approximation compile algorithms into native hardware operations."
+            },
+            {
+              "id": "l04-oracle-algorithms-deutsch-jozsa",
+              "title": "Oracle Algorithms: Deutsch-Jozsa and Bernstein-Vazirani",
+              "summary": "Phase kickback extracts global function properties in single queries, separating query complexity from oracle implementation costs."
+            },
+            {
+              "id": "l05-grover-search-amplitude-amplification",
+              "title": "Grover Search and Amplitude Amplification",
+              "summary": "Grover rotations amplify marked-item amplitudes quadratically optimally, generalized by amplitude amplification and bounded by black-box lower bounds."
+            },
+            {
+              "id": "l06-qft-phase-estimation",
+              "title": "Quantum Fourier Transform and Phase Estimation",
+              "summary": "Fourier transforms and controlled-power ladders read eigenphases into registers, with amplitude estimation converting precision into sampling speedups."
+            },
+            {
+              "id": "l07-shors-algorithm-factoring",
+              "title": "Shor's Algorithm and Period Finding",
+              "summary": "Modular exponentiation superpositions sampled through Fourier peaks reveal orders reducing factoring to classical gcd computations."
+            },
+            {
+              "id": "l08-error-correction-surface-codes",
+              "title": "Quantum Error Correction and Surface Codes",
+              "summary": "Stabilizer syndromes and surface-code lattices with matching decoders suppress logical errors below fault-tolerance thresholds at priced overheads."
+            }
+          ]
         }
       ]
     }

@@ -1,0 +1,27 @@
+# Motion Planning in Configuration Space
+
+Motion planning searches configuration spaces where robot poses become points and obstacles sweep forbidden regions, determining collision-free paths between start and goal configurations. This lesson develops configuration space construction for manipulators and mobile robots, grid-based A* completeness tradeoffs, and sampling-based RRT and PRM planners scaling to high dimensions. Students finish by explaining why configuration obstacles fatten with robot geometry, and how sampling-based planners trade optimality guarantees for dimensional reach.
+
+Configuration space represents every degree of freedom coordinate jointly, so a planar arm lives in joint-angle space and a mobile robot in position-orientation space. Obstacles map through forward kinematics into configuration obstacles whose volume grows with robot size and kinematic reach, narrow passages between obstacle regions corresponding to tight maneuvering corridors. Collision checking becomes the primitive operation all planners invoke millions of times, accelerated by bounding volume hierarchies and distance queries. Holonomic robots move freely within configuration space locally, while nonholonomic constraints such as car-like steering restrict velocity directions to submanifolds planners must respect through steering functions.
+
+Grid and graph search discretize configuration space into lattices where A* explores increasing cost-to-goal with completeness guarantees at resolution limits. Resolution-complete methods prove whether paths exist at chosen discretization, while optimality follows path costs in graph metrics that distort true continuous costs. Dimensionality starves grids exponentially beyond six or so degrees of freedom, motivating sampling. Probabilistic roadmaps sample configurations collision-free, connect neighbors within distance thresholds by local planners, and answer queries by graph search over precomputed roadmaps. RRTs grow trees from starts biased toward unexplored Voronoi regions, reaching goal regions probabilistically complete in continuous spaces. Bidirectional variants grow trees from both ends meeting in the middle.
+
+Optimality enters through RRT* rewiring parent connections minimizing path costs asymptotically, informed variants pruning samples by current best solutions. Shortcut smoothing post-processes jagged tree paths into shorter smooth trajectories controllers prefer. Dynamic and uncertain environments invalidate static roadmaps, replanning layers and trajectory optimization refining paths continuously as sensors update maps. Manipulation planning adds grasp constraints coupling configuration paths to object poses, task and motion planning searching over symbolic actions jointly with geometry. Kinodynamic planning integrates dynamics constraints where acceleration limits forbid tree edges geometric planners assume feasible. Graduate planning systems report resolution, sampling budgets, success rates, and path quality metrics together, because probabilistic completeness statements carry no runtime meaning without the budgets they were demonstrated under.
+
+Trajectory optimization refines geometric paths by optimizing smooth trajectories directly against obstacle distance fields and dynamics costs. CHOMP-style covariant gradient methods deform initial paths away from configuration obstacles, while TrajOpt formulations sequence convex subproblems with collision constraints per segment. Spline-parameterized trajectories reduce decision dimensionality while guaranteeing kinematic continuity controllers require. Collision margins embedded in optimization absorb map uncertainty estimated by sensing pipelines.
+
+Students should map workspace obstacles into configuration obstacles. Students should explain narrow passages challenging sampling planners. Students should contrast grid completeness against dimensional scaling limits. Students should trace RRT growth biasing toward unexplored regions. Students should describe optimality rewiring converging path costs.
+
+Students should check that configuration obstacles account for full robot geometry. Students should verify that local planners respect nonholonomic constraints. Students should confirm that collision checking covers swept motion between nodes. Students should recheck roadmap connectivity under sampling budgets. Students should examine bidirectional tree connection rates. Students should test smoothing reductions against collision validity. Students should sanity check kinodynamic feasibility of geometric paths.
+
+Students should apply these mechanisms to a warehouse arm path planning design. They should separate search completeness limits from execution tracking errors. They should verify predictions against simulated planning success rates. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should draw configuration obstacles for a planar arm case. They should sketch RRT tree growth steps from a start. Finally, they should explain how robot size fattens configuration obstacles.
+
+## Key ideas
+
+- Configuration obstacles encode full robot geometry constraints.
+- Narrow passages challenge both grids and samplers.
+- Roadmaps amortize sampling across many queries for reuse.
+- RRT exploration bias reaches configuration components efficiently.
+- Optimal variants rewire toward asymptotically short paths.

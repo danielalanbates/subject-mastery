@@ -1,0 +1,25 @@
+# Stereo and Dense Depth Estimation
+
+Stereo pairs recover depth by triangulating corresponding points between calibrated cameras, converting disparity into distance through baseline geometry. This lesson develops rectified epipolar geometry reducing correspondence to horizontal search, matching costs with semi-global aggregation, and monocular depth learning priors complementing metric cues. Students finish by explaining why disparity precision degrades quadratically with depth, and how occlusion and texturelessness bound passive stereo fundamentally.
+
+Rectified stereo aligns camera epipoles so corresponding points share image rows, reducing matching to one-dimensional disparity search along scanlines. Depth follows from focal length times baseline divided by disparity, so fixed disparity errors amplify into depth errors growing with distance squared. Subpixel refinement interpolates matching cost minima for precision beyond pixel quantization. Matching costs compare local windows through absolute differences, census transforms robust to illumination, or learned feature similarities. Winner-take-all selection per pixel produces noisy maps because independent decisions ignore spatial coherence. Semi-global matching aggregates costs along multiple path directions with smoothness penalties dynamic programming style, balancing discontinuity preservation against noise suppression. Left-right consistency checks invalidate occluded pixels where views disagree, holes downstream filling must handle or report as unknown.
+
+Textureless surfaces defeat photoconsistency because many disparities match equally well, and repetitive patterns alias to wrong periods with confident costs. Slanted surfaces violate fronto-parallel window assumptions biasing disparities across windows. Glass and specular materials break Lambertian assumptions stereo matching inherits, producing depth for reflected virtual scenes instead of physical surfaces. Active depth sensors circumvent passivity: structured light projects patterns whose deformation encodes depth, time-of-flight measures photon return times directly, and lidar scans laser returns for precise sparse geometry. Fusion pipelines combine active precision with passive density through guided upsampling and confidence-weighted averaging, sensor suites on phones and vehicles following this pattern.
+
+Monocular depth networks learn priors over scene layouts, object sizes, and perspective cues single images retain statistically. Trained on synthetic and sensor-supervised datasets, they predict relative depth structure robustly while absolute scale remains ambiguous without known references. Depth completion fuses sparse lidar with image guidance learning edge-aware interpolation. Self-supervised monocular training exploits video photometric consistency as supervision, scale ambiguity resolved by test-time sensor fusion where available. Evaluation separates relative structure accuracy from metric scale accuracy, because applications like augmented reality placement need metric units camera calibration plus known object sizes supply. Graduate depth systems therefore declare which cues carry metric information in their configuration, since learned priors silently substitute dataset statistics for measurement when sensors drop out.
+
+Students should derive depth from rectified disparity and baseline geometry. Students should explain quadratic depth error growth with distance. Students should trace semi-global aggregation balancing smoothness against discontinuities. Students should describe active sensing circumventing passive matching failures. Students should diagnose monocular scale ambiguity absent any available metric reference measurements.
+
+Students should check that rectification aligns epipolar lines within tolerance. Students should verify that subpixel interpolation refines disparity minima. Students should confirm that left-right checks mask occluded estimates. Students should recheck matching windows against slanted surface assumptions. Students should examine textureless regions flagged by cost ambiguity. Students should test fusion weights against active sensor confidence. Students should sanity check metric depth against known object sizes.
+
+Students should apply these mechanisms to a warehouse robot obstacle ranging design. They should separate texture-dependent failures from baseline-geometry precision limits. They should verify predictions against lidar reference scans. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should compute depths from disparities at several ranges. They should sketch semi-global path aggregation directions. Finally, they should explain why distant depth errors explode quadratically.
+
+## Key ideas
+
+- Rectification collapses correspondence search to scanlines.
+- Depth divides focal-baseline product by disparity.
+- Aggregation regularizes noisy per-pixel matching decisions.
+- Active sensors bypass textureless passive failure modes.
+- Monocular priors supply structure without metric scale.

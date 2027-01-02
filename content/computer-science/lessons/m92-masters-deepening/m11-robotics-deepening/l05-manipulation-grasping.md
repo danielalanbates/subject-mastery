@@ -1,0 +1,25 @@
+# Manipulation and Grasping
+
+Manipulation planning grasps objects stably, moves them through constrained spaces, and controls contact forces compliantly enough to avoid damage while achieving intended object motion. This lesson develops grasp quality metrics from force closure through epsilon metrics, antipodal sampling and learning-based grasp synthesis, and impedance control regulating interaction dynamics during contact. Students finish by explaining why force closure guarantees resist disturbance wrenches, and how compliance trades trajectory accuracy against contact safety.
+
+A grasp achieves force closure when contact forces can resist arbitrary external wrenches acting on the held object, friction cones at contacts constraining feasible force directions combined with moment arms. Antipodal grasps pinch opposing surfaces with friction sufficient to prevent slip under gravity and acceleration loads handled analytically. Grasp quality metrics quantify closure robustness: smallest wrench magnitude resisted, volume of achievable wrench balls, and conditioning of grasp maps mapping contact forces to net wrenches. Suction and form-closure grasps for structured objects follow different mechanics where vacuum seals or geometric confinement replace friction. Sampling-based synthesis proposes grasps from object point clouds scoring candidates against quality metrics filtered by robot reachability and collision constraints in task scenes.
+
+Learning-based grasping trains networks on simulated or demonstrated grasps predicting quality maps over object views and gripper poses. Dex-Net style analytic metrics generate millions of labeled grasps in simulation transferring to physical parallel-jaw grippers through domain randomization. Data-driven policies handle unseen objects by affordance generalization, failure shifting to transparent, deformable, and articulated objects simulation approximates poorly. Tactile sensing during contact detects slip, incipient rotation, and force distribution updates grasp control reactively. In-hand manipulation regrasping literature addresses finger gaiting motions repositioning objects within hand workspace, planning difficulties multiplying contact modes.
+
+Impedance control regulates end-effector dynamics as virtual mass-spring-damper systems responding to contact forces compliantly rather than rigidly tracking position. Admittance variants invert the mapping where robots accept force commands producing motion. Stiffness selection trades insertion accuracy for surface safety in peg-in-hole and polishing tasks with friction uncertainties. Hybrid force-position controllers partition axes between controlled force and position directions at contact frames. Safety certification for collaborative manipulation bounds power and force transfer through compliance and sensing stacks whose failure modes standards enumerate. Graduate manipulation systems integrate perception grading grasps, planning motions including contact transitions, and compliant execution with slip feedback, because open-loop position trajectories through contact-rich tasks fail at rates measured grasp success statistics never predict from geometry alone.
+
+Students should derive force closure conditions from contact friction cones. Students should compute grasp quality metrics from wrench polytopes. Students should trace antipodal sampling scoring candidate grasps. Students should explain impedance control shaping contact response dynamics. Students should diagnose deformable objects breaking rigid grasp assumptions. Students should explain tactile slip detection closing manipulation loops during transport.
+
+Students should check that friction coefficients used match contact materials measured. Students should verify that wrench balls center against expected disturbance loads. Students should confirm that sampled grasps remain reachable collision-free. Students should recheck stiffness selections against surface damage thresholds. Students should examine slip detection latency during loaded transport. Students should test learned grasps on transparent and deformable objects. Students should sanity check force limits against collaborative safety standards.
+
+Students should apply these mechanisms to a bin-picking robotic cell design. They should separate grasp synthesis quality from compliant execution robustness. They should verify predictions against physical picking success trials. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should test force closure for a two-contact grasp numerically. They should sketch friction cones at antipodal contacts. Finally, they should explain how compliance absorbs contact uncertainty.
+
+## Key ideas
+
+- Force closure resists arbitrary disturbance wrenches.
+- Grasp metrics quantify robustness margins geometrically.
+- Sampling and learning synthesize grasps from object geometry.
+- Impedance control regulates interaction dynamics compliantly.
+- Slip feedback closes manipulation loops during transport.

@@ -1,0 +1,25 @@
+# Grover Search and Amplitude Amplification
+
+Grover's algorithm searches unstructured databases quadratically faster than classical sampling, rotating state vectors toward marked items through alternating oracle reflections and diffusion operators. This lesson develops amplitude amplification geometry in two-dimensional subspaces, optimal iteration counts and overshoot risks, and fixed-point and quantum-walk variants extending search to constrained structures. Students finish by explaining why sqrt(N) queries suffice for N-item search, and how marking oracles with concrete costs moderate practical speedups.
+
+Grover iterations operate in the plane spanned by uniform superposition and marked-item states. Phase oracles flip signs of marked amplitudes, diffusion operators reflect amplitudes about their mean, and composition rotates the state vector toward marked subspace by a fixed angle per iteration proportional to arcsin(1/sqrt(N)). After roughly pi/4 sqrt(N) iterations the state aligns with marked items and measurement succeeds with high probability. Overshooting iterations rotates past the target decreasing success, optimal stopping requiring knowledge or estimation of marked counts. Quantum counting amplitude estimation variants estimate marked fractions through phase estimation on Grover operators, slotting search into larger algorithms needing adaptivity. Confidence requirements multiply iterations by constant factors logarithmic in failure tolerance.
+
+Amplitude amplification generalizes the pattern: any quantum subroutine preparing target states with known success amplitude can be boosted quadratically by alternating subroutine, inverse, and reflections. Fixed-point search variants modify reflection phases avoiding overshoot sensitivity at slower convergence rates, useful when marked counts unknown. Quantum walks reframe search as traversal dynamics on graphs, spatial search algorithms reaching marked vertices on structured geometries with connectivity-dependent speedups. Multiple marked solutions rotate toward the full marked subspace, success probabilities scaling with total marked fraction. Oracle implementations for concrete predicates, hash preimages, optimization constraints, carry circuit costs multiplying query advantages decisively in resource estimates for cryptanalysis. Parallel Grover search across processors gains only root scaling in machine count, limiting brute-force parallelization intuitions hardware roadmaps sometimes imply.
+
+Lower bounds certify optimality: Bennett-Bernstein-Brassard-Vazirani proved Omega(sqrt(N)) quantum queries required for unstructured search, matching Grover up to constants and closing hopes of exponential black-box speedups for generic problems. Structured problems with exploitable structure escape black-box bounds through algorithm-specific mechanisms later lessons cover. NISQ-era Grover demonstrations on small search spaces validate circuit mechanics without approaching practical advantage scales where error correction costs dominate. Graduate search analysis distinguishes query, gate, and fault-tolerant resource accounting explicitly, because quadratic speedups multiplied by oracle construction and error correction overheads decide deployments more often than asymptotic query exponents do.
+
+Students should trace Grover rotation geometry in two-dimensional subspaces. Students should compute optimal iteration counts from marked fractions. Students should explain overshoot degrading success beyond optimal iterations. Students should describe amplitude amplification generalizing search subroutines. Students should state black-box lower bounds certifying optimality.
+
+Students should check that diffusion reflects amplitudes about mean values. Students should verify that rotation angles match marked fraction estimates. Students should confirm that stopping counts include confidence repetitions. Students should recheck oracle circuit costs against query savings. Students should examine fixed-point variants avoiding overshoot sensitivity. Students should test counting estimates under unknown marked counts. Students should sanity check parallel scaling claims against root-speedup limits.
+
+Students should apply these mechanisms to a hash preimage search resource estimate. They should separate query advantages from fault-tolerant gate budgets. They should verify predictions against concrete oracle compilations. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should simulate Grover success probabilities across iteration counts. They should compute amplitude amplification gains for a subroutine success rate. Finally, they should explain why rotations overshoot targets.
+
+## Key ideas
+
+- Reflections rotate state toward marked subspaces geometrically.
+- Quarter-pi root iterations align search states optimally.
+- Overshoot past targets reduces measurement success again.
+- Amplification boosts any known-amplitude subroutine quadratically.
+- Black-box lower bounds certify search optimality.

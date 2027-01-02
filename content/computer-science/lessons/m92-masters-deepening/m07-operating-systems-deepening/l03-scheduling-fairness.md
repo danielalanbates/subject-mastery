@@ -1,0 +1,27 @@
+# Scheduling: Fairness and Real Time Classes
+
+Schedulers apportion processor time among tasks under fairness lag accounting, latency targets, and real time priority classes whose interaction determines responsiveness under load. This lesson develops completely fair scheduling virtual runtime ledgers lag comparisons rotation properties, early deadline first feasibility tests utilization bounds guarantees, and SCHED_DEADLINE admission controls bandwidth reservations enforce. Students finish by explaining why CFS replaced fixed quantum round robin fairness notions, and how priority classes interactions produce priority inversion incidents space software failures taught.
+
+Completely fair scheduling maintains per entity virtual runtimes normalized by nice weights, selecting minimum virtual runtime tasks each scheduling decision claiming fairness over windows. Lag measures deviation entitled execution, sleeper fairness wakes returning tasks near minimum preventing monopolization after sleep. Red black trees order entities by virtual runtime placement complexities logarithmic scaling decisions. Group scheduling hierarchies distribute shares across cgroup trees administrators configure proportions. Load balancing migrates tasks cores domains policies detect imbalances periodically rebalance wakeup placement heuristics favoring cache warmth. Latency targets via sched latency sysctls bound wakeup delays interactive responsiveness gains against throughput.
+
+SCHED_FIFO and SCHED_RR fixed priorities below kernel threads top classes. Priority inheritance protocols lend priorities blocking threads resources owners preventing unbounded inversion classical scenarios demonstrate. Rate-monotonic assignment, giving shorter periods higher priority, guarantees schedulability only up to about 69 percent utilization in the worst case (the Liu-Layland bound); harmonic period sets can schedule up to 100 percent. Earliest deadline first dynamic priorities serve feasibility tests utilization sums approaching unity admission controls schedule large tasks. SCHED_DEADLINE bandwidth reservations runtime period quota parameters CBS algorithms enforce guarantees admission tests reject infeasible sets. PREEMPT_RT patchsets configurability mainstream kernels offered options administrators enable explicitly trade throughput determinism reasons deployments choose.
+
+Container cpu shares and quota cgroups translate scheduler fairness resource management abstractions APIs expose. Shares weights proportions relative only idle capacity contention activates; quotas ceilings absolute cpu.max limits bandwidth throttling periods enforce. CPU surge protections burst allowances newer kernels implement. Scheduler domain NUMA balancing migrates threads memory localities balancing bandwidth contention against migration costs. Energy aware scheduling places tasks efficiency domains capacity estimates thermal constraints mobile platforms exploit. Tracing schedstat counters expose wait runqueue delays operators diagnose latency incidents per task classes priorities.
+
+Programmable schedulers arrived through scheduler class extensibility frameworks like sched_ext. eBPF verified scheduling policies attach replace core dispatch decisions operations teams tune per workload fleets, safety fallbacks reverting default classes on faults. Latency sensitive services deploy direct dispatch maps avoiding queueing complexities standard placements impose. Scheduler research thus escaped kernel recompilation cycles to live policy iteration cycles operators measure against rollback criteria explicitly.
+
+Students should derive virtual runtime normalization across different nice weights. Students should explain sleeper fairness wakeup placement against monopolization. Students should contrast fixed priority classes against deadline admission classes. Students should trace priority inheritance lending blocking chains. Students should explain programmable scheduler classes replacing core dispatches safely.
+
+Students should check that scheduling selects the minimum-virtual-runtime task, which is how CFS enforces fairness. Students should verify that quotas enforce absolute ceilings under contention. Students should confirm that deadline admission sums utilization before acceptance. Students should recheck group share distribution across cgroup hierarchies. Students should examine load balancer migration policies against cache warmth. Students should test whether inheritance bounds inversion durations empirically. Students should sanity check shares versus quotas semantics under idle capacity.
+
+Students should apply these mechanisms to a latency investigation on a loaded host. They should separate scheduler wait time from execution demand time. They should verify predictions against schedstat and runqueue traces. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should calculate virtual runtimes from weighted slice examples. They should test deadline feasibility for a small task set. Finally, they should explain why fairness definitions shifted toward lag accounting.
+
+## Key ideas
+
+- Virtual runtime ledgers normalize shares across weights.
+- Sleeper fairness prevents monopolization after idle periods.
+- Deadline classes reserve bandwidth through admission tests.
+- Inheritance lending bounds priority inversion chains.
+- Shares allocate proportions unlike absolute quota ceilings.

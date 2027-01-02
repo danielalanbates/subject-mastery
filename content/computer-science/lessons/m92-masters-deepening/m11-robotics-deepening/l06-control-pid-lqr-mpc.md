@@ -1,0 +1,27 @@
+# Control: PID, LQR, and Model Predictive Control
+
+Robot control regulates motion toward references under dynamics constraints and disturbances through feedback laws spanning tuned PID loops, optimal LQR state feedback, and receding-horizon predictive optimization. This lesson develops PID compensation logic with derivative filtering and anti-windup, LQR Riccati solutions balancing state and effort costs, and model predictive control optimizing constrained trajectories over finite horizons. Students finish by explaining why derivative action amplifies measurement noise, and how prediction horizons trade stability guarantees against constraint handling.
+
+PID controllers combine proportional response, integral correction eliminating steady-state error, and derivative anticipation of trends. Integral terms accumulate persistent errors until saturation windup demands anti-windup conditioning freezing or back-calculating integrators during actuator limits. Derivative action on measurements rather than errors avoids setpoint kick spikes, low-pass filtering derivative signals because differentiation amplifies encoder noise directly into torque chatter. Tuning via reaction-curve, Ziegler-Nichols relay, or model-based pole placement methods trades responsiveness against robustness margins gain and phase stability quantifies. Cascade loops nest fast inner velocity or torque control inside slower outer position loops hardware dynamics permitting.
+
+Linear quadratic regulation solves optimal state feedback for linear dynamics with quadratic state and control costs, Riccati equations yielding gain matrices with guaranteed stability margins under full-state feedback. Extended formulations track references through feedforward terms and integral augmentation eliminating steady offsets under model mismatch. Time-varying finite-horizon gains handle terminal constraints landing problems precisely. Discrete implementations sample Riccati recursions backward matching digital control rates estimators assume. Cost weight selection encodes engineering priorities between tracking precision and actuator effort, weights probing sensitivity through closed-loop eigenvalue placements.
+
+Model predictive control optimizes sequences of control inputs over receding horizons subject to dynamics, actuator, and safety constraints, applying the first move then replanning as fresh measurements arrive. Linear MPC solves quadratic programs fast enough for kilohertz loops in embedded implementations, nonlinear MPC uses sequential quadratic programming or shooting methods at heavier compute. Horizon lengths balance prediction fidelity against computational latency and model mismatch accumulation. Explicit MPC precomputes piecewise-affine laws for small systems at memory costs scaling with the number of regions. Robust and stochastic variants tighten constraints against disturbance sets or chance probabilities. Graduate control selection matches method to constraint structure: unconstrained regulation favors LQR simplicity, saturated precision tasks favor PID with anti-windup discipline, and constraint-dominated coordination favors MPC despite computational budgets its guarantees require.
+
+Feedforward terms complement feedback by applying modeled torques for desired trajectories before errors develop. Gravity compensation and inertia feedforward from identified dynamics reduce feedback burden during fast motions, disturbance observers estimate unmodeled force residuals augmenting integrators reactively. Iterative learning control refines repeated trajectory tracking across trials, learning repetitive disturbances production robots encounter identically each cycle.
+
+Students should derive PID term roles from error response decomposition. Students should explain anti-windup preventing integrator saturation damage. Students should trace LQR gains from Riccati cost specifications. Students should describe MPC receding-horizon optimization with constraints. Students should diagnose derivative noise amplification in feedback signals.
+
+Students should check that integral gains respect saturation limits encountered. Students should verify that derivative filters cut noise without phase lag excess. Students should confirm that Riccati solutions stabilize closed-loop plants. Students should recheck horizon lengths against model validity ranges. Students should examine constraint tightening under disturbance bounds. Students should test MPC solve times against control periods required. Students should sanity check robustness margins under identified model errors.
+
+Students should apply these mechanisms to a mobile manipulator trajectory tracking design. They should separate tuning deficiencies from structural constraint handling limits. They should verify predictions against hardware step responses. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should tune PID gains against a second-order plant model. They should sketch Riccati gain convergence over horizons. Finally, they should explain how receding horizons handle constraints.
+
+## Key ideas
+
+- Proportional, integral, and derivative terms correct distinct error modes.
+- Anti-windup protects integrators during actuator saturation.
+- LQR gains optimize quadratic cost with stability margins.
+- MPC optimizes constrained input sequences recedingly.
+- Horizon and filtering choices govern practical performance.

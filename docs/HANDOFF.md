@@ -597,3 +597,17 @@ docs/DEPTH_EXPANSION_PLAN.md.
   Level remains planned: narration with Hadley and the segment hear-back
   pass are still needed before publishing. Next: computer science wave
   3, statistics waves 3+, economics waves 3+.
+- Progress 2027-01-01 (later still): computer science master's deepening
+  wave 3 modules m09-m12 (computer vision and graphics, language modeling
+  and NLP, robotics, quantum computing) drafted in plain prose at
+  contract prose counts, registered, and self-reviewed -- 32 lessons.
+  Independent verification by a separate agent re-read every lesson and
+  flagged 23 items (reversed lens-distortion directions, a reversed
+  Chinchilla allocation direction, reversed Newton-Euler recursion order,
+  a quantum money misattribution, false convergence of RSA-2048 resource
+  estimates, and garbled clauses); all were fixed and grep-confirmed.
+  tools/verify.sh passes; web/tests/e2e_playwright.py passes 96/96 on a
+  fixture dist after one flaky timing run (no player code changed in
+  this wave). Level remains planned: narration with Hadley and the
+  segment hear-back pass are still needed before publishing. Next:
+  statistics waves 3+, economics waves 3+, computer science wave 4.

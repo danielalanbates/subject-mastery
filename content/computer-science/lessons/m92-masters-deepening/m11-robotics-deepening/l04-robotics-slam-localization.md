@@ -1,0 +1,27 @@
+# Localization and SLAM for Mobile Robots
+
+Simultaneous localization and mapping builds maps while estimating robot poses inside them, a chicken-and-egg dependency resolved by joint posterior estimation over trajectories and landmarks. This lesson develops occupancy grid mapping from noisy range measurements, Extended Kalman filter SLAM frontiers with sparse information forms, and graph-based SLAM with pose-graph optimization and loop closure. Students finish by explaining why EKF SLAM covariance grows and eventually breaks down, and how graph optimization scales mapping to city-sized trajectories.
+
+Occupancy grids discretize maps into cells carrying log-odds of occupation updated by inverse sensor models from laser and sonar returns. Bayesian updates increment cells along rays hitting obstacles while clearing free space traversed, probabilistic semantics handling noisy range measurements gracefully. Pose uncertainty smears map updates when robot localization is uncertain, coupling estimation errors between mapping and localization that grid-only pipelines ignore. Particle filter localization over grid maps known a priori demonstrates the separation when maps are given, Monte Carlo localization handling kidnapped-robot recovery through global resampling stages.
+
+EKF SLAM augments state vectors with landmark positions estimated jointly with robot pose from feature observations. Cross-covariances between robot and landmarks encode map-relative uncertainty correctly: the map may drift globally while local relative geometry stays precise, a structure covariance matrices reveal at quadratic scaling cost in landmark counts. Sparse information filter formulations estimate the information (precision) matrix directly; it is sparse because each measurement couples only a few states, unlike the dense covariance, enabling scaling to thousands of landmarks. Consistency failures arise from linearization at incorrect estimates, observability mismatches in monocular settings, and spurious correlations first-estimates Jacobians lock in. Submap and manifold formulations repair consistency flaws that modern visual-inertial systems otherwise suffer.
+
+Graph-based SLAM reframes estimation as pose-graph optimization: nodes are poses, edges are relative motion and landmark constraints from odometry, scan matching, and loop closures, nonlinear least squares minimizing total constraint error with sparse solvers. Front ends register consecutive scans estimating relative transforms, back ends optimize trajectories globally when loops close, distributing drift correction across the graph retrospectively. GTSAM and g2o libraries industrialized this architecture across wheeled, aerial, and handheld systems. Loop closure detection via place recognition descriptors proposes revisits bag-of-words indexes verify geometrically before graph constraints accept them, false closures corrupting maps catastrophically when verification thresholds loosen. Robust kernels on loop edges damp outlier closures systems still validate stringently.
+
+Evaluation separates trajectory accuracy after alignment, map consistency metrics, and loop closure precision-recall governing catastrophic failure rates. Kidnapping, sensor dropout, and dynamic scenes breach static-world assumptions occupancy and feature maps encode. Semantic SLAM extends landmarks with object classes, doors, and affordances supporting task planning beyond geometry. Graduate localization design declares sensor suite observability, front-end association reliability, and back-end optimization scope as primary choices, because SLAM accuracy claims detached from those mechanisms do not survive deployment environments differing from benchmark halls.
+
+Students should derive occupancy log-odds updates from range measurements. Students should explain joint covariance structure in EKF SLAM maps. Students should trace pose-graph optimization distributing loop closure corrections. Students should describe place recognition verifying loop closure candidates. Students should diagnose linearization consistency failures in augmented filters.
+
+Students should check that inverse sensor models match measurement noise observed. Students should verify that information sparsity preserves estimation accuracy. Students should confirm that loop closure verification precedes graph acceptance. Students should recheck drift growth between loop closures. Students should examine kidnapped-robot recovery mechanisms implemented. Students should test submap consistency against global filter baselines. Students should sanity check dynamic objects corrupting static map assumptions.
+
+Students should apply these mechanisms to an autonomous forklift localization design. They should separate drift accumulation from loop closure correction capacity. They should verify predictions against ground-truth trajectory benchmarks. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should update occupancy log-odds for sample ray traces. They should sketch a pose graph with a loop closure edge. Finally, they should explain why joint estimation resolves the mapping-localization cycle.
+
+## Key ideas
+
+- Occupancy log-odds accumulate noisy range evidence per cell.
+- Joint covariances encode relative map precision under drift.
+- Sparse information forms scale augmented state estimation.
+- Pose graphs distribute loop corrections over trajectories.
+- Loop verification gates catastrophic map corruption.

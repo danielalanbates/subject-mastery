@@ -1,0 +1,25 @@
+# Optical Flow and Motion Estimation
+
+Optical flow estimates per-pixel motion between frames by matching brightness patterns through space and time, decomposing apparent movement into scene motion and camera motion components. This lesson develops brightness constancy constraints and the aperture problem, Lucas-Kanade windowed least squares and Horn-Schunck global smoothness, and coarse-to-fine warping with learned RAFT-style refinements. Students finish by explaining why edges alone cannot determine motion along their direction, and how pyramid warping captures large displacements that single-scale iteration cannot.
+
+Brightness constancy assumes a scene point keeps its intensity between frames, giving one linear equation per pixel relating spatial gradients to velocity components. One equation cannot determine two velocity unknowns locally, the aperture problem: along a straight edge only motion normal to the edge is observable. Lucas-Kanade resolves ambiguity by assuming constant velocity over a window, pooling gradient equations into least squares systems whose structure tensor eigenvalues decide solvability exactly as in corner detection. Windows covering corners and textures yield well-conditioned estimates, flat regions remain unconstrained. Horn-Schunck instead adds global smoothness regularization, propagating motion estimates from textured regions into flat ones through iterative diffusion that biases estimates near motion boundaries. Robust penalties replace quadratic smoothness where occlusion boundaries create genuine discontinuities.
+
+Large motions exceed linearization validity because brightness Taylor expansions hold only for subpixel displacements. Pyramid warping solves coarse-to-fine: blurring and downsampling shrink displacements, flow estimates warp frames into alignment, and residuals refine incrementally at finer levels. Feature tracking through KLT updates Lucas-Kanade windows frame to frame for sparse trajectories underpinning visual odometry. Disocclusion regions where surfaces uncover background have no valid correspondence and produce characteristic flow errors downstream masking must handle. Forward-backward consistency checks flag occluded and unreliable flow vectors before tracking consumes them.
+
+Learned flow estimators regress dense motion from correlation volumes comparing warped features across frames. RAFT architectures build all-pairs correlation volumes and iteratively update flow through recurrent units sampling correlation neighborhoods, generalizing well across datasets benchmarks measure. Supervisory signals come from synthetic rendered sequences with ground-truth flow plus fine-tuning on real benchmarks, because hand-labeling dense real flow at scale is impractical. Domain gaps appear on transparent, reflective, and repetitive scenes where photoconsistency assumptions themselves fail physically. Event cameras sampling per-pixel brightness changes asynchronously sidestep frame-rate limits for high-speed motion at representation cost pipelines must integrate. Graduate motion systems report endpoint errors stratified by texture, occlusion, and displacement magnitude, because aggregate benchmarks hide exactly the regimes applications fail in.
+
+Students should derive brightness constancy constraints from image sequences. Students should explain aperture ambiguity along straight edges. Students should trace Lucas-Kanade pooling through structure tensors. Students should describe pyramid warping capturing large displacements. Students should diagnose occlusion errors violating correspondence assumptions in tracking pipelines.
+
+Students should check that windows cover sufficient texture for conditioning. Students should verify that warp residuals shrink across pyramid levels. Students should confirm that smoothness weights respect motion boundaries. Students should recheck forward-backward consistency on tracked vectors. Students should examine disoccluded regions flagged by masking logic. Students should test learned estimators on reflective and transparent surfaces. Students should sanity check endpoint errors stratified by displacement magnitude.
+
+Students should apply these mechanisms to a traffic camera speed estimation design. They should separate camera ego-motion from object motion components. They should verify predictions against radar ground-truth speeds. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should solve aperture equations for a synthetic edge patch. They should sketch pyramid refinement levels for a large displacement. Finally, they should explain why corners determine flow where edges cannot.
+
+## Key ideas
+
+- Brightness constancy yields one equation per pixel locally.
+- Aperture ambiguity leaves edge-parallel motion unobservable.
+- Windowed pooling resolves velocity through gradient diversity.
+- Pyramids warp large motions into linearization range.
+- Occlusion consistency checks flag invalid correspondences.

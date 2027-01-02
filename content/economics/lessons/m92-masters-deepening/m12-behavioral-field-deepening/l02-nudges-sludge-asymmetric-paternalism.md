@@ -1,0 +1,27 @@
+# Nudges, Sludge, and Asymmetric Paternalism
+
+Choice architecture nudges steer decisions through defaults, framing, and salience without forbidding options, while sludge imposes friction obstructing beneficial actions whose removal welfare analyses can justify. This lesson develops libertarian paternalism criteria from Thaler and Sunstein, asymmetric paternalism protecting bounded agents at minimal costs unconflicted choosers bear, and sludge audits cataloguing friction taxes administrative systems impose populations regressively. Students finish by explaining why defaults are never neutral, and how sludge removal differs from classical deregulation rhetoric.
+
+Libertarian paternalism permits choice architects steering predictable errors while preserving opt-out freedoms formally available. Defaults retirement enrollment organ donation registries domain names all set outcomes choosers inertia accepts, no neutral design existing where some option must be pre-selected or ordered. Asymmetric paternalism Camerer advocates interventions benefiting boundedly rational agents substantially while imposing minimal costs fully rational agents who can effortlessly opt around. Cooling-off periods, complex forms, and reversibility windows exemplify targeted frictions with low burdens on rational agents. Mandate boundaries blur where opt-out costs become prohibitive practice despite formal freedom, continuum analyses must measure effective choice costs not legal text.
+
+Sludge Audits Sunstein catalogued frictional burdens: form lengths waiting times documentation demands renewal traps subscription cancellations asymmetries firms impose consumers. Quantifying sludge taxes time costs populations pay navigating benefits systems take-up gaps eligible recipients unclaimed entitlements measure. Administrative burden literatures decompose learning compliance psychological costs claiming programs impose claimants least equipped bear. Government sludge reduction initiatives centralizing forms pre-populating data agencies hold reduce burden taxes without changing substantive eligibility rules. Private sludge dark patterns subscription traps interface deceptions regulators consumer protection enforcement increasingly target.
+
+Evidence humility tempers nudge enthusiasm: meta-analyses publication bias corrections shrink average effects defaults retain robust large effects specific domains planners. Heterogeneity whose errors nudges correct matters welfare claims: organ donor defaults raise registrations while family override constraints limit transplants realized. Nudge units governments institutionalized trial evaluation cultures methodological standards pre-analysis plans null results publication norms policy learning improve. Graduate behavioral public policy reports opt-out costs, affected error corrections, rational-agent burden estimates, and sludge inventories per intervention, because architecture is unavoidable and evaluation distinguishes paternalism designs protectively targeted from friction extraction systems impose covertly.
+
+Choice architecture in digital interfaces scales nudges algorithmic personalization experiments platforms optimize engagement objectives. Regulators require dark pattern disclosures symmetric choice presentation standards online subscription laws codify. Boosting approaches teaching decision competencies debate nudge reliance paternalism autonomy critiques.
+
+Students should state libertarian paternalism choice preservation criteria. Students should explain asymmetric paternalism burden incidence logic. Students should trace sludge costs through administrative burden decompositions. Students should describe default effects where neutral designs impossibility holds. Students should diagnose publication bias inflating nudge effect averages. Students should explain why friction removal differs from shifting substantive eligibility rules. Students should assess consent safeguards in choice architecture deployments.
+
+Students should check that opt-outs remain exercisable at low measured costs. Students should verify that targeted errors exist in populations nudges address. Students should confirm that rational-agent burdens stay minimal under asymmetric designs. Students should recheck take-up gaps against eligibility simulations. Students should examine cancellation asymmetries against signup frictions imposed. Students should test pre-population reforms reducing compliance costs. Students should sanity check dark pattern classifications against consumer harm evidence.
+
+Students should apply these mechanisms to a benefits enrollment simplification review. They should separate error-correcting architecture from friction extraction sludge. They should verify predictions against take-up changes after simplification. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should audit sludge in a sample application process. They should sketch asymmetric intervention cost-benefit incidence. Finally, they should explain why defaults cannot be neutral.
+
+## Key ideas
+
+- Defaults steer where every architecture selects some ordering.
+- Asymmetric paternalism burdens rational agents minimally by design.
+- Sludge taxes time and compliance on claimants regressively.
+- Dark patterns weaponize friction architects impose privately.
+- Publication bias inflates average nudge effects literatures report.

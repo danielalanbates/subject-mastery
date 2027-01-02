@@ -1,0 +1,27 @@
+# School Finance and Equalization Formulas
+
+School funding systems distributing revenues across districts determine whether spending follows local property wealth or compensatory formulas equalizing resources per pupil by need and cost. This lesson develops foundation versus percentage equalization formula mechanics, school finance reform event studies measuring spending and outcome responses, and fiscal capitalization of school quality into housing prices equity consequences imply. Students finish by explaining why equalization formulas can compress spending gaps without equalizing outcomes, and how local tax-base differences survive formula designs.
+
+Foundation programs guarantee per-pupil spending floors funded by state aid filling gaps between local tax capacity yields and foundation levels, percentage equalization matches local tax effort at stated rates inversely to wealth. Recapture provisions in some systems redistribute wealthy district revenues downward, political sustainability constraints court challenges test. Categorical grants restrict uses for special populations, general aid flexibility districts allocate locally. Cost adjustments for regional wages, student needs, and sparsity attempt horizontal equity versus horizontal adequacy: equal resources for equal needs versus adequate outcomes for disadvantaged students, which adequacy standards courts increasingly articulate over strict equality.
+
+Event-study evidence from American school finance reforms finds court-ordered equalizations raised spending in low-income districts persistent achievement and attainment gains for exposed cohorts, long-run earnings effects recent literatures document. Money matters findings settle earlier null-results debates where spending variations instrumented by reforms show effects concentrated disadvantaged students. Capitalization studies find school quality differences capitalized into housing prices, families bidding for district access resegregating spending equalizations through residential sorting margins. Teacher labor markets sorting experienced teachers toward advantaged districts mute spending equalization effects through personnel allocation channels formulas cannot directly command. Charter and open enrollment expansions interact finance formulas funding follows students across district boundaries incentive responses districts face.
+
+Funding adequacy costing methods professional judgment analysis, successful schools comparisons, and econometric cost functions estimate resources outcome standards require disputes courts adjudicate expert testimony. Tax effort equalization versus spending equalization distinctions matter where poor districts tax harder still spending less per pupil capacity gaps. Graduate school finance analysis reports formula mechanics per district wealth decile, reform-induced spending changes, personnel sorting responses, and housing capitalization margins jointly, because money flows accounting alone predicts neither classroom resources nor student outcomes equalization ultimately targets. Equity in finance is a system equilibrium across taxes, sorting households, and teacher markets formula designers perturb rather than set directly.
+
+Categorical funding streams for special education, bilingual, and compensatory programs layer need weights formulas must integrate coherently. Hold-harmless provisions protecting districts losing aid under new formulas delay equalization transitions legislatures phase politically. Enrollment volatility from housing cycles destabilizes per-pupil calculations small districts buffer through reserves.
+
+Students should derive foundation and percentage equalization aid formulas. Students should explain recapture sustainability across wealthy districts. Students should trace reform event studies identifying spending effects. Students should describe housing capitalization of school quality differences. Students should diagnose teacher sorting muting spending equalizations.
+
+Students should check that formula simulations match statutory aid calculations. Students should verify that reform cohorts identify exposed student generations. Students should confirm that tax effort comparisons account capacity differences. Students should recheck capitalization estimates against boundary discontinuity designs. Students should examine personnel allocations across districts after reforms. Students should test adequacy costings against successful-school benchmarks. Students should sanity check charter funding flows against district responses.
+
+Students should apply these mechanisms to a state aid formula redesign review. They should separate spending equalization from resource and outcome equalization margins. They should verify predictions against reform cohort attainment data. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should compute foundation aid for sample districts. They should sketch capitalization gradients at district boundaries. Finally, they should explain why floors compress spending without equalizing outcomes.
+
+## Key ideas
+
+- Foundation formulas guarantee spending floors from state aid.
+- Percentage equalization matches tax effort inversely to wealth.
+- Reforms raise disadvantaged spending with attainment effects.
+- Quality capitalizes into housing prices resegregating access.
+- Teacher sorting mutes formula-driven resource equalization.

@@ -1,0 +1,27 @@
+# Malpractice, Defensive Medicine, and Patient Safety
+
+Malpractice liability deters negligence while inducing defensive medicine excess services purchased for legal protection, patient safety systems shifting from blame litigation toward reporting cultures and enterprise liability reforms. This lesson develops deterrence versus compensation tradeoffs in tort design, defensive medicine expenditure estimates from liability reforms as natural experiments, and just-culture safety reporting learning from errors without suppressing disclosure. Students finish by explaining why liability premiums poorly price individual physician risk, and how no-fault systems reallocate deterrence responsibilities institutionally.
+
+Tort liability requires proving negligence deviations from customary standards, causation harms, and damages multiplicatively filtering claims access courts grant. Deterrence logic prices expected liability into care precautions physicians take, compensation logic spreads injury costs insurance pools finance. Empirical liability pressure measures defensive medicine through service intensity responses tort reforms capping damages generate, estimates finding modest spending reductions without clear quality deteriorations reforms opponents feared. Defensive medicine decomposes assurance behaviors low-yield tests ordered litigation fears from avoidance behaviors refusing high-risk patients specialties procedures exit liability-heavy fields. Premium variation across specialties reflects claim frequencies severities actuarial pools price groupwise, individual experience rating weak deterrence signals resolve.
+
+Safe care production involves team cognition systems checklists staffing ratios whose failures root-cause analyses trace latent organizational conditions beyond individual lapses. Aviation-derived crew resource management diffusion into operating rooms improved communication hierarchies surgical safety. Disclosure-and-offer programs hospitals apologizing settling valid claims early reduced claim costs resolution times in reported experiences, honesty economies litigation adversarial postures lacked. No-fault compensation systems New Zealand exemplified trade deterrence signals for broader injury coverage administrative efficiency, provider discipline migrating regulatory professional channels. Enterprise liability assigns responsibility organizations controlling systems design rather than individual clinicians executing within them.
+
+Patient safety measurement through adverse event rates trigger tools and voluntary reporting systems capture fractions incidents detect differently, reporting cultures raising measured events while improving underlying safety paradoxes evaluation must navigate. Pay-for-safety withholdings tie reimbursement harm indicators providers game through coding avoidance responses similar quality metrics lessons. Graduate safety economics reports liability pressure identification strategy, reporting system completeness, and deterrence-compensation margins per policy instrument, because tort reform arguments routinely claim expenditure savings defensive medicine estimates license while ignoring compensation functions injured patients rely malpractice systems deliver imperfectly.
+
+Technology forcing through electronic records checklists interrupts error pathways automation design catches. Fatigue duty hour limits for trainees trade supervision continuity against exhaustion errors resident schedules impose experimentally. Second victim support programs address clinician psychological harm error involvement produces retention consequences safety cultures must carry.
+
+Students should derive negligence deterrence from expected liability pricing. Students should trace defensive medicine responses to damages cap reforms. Students should distinguish assurance behavior from avoidance behavior empirically. Students should explain just-culture reporting balancing accountability and disclosure. Students should compare no-fault compensation against tort deterrence allocation.
+
+Students should check that liability pressure variation is plausibly exogenous in estimates. Students should verify that spending reductions avoid quality deteriorations claimed. Students should confirm that premiums reflect specialty pools rather than individuals. Students should recheck disclosure program claim timing effects. Students should examine latent system conditions in root-cause analyses. Students should test reporting rates against trigger-tool audits. Students should sanity check enterprise liability assignment against control margins.
+
+Students should apply these mechanisms to a state malpractice reform evaluation. They should separate defensive expenditure savings from compensation access losses. They should verify predictions against reform natural experiments. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should sketch negligence deterrence pricing mechanically. They should classify defensive behaviors from case descriptions. Finally, they should explain why premiums weakly price individual risk.
+
+## Key ideas
+
+- Negligence liability prices precautions through expected damages.
+- Defensive assurance and avoidance respond differently to liability pressure.
+- Damage caps reveal modest defensive spending natural experiments found.
+- Reporting cultures trade measured events against underlying safety.
+- Enterprise liability assigns responsibility to system controllers.

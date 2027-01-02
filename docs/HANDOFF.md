@@ -583,3 +583,17 @@ docs/DEPTH_EXPANSION_PLAN.md.
   remains planned: narration with Hadley and the segment hear-back pass
   are still needed before publishing. Next: economics master's deepening
   wave 2, statistics waves 3+, computer science wave 3.
+- Progress 2027-01-01 (later still): economics master's deepening wave 2
+  modules m05-m08 (international trade, urban and spatial economics,
+  environmental and resource economics, political economy) drafted in
+  plain prose at contract prose counts, registered, and self-reviewed --
+  32 lessons. Independent verification by a separate agent re-read every
+  lesson and flagged seven items (reversed gravity residual signs, a
+  misattributed tariff pass-through mechanism, a reversed Rosen-Roback
+  compensating direction, and garbled phrasing); all were fixed and
+  grep-confirmed. tools/verify.sh passes; web/tests/e2e_playwright.py
+  passes 96/96 on a fixture dist after two flaky timing failures in
+  unrelated drag/autoplay checks (no player code changed in this wave).
+  Level remains planned: narration with Hadley and the segment hear-back
+  pass are still needed before publishing. Next: computer science wave
+  3, statistics waves 3+, economics waves 3+.

@@ -991,6 +991,194 @@
               "summary": "Latency rents and liquidity withdrawal motivate speed bumps and batch auction redesigns of continuous trading."
             }
           ]
+        },
+        {
+          "id": "m05-international-trade-deepening",
+          "title": "International Trade Deepening",
+          "summary": "International trade at graduate depth: gravity models with multilateral resistance, quantitative trade structures and welfare sufficient statistics, trade costs and border effects, global value chains, trade and wage distribution, optimal tariffs and trade agreements, exchange-rate adjustment dynamics, and services and digital trade.",
+          "lessons": [
+            {
+              "id": "l01-gravity-models-trade",
+              "title": "Gravity Models of Trade",
+              "summary": "Gravity relates bilateral trade to economic mass and frictions, with multilateral resistance terms and Poisson estimation correcting early empirical practice."
+            },
+            {
+              "id": "l02-quantitative-trade-models",
+              "title": "Quantitative Trade Models and Welfare Gains",
+              "summary": "Armington, Eaton-Kortum, and Melitz structures quantify trade gains through expenditure shares, productivity dispersion, and firm selection margins."
+            },
+            {
+              "id": "l03-trade-costs-border-effects",
+              "title": "Trade Costs, Border Effects, and Tariff Pass-Through",
+              "summary": "Iceberg, time, and compliance frictions stack into border wedges far exceeding tariffs, with pass-through evidence separating border prices from consumer incidence."
+            },
+            {
+              "id": "l04-global-value-chains",
+              "title": "Global Value Chains and Production Fragmentation",
+              "summary": "Fragmented production crosses borders repeatedly, so value-added accounting replaces gross balances when measuring capture and upstream exposure."
+            },
+            {
+              "id": "l05-trade-wages-distribution",
+              "title": "Trade, Wages, and Stolper-Samuelson Distribution",
+              "summary": "Stolper-Samuelson magnification and regional shock evidence trace how trade gains coexist with concentrated, persistent factor and place losses."
+            },
+            {
+              "id": "l06-trade-agreements-optimal-tariffs",
+              "title": "Trade Agreements, Optimal Tariffs, and Terms of Trade",
+              "summary": "Optimal tariffs exploit terms of trade for large economies, while reciprocal agreements neutralize the externality through bindings and MFN commitments."
+            },
+            {
+              "id": "l07-exchange-rates-trade-adjustment",
+              "title": "Exchange Rates and Trade Adjustment Dynamics",
+              "summary": "Marshall-Lerner elasticities and J-curve lags govern depreciation effects, modified by dominant-currency invoicing and sunk-cost hysteresis."
+            },
+            {
+              "id": "l08-services-digital-trade",
+              "title": "Services Trade and the Digital Economy",
+              "summary": "Four supply modes and data governance structure services trade, where localization rules and platform commissions act as digital trade costs."
+            }
+          ]
+        },
+        {
+          "id": "m06-urban-spatial-deepening",
+          "title": "Urban and Spatial Economics Deepening",
+          "summary": "Urban and spatial economics at graduate depth: the monocentric city model, Rosen-Roback spatial equilibrium, agglomeration economies, housing supply and land-use regulation, sorting and segregation, transportation and sprawl, spatial misallocation and place-based policy, and gentrification dynamics.",
+          "lessons": [
+            {
+              "id": "l01-monocentric-city-model",
+              "title": "The Monocentric City Model",
+              "summary": "Bid-rent gradients from commuting costs and lot substitution organize rent, density, and income sorting around employment centers."
+            },
+            {
+              "id": "l02-rosen-roback-spatial-equilibrium",
+              "title": "Rosen-Roback Spatial Equilibrium",
+              "summary": "Mobile workers equalize utility across places through compensating wage and rent differentials that capitalize amenities and confound productivity."
+            },
+            {
+              "id": "l03-agglomeration-economies",
+              "title": "Agglomeration Economies",
+              "summary": "Sharing, matching, and learning externalities raise dense-place productivity, with sorting corrections identifying causal agglomeration effects."
+            },
+            {
+              "id": "l04-housing-supply-land-use",
+              "title": "Housing Supply and Land Use Regulation",
+              "summary": "Zoning wedges over construction costs and geography-set elasticities decide whether demand growth becomes homes or price spikes."
+            },
+            {
+              "id": "l05-urban-sorting-segregation",
+              "title": "Urban Sorting, Segregation, and Tiebout Competition",
+              "summary": "Tiebout bundles and Schelling cascades sort households into stratified jurisdictions where fiscal zoning and tipping sustain segregation dynamics."
+            },
+            {
+              "id": "l06-transportation-urban-sprawl",
+              "title": "Transportation, Congestion, and Urban Sprawl",
+              "summary": "Cheap transport and mandated space drive sprawl, while induced demand refills capacity and congestion pricing internalizes peak externalities."
+            },
+            {
+              "id": "l07-spatial-misallocation-place-based",
+              "title": "Spatial Misallocation and Place-Based Policies",
+              "summary": "Mobility wedges into productive metros tax aggregate output, with place-based instruments evaluated net of displacement across regions."
+            },
+            {
+              "id": "l08-gentrification-displacement",
+              "title": "Gentrification and Displacement Dynamics",
+              "summary": "Rent gaps drive reinvestment and displacement through direct, exclusionary, and pressure channels that longitudinal measurement distinguishes."
+            }
+          ]
+        },
+        {
+          "id": "m07-environmental-resource-deepening",
+          "title": "Environmental and Resource Economics Deepening",
+          "summary": "Environmental and resource economics at graduate depth: Pigouvian externality correction, prices versus quantities under uncertainty, cap-and-trade design, Hotelling dynamic extraction, Ostrom commons governance, climate economics and the social cost of carbon, environmental valuation, and renewable transition economics.",
+          "lessons": [
+            {
+              "id": "l01-externalities-pigouvian-taxation",
+              "title": "Externalities and Pigouvian Taxation",
+              "summary": "Pigouvian taxes set at marginal damage restore efficiency in first best, modified second-best by fiscal interactions and market power."
+            },
+            {
+              "id": "l02-prices-vs-quantities",
+              "title": "Prices versus Quantities under Uncertainty",
+              "summary": "Weitzman's slope criterion chooses taxes for flat damages and caps for steep damages under cost uncertainty, with collars hedging both."
+            },
+            {
+              "id": "l03-cap-and-trade-design",
+              "title": "Cap-and-Trade Design",
+              "summary": "Tradable caps equalize abatement costs while allocation, banking, offsets, and market power decide incidence and environmental integrity."
+            },
+            {
+              "id": "l04-dynamic-resource-extraction",
+              "title": "Dynamic Resource Extraction and the Hotelling Rule",
+              "summary": "Hotelling rent growth along extraction paths truncates at backstop costs, with ownership regimes and anticipated policy bending observed trajectories."
+            },
+            {
+              "id": "l05-common-pool-ostrom-design",
+              "title": "Common-Pool Resources and Ostrom's Design Principles",
+              "summary": "Governed commons sustain restraint through Ostrom's principles, showing tragedy dynamics belong to open access rather than common property itself."
+            },
+            {
+              "id": "l06-climate-economics-social-cost-carbon",
+              "title": "Climate Economics and the Social Cost of Carbon",
+              "summary": "Social cost estimates integrate centuries of damages discounted by Ramsey rates whose ethical components swing values independently of physical science."
+            },
+            {
+              "id": "l07-environmental-valuation-methods",
+              "title": "Environmental Valuation: Revealed and Stated Preference",
+              "summary": "Hedonic, travel-cost, and contingent valuation methods each measure nonmarket values under distinct validity threats and transfer limits."
+            },
+            {
+              "id": "l08-renewable-transition-economics",
+              "title": "Renewable Transition Economics",
+              "summary": "Learning curves lower generation costs while system integration, storage duration, and stranded-asset repricing govern transition economics."
+            }
+          ]
+        },
+        {
+          "id": "m08-political-economy-deepening",
+          "title": "Political Economy Deepening",
+          "summary": "Political economy at graduate depth: median voter and electoral competition, lobbying and common agency, fiscal institutions and deficit bias, corruption and state capacity, regulatory capture and agency design, political budget cycles, voting rules and gerrymandering, and culture and trust in economic performance.",
+          "lessons": [
+            {
+              "id": "l01-median-voter-electoral-competition",
+              "title": "Median Voter and Electoral Competition",
+              "summary": "Downsian convergence benchmarks electoral platforms, deviated from by probabilistic voting, valence, abstention, and citizen-candidate selection."
+            },
+            {
+              "id": "l02-lobbying-common-agency",
+              "title": "Lobbying, Common Agency, and Rent Seeking",
+              "summary": "Menu auctions and rent-seeking contests map organized contributions into policy weights and dissipated influence resources."
+            },
+            {
+              "id": "l03-fiscal-institutions-deficit-bias",
+              "title": "Fiscal Institutions and Deficit Bias",
+              "summary": "Common-pool budgeting, strategic debt, and electoral cycles bias deficits, countered variably by councils, rules, and accounting enforcement."
+            },
+            {
+              "id": "l04-corruption-state-capacity",
+              "title": "Corruption and State Capacity",
+              "summary": "Deterrence complementarities and fiscal-legal capacity investments explain corruption traps and big-push institutional reform logic."
+            },
+            {
+              "id": "l05-regulatory-capture-agency-design",
+              "title": "Regulatory Capture and Agency Design",
+              "summary": "Information dependence and career incentives capture regulators without corruption, addressed by insulation, transparency, and cooling-off designs."
+            },
+            {
+              "id": "l06-political-budget-cycles",
+              "title": "Political Budget Cycles: Opportunism and Signaling",
+              "summary": "Opportunism gives way to competence signaling through visible spending, with transparency reforms compressing hidden-instrument manipulation."
+            },
+            {
+              "id": "l07-voting-rules-representation",
+              "title": "Voting Rules, Gerrymandering, and Representation",
+              "summary": "Condorcet cycling, Duverger effects, and gerrymandering metrics show how aggregation rules convert preferences and geography into representation."
+            },
+            {
+              "id": "l08-culture-trust-performance",
+              "title": "Culture, Trust, and Economic Performance",
+              "summary": "Trust measures and epidemiological persistence designs probe cultural transmission against institutional and reverse-causation explanations."
+            }
+          ]
         }
       ]
     }

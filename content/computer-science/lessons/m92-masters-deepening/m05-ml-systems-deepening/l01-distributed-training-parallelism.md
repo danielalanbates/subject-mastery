@@ -1,0 +1,27 @@
+# Distributed Training Parallelism Strategies
+
+Training large models splits computation across devices through data, tensor, pipeline, and sequence parallelisms combined in three dimensional grids, each dimension trading communication against memory and utilization. This lesson develops data parallel gradient synchronization through ring all reduce bandwidth optimal averaging, tensor parallel layer splitting with frequent activations exchanges, and pipeline parallelism scheduling microbatches through stage bubbles. Students finish by explaining why tensor parallelism stays inside nodes while data parallelism spans clusters, and how memory walls force parallelism choices before framework defaults do.
+
+Data parallelism replicates model weights across workers processing disjoint data shards, synchronizing gradients each step. Ring all reduce averages gradients bandwidth optimally independent of worker count, communication volumes scaling with model size rather than cohort size. Gradient compression and local step methods trade synchronization frequency against convergence drift in federated and datacenter settings. Batch size scaling laws couple learning dynamics to parallelism: larger effective batches need learning rate adjustments and warmup schedules whose failure wastes more compute than communication saves. Data parallelism alone caps memory per device at full model plus optimizer states, the wall higher dimensions dismantle.
+
+Tensor parallelism splits individual operations across devices within layers, attention and feedforward blocks partitioned along hidden dimensions with all reduce exchanges per layer. Communication frequency per layer confines tensor parallelism to high bandwidth intra node fabrics, NVLink domains defining its practical reach. Sequence parallelism extends partitioning to activations along sequence lengths memory heavy in long context training. Expert parallelism in mixture of experts models routes tokens across device groups adding load balancing challenges dropout and capacity factors govern. Each split dimension multiplies replication of communication patterns engineers schedule explicitly.
+
+Pipeline parallelism assigns consecutive layers to device stages, microbatches flowing through stages overlapping compute stages leave idle in bubbles growing with stage counts. Schedule variants interleave virtual stages balancing bubbles against activation memory. Activation checkpointing recomputes intermediate activations during backward passes trading twenty to thirty percent extra compute for order of magnitude memory savings. ZeRO optimizer sharding partitions optimizer states, gradients, and parameters across data parallel ranks reducing per device memory toward model size divided by world size. Three dimensional parallelism combines dimensions with placements mapping tensor groups inside nodes, pipeline across nodes, and data replication globally.
+
+Fault tolerance governs long training runs economically. Hardware failure rates across thousands of accelerators guarantee interruptions, asynchronous checkpointing writes optimizer state to distributed storage without halting steps. Straggler mitigation through elastic membership and backup workers bounds step time variance hardware heterogeneity and thermal throttling inject. Restart recomputation of lost steps trades checkpoint frequency against rework expected costs, optimal intervals scaling with failure rates and step durations production schedulers compute explicitly.
+
+Students should derive ring all reduce communication volumes against worker counts. Students should trace tensor parallel activation exchanges per layer communication costs. Students should explain pipeline bubble fractions against stage counts and microbatch numbers. Students should contrast ZeRO sharding memory savings against communication overheads added. Students should explain checkpoint interval optimization under hardware failure rates.
+
+Students should check that gradient synchronization volumes track model sizes correctly. Students should verify that tensor exchanges stay within intra node bandwidth budgets. Students should confirm that activation checkpointing trades recompute time for memory headroom. Students should recheck bubble fractions against schedule measurements. Students should examine optimizer state sharding reducing per device memory. Students should test whether batch scaling preserves convergence under learning adjustments. Students should sanity check end to end throughput against arithmetic intensity roofline bounds.
+
+Students should apply these mechanisms to a flagship training run configuration review. They should separate memory wall constraints from communication bottlenecks in parallelism dimension choices. They should verify predictions against profiler traces and allocated memory records. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram three dimensional parallelism placement across a device grid. They should calculate pipeline bubble fractions for stated microbatch counts. Finally, they should explain why tensor parallelism respects node boundaries.
+
+## Key ideas
+
+- Data parallelism synchronizes gradients across replicas.
+- Tensor parallelism splits layers inside nodes.
+- Pipeline stages overlap microbatches with bubble costs.
+- ZeRO sharding partitions optimizer memory by ranks.
+- Memory walls force parallelism dimensions before speed does.

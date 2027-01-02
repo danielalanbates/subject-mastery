@@ -556,3 +556,16 @@ docs/DEPTH_EXPANSION_PLAN.md.
   change between runs). Level remains planned: narration with Hadley and the
   segment hear-back pass are still needed before publishing. Next: economics
   waves 2+, statistics waves 2+, computer science wave 2.
+- Progress 2027-01-01 (later still): computer science master's deepening
+  wave 2 modules m05-m08 (machine learning systems, computer architecture,
+  operating systems, security) drafted in plain prose at contract prose
+  counts, registered, and self-reviewed -- 32 lessons. Independent
+  verification by a separate agent re-read every lesson and flagged 26
+  items (garbled and joined words, a reversed Little's law bound, an
+  inclusive cache misdescription, the rate-monotonic utilization bound,
+  bcrypt misdescribed as memory-hard, and a certificate transparency
+  guarantee overstatement); all were fixed and grep-confirmed.
+  tools/verify.sh passes and web/tests/e2e_playwright.py passes 96/96 on
+  a fixture dist. Level remains planned: narration with Hadley and the
+  segment hear-back pass are still needed before publishing. Next:
+  statistics waves 2+, economics waves 2+, computer science wave 3.

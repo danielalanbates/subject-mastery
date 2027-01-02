@@ -1,0 +1,27 @@
+# Vector and GPU Architectures
+
+Vector processors execute operations over register resident vectors in instruction count independent of lengths, while GPUs organize thousands of threads in warps executing lockstep SIMT semantics with divergence penalties. This lesson develops vector length agnostic programming through RISC-V vector-extension style masking and strip mining, GPU warp scheduling hiding memory latency through occupancy oversubscription, and convergence between the models in modern accelerators. Students finish by explaining why vector registers suit streaming loops while scalar cores suit pointer chasing, and how divergence taxes branchy GPU code.
+
+Vector architectures load long sequences into registers processing elements multiple lanes per instruction, compilers and runtimes managing lengths beyond register-file capacities through strip mining, issuing multiple vector instructions in register-sized chunks, while length-agnostic ISAs such as RISC-V V let hardware pack elements up to the hardware vector length. Mask registers predicate elements selectively preserving compiler semantics vector lengths vary across implementations for binary portability. Gather scatter operations access strided memory empowering sparse kernels at bandwidth costs. Autovectorizing compilers analyze loop nests proving safety transformations SLP reductions and load optimizations discovering SIMD opportunities programmers left scalar. Energy efficiency follows from instruction fetch amortization over vector elements executed.
+
+GPU SIMT execution assigns each thread scalar operations logically grouped warps of thirty two lanes executing instructions lockstep per warp scheduler. Divergence splits warps execution paths serializing divergent branches reconverging at post dominators, occupancy calculations balancing warps per multiprocessor against register and shared memory capacities per thread allocations. Coalesced accesses across lanes generate single memory transactions while uncoalesced patterns multiply traffic. Tensor cores augment SIMT pipelines matrix units discussed in ML systems lessons. Programming models expose threads blocks grids abstractions compilers map onto occupancy constraints launch configurations must respect.
+
+Convergence blurs categories instructively. CPUs integrate wide vector units AVX512 class executing GPU like widths for data parallel sections flanked scalar control. GPUs add branch divergence resilience independent thread scheduling allowing finer interleavings than strict lockstep models. Both families chase memory bandwidth walls with on chip SRAM reuse strategies differing slice degrees flexibility. Workload fit diagnostics arithmetic intensity and parallelism granularity decide mapping more reliably than nominal architecture labels marketing emphasizes.
+
+Mainstream scalar ISAs absorbed vector execution opportunistically. AVX512 and SVE2 extensions widen registers within general purpose cores, compilers autovectorizing loops whose aliasing and dependence proofs permit, masked operations handling remainders without scalar epilogues. Frequency licensing penalties historically throttled core clocks under wide vector instructions, microarchitecture balancing width against sustained frequency budgets deployments measure. SIMD within a register designs thus coexist scalar control dominance that pointer heavy code requires, hybrid cores scheduling phases by vectorizability profiles profilers expose.
+
+Students should explain vector length agnostic execution through strip mining and masking predicates. Students should trace warp divergence serialization through reconvergence points in SIMT execution. Students should derive occupancy limits from register shared memory allocations per thread. Students should contrast gather scatter bandwidth costs against vector streaming efficiency. Students should explain autovectorization proof obligations under aliasing assumptions.
+
+Students should check that vector strip mining handles arbitrary trip counts correctly. Students should verify that warp divergence fractions predict performance penalties. Students should confirm that coalescing patterns determine memory transaction counts. Students should recheck occupancy calculators against achieved launch configurations. Students should examine independent thread scheduling effects on divergent loops. Students should test whether autovectorization preserves semantics under aliasing assumptions. Students should sanity check arithmetic intensity classification against measured bandwidth utilization.
+
+Students should apply these mechanisms to a stencil computation implementation choice. They should separate vectorization opportunities from memory layout constraints in kernel design. They should verify predictions against profiler divergence and bandwidth metrics. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram warp scheduling divergence through reconvergence points. They should calculate occupancy limits from stated register allocations. Finally, they should explain why vector models amortize instruction fetch.
+
+## Key ideas
+
+- Vector instructions process register resident sequences per issue.
+- Strip mining handles lengths exceeding register capacities.
+- SIMT warps execute lockstep with divergence serialization.
+- Occupancy balances latency hiding against resource capacities.
+- Coalescing decides memory transaction efficiency per warp.

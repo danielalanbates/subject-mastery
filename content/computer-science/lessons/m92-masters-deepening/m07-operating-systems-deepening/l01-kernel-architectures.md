@@ -1,0 +1,27 @@
+# Kernel Design: Monolithic, Microkernel, and Exokernel
+
+Kernel architectures decide which services run in privileged mode, trading monolithic performance against microkernel isolation and exokernel resource exposure that applications manage directly. This lesson develops monolithic kernels integrating drivers and filesystems for low overhead system calls, microkernels passing capabilities through IPC with fault isolation boundaries, and unikernel library operating systems specializing single application images. Students finish by explaining why Linux monolithic design won desktops while microkernel lineage persists in microcontrollers and verified kernels, and how exokernel ideas resurfaced inside modern cloud hypervisors.
+
+Monolithic kernels execute drivers, schedulers, and filesystems in shared privileged address spaces, system calls crossing modes without message passing overheads. Extensibility through loadable modules manages complexity growth as device ecosystems expand, module signing policies balancing flexibility against supply chain risks. Linux dominance derives from this performance simplicity at scale despite fault isolation weaknesses kernel panics demonstrate regularly. Windows NT hybrid lineage blurred categories productively, executive subsystems microkernel inspired over monolithic performance realities. Verified kernels such as seL4 pursue microkernel minimalism with formal correctness proofs at capability IPC overheads optimized down orders magnitude.
+
+Microkernels retain only scheduling, address spaces, and IPC primitives in privileged mode, services as user level servers restartable on failure. Capability based endpoint communication authenticates senders structurally, least privilege composability following from capability discipline languages enforce. Mach lineage performance pathologies from early IPC costs taught lessons optimized IPC implementations later answered. QNX deployments in automotive and medical devices exploit fault containment restart policies monolithic kernels cannot match. Exokernels expose hardware resources directly to library operating systems applications managing themselves, efficiency gains against application complexity costs that hosted hypervisor designs partially adopt.
+
+Unikernels specialize the library operating system idea to single applications linked as bootable images cloud hypervisors run. MirageOS and IncludeOS style builds eliminate general purpose kernel overheads attack surfaces, deployment pipelines producing dozen megabyte images booting milliseconds. Library OS Inside VMs such as OSv pursue compatibility middlegrounds. Serverless microVM monitors based on exokernel separation principles isolate tenants with minimal device models. Kernel architecture therefore resolves per-deployment constraints, trading isolation, performance, and programmability rather than converging on one design.
+
+Programmability inside kernels returns through safe extension mechanisms. eBPF programs verified at load time attach to tracepoints and network hooks without kernel recompilation, observability and packet steering logic deploying as user level artifacts. Verifier constraints bound program complexity ensuring termination memory safety properties before execution, expressiveness limits negotiated between utility and guarantees. Kernel extension ecosystems thus soften monolithic versus microkernel dichotomy operationally, operator-loaded verified eBPF attachments arriving without kernel recompilation rather than privileged modules, though loading still requires privilege such as CAP_BPF or root.
+
+Students should contrast monolithic system call overheads against microkernel IPC costs structurally. Students should trace capability endpoint authentication across microkernel service boundaries. Students should explain exokernel resource exposure delegating management to library systems. Students should analyze unikernel specialization eliminating general purpose kernel surfaces. Students should explain verified eBPF attachments extending kernels safely.
+
+Students should check that loadable modules extend monolithic kernels without recompilation. Students should verify that microkernel server restarts isolate driver failures. Students should confirm that capability revocation bounds service authority retractably. Students should recheck IPC round trip costs against syscall overheads empirically. Students should examine verified kernel proof scopes against implementation artifacts. Students should test whether unikernel images boot within latency budgets. Students should sanity check isolation claims against fault injection exercises.
+
+Students should apply these mechanisms to an embedded platform kernel selection. They should separate fault isolation requirements from performance overhead tolerances. They should verify predictions against driver failure drills and latency benchmarks. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should diagram monolithic versus microkernel system call paths. They should calculate IPC overheads from stated round trip timings. Finally, they should explain why architecture choice follows deployment constraints.
+
+## Key ideas
+
+- Monolithic kernels integrate services for low call overheads.
+- Microkernels isolate services behind capability IPC boundaries.
+- Exokernels expose resources for library management instead.
+- Unikernels specialize images to single applications.
+- Verified kernels formalize minimal trusted bases.

@@ -986,6 +986,194 @@
               "summary": "Calibrated noise and composition budgets bound query leakage about any individual with provable guarantees."
             }
           ]
+        },
+        {
+          "id": "m05-ml-systems-deepening",
+          "title": "Machine Learning Systems Deepening",
+          "summary": "Machine learning at systems depth: distributed training parallelism across data, tensor, and pipeline dimensions, ML compilers and graph lowering, inference serving with KV cache management, feature stores and data pipelines, federated learning under privacy budgets, and accelerator hardware with AutoML search.",
+          "lessons": [
+            {
+              "id": "l01-distributed-training-parallelism",
+              "title": "Distributed Training Parallelism Strategies",
+              "summary": "Data, tensor, pipeline, and sequence parallelism combine into three-dimensional training grids, each dimension trading communication against memory and utilization."
+            },
+            {
+              "id": "l02-ml-compilers-graphs",
+              "title": "ML Compilers and Graph Optimization",
+              "summary": "ML compilers fuse operators and lower shared graph representations to device kernels, reclaiming the memory bandwidth eager execution wastes."
+            },
+            {
+              "id": "l03-inference-serving-systems",
+              "title": "Inference Serving Systems",
+              "summary": "Serving systems batch requests and page KV caches under latency percentiles, where cache memory becomes the binding constraint at scale."
+            },
+            {
+              "id": "l04-feature-stores-data-pipelines",
+              "title": "Feature Stores and ML Data Pipelines",
+              "summary": "Feature stores enforce point-in-time correct training joins and consistent online serving from shared definitions, preventing train-serve skew."
+            },
+            {
+              "id": "l05-federated-learning-privacy",
+              "title": "Federated Learning and Privacy",
+              "summary": "Federated averaging trains across data-holding clients, where heterogeneity, secure aggregation, and privacy budgets shape convergence."
+            },
+            {
+              "id": "l06-ml-observability-evaluation",
+              "title": "ML Observability and Model Evaluation",
+              "summary": "Drift monitoring, shadow deployments, and delayed-label pipelines detect production failures that offline evaluation metrics cannot foresee."
+            },
+            {
+              "id": "l07-hardware-accelerators",
+              "title": "ML Hardware Accelerators",
+              "summary": "Accelerator architecture matches tensor cores, memory hierarchies, and interconnects to training and inference arithmetic intensities."
+            },
+            {
+              "id": "l08-automl-neural-search",
+              "title": "AutoML and Neural Architecture Search",
+              "summary": "Automated search explores architectures and hyperparameters under cost constraints, trading search compute against deployment efficiency."
+            }
+          ]
+        },
+        {
+          "id": "m06-architecture-deepening",
+          "title": "Computer Architecture Deepening",
+          "summary": "Computer architecture at graduate depth: out-of-order execution and speculation, cache hierarchies and coherence protocols, DRAM and persistent memory systems, vector and GPU architectures, networks on chip, speculative side channels, chiplets, and energy proportional design.",
+          "lessons": [
+            {
+              "id": "l01-out-of-order-speculation",
+              "title": "Out of Order Execution and Speculation",
+              "summary": "Reorder buffers, reservation stations, and branch predictors sustain instruction-level parallelism while speculation recovery bounds misprediction costs."
+            },
+            {
+              "id": "l02-cache-coherence-hierarchies",
+              "title": "Cache Hierarchies and Coherence",
+              "summary": "Inclusion policies, MESI-family protocols, and directory coherence maintain shared-memory correctness across multicore hierarchies."
+            },
+            {
+              "id": "l03-memory-systems-dram",
+              "title": "Memory Systems: DRAM and Persistence",
+              "summary": "DRAM organization, row-buffer locality, and persistent memory semantics set the latency and bandwidth terms every hierarchy layer negotiates."
+            },
+            {
+              "id": "l04-vector-gpu-architectures",
+              "title": "Vector and GPU Architectures",
+              "summary": "SIMT execution, warp scheduling, and shared-memory tiling extract throughput from data-parallel workloads on vector and GPU designs."
+            },
+            {
+              "id": "l05-interconnects-on-chip",
+              "title": "Interconnects and Networks on Chip",
+              "summary": "Networks on chip route packets through topologies and flow control that bound latency, bandwidth, and energy across many-core dies."
+            },
+            {
+              "id": "l06-speculative-side-channels",
+              "title": "Speculative Side Channels and Mitigations",
+              "summary": "Transient execution leaks across cache and timing channels, and mitigations price security against speculative performance headroom."
+            },
+            {
+              "id": "l07-chiplet-disaggregation",
+              "title": "Chiplet and Disaggregated Hardware",
+              "summary": "Chiplet disaggregation composes dies across process nodes and packaging technologies, trading interconnect costs against yield and customization."
+            },
+            {
+              "id": "l08-energy-proportional-computing",
+              "title": "Energy Proportional Computing",
+              "summary": "Energy proportionality couples utilization to power draw through DVFS, sleep states, and dark-silicon-aware workload placement."
+            }
+          ]
+        },
+        {
+          "id": "m07-operating-systems-deepening",
+          "title": "Operating Systems Deepening",
+          "summary": "Operating systems at graduate depth: kernel architecture spectra from monolithic to exokernel, virtual memory and TLB management under virtualization, scheduling fairness and real-time classes, filesystems from journaling to copy-on-write, containers and microVMs, asynchronous IO, allocators, and cluster operating systems.",
+          "lessons": [
+            {
+              "id": "l01-kernel-architectures",
+              "title": "Kernel Design: Monolithic, Microkernel, and Exokernel",
+              "summary": "Monolithic, microkernel, exokernel, and unikernel designs trade call overhead against isolation, verified in deployment constraints."
+            },
+            {
+              "id": "l02-virtual-memory-tlb",
+              "title": "Virtual Memory and TLB Management",
+              "summary": "Multilevel walks, TLB reach, shootdowns, and huge pages determine translation costs for large memory footprints under virtualization."
+            },
+            {
+              "id": "l03-scheduling-fairness",
+              "title": "Scheduling: Fairness and Real Time Classes",
+              "summary": "Virtual-runtime fairness, deadline admission, and priority classes apportion processors with latency and inheritance guarantees under load."
+            },
+            {
+              "id": "l04-filesystems-journaling",
+              "title": "Filesystems: Journaling, Copy on Write, and Log Structure",
+              "summary": "Journaling modes, copy-on-write shadow trees, and log-structured segments deliver crash consistency at distinct write-amplification prices."
+            },
+            {
+              "id": "l05-virtualization-containers",
+              "title": "Virtualization and Containers",
+              "summary": "Hypervisor exits, namespaces, cgroups, and microVM monitors partition machines along isolation-versus-density spectra."
+            },
+            {
+              "id": "l06-asynchronous-io",
+              "title": "Asynchronous IO and Kernel Bypass",
+              "summary": "Epoll readiness, io_uring shared rings, and userspace bypass stacks move IO from blocking syscalls to batched submission and polling."
+            },
+            {
+              "id": "l07-memory-allocators-compaction",
+              "title": "Memory Management: Allocators, Huge Pages, and Sharing",
+              "summary": "Buddy allocation, slab caches, huge pages, and samepage merging shape footprints and fragmentation under memory pressure."
+            },
+            {
+              "id": "l08-cluster-operating-systems",
+              "title": "Cluster Operating Systems and Single System Image",
+              "summary": "Single-system-image transparency, DSM coherence, and far-memory pooling revisit cluster-wide resource illusions hardware now revives."
+            }
+          ]
+        },
+        {
+          "id": "m08-security-deepening",
+          "title": "Security Deepening",
+          "summary": "Computer security at graduate depth: applied cryptography and protocol design, identity and zero trust architecture, malware analysis and detection engineering, vulnerability discovery through fuzzing, advanced web application security, network defense under encryption, privacy engineering, and verification and assurance evidence.",
+          "lessons": [
+            {
+              "id": "l01-applied-cryptography-protocols",
+              "title": "Applied Cryptography and Protocol Design",
+              "summary": "TLS 1.3, Noise patterns, double ratchets, and certificate transparency compose primitives into protocols that resist downgrade and misissuance."
+            },
+            {
+              "id": "l02-identity-authentication-zero-trust",
+              "title": "Identity, Authentication, and Zero Trust Architecture",
+              "summary": "Memory-hard password storage, origin-bound passkeys, OAuth token discipline, and per-request zero-trust verification define modern identity assurance."
+            },
+            {
+              "id": "l03-malware-analysis-detection",
+              "title": "Malware Analysis and Detection Engineering",
+              "summary": "Static hypotheses, sandbox dynamics, and ATTACK-mapped telemetry rules turn unknown samples into fleet-wide detections."
+            },
+            {
+              "id": "l04-vulnerability-discovery-fuzzing",
+              "title": "Software Vulnerability Discovery and Fuzzing",
+              "summary": "Coverage-guided fuzzing with sanitizers and solver guidance discovers memory defects continuously, with deduplication making triage tractable."
+            },
+            {
+              "id": "l05-advanced-web-security",
+              "title": "Advanced Web Application Security",
+              "summary": "Request smuggling, SSRF, object-level authorization failures, and prototype pollution exploit parsing and logic gaps frameworks leave open."
+            },
+            {
+              "id": "l06-network-defense-traffic",
+              "title": "Network Defense and Traffic Analysis",
+              "summary": "Flow telemetry, TLS fingerprinting, beacon periodicity, and DNS controls detect adversary infrastructure inside encrypted traffic."
+            },
+            {
+              "id": "l07-privacy-engineering",
+              "title": "Privacy Engineering and Data Protection",
+              "summary": "LINDDUN threat modeling, differential privacy budgets, and anonymization limits convert privacy promises into testable data-flow constraints."
+            },
+            {
+              "id": "l08-security-verification-assurance",
+              "title": "Security Verification and Assurance",
+              "summary": "STRIDE modeling, formal proofs, build provenance, and adversarial testing combine into assurance evidence skeptical reviewers can inspect."
+            }
+          ]
         }
       ]
     }

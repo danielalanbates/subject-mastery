@@ -569,3 +569,17 @@ docs/DEPTH_EXPANSION_PLAN.md.
   a fixture dist. Level remains planned: narration with Hadley and the
   segment hear-back pass are still needed before publishing. Next:
   statistics waves 2+, economics waves 2+, computer science wave 3.
+- Progress 2027-01-01 (later still): statistics master's deepening wave 2
+  modules m05-m08 (survey sampling, multiple testing, Bayesian
+  nonparametrics, sequential Monte Carlo) drafted in plain prose at
+  contract prose counts, registered, and self-reviewed -- 32 lessons.
+  Independent verification by a separate agent re-read every lesson and
+  flagged 12 items (reversed systematic-sampling and Sen-Yates-Grundy
+  claims, a backwards calibration-variance direction, Benjamini-Hochberg
+  ramp and Storey rescaling errors, reversed knockoff scaling-parameter
+  logic, a wrong Dirichlet posterior weight, and garbled grammar); all
+  were fixed and grep-confirmed. tools/verify.sh passes and
+  web/tests/e2e_playwright.py passes 96/96 on a fixture dist. Level
+  remains planned: narration with Hadley and the segment hear-back pass
+  are still needed before publishing. Next: economics master's deepening
+  wave 2, statistics waves 3+, computer science wave 3.

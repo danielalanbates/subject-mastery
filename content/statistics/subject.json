@@ -986,6 +986,194 @@
               "summary": "Penalized segmentation and CUSUM scanning locate regime shifts with penalty choices trading false alarms against misses."
             }
           ]
+        },
+        {
+          "id": "m05-survey-sampling-deepening",
+          "title": "Survey Sampling Deepening",
+          "summary": "Survey sampling at graduate depth: probability designs and inclusion probabilities, Horvitz-Thompson and Hajek estimation, ratio regression and calibration, nonresponse adjustment, small area estimation, questionnaire measurement effects, two-phase and adaptive designs, and replication variance estimation.",
+          "lessons": [
+            {
+              "id": "l01-probability-sampling-designs",
+              "title": "Probability Sampling Designs and Inclusion Probabilities",
+              "summary": "Known inclusion probabilities ground design-based inference, with stratification, clustering, and size-proportional designs trading variance against fieldwork cost."
+            },
+            {
+              "id": "l02-horvitz-thompson-hajek-estimators",
+              "title": "Horvitz-Thompson and Hajek Estimation",
+              "summary": "Inverse-probability expansion yields design-unbiased totals, while Hajek normalization stabilizes means and proportions against sample-size fluctuation."
+            },
+            {
+              "id": "l03-ratio-regression-calibration",
+              "title": "Ratio, Regression, and Calibration Estimation",
+              "summary": "Auxiliary totals sharpen estimates through ratio forms, GREG residual correction, and calibration weights matching register benchmarks exactly."
+            },
+            {
+              "id": "l04-nonresponse-adjustment-weighting",
+              "title": "Nonresponse Adjustment and Weighting",
+              "summary": "Propensity and class adjustments repair nonresponse under stated mechanisms, with follow-up subsamples and sensitivity ranges auditing the untestable remainder."
+            },
+            {
+              "id": "l05-small-area-estimation",
+              "title": "Small Area Estimation and Borrowing Strength",
+              "summary": "Fay-Herriot and unit-level models borrow strength into small domains through shrinkage, with benchmarking keeping model estimates coherent with reliable aggregates."
+            },
+            {
+              "id": "l06-survey-measurement-questionnaire",
+              "title": "Survey Measurement Error and Questionnaire Effects",
+              "summary": "Recall aids, split ballots, and mode studies quantify questionnaire and processing errors that sampling precision cannot rescue."
+            },
+            {
+              "id": "l07-two-phase-adaptive-sampling",
+              "title": "Two-Phase, Double, and Adaptive Sampling",
+              "summary": "Cheap screening phases concentrate expensive measurement, while adaptive triggers and responsive steering need pre-specified rules protecting probability foundations."
+            },
+            {
+              "id": "l08-replication-variance-methods",
+              "title": "Variance Estimation for Complex Surveys",
+              "summary": "Jackknife, bootstrap, and balanced replicates estimate design variance by recomputation, preserving clustering and adjustment uncertainty automatically."
+            }
+          ]
+        },
+        {
+          "id": "m06-multiple-testing-deepening",
+          "title": "Multiple Testing Deepening",
+          "summary": "Multiple testing at graduate depth: error-rate definitions and hypothesis families, stepwise familywise procedures, Benjamini-Hochberg and adaptive false discovery control, online sequential testing, false discovery under dependence, model-X knockoffs, post-selection inference, and simultaneous and selective intervals.",
+          "lessons": [
+            {
+              "id": "l01-error-rates-families",
+              "title": "Error Rates and Families of Hypotheses",
+              "summary": "Familywise and false discovery rates aggregate per-test errors differently, with strong control and dependence assumptions defining procedure validity scopes."
+            },
+            {
+              "id": "l02-stepwise-familywise-procedures",
+              "title": "Stepwise Familywise Procedures: Bonferroni to Hochberg",
+              "summary": "Holm recycling, Hochberg step-up logic, and graphical alpha propagation spend familywise budgets adaptively after rejections occur."
+            },
+            {
+              "id": "l03-benjamini-hochberg-adaptive-fdr",
+              "title": "Benjamini-Hochberg and Adaptive False Discovery Control",
+              "summary": "The BH ramp adapts thresholds to discovery density, with null-proportion estimation, q-values, and empirical nulls refining large-scale testing practice."
+            },
+            {
+              "id": "l04-online-fdr-sequential-testing",
+              "title": "Online and Sequential False Discovery Control",
+              "summary": "Alpha-investing wealth and e-value martingales control false discoveries along irreversible testing streams immune to optional continuation."
+            },
+            {
+              "id": "l05-fdr-under-dependence",
+              "title": "False Discovery Control Under Dependence",
+              "summary": "Positive dependence validates BH, harmonic corrections restore arbitrary-dependence control, and e-BH procedures bypass dependence assumptions entirely."
+            },
+            {
+              "id": "l06-knockoffs-model-x-fdr",
+              "title": "Knockoffs and Model-X False Discovery Control",
+              "summary": "Synthetic knockoff copies compete as negative controls, with swap symmetry estimating false discoveries without outcome-model assumptions."
+            },
+            {
+              "id": "l07-post-selection-inference",
+              "title": "Post-Selection Inference and Data Carving",
+              "summary": "Splitting, carving, and polyhedral conditioning restore valid inference after data-driven selection at priced power and assumption costs."
+            },
+            {
+              "id": "l08-simultaneous-selective-intervals",
+              "title": "Simultaneous Intervals, Selective Reporting, and the Winner's Curse",
+              "summary": "Simultaneous constructions protect joint coverage while shrinkage disciplines winner's-curse magnitudes among screened discoveries."
+            }
+          ]
+        },
+        {
+          "id": "m07-bayesian-nonparametrics-deepening",
+          "title": "Bayesian Nonparametrics Deepening",
+          "summary": "Bayesian nonparametrics at graduate depth: Dirichlet processes and Polya urns, mixture posterior computation, Pitman-Yor power-law extensions, Gaussian process priors, posterior consistency and contraction rates, density priors from Polya trees to wavelets, functional credible bands, and dependent hierarchical processes.",
+          "lessons": [
+            {
+              "id": "l01-dirichlet-process-polya-urn",
+              "title": "Dirichlet Processes and the Polya Urn",
+              "summary": "Stick-breaking and Polya urn predictives define Dirichlet process priors whose concentration governs cluster proliferation from reinforced copying."
+            },
+            {
+              "id": "l02-dp-mixtures-computation",
+              "title": "Dirichlet Process Mixtures and Posterior Computation",
+              "summary": "Collapsed Gibbs over restaurant partitions, auxiliary variables, and slice sampling compute mixture posteriors whose summaries must respect label invariance."
+            },
+            {
+              "id": "l03-pitman-yor-extensions",
+              "title": "Pitman-Yor Processes and Power-Law Extensions",
+              "summary": "Discount parameters replace logarithmic novelty growth with power laws matching empirical vocabulary and type-token curves."
+            },
+            {
+              "id": "l04-gaussian-process-priors",
+              "title": "Gaussian Process Priors and Kernel Regression",
+              "summary": "Kernel covariance beliefs over functions yield closed-form conditioning, with marginal likelihood tuning smoothness under computational scaling limits."
+            },
+            {
+              "id": "l05-posterior-consistency-rates",
+              "title": "Posterior Consistency and Contraction Rates",
+              "summary": "Doob and Schwartz conditions plus sieve entropy budgets determine when nonparametric posteriors concentrate and at what rates."
+            },
+            {
+              "id": "l06-density-priors-polya-trees",
+              "title": "Density Priors: Polya Trees, Mixtures, and Wavelet Shrinkage",
+              "summary": "Polya tree splits, smooth mixtures, and wavelet shrinkage encode density opinions differently, each architecture pricing adaptation its own way."
+            },
+            {
+              "id": "l07-functionals-credible-bands",
+              "title": "Functionals, Credible Bands, and Coverage Failure",
+              "summary": "Infinite-dimensional Bernstein-von Mises failures break naive credible calibration, repaired by undersmoothing, honest bands, or simulation checks."
+            },
+            {
+              "id": "l08-dependent-hierarchical-processes",
+              "title": "Dependent and Hierarchical Dirichlet Processes",
+              "summary": "Hierarchical and covariate-dependent processes share atoms across groups or evolve components over time without forcing identical mixtures."
+            }
+          ]
+        },
+        {
+          "id": "m08-sequential-monte-carlo-deepening",
+          "title": "Sequential Monte Carlo Deepening",
+          "summary": "Sequential Monte Carlo at graduate depth: importance sampling degeneracy, Feynman-Kac flows and tempering samplers, particle filters, resampling schemes and path degeneracy, Rao-Blackwellized filters, particle MCMC, adaptive diagnostics, and domain applications from tracking to data assimilation.",
+          "lessons": [
+            {
+              "id": "l01-importance-sampling-degeneracy",
+              "title": "Importance Sampling Failure and Weight Degeneracy",
+              "summary": "Log-weight variance grows with dimension until effective sample size collapses, diagnosed by Pareto tails and bounded by defensive proposals."
+            },
+            {
+              "id": "l02-feynman-kac-smc-samplers",
+              "title": "Feynman-Kac Flows and Sequential Monte Carlo Samplers",
+              "summary": "Tempering flows with ESS-adaptive schedules, resampling, and invariant mutations move particle populations to complex targets in auditable stages."
+            },
+            {
+              "id": "l03-particle-filters-state-space",
+              "title": "Particle Filters for State Space Models",
+              "summary": "Bootstrap, optimal, and auxiliary particle filters propagate hidden-state populations through dynamics and observation corrections over time."
+            },
+            {
+              "id": "l04-resampling-path-degeneracy",
+              "title": "Resampling Schemes and Path Degeneracy",
+              "summary": "Systematic resampling cuts variance while genealogies coalesce, forcing fixed-lag or backward-smoothing repairs for retrospective claims."
+            },
+            {
+              "id": "l05-rao-blackwellized-particle-filters",
+              "title": "Rao-Blackwellized Particle Filters and Collapsed States",
+              "summary": "Collapsing linear Gaussian components into per-particle Kalman filters spends particles only on nonlinear uncertainty dimensions."
+            },
+            {
+              "id": "l06-particle-mcmc-methods",
+              "title": "Particle MCMC: Pseudo-Marginal and Particle Gibbs Samplers",
+              "summary": "Pseudo-marginal kernels turn unbiased particle likelihoods into exact samplers, with ancestor sampling rescuing particle Gibbs path mixing."
+            },
+            {
+              "id": "l07-smc-diagnostics-adaptive-tempering",
+              "title": "SMC Diagnostics, Adaptive Tempering, and Waste-Free Designs",
+              "summary": "Conditional ESS schedules, ancestor diagnostics, and waste-free evaluation caching make production SMC adaptive and auditable."
+            },
+            {
+              "id": "l08-smc-applications-assimilation",
+              "title": "Applications: Tracking, Finance, and Data Assimilation",
+              "summary": "Tracking, finance, and geophysical assimilation stress particle machinery differently, with dimension and domain metrics deciding architecture."
+            }
+          ]
         }
       ]
     }

@@ -1179,6 +1179,194 @@
               "summary": "Trust measures and epidemiological persistence designs probe cultural transmission against institutional and reverse-causation explanations."
             }
           ]
+        },
+        {
+          "id": "m09-development-mechanisms-deepening",
+          "title": "Development Mechanisms Deepening",
+          "summary": "Development mechanisms at graduate depth: structural transformation and sectoral reallocation, informality of firms and workers, credit constraints and informal risk sharing, agricultural productivity, migration and remittances, growth diagnostics and policy sequencing, poverty dynamics and measurement, and premature deindustrialization.",
+          "lessons": [
+            {
+              "id": "l01-structural-transformation",
+              "title": "Structural Transformation and Sectoral Reallocation",
+              "summary": "Sector shares shift with income through Engel effects and productivity growth, reallocation terms signing whether transformation raises or subtracts aggregate growth."
+            },
+            {
+              "id": "l02-informality-development",
+              "title": "Informality: Firms, Workers, and Development Traps",
+              "summary": "Firm registration, tax compliance, and worker protection are separate informality margins reform evaluations move independently with heterogeneous responses."
+            },
+            {
+              "id": "l03-credit-constraints-risk-sharing",
+              "title": "Credit Constraints and Informal Risk Sharing",
+              "summary": "Collateral and enforcement failures ration credit while limited-commitment informal networks partially insure idiosyncratic shocks and collapse under covariate ones."
+            },
+            {
+              "id": "l04-agricultural-productivity",
+              "title": "Agricultural Productivity and Food Systems",
+              "summary": "Yield gaps decompose potential from attainable levels, adoption failures tracing complementary constraints from inputs and credit to tenure and extension."
+            },
+            {
+              "id": "l05-migration-remittances",
+              "title": "Migration, Remittances, and Household Location Choices",
+              "summary": "Expected-wage queues ration migration while remittances insure households countercyclically, selection and institutional wedges sustaining place premia."
+            },
+            {
+              "id": "l06-growth-diagnostics-policy",
+              "title": "Growth Diagnostics and Policy Sequencing",
+              "summary": "Binding-constraint diagnostics rank reforms by shadow-price returns, sequencing relaxations as growth episodes shift bottlenecks dynamically."
+            },
+            {
+              "id": "l07-poverty-dynamics-measurement",
+              "title": "Poverty Dynamics and Measurement",
+              "summary": "Consumption measurement, PPP vintages, spell dynamics, and multidimensional indices construct poverty numbers whose choices dominate apparent trends."
+            },
+            {
+              "id": "l08-premature-deindustrialization",
+              "title": "Premature Deindustrialization and Manufacturing Futures",
+              "summary": "Manufacturing peaks arrive earlier under automation and services tradability, unconditional convergence properties discriminating industrial strategies from services-led paths."
+            }
+          ]
+        },
+        {
+          "id": "m10-health-economics-deepening",
+          "title": "Health Economics Deepening",
+          "summary": "Health economics at graduate depth: insurance adverse selection and moral hazard, provider payment incentives and hospital competition, pharmaceutical innovation and technology assessment, Grossman health demand and physician agency, hospital quality competition, malpractice and patient safety, health disparities, and aging with long-term care financing.",
+          "lessons": [
+            {
+              "id": "l01-health-insurance-adverse-selection",
+              "title": "Health Insurance: Adverse Selection and Moral Hazard",
+              "summary": "Risk-type self-selection unravels voluntary pools while mandates, subsidies, and risk adjustment restabilize insurance markets at incidence costs."
+            },
+            {
+              "id": "l02-provider-payment-incentives",
+              "title": "Provider Payment Incentives and Hospital Competition",
+              "summary": "Fee-for-service, DRG prospective, capitation, and bundled payments move volume, coding, selection, and quality margins jointly under multitask agency."
+            },
+            {
+              "id": "l03-pharmaceutical-innovation-hta",
+              "title": "Pharmaceutical Innovation, Patents, and Health Technology Assessment",
+              "summary": "Patents, prizes, and subscriptions finance drug innovation while QALY thresholds ration coverage and stewardship paradoxes starve antibiotics."
+            },
+            {
+              "id": "l04-demand-for-health-grossman",
+              "title": "The Demand for Health and Medical Care Agency",
+              "summary": "Health capital production with depreciating stocks and wage-priced time derives medical demand, physician agency transmitting utilization through expertise."
+            },
+            {
+              "id": "l05-hospital-competition-quality",
+              "title": "Hospital Competition, Quality, and Market Power",
+              "summary": "Fixed-price rivalry races quality and amenities while consolidation shifts bargaining prices and report cards induce selection alongside improvement."
+            },
+            {
+              "id": "l06-malpractice-patient-safety",
+              "title": "Malpractice, Defensive Medicine, and Patient Safety",
+              "summary": "Liability deterrence trades against defensive medicine and compensation access, just-culture reporting and enterprise liability reallocating safety responsibilities."
+            },
+            {
+              "id": "l07-health-disparities-inequality",
+              "title": "Health Disparities and Socioeconomic Gradients",
+              "summary": "Fundamental-cause resources regenerate socioeconomic health gradients through shifting pathways beyond healthcare access equalization alone."
+            },
+            {
+              "id": "l08-aging-longterm-care",
+              "title": "Aging, Long-Term Care, and Old-Age Insurance",
+              "summary": "Dependency arithmetic strains pension and care financing while family care crowd-out and annuity puzzles shape old-age insurance thinness."
+            }
+          ]
+        },
+        {
+          "id": "m11-education-economics-deepening",
+          "title": "Education Economics Deepening",
+          "summary": "Education economics at graduate depth: school finance equalization formulas, teacher value-added personnel policies, classroom peer effects and class size, vocational education lifecycle returns, student loan design and debt burdens, school choice and accountability, early childhood intervention scale-up, and adult training reskilling systems.",
+          "lessons": [
+            {
+              "id": "l01-school-finance-equalization",
+              "title": "School Finance and Equalization Formulas",
+              "summary": "Foundation and percentage equalization formulas compress spending gaps, capitalization and teacher sorting muting outcome equalization effects."
+            },
+            {
+              "id": "l02-teacher-value-added",
+              "title": "Teacher Value-Added and Personnel Policies",
+              "summary": "Value-added models forecast teacher contributions validated by random assignment, shrinkage and sorting biases governing personnel policy uses."
+            },
+            {
+              "id": "l03-peer-effects-classroom",
+              "title": "Peer Effects, Class Size, and Classroom Composition",
+              "summary": "Reflection problems confound peer estimates observationally while assignment lotteries identify classroom composition and class-size effects with supply tradeoffs."
+            },
+            {
+              "id": "l04-vocational-technical-education",
+              "title": "Vocational and Technical Education Returns",
+              "summary": "Vocational premiums early in careers reverse as specific skills depreciate, general capabilities and employer co-investment shaping lifecycle returns."
+            },
+            {
+              "id": "l05-student-loans-debt-design",
+              "title": "Student Loans, Debt Design, and Higher Education Finance",
+              "summary": "Income-contingent repayment transfers earnings risk publicly while dropout debt, debt aversion, and tuition capture shape higher education finance outcomes."
+            },
+            {
+              "id": "l06-school-choice-accountability",
+              "title": "School Choice, Charter Schools, and Accountability Systems",
+              "summary": "Charter lotteries and choice expansions distribute wide school quality effects concealed by sector means, resegregation and gaming margins accompanying accountability."
+            },
+            {
+              "id": "l07-early-childhood-interventions",
+              "title": "Early Childhood Interventions: Perry, Abecedarian, and Scale",
+              "summary": "Dynamic skill complementarities sustain Perry and Abecedarian long-run gains, scale-up fidelity and teacher supply attenuating demonstration effects."
+            },
+            {
+              "id": "l08-adult-training-lifelong-learning",
+              "title": "Adult Training, Reskilling, and Lifelong Learning",
+              "summary": "Training lock-in horizons, poaching externalities, and employer linkage quality govern reskilling returns evaluations average away heterogeneously."
+            }
+          ]
+        },
+        {
+          "id": "m12-behavioral-field-deepening",
+          "title": "Behavioral and Field Economics Deepening",
+          "summary": "Behavioral and field economics at graduate depth: present bias and commitment savings, nudges sludge and asymmetric paternalism, social preferences in field experiments, randomized field design methodology, reference dependence and loss aversion, overconfidence and entrepreneurial entry, scarcity and cognitive bandwidth, and social norms in behavioral policy.",
+          "lessons": [
+            {
+              "id": "l01-present-bias-savings",
+              "title": "Present Bias, Savings, and Commitment Devices",
+              "summary": "Beta-delta present bias creates commitment demand among sophisticated agents, defaults and illiquidity products exploiting inertia across saver types."
+            },
+            {
+              "id": "l02-nudges-sludge-asymmetric-paternalism",
+              "title": "Nudges, Sludge, and Asymmetric Paternalism",
+              "summary": "Choice architecture steers through defaults while sludge taxes claimants, asymmetric paternalism designing burdens rational agents barely bear."
+            },
+            {
+              "id": "l03-social-preferences-field-evidence",
+              "title": "Social Preferences: Fairness, Altruism, and Reciprocity in the Field",
+              "summary": "Fairness, altruism, and reciprocity experiments measure social preferences whose intentionality gating and crowding patterns field policies harness or disrupt."
+            },
+            {
+              "id": "l04-field-experiments-methodology",
+              "title": "Field Experiment Design and Behavioral Policy Evaluation",
+              "summary": "Cluster, encouragement, and saturation randomization designs identify field effects amid spillovers, fidelity failures, and scale general-equilibrium responses."
+            },
+            {
+              "id": "l05-reference-dependence-loss-aversion",
+              "title": "Reference Dependence and Loss Aversion in Field Settings",
+              "summary": "Kinked value functions around adaptive reference points generate endowment effects, status quo biases, and framing responses field settings measure."
+            },
+            {
+              "id": "l06-overconfidence-entrepreneurship",
+              "title": "Overconfidence, Entry, and Entrepreneurial Selection",
+              "summary": "Overconfidence components drive excess market entry experiments measure, selection and shakeouts converting private optimism into discovery subsidies."
+            },
+            {
+              "id": "l07-attention-scarcity-bandwidth",
+              "title": "Attention, Scarcity, and Cognitive Bandwidth",
+              "summary": "Scarcity tunnels bandwidth toward pressing shortfalls borrowing against unattended domains, administrative burdens compounding cognitive taxes on the poor."
+            },
+            {
+              "id": "l08-norms-culture-behavioral-policy",
+              "title": "Social Norms, Culture, and Behavioral Policy",
+              "summary": "Descriptive and injunctive norms jointly coordinate conditional conformity, prevalence messaging boomerang risks, and pluralistic ignorance equilibria campaigns perturb."
+            }
+          ]
         }
       ]
     }

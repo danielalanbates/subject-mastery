@@ -1,0 +1,27 @@
+# Hospital Competition, Quality, and Market Power
+
+Hospital competition effects on quality and costs depend on payment regimes and market structures where administered prices make rivalry-quality channels operate differently from price competition in standard markets. This lesson develops quality competition under fixed prices racing amenities and technology, consolidation and bargaining power effects on negotiated prices, and quality report cards changing provider behavior through reputation channels. Students finish by explaining why competition can raise costs under fixed prices, and how consolidation gains bargaining leverage transferable to prices without efficiency changes.
+
+When insurers or governments administer prices, hospitals compete for patients acceptable to pay fixed rates by investing quality dimensions patients and referring physicians observe. Quality competition then escalates medical arms races technology adoption duplicating expensive capabilities across rivals catchment areas. Certificate-of-need regulations historically limited facility entry capacity expansions planners directed, evaluations finding mixed cost containment against access restrictions regimes produced. Where prices negotiate freely, consolidated hospital systems bargain against insurers from network indispensability positions, price increases following mergers documented extensively antitrust enforcement challenges. Physician-hospital vertical integration shifts bargaining leverage referral capture patterns through employment contracts.
+
+Quality report cards publish risk-adjusted outcomes cardiac surgery programs exemplified New York and Pennsylvania initiatives, providers responding reputation incentives selection avoidance strategies. Selection responses treating healthier patients to protect reported mortality rates offset transparency gains evaluations quantify risk adjustment incompleteness leaves. Public reporting effects on consumer choice remain modest where referring physicians and insurers steer patients through networks cost-sharing designs. Value-based purchasing payment withholdings amplify report incentives financial channels. Hospitals game measured dimensions coding severity upward risk adjustment systems reward documentation intensity unrelated patient frailty correlations.
+
+System quality improvement collaboratives benchmarking practices spread process innovations across competing institutions cooperatives antitrust law permits. Graduate hospital economics reports payment regime, market concentration measures, selection responses, and quality dimension specificity beside competition claims, because competition is not a policy dial with uniform effects: its welfare sign flips with price-setting institutions markets inhabit. Fixed-price quality races waste resources duplicating amenities patients overvalue relative clinical dimensions, negotiated-price consolidation transfers surplus without efficiency, report cards discipline only where risk adjustment resists gaming providers innovate around.
+
+Rural hospital viability under population decline confronts consolidation efficiencies against access losses closure decisions impose. Telehealth substitution and hospital-at-home waivers reconfigure service footprints occupancy economics historically anchored inpatient beds. Nonprofit hospital tax exemptions justify community benefit obligations regulators audit extraction versus charity care accounting.
+
+Students should model quality competition under administered fixed prices. Students should trace consolidation bargaining leverage raising negotiated prices. Students should explain report card selection responses protecting measured outcomes. Students should describe arms race technology duplication under rivalrous quality. Students should diagnose coding intensity responding to risk adjustment incentives.
+
+Students should check that quality measures risk-adjust patient mix adequately. Students should verify that merger price effects separate efficiency claims evidence. Students should confirm that report card selection shows in case mix shifts. Students should recheck certificate-of-need evaluations against access outcomes. Students should examine amenity investment against clinical outcome gains. Students should test bargaining outcomes against network exclusion threats. Students should sanity check coding severity against clinical audits. Students should explain certificate-of-need effects on facility entry restrictions.
+
+Students should apply these mechanisms to a regional hospital merger review. They should separate bargaining transfers from efficiency and quality effects claimed. They should verify predictions against price responses in comparable markets. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should sketch quality race incentives under fixed prices. They should compute bargaining surplus splits under stated outside options. Finally, they should explain why fixed prices turn competition toward quality spending.
+
+## Key ideas
+
+- Fixed prices channel rivalry into quality and amenity races.
+- Consolidation shifts bargaining surplus through network indispensability.
+- Report cards induce selection alongside quality improvement.
+- Risk adjustment gaming inflates measured severity scores.
+- Competition welfare signs flip with price-setting regimes in actual practice settings.

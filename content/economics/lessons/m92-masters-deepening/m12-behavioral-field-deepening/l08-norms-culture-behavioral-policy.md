@@ -1,0 +1,27 @@
+# Social Norms, Culture, and Behavioral Policy
+
+Social norms prescribe conditional conformity behaviors updating from perceived prevalence and expectations others approve, policies shifting norms through information provision and focal interventions campaigns evaluations measure with boomerang risks. This lesson develops focus theory distinguishing descriptive versus injunctive norms, tax compliance letters social information experiments HMRC trials scale, and norm persistence cross-cultural variation higher stakes contexts exhibit. Students finish by explaining why telling people most neighbors comply can license noncompliance by minorities below descriptive norms, and how injunctive approval signals prevent boomerang effects.
+
+Focus theory Cialdini distinguishes descriptive norms what others do from injunctive norms what others approve, messages highlighting descriptive prevalence move behavior toward perceived majorities. Energy conservation home reports comparing household use neighbors descriptive feedback reduced consumption households above mean, below-average households boomeranged upward consumption increases descriptive-only messages produced. Injunctive signals emoticon approval ratings prevented boomerang backsliding while preserving reductions high users, norm message architecture design lessons operationalized utility programs. Tax compliance letters informing most citizens pay taxes local area increased payments HMRC trials at scale cost-effectiveness behavioral tax administration literatures measured. Recycling littering water conservation campaigns reuse descriptive prevalence channels conditions norms already favorable campaigns amplify.
+
+Norms differ from preferences conditionality: individuals follow norms expected others follow and believe others expect conformity joint expectations Bicchieri formalizes decompose. Sanctioning expectations deviations trigger disapproval costs internalized guilt external punishment communities enforce. Threshold distributions applying norms vary reference groups identities segments messages target. Cultural persistence migration epidemiology carrying norm repertoires across destinations economics culture persistence studies econometrics deep roots debates echo. Norms endogenous policies changing prevalence expectations tip equilibria pluralistic ignorance correcting misperceived prevalence where private acceptance exceeds perceived norms drinking campus social norms marketing interventions test.
+
+Backfire risks attend messaging deviant prevalence highlighting crime litter behaviors normalization paradoxes careless campaigns trigger. Positive deviant approaches amplify existing minority compliance behaviors communities health interventions leverage. Graduate norm policy analysis measures perceived prevalence before messaging, pairs descriptive with injunctive signals where boomerang risks exist, and tracks equilibrium persistence after campaigns end, because norms are equilibrium expectations systems interventions perturb rather than attitudes surveys merely report. Behavior follows beliefs about others as much as own evaluations, policy communications enter that belief system whether designers intend influence there or not.
+
+Norm entrepreneurs activists media framing shift perceived prevalence through visibility campaigns before actual behavior majorities change. Descriptive norm measurement surveys ask respondents estimate peers behaviors inaccuracies pluralistic ignorance magnitudes quantify. Institutional rules codify successful norm shifts into laws expectations compliance then coordinate around.
+
+Students should distinguish descriptive from injunctive norm channels. Students should trace boomerang effects descriptive-only norm messages. Students should explain conditional conformity joint expectations frameworks. Students should describe tax compliance letter social information trials. Students should diagnose pluralistic ignorance prevalence misperceptions campaigns can correct in applied community practice.
+
+Students should check that perceived prevalence measures match actual behavior distributions. Students should verify that injunctive signals accompany descriptive messages where backsliding risks. Students should confirm that reference groups messages invoke are salient identities. Students should recheck sanction expectations supporting norm conformity. Students should examine persistence after campaign messaging ends. Students should test norm messaging across cultural contexts replicated. Students should sanity check deviant prevalence highlighting against normalization risks.
+
+Students should apply these mechanisms to a recycling participation campaign design. They should separate prevalence information effects from approval signal effects. They should verify predictions against household participation records. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should design norm messages with descriptive and injunctive components paired. They should sketch boomerang response curves by baseline behavior. Finally, they should explain why prevalence information can license deviance.
+
+## Key ideas
+
+- Descriptive norms report what others actually do.
+- Injunctive norms signal what others approve doing.
+- Descriptive-only messages boomerang below-average performers upward.
+- Conditional conformity rests joint expectations about others.
+- Pluralistic ignorance sustains norms nobody privately endorses.

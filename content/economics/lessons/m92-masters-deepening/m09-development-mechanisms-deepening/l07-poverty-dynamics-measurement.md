@@ -1,0 +1,27 @@
+# Poverty Dynamics and Measurement
+
+Poverty measurement through consumption aggregates and international lines conceals dynamics: households churn around thresholds, chronic deprivation differs from transient spells, and measurement choices swing headcounts by hundreds of millions. This lesson develops consumption versus income welfare measurement with recall and diary evidence, poverty spell dynamics from panel transitions, and multidimensional deprivation indices complementing monetary lines. Students finish by explaining why most poor households in panel data are transiently poor over long horizons, and how measurement error manufactures spurious mobility.
+
+Consumption aggregates proxy permanent welfare superiorly where income volatility and informal earnings dominate, diary-based measurement recording frequent small expenditures against recall surveys telescoping infrequent large purchases. Equivalence scales adjust household size economies assumptions poverty comparisons across household compositions hinge on, per-capita versus adult-equivalent choices shifting measured poverty composition by demographics. Purchasing power parity conversions place international lines in PPP dollars whose benchmark revisions move global poverty estimates hundreds of millions without any household changing consumption. National poverty lines anchored cost-of-basic-needs baskets embed normative food shares and nonfood allowances choices disclose.
+
+Panel data reveal chronic versus transient poverty decompositions: households poor in most waves versus crossing thresholds episodically through shocks and seasonality. Spell duration analysis with measurement error corrections shows much observed mobility spurious where consumption noise crosses lines frequently, instrumenting transitions with longer aggregates shrinking both entries and exits. Vulnerability-as-expected-poverty frameworks forecast poverty probabilities from asset and shock exposure characteristics, targeting transient risk households current poverty status misses. Seasonal hunger lean periods concentrate deprivation months annual averages smooth away, consumption smoothing failures coping literature documents asset sales at distress prices.
+
+Multidimensional poverty indices combine health, education, and living standards deprivations with dual-cutoff identification counting overlapping disadvantages income lines miss. Alkire-Foster methodology decompositions attribute poverty intensity components breadth versus depth contributions policy levers target distinctly. Capability approaches justify dimensions beyond commodities where functioning conversion factors vary disability and environment, measurement frameworks translating philosophy into index construction debates. Subjective wellbeing and poverty self-assessments diverge from material aggregates systematically by reference groups. Graduate poverty analysis reports measurement instrument, PPP vintage, equivalence scale, spell dynamics with error corrections, and multidimensional robustness beside headcounts, because poverty numbers are constructed objects whose construction choices dominate apparent trends inattentive consumers attribute to economies alone.
+
+Targeting systems consuming poverty measurements inherit every construction choice aggregate statistics embed. Proxy means tests predicting consumption from assets and demographics introduce inclusion errors eligibility rules must price against exclusion costs. Community-based targeting leverages local information with elite capture risks evaluations compare against formulaic alternatives.
+
+Students should compare consumption diary and recall measurement biases. Students should trace PPP revisions moving global poverty estimates. Students should decompose chronic and transient poverty from panels. Students should explain measurement error manufacturing spurious transitions. Students should describe multidimensional dual-cutoff identification methods.
+
+Students should check that equivalence scales match welfare comparisons intended. Students should verify that recall periods align purchase frequencies measured. Students should confirm that spell corrections account consumption noise magnitudes. Students should recheck seasonal lean-period deprivation missed by annual aggregates. Students should examine vulnerability forecasts against subsequent realized spells. Students should test multidimensional robustness across dimensional cutoffs chosen. Students should sanity check subjective assessments against material aggregates.
+
+Students should apply these mechanisms to a national poverty trend reporting review. They should separate measurement revision effects from real consumption changes. They should verify predictions against panel transition matrices. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should compute headcount and poverty gap indices from sample distributions. They should sketch transition matrices between poverty classifications. Finally, they should explain how noise manufactures mobility.
+
+## Key ideas
+
+- Consumption aggregates proxy permanent welfare under volatility.
+- PPP vintages move global headcounts without real changes.
+- Chronic and transient poverty need different policy responses.
+- Measurement noise fabricates spell transitions spuriously.
+- Multidimensional indices capture deprivations income lines miss.

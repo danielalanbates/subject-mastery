@@ -1,0 +1,27 @@
+# Student Loans, Debt Design, and Higher Education Finance
+
+Student loan systems finance higher education attendance against uncertain returns, repayment designs from mortgage-style to income-contingent shifting risk between borrowers and governments through completion and earnings distributions. This lesson develops credit constraint rationale for lending where human capital cannot collateralize, income-contingent repayment insurance properties and fiscal costs, and debt burden effects on enrollment choices, major selection, and household formation evaluations measure. Students finish by explaining why debt aversion among low-income students diverges from rational borrowing models, and how repayment forgiveness thresholds distort career choices.
+
+Human capital cannot be repossessed, so private lending against education faces adverse selection and enforcement failures market rationing responses governments correct through guaranteed lending public provision. Borrowing constraints bind low-wealth students whose returns to college are high but liquidity absent, enrollment elasticities to grant aid and loan availability estimating constraint severity. Debt aversion measured borrowing gaps by income and race beyond rational expected return calculations suggest loss aversion and background risk perceptions behavioral channels augment standard models. Majors with delayed uncertain payoffs get avoided under mortgage-style repayment schedules, income contingency insuring downside enabling riskier educational investments career choices.
+
+Income-contingent repayment caps payments income shares forgiving balances after terms transfer earnings risk partly taxpayers. Fiscal costs depend graduate earnings distributions, forgiveness generosity, interest subsidies, and selection into plans borrowers optimize timing income realization strategies. Public service forgiveness programs create sectoral labor supply distortions toward qualifying employers evaluated retention effects. Default and delinquency concentrated dropout borrowers with debt but no degree completion premium worst outcomes, completion insurance designs targeting credits-to-degree margins outperform broad forgiveness transfers efficiency analyses argue. Graduate debt accumulation for professional degrees interacts licensing rents tuition capture dynamics universities pricing against loan availability.
+
+Tuition capture hypotheses that loan expansions enable price increases pass-through rates depend institutional market power nonprofit objectives governance structures vary. Grant aid displacement where institutional aid offsets external grants reduces net student benefits formulas produce. For-profit sector enrollment responses loan eligibility rules gainful employment regulations policing quality margins evidence debates. Graduate student finance reports repayment risk allocation, completion-contingent outcomes, and institutional price responses jointly per design, because loan instruments transform education financing risk distributions across borrowers taxpayers and institutions whose decisions respond to every forgiveness term written into contracts cohorts sign.
+
+Default risk concentrates where loan balances accumulated without degree completion signaling labor markets reward. Refinancing and repayment distress spillovers into credit scores housing access delay household formation margins longitudinal studies trace. Employer repayment benefits tax treatment experiments shift compensation toward debt relief recruiting margins universities observe.
+
+Students should derive borrowing constraints from human capital collateral failures. Students should explain income-contingent repayment insurance risk transfers. Students should trace debt aversion deviations from expected return models. Students should describe dropout debt outcomes concentrating default risks. Students should diagnose tuition capture responses to loan availability expansions.
+
+Students should check that repayment schedules align payment timing with earnings paths. Students should verify that forgiveness costs model earnings distributions by degree. Students should confirm that enrollment elasticities separate grant from loan channels. Students should recheck major selection responses under contingency designs. Students should examine public service labor distortions from forgiveness eligibility. Students should test institutional pricing responses against aid formula changes. Students should sanity check completion margins against debt burden outcomes.
+
+Students should apply these mechanisms to a national loan scheme reform review. They should separate access expansion effects from risk transfer fiscal costs. They should verify predictions against cohort repayment records. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should compute repayment burdens under mortgage and income-contingent schedules. They should sketch forgiveness cost curves by earnings distribution. Finally, they should explain why dropouts bear worst debt outcomes.
+
+## Key ideas
+
+- Human capital collateral failures ration private education lending.
+- Income contingency transfers earnings risk to public balance sheets.
+- Debt aversion exceeds rational borrowing calculations behaviorally.
+- Dropouts carry debt without completion premiums disproportionately.
+- Loan availability feeds tuition capture where market power persists.

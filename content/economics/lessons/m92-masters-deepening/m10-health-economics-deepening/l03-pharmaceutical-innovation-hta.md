@@ -1,0 +1,27 @@
+# Pharmaceutical Innovation, Patents, and Health Technology Assessment
+
+Drug development couples patent-financed innovation incentives against monopoly pricing access costs, health technology assessment bodies rationing coverage by cost-effectiveness thresholds societies choose. This lesson develops patent race and prize alternatives to innovation rewards, orphan drug and antibiotic market failures from appropriability gaps, and HTA threshold logic using QALY-based cost-effectiveness with equity modifiers. Students finish by explaining why antibiotics profitable socially attract little private development, and how threshold choices ration beneficial treatments explicitly.
+
+Patents grant temporary monopoly pricing power recovering sunk research costs under appropriability failures knowledge spillovers create. Patent races duplicate research investments socially wastefully while accelerating discovery probabilities privately, prize funds and advance market commitments substituting pull incentives paying for outcomes rather than exclusivity periods. Orphan drug incentives extend exclusivity and tax credits for rare-disease therapies whose small markets otherwise fail appropriability thresholds, monopoly prices nevertheless producing access controversies evaluations document. Antibiotic development suffers stewardship paradoxes: socially optimal use restricts volumes novel antibiotics need selling to recover investments, resistance externalities shortening useful product lives. Subscription payment models delinking revenue from volumes pilot solutions examiners evaluate.
+
+Health technology assessment compares interventions incremental cost per quality-adjusted life year against willingness-to-pay thresholds funding bodies set budget constraints reflecting. NICE-style thresholds around twenty to thirty thousand pounds per QALY in England anchor coverage recommendations with end-of-life and severity modifiers adjusting weights. Threshold legitimacy debates contest QALY age disability distributional assumptions embedding equal value life-years across persons differently circumstances impose. Cost-effectiveness league tables ranking interventions suffer comparator choice sensitivity incremental analysis discipline counters. Reference case methods standardize discounting outcomes perspectives comparators technology appraisals submit.
+
+Innovation ecosystem policies combine pull rewards push grants tax credits and regulatory exclusivities calibrated pipeline stages failures hide. Clinical trial costs dominate development budgets failure rates attrition early phases motivate adaptive platform trial designs shared infrastructure lessons. Evergreening strategies extending patent thickets through formulation device variations delay generic entry competition policies patent offices police. Graduate pharmaceutical economics reports incentive instrument per market failure, threshold distributional assumptions, and access outcomes pricing produces, because innovation systems judged only by drug counts ignore rationing choices cost-effectiveness institutions make explicitly on society's behalf whether thresholds are debated or hidden.
+
+Tiered pricing and compulsory licensing flexibilities in trade law govern access where patent prices exceed poor-country budgets. Voluntary licensing pools aggregate patent rights for generic production in licensed territories, access outcomes evaluations track medicine availability changes. Neglected disease partnerships substitute philanthropic push funding where commercial returns absent entirely.
+
+Students should compare patent exclusivity against prize reward innovation mechanisms. Students should explain antibiotic stewardship paradoxes under volume-based revenue. Students should trace QALY threshold rationing logic for coverage decisions. Students should describe orphan incentives correcting small-market appropriability failures. Students should diagnose evergreening strategies delaying generic competition entry.
+
+Students should check that incremental analyses use appropriate comparators. Students should verify that discounting follows reference case specifications. Students should confirm that subscription payments delink antibiotic revenue from volumes. Students should recheck orphan designations against prevalence thresholds set. Students should examine severity modifiers altering threshold weights applied. Students should test prize sizes against development costs estimated. Students should sanity check access prices against cost-effectiveness recommendations.
+
+Students should apply these mechanisms to a novel antibiotic procurement design. They should separate innovation incentive adequacy from access pricing outcomes. They should verify predictions against subscription pilot evaluations. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should compute incremental cost-effectiveness ratios from trial summaries. They should sketch patent race duplication costs. Finally, they should explain why stewardship undermines antibiotic revenues.
+
+## Key ideas
+
+- Patents finance innovation through temporary monopoly pricing.
+- Stewardship suppresses antibiotic volumes profits require selling.
+- QALY thresholds ration coverage by incremental cost-effectiveness.
+- Pull incentives pay outcomes alternative to exclusivity periods.
+- Evergreening extends exclusivity delaying generic entry competition.

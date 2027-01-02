@@ -1,0 +1,27 @@
+# Social Preferences: Fairness, Altruism, and Reciprocity in the Field
+
+Social preferences modify pure self-interest through fairness concerns, altruistic giving, and reciprocal responses intentionality signals condition, field experiments measuring their prevalence where stakes and contexts carry ecological validity laboratory games lack. This lesson develops ultimatum and dictator game evidence across societies, conditional cooperation public goods experiments decay patterns, and warm-glow versus pure altruism identification Andreoni impure altruism models separate. Students finish by explaining why strangers split windfalls unevenly in anonymous one-shot games, and how intentionality judgments gate reciprocal retaliation reward behaviors substantially.
+
+Ultimatum games proposers offer splits responders reject costly punishments unfair offers, rejection rates varying across cultures proportionally local market norms fairness benchmarks Henrich cross-societal studies document. Dictator games anonymous recipients offers lower than ultimatum initial offers structural strategic motives absent, positive giving persists pure altruism warm glow channels experiments vary anonymity observability double-blind protocols isolate. Public goods games contributions decay over repeated rounds free-riding temptations unravel cooperation absent punishment opportunities, conditional cooperators types matching others contributions sustains partial provision. Punishment institutions access costly sanctions restore cooperation experiments find especially antisocial punishment spiteful deviations societies vary.
+
+Reciprocity models condition kindness responses perceived intentions: intentional kind acts returned, accidental benefits less reciprocated, unkind intentions punished disproportionately harms equal outcomes judges intentions culpability. Gift exchange labor experiments wages above market clearing effort reciprocation employers practices wage premiums sustain models formalize. Prosocial recent evidence debates overestimated due experimenter demand effects publication selection replications preregistered multisite designs measure effect sizes robustly smaller stated literatures initially claimed. Cultural evolution theories fairness norms co-evolved market integration religion community size predictors cross-societal variation studies estimate.
+
+Field applications charitable fundraising seed money leadership gifts matching grants crowding patterns impure altruism predicts: government grants crowd out private donations partially warm glow motives preserve because donors purchase giving act itself. Blood donation payment debates crowding intrinsic motivations titmuss arguments modern experiments revisit contexts. Graduate social preference analysis reports anonymity protocols, intentionality manipulations, stakes, and cultural scope per finding, because laboratory stylized games measure preference components field interventions assemble in proportions contexts decide. Fairness is demographically distributed technology behavior policy designs harnessing or crowding must measure locally before transplanting.
+
+Inequity aversion models Fehr-Schmidt parameterize advantageous and disadvantageous inequality disutilities individuals trade against own payoffs. Status seeking and image motivation add audience-dependent giving channels observability manipulations experiments separate. Norm activation through descriptive social information shifts behavior where reference group conduct perceived prevalence changes.
+
+Students should trace ultimatum rejection variation across societies studied. Students should explain dictator giving under double-blind anonymity protocols. Students should describe conditional cooperation decay in public goods rounds. Students should distinguish pure altruism against warm glow motives. Students should diagnose intentionality gating reciprocity responses experimentally. Students should explain inequity aversion parameters trading own payoff against fairness distributions. Students should compare laboratory games against field stakes contexts directly.
+
+Students should check that anonymity protocols actually conceal decisions from observers. Students should verify that stakes scale findings across contexts tested. Students should confirm that punishment opportunities separate cooperation restoration channels. Students should recheck crowding estimates against grant variation exogenous. Students should examine antisocial punishment prevalence across subject pools. Students should test gift exchange effort responses to wage premia. Students should sanity check demand effects through preregistered replications.
+
+Students should apply these mechanisms to a charitable fundraising campaign design. They should separate warm-glow solicitation appeals from pure altruism impact messaging. They should verify predictions against matching grant field trials. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should design a double-blind dictator protocol. They should sketch conditional cooperation contribution schedules. Finally, they should explain why intentions gate reciprocity.
+
+## Key ideas
+
+- Costly rejection punishes unfair offers in ultimatum games.
+- Anonymous giving persists through altruism and warm glow.
+- Conditional cooperators match contributions others make.
+- Intentions condition reciprocal reward and punishment responses.
+- Crowding partially offsets grants under impure altruism.

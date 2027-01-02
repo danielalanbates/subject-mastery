@@ -1,0 +1,25 @@
+# Health Insurance: Adverse Selection and Moral Hazard
+
+Health insurance markets unravel under asymmetric information where buyers know risks insurers price average premiums, while coverage itself changes demand for care through ex post moral hazard. This lesson develops Akerlof death spirals and Rothschild-Stiglitz separating equilibria, ex ante prevention versus ex post consumption moral hazard distinctions, and mandate and risk-adjustment countermeasures evidence evaluates. Students finish by explaining why voluntary insurance markets underserve high risks, and how mandates stabilize pools at welfare costs compulsory participation imposes on low risks.
+
+Adverse selection arises when individuals know health risks insurers cannot price individually: high-risk types buy generous coverage disproportionately, premiums rise, low risks exit, pools deteriorate in spirals textbook models formalize. Rothschild-Stiglitz equilibria separate types through contract menus where high risks choose expensive full coverage and low risks accept deductibles signaling types, existence failing in some parameter regions where pooling or non-existence replaces separation. Employer group pooling pools workers at group-average premiums, which sustains employment-based risk pools, at the cost of job-lock distortions tying mobility to coverage generosity. Individual market reforms combine guaranteed issue with mandates, subsidies, and risk adjustment transfers insurers enrolling sicker pools compensate, Massachusetts and ACA evaluations measuring coverage expansions against premium spirals contained or realized.
+
+Ex post moral hazard describes insured patients consuming care beyond efficient quantities because marginal prices at point of service fall below resource costs, demand elasticities estimated ranging by service category and cost sharing designs. RAND Health Insurance Experiment randomized cost sharing found utilization responds to copayments with health outcomes largely insensitive except low-income chronically ill subgroups, elasticities grounding benefit design tradeoffs. Ex ante moral hazard where coverage reduces prevention incentives receives weaker empirical support in most settings studied. Supplier-induced demand through provider agency overlaps patient moral hazard observationally, fee-for-service incentives expanding volumes physicians control at their discretion. Managed care gatekeeping and capitation transfer utilization incentives between payers providers risk-selection responses follow contract margins.
+
+Risk adjustment transfers reallocate premiums across insurers by enrollee health scores reducing selection incentives profits from favorable pooling create. Coding intensity gaming inflates measured risk scores where payments follow diagnoses plans document differentially, audit regimes countering. Public option and mandate designs debate residual uninsured populations adverse selection leaves behind. Graduate health insurance analysis reports pool composition dynamics, demand elasticities by service, and mandate welfare incidence by risk type, because insurance market failures are equilibrium selection phenomena interventions re-equilibrate rather than defects exhortation fixes.
+
+Students should derive adverse selection death spirals from type-dependent willingness to pay. Students should explain Rothschild-Stiglitz separating contract menus. Students should distinguish ex ante from ex post moral hazard empirically. Students should trace mandate stabilization effects on risk pools. Students should describe risk adjustment neutralizing selection profits. Students should explain employer pooling stabilizing adverse selection through group enrollment institutions in practice.
+
+Students should check that premiums reflect pool compositions dynamically. Students should verify that separating contracts remain incentive compatible. Students should confirm that cost-sharing elasticities vary by service category. Students should recheck coding intensity against audit findings. Students should examine job lock effects on labor mobility. Students should test mandate welfare incidence by risk deciles. Students should sanity check supplier-induced demand separating from patient demand.
+
+Students should apply these mechanisms to an individual health exchange design review. They should separate selection stabilization from coverage generosity choices. They should verify predictions against mandate repeal natural experiments. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should simulate premium spirals under stated risk distributions. They should sketch separating contract menus for two risk types. Finally, they should explain why voluntary pools unravel.
+
+## Key ideas
+
+- High-risk self-selection raises premiums driving low risks out.
+- Separating menus sort types through deductible choices.
+- Coverage lowers point-of-service prices inducing utilization.
+- Mandates and risk adjustment stabilize pools deliberately.
+- Coding intensity games risk-adjustment payment formulas.

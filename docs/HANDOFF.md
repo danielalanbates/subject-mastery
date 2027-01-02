@@ -626,3 +626,17 @@ docs/DEPTH_EXPANSION_PLAN.md.
   remains planned: narration with Hadley and the segment hear-back pass
   are still needed before publishing. Next: economics master's deepening
   wave 3, computer science wave 4, statistics waves 4+.
+- Progress 2027-01-01 (later still): economics master's deepening wave 3
+  modules m09-m12 (development mechanisms, health economics, education
+  economics, behavioral and field economics) drafted in plain prose at
+  contract prose counts, registered, and self-reviewed -- 32 lessons.
+  Independent verification by a separate agent re-read every lesson and
+  flagged 17 items (an internally contradictory labor-flow claim, reversed
+  "undersave rationally under myopia" logic, entry described as privately
+  profitable rather than apparently so under biased beliefs, and garbled
+  clauses); all were fixed and grep-confirmed. tools/verify.sh passes;
+  web/tests/e2e_playwright.py passes 96/96 on a fixture dist after one
+  flaky timing run (no player code changed in this wave). Level remains
+  planned: narration with Hadley and the segment hear-back pass are still
+  needed before publishing. Next: computer science wave 4, statistics
+  waves 4+, economics waves 4+.

@@ -1174,6 +1174,194 @@
               "summary": "Tracking, finance, and geophysical assimilation stress particle machinery differently, with dimension and domain metrics deciding architecture."
             }
           ]
+        },
+        {
+          "id": "m09-spatial-statistics-deepening",
+          "title": "Spatial Statistics Deepening",
+          "summary": "Spatial statistics at graduate depth: kriging and Gaussian process prediction, areal CAR models and disease mapping, point processes and log-Gaussian Cox models, spatiotemporal dynamics, spatial confounding under interference, monitoring network design, change of support and the modifiable areal unit problem, and max-stable spatial extremes.",
+          "lessons": [
+            {
+              "id": "l01-kriging-gaussian-process-spatial",
+              "title": "Kriging and Gaussian Process Spatial Prediction",
+              "summary": "Variogram-estimated covariances drive kriging weights and prediction variances, with nugget decomposition and trend confounding governing geostatistical extrapolation honesty."
+            },
+            {
+              "id": "l02-areal-car-models",
+              "title": "Areal Data and Conditional Autoregressive Models",
+              "summary": "CAR and BYM convolution models smooth areal rates through adjacency graphs, separating spatial pattern from unstructured noise under graph-definition sensitivity."
+            },
+            {
+              "id": "l03-spatial-point-processes-advanced",
+              "title": "Spatial Point Processes: Intensity, Interaction, and Log-Gaussian Cox Models",
+              "summary": "Intensity estimation and second-order diagnostics separate covariate-driven inhomogeneity from interaction clustering in Cox and Gibbs point processes."
+            },
+            {
+              "id": "l04-spatiotemporal-models",
+              "title": "Spatiotemporal Models and Dynamic Disease Mapping",
+              "summary": "Separable and advected covariances plus dynamic latent fields model evolving risk surfaces, reporting delays, and outbreak nowcasting."
+            },
+            {
+              "id": "l05-spatial-confounding-causal",
+              "title": "Spatial Confounding and Causal Identification under Interference",
+              "summary": "Smooth latent fields confound spatial exposures while interference fragments effects into direct and spillover estimands requiring scale-aware identification."
+            },
+            {
+              "id": "l06-spatial-design-monitoring-networks",
+              "title": "Spatial Design and Monitoring Network Optimization",
+              "summary": "Kriging-variance, entropy, and detection criteria place monitoring sensors under cost, coverage, equity, and failure-redundancy constraints."
+            },
+            {
+              "id": "l07-change-support-maup",
+              "title": "Change of Support and the Modifiable Areal Unit Problem",
+              "summary": "Block aggregation transforms covariances and inflates ecological correlations, while zoning choices alone can reverse areal statistical conclusions."
+            },
+            {
+              "id": "l08-spatial-extremes-max-stable",
+              "title": "Spatial Extremes and Max-Stable Processes",
+              "summary": "Max-stable processes and extremal coefficients model joint tail dependence across locations, distinguishing asymptotic dependence for compound risk aggregation."
+            }
+          ]
+        },
+        {
+          "id": "m10-statistical-genetics-deepening",
+          "title": "Statistical Genetics Deepening",
+          "summary": "Statistical genetics at graduate depth: GWAS design and stratification control, linkage disequilibrium and heritability estimation, polygenic risk score construction and portability, Mendelian randomization, fine-mapping and colocalization, rare-variant burden tests, eQTL and transcriptome-wide association, and cross-trait genetic correlation.",
+          "lessons": [
+            {
+              "id": "l01-gwas-design-analysis",
+              "title": "GWAS Design and Analysis",
+              "summary": "Genome-wide scans control millions of tests and ancestry stratification through thresholds, principal components, mixed models, and replication standards."
+            },
+            {
+              "id": "l02-heritability-ld-scores",
+              "title": "Linkage Disequilibrium, Heritability, and LD Score Regression",
+              "summary": "LD score regression and GREML partition tagged SNP heritability from stratification intercepts, ancestry-specific LD governing estimate portability."
+            },
+            {
+              "id": "l03-polygenic-risk-scores",
+              "title": "Polygenic Risk Scores: Construction and Portability",
+              "summary": "Clumping, Bayesian shrinkage, and multi-ancestry methods build polygenic predictors whose portability and calibration are population-bound empirical properties."
+            },
+            {
+              "id": "l04-mendelian-randomization",
+              "title": "Mendelian Randomization and Genetic Instruments",
+              "summary": "Genetic instruments estimate causal effects under relevance, independence, and exclusion assumptions probed by pleiotropy-robust and within-family designs."
+            },
+            {
+              "id": "l05-finemapping-colocalization",
+              "title": "Fine-Mapping and Colocalization",
+              "summary": "Credible sets and SuSiE signals narrow causal candidates while colocalization separates shared variants from LD-neighbor linkage coincidences."
+            },
+            {
+              "id": "l06-rare-variant-burden-tests",
+              "title": "Rare Variant Burden and Variance-Component Tests",
+              "summary": "Burden collapsing and SKAT variance components aggregate rare alleles under directional or bidirectional effect architectures across gene masks."
+            },
+            {
+              "id": "l07-eqtl-transcriptome-wide",
+              "title": "Expression QTL Mapping and Transcriptome-Wide Association",
+              "summary": "Cis-eQTL mapping and TWAS projection prioritize mediated genes, with colocalization and tissue context deciding causal interpretation scopes."
+            },
+            {
+              "id": "l08-genetic-correlation-cross-trait",
+              "title": "Genetic Correlation and Cross-Trait Genetic Analysis",
+              "summary": "Cross-trait LD scores and genomic SEM estimate shared architecture and latent factors without orienting causation between traits."
+            }
+          ]
+        },
+        {
+          "id": "m11-network-statistics-deepening",
+          "title": "Network Statistics Deepening",
+          "summary": "Network statistics at graduate depth: random graph models and degree distributions, stochastic block models, latent position models, exponential random graph models and degeneracy, dynamic and temporal networks, community detection against null models, graph embeddings, and diffusion and Hawkes process contagion.",
+          "lessons": [
+            {
+              "id": "l01-random-graph-models-degree",
+              "title": "Random Graph Models and Degree Distributions",
+              "summary": "Erdos-Renyi, configuration, and preferential-attachment models generate degree patterns whose null ensembles discipline network statistic claims."
+            },
+            {
+              "id": "l02-stochastic-block-models",
+              "title": "Stochastic Block Models and Community Inference",
+              "summary": "Block likelihoods infer communities with degree corrections and mixed memberships, bounded by detectability thresholds and spurious hub splits."
+            },
+            {
+              "id": "l03-latent-position-distance-models",
+              "title": "Latent Position and Latent Distance Models",
+              "summary": "Geometric latent positions explain clustering and transitivity through distances, spectral embeddings recovering coordinates up to invariance."
+            },
+            {
+              "id": "l04-ergm-degeneracy-inference",
+              "title": "Exponential Random Graph Models and Degeneracy",
+              "summary": "Exponential-family graph models fit local statistics by MCMC while degeneracy and geometric weighting determine simulation stability."
+            },
+            {
+              "id": "l05-dynamic-temporal-networks",
+              "title": "Dynamic and Temporal Networks: TERGMs and Relational Events",
+              "summary": "Formation-persistence decompositions, actor-oriented models, and relational event hazards analyze tie evolution at event resolution."
+            },
+            {
+              "id": "l06-community-detection-null-models",
+              "title": "Community Detection and Null Model Resolution",
+              "summary": "Modularity optimization against degree-preserving nulls detects communities subject to resolution limits and consensus stabilization."
+            },
+            {
+              "id": "l07-graph-embeddings-representation",
+              "title": "Graph Embeddings and Network Representation Learning",
+              "summary": "Random-walk factorization, role embeddings, and message-passing networks vectorize graphs for downstream prediction with leakage-controlled evaluation."
+            },
+            {
+              "id": "l08-diffusion-cascades-hawkes",
+              "title": "Network Diffusion, Cascades, and Hawkes Processes",
+              "summary": "Cascade thresholds and Hawkes excitation model spread through networks, homophily controls separating influence from assortative clustering."
+            }
+          ]
+        },
+        {
+          "id": "m12-financial-statistics-deepening",
+          "title": "Financial Statistics Deepening",
+          "summary": "Financial statistics at graduate depth: GARCH volatility families, stochastic volatility and leverage, realized volatility from high-frequency data, expected shortfall elicitability and backtesting, copula and vine dependence models, regime switching and structural breaks, large-panel factor structure, and market microstructure econometrics.",
+          "lessons": [
+            {
+              "id": "l01-garch-volatility-models",
+              "title": "Volatility Econometrics: The GARCH Family",
+              "summary": "ARCH and GARCH recursions with asymmetric leverage terms forecast clustered volatility characterized by persistence sums and news impact curves."
+            },
+            {
+              "id": "l02-stochastic-volatility-leverage",
+              "title": "Stochastic Volatility and Leverage Effects",
+              "summary": "Latent log-variance state processes inferred by particle methods generate leverage endogenously through return-volatility innovation correlation."
+            },
+            {
+              "id": "l03-realized-volatility-high-frequency",
+              "title": "Realized Volatility and High-Frequency Econometrics",
+              "summary": "Realized variance from intraday returns requires microstructure-noise corrections, jump separation, and synchronization handling at fine sampling scales."
+            },
+            {
+              "id": "l04-expected-shortfall-backtesting",
+              "title": "Tail Risk, Expected Shortfall, and Backtesting",
+              "summary": "Jointly elicitable (VaR, ES) scoring and Acerbi-Szekely tail backtests evaluate expected shortfall forecasts beyond breach counts."
+            },
+            {
+              "id": "l05-copula-contagion-vine-models",
+              "title": "Copula Models for Contagion and Portfolio Risk",
+              "summary": "Copula families and vine constructions capture asymmetric tail dependence, Forbes-Rigobon corrections separating contagion from volatility scaling."
+            },
+            {
+              "id": "l06-regime-switching-breaks",
+              "title": "Regime Switching and Structural Breaks in Returns",
+              "summary": "Markov-switching filtering and Bai-Perron break searches date latent regimes and parameter shifts confounding long-sample volatility persistence."
+            },
+            {
+              "id": "l07-factor-structure-large-panels",
+              "title": "Factor Structure in Large Panels of Returns",
+              "summary": "Approximate factor models extract pervasive components by principal components, rotation indeterminacy and Shanken corrections governing pricing inference."
+            },
+            {
+              "id": "l08-market-microstructure-econometrics",
+              "title": "Market Microstructure Econometrics",
+              "summary": "Bid-ask bounce, adverse selection spreads, and order-flow imbalance models explain observed prices around latent efficient values."
+            }
+          ]
         }
       ]
     }

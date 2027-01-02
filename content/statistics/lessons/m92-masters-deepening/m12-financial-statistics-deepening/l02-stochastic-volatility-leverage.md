@@ -1,0 +1,27 @@
+# Stochastic Volatility and Leverage Effects
+
+Stochastic volatility models treat log variance as a latent autoregressive process observed noisily through returns, separating variance dynamics from return shocks in ways GARCH recursions constrain functionally. This lesson develops state-space formulations with log-chi-square measurement transformations, particle and quasi-Monte Carlo estimation strategies integrating latent volatility paths, and leverage correlations between return and volatility innovations. Students finish by explaining why volatility is latent yet estimable from return magnitudes, and how leverage correlations sign asymmetric responses.
+
+Stochastic volatility specifications evolve log variance through autoregressive latent processes while returns scale by exponentiated half variances times innovation draws. Observing returns r_t informs variance magnitudes through |r_t| information but sign carries separate innovation content, state-space filtering extracting latent paths particle methods from the SMC module implement. Log transformation of squared returns yields linear measurement equations with log-chi-square errors whose moments and non-Gaussianity quasi-Monte Carlo mixtures of normals approximate tractably. Kalman filtering on transformed data provides fast approximate inference, particle Gibbs sampling of latent paths and parameters jointly provides Bayesian treatment at computational costs simulation budgets must carry.
+
+Negative correlation between return innovations and volatility innovations generates leverage effects endogenously: negative shocks coincide with volatility increases driving asymmetric news impact curves GARCH threshold terms approximate reduced-form. Joint likelihoods integrating latent paths capture leverage parameters identification from co-movement patterns returns and absolute returns exhibit. Mixture innovation distributions address excess kurtosis beyond Gaussian stochastic volatility generates through variance mixing alone. Realized volatility observations from high-frequency data enter measurement equations, sharpening latent path identification beyond daily returns; later lessons develop fusion models using them. Multi-asset extensions correlate latent volatility factors across markets with Cholesky decompositions state innovations share modifying portfolio risk dynamics.
+
+Estimation comparisons between GARCH and stochastic volatility families show forecast differences modest at daily horizons widening where latent path flexibility matters long samples. Bayesian posterior sampling over volatility paths reveals uncertainty bands around latent states daily-return-only data leave wide, realized measures narrowing them. Model risk concentrates in innovation distribution assumptions and leverage correlation stability across regimes. Graduate volatility modeling reports latent path uncertainty, leverage parameter evidence, and out-of-sample variance forecasts against GARCH benchmarks, because latent-state sophistication must earn complexity through predictive gains measurable records demonstrate rather than theoretical elegance alone.
+
+Forecasting with stochastic volatility propagates latent path uncertainty into predictive densities wider than point-estimated GARCH recursions produce. Option pricing under stochastic volatility generates implied volatility smiles through variance mixing over horizons, surface patterns GARCH option adjustments approximate through regime shifts instead. Risk systems consuming volatility forecasts must therefore declare whether latent uncertainty is integrated or conditioned away.
+
+Students should formulate stochastic volatility state-space equations for returns. Students should trace log-square transformations linearizing measurement equations. Students should explain particle inference integrating latent volatility paths. Students should derive leverage correlations from innovation dependence. Students should compare GARCH restrictions against latent flexibility gains.
+
+Students should check that latent persistence estimates respect stationarity observed. Students should verify that transformed measurement errors match mixture approximations. Students should confirm that leverage correlations replicate across subsamples. Students should recheck particle degeneracy in latent path sampling. Students should examine posterior path uncertainty widths under daily data. Students should test realized measure fusion tightening path estimates. Students should sanity check forecast gains against GARCH benchmarks.
+
+Students should apply these mechanisms to an index volatility latent path reconstruction. They should separate return-shock effects from latent variance innovations. They should verify predictions against realized volatility measurements. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should sketch stochastic volatility state-space diagrams. They should compute log-square measurement moments for Gaussian innovations. Finally, they should explain how magnitude observations identify latent variance.
+
+## Key ideas
+
+- Latent log variance evolves autonomously behind returns.
+- Squared-return magnitudes inform variance states noisily.
+- Particle methods integrate latent paths for inference.
+- Innovation correlation generates leverage asymmetry endogenously.
+- Realized measures sharpen latent path identification fusion.

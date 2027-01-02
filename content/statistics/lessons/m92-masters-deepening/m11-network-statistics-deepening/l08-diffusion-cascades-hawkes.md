@@ -1,0 +1,27 @@
+# Network Diffusion, Cascades, and Hawkes Processes
+
+Diffusion processes spread information, adoption, and behavior through networks where thresholds, exposure counts, and self-excitation govern cascade sizes observed data must identify. This lesson develops independent cascade and linear threshold influence models, Hawkes self-exciting point processes separating exogenous shocks from endogenous contagion, and identification challenges distinguishing homophily-driven correlation from genuine influence contagion. Students finish by explaining why clustered adoption patterns cannot alone prove contagion, and how temporal excitation signatures identify endogenous spread.
+
+Independent cascade models activate neighbors independently per contact attempt with edge probabilities, while linear threshold models activate nodes when weighted active neighbor fractions cross heterogeneous thresholds. Granovetter threshold foundations explain collective behavior distributions from threshold heterogeneity alone, Watts cascade conditions identify global spread windows in threshold parameter spaces where sparse seeds can trigger system-wide cascades. Simple contagions requiring single exposure spread like epidemics along shortest paths, complex contagions requiring multiple reinforcing exposures cluster locally and stall across sparse bridges, adoption data discriminating regimes through exposure-response curves. Influence maximization selects seed sets greedily under submodular coverage guarantees offline models assume, deployment realities shifting objectives online learning problems.
+
+Hawkes processes model event intensity as baseline exogenous rate plus excitation kernels triggered by past events, branching representations decomposing events into immigrants and offspring generations. Epidemic-style reproduction numbers greater or less than one govern explosion versus extinction regimes estimated from event timestamps. Multivariate Hawkes networks extend excitation across node types and users, information diffusion studies estimating cross-excitation matrices. Spectral diagnostics distinguish endogenous bursts from exogenous news shocks driving many events simultaneously, correlation patterns naive contagion claims misread. Parameter estimation through likelihood optimization handles kernel shapes exponential and power-law triggering temporal fingerprints decay profiles exhibit.
+
+Identification confronts homophily: similar people connect and adopt similarly for reasons independent of influence, clustered adoption reflecting sorting rather than contagion. Shalizi and Thomas formalized homophily-contagion equivalence observational limits, randomized exposure experiments and exogenous shock instruments breaking ties where available. Network formation selection into ties based on latent traits confounds diffusion regressions unless latent space controls included. Temporal ordering helps where exposures timestamp before adoptions, anticipation and simultaneous shocks still mimicking influence. Graduate diffusion analysis reports exposure definitions, homophily controls, excitation kernel fits, and experiment or instrument sources beside cascade claims, because influence is the network statistic most coveted by applications and most confounded by selection into connections.
+
+Influence maximization deployment faces adversarial adaptation where targeted seeding changes behavior receiving campaigns measure. Bandit sequential seeding balances exploration of influential niches against exploitation of learned cascade models under budget constraints. Ethical review of manipulation experiments on platform populations increasingly gates diffusion research protocols involving human subjects.
+
+Students should simulate independent cascade spread across network samples. Students should derive threshold conditions for global cascade windows. Students should trace Hawkes branching separating immigrants from offspring events. Students should explain complex contagion exposure-response signatures. Students should diagnose homophily mimicking contagion observationally.
+
+Students should check that exposure timestamps precede adoption outcomes measured. Students should verify that excitation kernels decay profiles fit event histories. Students should confirm that branching ratios stay in stable regimes estimated. Students should recheck threshold distributions against adoption fractions. Students should examine exogenous shock instruments breaking homophily ties. Students should test simple versus complex contagion discrimination. Students should sanity check seed selection claims under model uncertainty.
+
+Students should apply these mechanisms to a product adoption campaign audit. They should separate influence-driven spread from assortative clustering evidence. They should verify predictions against randomized exposure holdouts. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should simulate threshold cascades on a small network. They should sketch Hawkes intensity paths after event bursts. Finally, they should explain why homophily mimics contagion.
+
+## Key ideas
+
+- Independent cascades spread through per-contact activation chances.
+- Threshold heterogeneity determines global cascade windows.
+- Hawkes branching decomposes events into exogenous and endogenous parts.
+- Complex contagions need reinforced multi-source exposure.
+- Homophily and influence remain observationally entangled without designs.

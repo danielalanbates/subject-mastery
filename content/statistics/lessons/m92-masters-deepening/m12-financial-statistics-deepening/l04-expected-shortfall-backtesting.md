@@ -1,0 +1,25 @@
+# Tail Risk, Expected Shortfall, and Backtesting
+
+Expected shortfall measures average losses beyond value-at-risk quantiles, coherent risk properties regulators adopted after VaR blind spots in crisis losses exposed estimation gaps. This lesson develops elicitability theory distinguishing jointly elicitable (VaR, ES) pairs from ES alone, Acerbi-Szekely backtests for ES accuracy, and extreme value tail modeling feeding capital calculations. Students finish by explaining why expected shortfall cannot be backtested with VaR-style breach counts alone, and how joint scoring rules restore forecast evaluation discipline.
+
+Value-at-risk reports loss quantiles exceeded with stated probabilities but ignores severity beyond thresholds, tail blindness incentives encouraging positions accumulating catastrophe risk just beyond measured quantiles. Expected shortfall averages losses in the tail beyond VaR, satisfying coherence axioms subadditivity diversifies correctly where VaR fails. Elicitability theory asks whether risk functionals admit scoring functions whose expectations minimize only at true values: quantiles are elicitable through pinball losses, Expected Shortfall alone is not, while the (VaR, ES) pair jointly is elicitable through joint scoring constructions due to Fissler and Ziegel. Forecast comparison frameworks respecting elicitability order models by proper scores rather than ad hoc breach counts. Regulatory backtesting moved toward ES at 97.5 percent under FRTB standards approximating VaR 99 percent robustness while smoothing tail incentives.
+
+Backtest design for ES uses exceedance residuals averaging realized losses beyond VaR forecasts against predicted ES values over evaluation windows. Acerbi-Szekely tests formulate statistics comparing realized tail means against forecasts under null calibration, bootstrap distributions handling estimation uncertainty and overlapping windows. Sample sizes tail events permit run very long: distinguishing ES forecast accuracy requires hundreds of exceedances making decade-scale windows standard. Joint backtests simultaneously examine VaR breach frequencies and ES tail means preventing models passing counts while understating severity. Stress periods dominate evidence where regime dependence violates stationarity backtests assume. Model approval processes combine backtest outcomes with profit-and-loss attribution checks desks cannot hide forecast errors inside accounting adjustments.
+
+Extreme value theory models tails beyond thresholds through generalized Pareto exceedances and generalized extreme value block maxima, tail indices governing ES-to-VaR ratios capital multipliers regulators set. Hill estimators and peaks-over-threshold fits carry threshold sensitivity analysts navigate through stability plots. Tail dependence across portfolios returns to spatial extremes logic financial copula lesson develops. Honest risk reporting pairs ES point forecasts with backtest p-values, exceedance counts, worst realized losses, and threshold choices, because tail risk measurement is irreducibly sparse-data inference where uncertainty about the tail itself dwarfs precision language capital adequacy debates often pretend. Graduate risk econometrics treats elicitability as design constraint on evaluation itself, not technical footnote.
+
+Students should contrast VaR quantiles against ES tail averages definitionally. Students should explain joint elicitability of (VaR, ES) pairs versus ES alone. Students should trace Acerbi-Szekely statistics testing tail calibration. Students should describe generalized Pareto exceedance tail modeling. Students should diagnose breach-count backtests missing severity information.
+
+Students should check that VaR breach frequencies calibrate at nominal levels. Students should verify that ES exceedance means match forecasts within sampling errors. Students should confirm that scoring rules respect joint elicitability ordering. Students should recheck threshold stability in tail index estimates. Students should examine window lengths needed for tail test power. Students should test P-and-L attribution against desk forecasts. Students should sanity check capital multipliers against estimated tail indices.
+
+Students should apply these mechanisms to a trading book capital model review. They should separate quantile calibration from tail severity accuracy. They should verify predictions against joint scoring comparisons. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should compute ES from a sample loss distribution. They should sketch pinball loss minimization for quantiles. Finally, they should explain why ES alone lacks elicitable scoring.
+
+## Key ideas
+
+- Expected shortfall averages severity beyond VaR thresholds.
+- Joint (VaR, ES) elicitability enables proper forecast scoring.
+- Tail-mean backtests examine severity beyond breach counts.
+- Extreme value models extrapolate tail shapes beyond data.
+- Sparse exceedances limit backtest power unavoidably.

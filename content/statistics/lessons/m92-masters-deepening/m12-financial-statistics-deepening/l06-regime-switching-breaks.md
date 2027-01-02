@@ -1,0 +1,27 @@
+# Regime Switching and Structural Breaks in Returns
+
+Markov-switching models let means, volatilities, and correlations jump between latent regimes whose persistence Hamilton's framework estimates through filtered and smoothed state probabilities. This lesson develops Markov-switching ARMA dynamics with Kim smoothing algorithms, structural break detection in means and variances with sup-Wald and Bai-Perron procedures, and regime-dependent risk forecasting where current-state probabilities weight scenario distributions. Students finish by explaining why smoothed regime probabilities use future data retrospectively, and how breaks masquerade as GARCH persistence in long samples.
+
+Regime-switching models posit latent discrete states evolving as Markov chains with transition probabilities governing persistence, observable returns following state-dependent distributions whose parameters shift across bull, bear, and crisis regimes empirically. Hamilton's original equity premium application identified bear markets through jointly negative means and elevated variances state inference disentangles. Kim's algorithm filters state probabilities forward then smooths backward incorporating full sample information, smoothed probabilities dating regimes retrospectively while filtered probabilities support real-time inference without look-ahead. Parameter estimation through EM or direct likelihood optimization handles label switching and local optima starting-value disciplines multi-start searches must manage. Average regime durations implied by transition matrices summarize persistence markets participants experience.
+
+Structural break econometrics tests parameter constancy against unknown break dates through supremum Wald statistics searching split points minimizing residual criteria. Bai-Perron sequential procedures estimate multiple break dates with global least squares search and information criteria selecting counts. Confidence intervals for break dates widen where break magnitudes are small relative noise, dated events matching candidate policy or crisis announcements gains credibility. Variance breaks in return series confound mean break tests unless heteroskedasticity-robust formulations applied, volatility regimes from GARCH lessons interacting break inference substantially. Rolling-window estimates visualize gradual instability serving exploratory roles significance procedures formalize.
+
+Regime-dependent forecasting blends state-conditional distributions by filtered probabilities current data support, crisis-regime probability spikes widening predictive densities before realized losses validate warnings. Break-adjusted GARCH estimation separating deterministic variance shifts from shock persistence resolves near-integrated artifacts breaking long-sample fits. Policy applications date monetary regime changes, exchange rate arrangement collapses, and banking crisis onsets model-based chronologies literature tournaments compare. Graduate financial econometrics reports filter types used, break date uncertainty, and regime labeling discipline, because retrospective smoothing clarifies history eloquently while real-time decisions faced only filtered uncertainty whose quality differs materially from smoothed narratives written afterward.
+
+Regime labels require economic interpretation discipline because statistical states need not correspond to named market phases. Bear-market states estimated from return distributions may reflect volatility regimes orthogonal to narrative cycles, validation against independent dating chronologies testing label validity before policy conclusions attach.
+
+Students should derive Markov-switching likelihoods through Hamilton filtering. Students should trace Kim smoothing revising state probabilities retrospectively. Students should explain persistence durations implied by transition matrices. Students should describe sup-Wald break searches over candidate dates. Students should diagnose variance breaks confounding mean break tests.
+
+Students should check that filtered probabilities use only current-and-past data. Students should verify that multi-start optimization avoids local likelihood optima. Students should confirm that break count selection balances fit against complexity. Students should recheck heteroskedasticity robustness in break test statistics. Students should examine regime durations against historical episode lengths. Students should test forecast blending weights under current state uncertainty. Students should sanity check dated breaks against documented event chronologies.
+
+Students should apply these mechanisms to an equity bear-market early warning review. They should separate retrospective regime dating from real-time filtered signals. They should verify predictions against subsequent realized drawdowns. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should run a two-state filtering recursion manually. They should sketch sup-Wald statistics across candidate break dates. Finally, they should explain why smoothing uses future information.
+
+## Key ideas
+
+- Latent Markov states shift return distributions across regimes.
+- Filtering supports real-time inference without look-ahead.
+- Smoothing dates regimes retrospectively with full samples.
+- Break searches date parameter shifts unknown a priori.
+- Variance breaks confound mean break detection unless robustified.

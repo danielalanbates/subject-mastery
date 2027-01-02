@@ -1,0 +1,27 @@
+# Realized Volatility and High-Frequency Econometrics
+
+Realized volatility estimates integrated variance from sums of squared high-frequency returns, transforming intraday data into daily volatility measurements with microstructure-noise corrections. This lesson develops realized variance consistency under sampling refinements, bid-ask bounce and nonsynchronous trading biases with two-scales and kernel estimators remedying them, and overnight return components separating trading-hours variance from close-to-open jumps. Students finish by explaining why finer sampling eventually corrupts realized measures, and how noise-robust estimators recover integrated variance from contaminated ticks.
+
+Summing squared intraday returns over a day estimates integrated variance as sampling intervals shrink under frictionless semimartingale assumptions, convergence rates governed by quarticity and jump activity. Market microstructure noise from bid-ask bounce, discrete ticks, and latency adds terms whose contribution grows perversely as sampling refines, realized variance exploding toward noise variance times count. Signature plots tracing estimates across sampling frequencies diagnose noise dominance thresholds per asset empirically. Two-scales realized variance averages subsampled estimators at the slow scale and subtracts a scaled average at the fast scale, correcting noise bias algebraically under independent noise assumptions. Realized kernels weight autocovariances of returns with lag windows smoothing noise contamination at bandwidth selection costs. Pre-averaging local windows before squaring reduces noise sensitivity for ultra-high-frequency data at smoothing bias tradeoffs.
+
+Jump detection separates continuous integrated variance from discontinuous price moves using bipower variation products of adjacent absolute returns robust to isolated jumps. Truncated realized variance discards returns exceeding local thresholds identifying jump contributions cumulative shares estimate. Overnight returns capture close-to-open variance where information accumulates without trading, intraday measures missing announcement jumps earnings releases produce pre-market. Realized covariance across assets confronts nonsynchronous trading Epps effects attenuating correlations at fine scales, refresh-time synchronization and Fourier methods correcting asynchronous observation biases lengthened horizons need.
+
+Forecasting applications regress future realized variance on lagged realized measures HAR structures capturing daily weekly monthly persistence components matching volatility term dynamics. Realized measures enter GARCH observation equations sharpening latent inference from previous lesson. Central bank and risk monitoring dashboards track realized volatilities across asset classes standardized scales. Data cleaning decisions, corporate action adjustments, and bad tick filtering materially move estimates practitioners must document pipelines. Graduate high-frequency econometrics reports signature plots, noise estimator choices, and jump separation evidence beside volatility numbers, because tick data's information content depends entirely on microstructure corrections applied before aggregation destroys timestamp detail irreversibly.
+
+Forecast combination systems average realized-measure forecasts with GARCH predictions improving loss scores beyond either input alone in benchmark comparisons. Option-implied variances provide forward-looking counterparts realized measures validate historically, implied-realized spreads forecasting returns debated literatures measure. Timestamp synchronization and corporate-action hygiene determine realized data quality more than estimator choice at production scale.
+
+Students should derive realized variance convergence under refinement limits. Students should explain microstructure noise exploding naive estimators at fine scales. Students should trace two-scales corrections removing noise bias algebraically. Students should describe jump separation through bipower variation products. Students should diagnose Epps effects attenuating cross-asset correlations.
+
+Students should check that signature plots reveal noise dominance thresholds. Students should verify that kernel bandwidths balance noise against smoothing bias. Students should confirm that truncated returns isolate jump contributions. Students should recheck refresh-time synchronization across asset timestamps. Students should examine overnight variance shares in total integrated variance. Students should test HAR forecasts against GARCH benchmarks. Students should sanity check bad-tick cleaning against corporate actions.
+
+Students should apply these mechanisms to an index volatility measurement pipeline. They should separate continuous variance from jump and noise components. They should verify predictions against options-implied benchmarks. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should compute realized variance from sampled intraday returns. They should sketch signature plots across sampling frequencies. Finally, they should explain why finer sampling corrupts naive realized variance.
+
+## Key ideas
+
+- Squared return sums estimate integrated variance consistently.
+- Microstructure noise grows as sampling intervals refine.
+- Two-scales and kernel estimators correct noise biases.
+- Bipower products separate jumps from continuous variance.
+- Asynchronicity attenuates fine-scale cross-asset correlations.

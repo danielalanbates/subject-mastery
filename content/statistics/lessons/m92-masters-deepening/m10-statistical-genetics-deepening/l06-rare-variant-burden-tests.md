@@ -1,0 +1,25 @@
+# Rare Variant Burden and Variance-Component Tests
+
+Rare variants below common GWAS frequency thresholds individually lack power, so aggregation tests collapse alleles across genes or regions assuming shared directional or variance contributions. This lesson develops burden tests pooling allele counts under same-direction assumptions, SKAT variance-component score tests allowing bidirectional effects, and combined adaptive methods selecting aggregation weights from data. Students finish by explaining why burden tests fail when protective and risk alleles mix in a gene, and how sequencing design choices govern rare architecture discovery.
+
+Rare variant discovery from sequencing cohorts confronts sparsity: variants carried by handfuls of individuals cannot achieve genome-wide significance singly at feasible sample sizes. Burden tests sum minor allele counts across variants in a gene or mask into per-individual burden scores regressed against phenotypes, powerful when causal alleles act same direction through loss-of-function mechanisms. Protective and risk alleles mixed in the same mask cancel in burden sums, destroying power architectures with bidirectional effects exhibit. CAST and related collapsing strategies threshold carrier status dichotomously with similar directionality assumptions. Frequency-weighted burden variants weight rarer alleles higher under selection-architecture priors that purifying selection concentrates effects at lowest frequencies.
+
+SKAT instead treats variant effects as random draws and tests variance components through score statistics aggregating squared association signals, powerful under bidirectional architectures where burden means cancel. Kernel matrices encode variant similarity weights by frequency and annotation, quadratic forms summing squared score contributions. SKAT-O optimally combines burden and variance-component tests through convex mixing minimizing analytic p-value bounds over mixing choices, adaptivity costs handled by evaluated null distributions. Omnibus and joint tests extend across masks, SKAT-C for dichotomous traits with relatedness corrections mixed models incorporate. Gene-based significance thresholds Bonferroni across roughly twenty thousand genes set discovery bars sequencing studies must clear by replication likewise.
+
+Sequencing design choices shape architecture discovery prospectively. Exome sequencing targets protein-coding variation where loss-of-function burden logic strongest, genome sequencing captures regulatory rare variation at cost per sample multiplied. Family-based sequencing enriches rare segregating variants through pedigree structures linkage signals complement association. Ancestry diversity in sequencing cohorts determines which population-specific rare alleles are discoverable at all, reference database allele frequency filters varying by ancestry calibration quality. Functional annotation masks prioritizing predicted deleterious variants concentrate signal against noise inclusion diluting tests. Graduate rare-variant analysis reports masks, weights, directionality assumptions, and replication cohorts per gene claim, because aggregation choices are model specifications whose misspecification manufactures both false discoveries and missed architectures silently in applied practice settings.
+
+Students should derive burden tests from collapsed allele count scores. Students should explain bidirectional architectures canceling burden signals. Students should trace SKAT variance-component score constructions. Students should compare adaptive combinations of burden and kernel tests. Students should diagnose mask choices diluting aggregation signals.
+
+Students should check that variant masks match hypothesized functional mechanisms. Students should verify that frequency weights align selection architecture assumptions. Students should confirm that relatedness corrections apply in cohort mixed models. Students should recheck omnibus null distributions under adaptive mixing. Students should examine protective allele presence within burden masks. Students should test annotation prioritization against unannotated masks. Students should sanity check replication in independent sequencing cohorts.
+
+Students should apply these mechanisms to a familial disease gene discovery program. They should separate aggregation power assumptions from single-variant discovery limits. They should verify predictions against segregating pedigree evidence. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should compute burden scores for a small variant table. They should compare burden and SKAT behavior under mixed effect directions. Finally, they should explain why variance components tolerate bidirectionality.
+
+## Key ideas
+
+- Collapsed burden scores pool rare alleles directionally.
+- Mixed effect directions cancel burden test signals.
+- Variance components aggregate squared effects sign-agnostically.
+- Adaptive combinations choose aggregation robustness data-adaptively.
+- Mask definitions encode functional mechanism assumptions.

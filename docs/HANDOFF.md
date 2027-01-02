@@ -611,3 +611,18 @@ docs/DEPTH_EXPANSION_PLAN.md.
   this wave). Level remains planned: narration with Hadley and the
   segment hear-back pass are still needed before publishing. Next:
   statistics waves 3+, economics waves 3+, computer science wave 4.
+- Progress 2027-01-01 (later still): statistics master's deepening wave 3
+  modules m09-m12 (spatial statistics, statistical genetics, network
+  statistics, financial statistics) drafted in plain prose at contract
+  prose counts, registered, and self-reviewed -- 32 lessons. Independent
+  verification by a separate agent re-read every lesson and flagged 27
+  items (reversed Schlather/Brown-Resnick tail-dependence comparison,
+  Strauss hard-core overstatement, MR-Egger attenuation misdescription,
+  SBayesR prior misattribution, dyadic dependence reversal in ERGMs,
+  unsigned leverage correlation, Roll autocovariance stated for price
+  levels instead of changes, and garbled clauses); all fixed and
+  grep-confirmed. tools/verify.sh passes and
+  web/tests/e2e_playwright.py passes 96/96 on a fixture dist. Level
+  remains planned: narration with Hadley and the segment hear-back pass
+  are still needed before publishing. Next: economics master's deepening
+  wave 3, computer science wave 4, statistics waves 4+.

@@ -1,0 +1,27 @@
+# Market Microstructure Econometrics
+
+Market microstructure econometrics models how trading mechanisms, information asymmetry, and inventory pressures determine observed prices deviating from latent efficient values. This lesson develops Roll bid-ask bounce estimators and spread decomposition into adverse selection and inventory components, order flow imbalance predicting short-horizon returns, and VPIN toxicity measurement critiques regarding volume synchronization biases. Students finish by explaining why transaction prices bounce rather than track fundamentals tick by tick, and how order-flow signals decay as liquidity providers adjust.
+
+Roll's model infers effective spreads from the negative serial covariance in transaction-price changes as trades bounce between bid and ask quotes. Glosten-Milgrom sequential trade models derive spreads compensating market makers for adverse selection losses to informed traders, order flow revealing information before prices fully adjust. Inventory models add dealer risk-bearing components where position accumulation widens spreads or skews quotes managing exposure. Spread decompositions into order processing, inventory holding, and adverse selection components use trade direction classifications signing buys and sells from quote rules where trade identifiers lack flags. Quote midpoint returns estimating efficient price changes remove bounce noise mechanically at timing interpolation costs.
+
+Order flow imbalance aggregates signed volume differences across limit order book levels predicting subsequent short-horizon price changes with coefficients stability debates. Microprice estimators weight best bid ask imbalances by queue sizes improving midprice forecasts at microsecond horizons. Hawkes process arrivals from network diffusion lesson analogues model order event clustering self-excitation through trade triggering. VPIN volume-synchronized probability of informed trading measures order flow toxicity through volume-clock imbalance magnitudes, critiques show synchronization and bulk volume classifications manufacture toxicity signals during volatility episodes without information events. High-frequency trading latency advantages extract rents from stale quotes slower participants set, fairness interventions batch auctions versus continuous markets debated policy literatures model.
+
+Estimation hazards pervade tick data: timestamp synchronization across venues, trade corrections and busts, odd-lot reporting, and off-exchange internalization selection biasing observed flow samples. Price discreteness at tick constraints censors latent values binding spread estimates in low-priced securities. Flash events and liquidity withdrawals during stress reveal quote fragility execution algorithms must survive. Graduate microstructure analysis declares venue scope, trade signing methodology, clock synchronization, and horizon decay profiles beside predictive claims, because microstructure regularities are institutional arrangements whose participant ecology changes when regulation or technology shifts break historical coefficients predictability rested on.
+
+Liquidity measurement through quoted spreads, effective spreads, and depth-adjusted costs serves execution benchmarking practitioners actually consume. Implementation shortfall analysis attributes trading costs between delay, spread crossing, and market impact components strategies optimize jointly. Dark pool fragmentation splits observable flow across venues inference from lit-market data alone misses systematically.
+
+Students should derive Roll spread estimates from serial covariance patterns. Students should trace adverse selection compensation through sequential trade models. Students should explain order flow imbalance predicting short-horizon returns. Students should describe microprice queue weighting constructions. Students should diagnose VPIN synchronization artifacts manufacturing toxicity signals.
+
+Students should check that trade signing classifications match venue conventions observed. Students should verify that spread decompositions sum components consistently. Students should confirm that imbalance horizons decay profiles empirically. Students should recheck timestamp synchronization across consolidated feeds. Students should examine tick discreteness binding low-priced spread estimates. Students should test batch auction counterfactuals against continuous trading. Students should sanity check flow samples against internalized off-exchange volume.
+
+Students should apply these mechanisms to an execution algorithm signal audit. They should separate information-driven price discovery from inventory and bounce components. They should verify predictions against subsequent midpoint movements. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should compute Roll spread estimates from transaction price changes. They should sketch Glosten-Milgrom quote updating after informed trades. Finally, they should explain why prices bounce between bid and ask.
+
+## Key ideas
+
+- Bid-ask bounce induces negative autocovariance in transaction-price changes.
+- Adverse selection compensates liquidity providers for information losses.
+- Order flow imbalance predicts short-horizon price adjustments.
+- Volume synchronization can manufacture apparent toxicity signals.
+- Venue and signing conventions bound microstructure inference scopes.

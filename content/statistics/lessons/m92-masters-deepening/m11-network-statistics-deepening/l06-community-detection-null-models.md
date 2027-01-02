@@ -1,0 +1,27 @@
+# Community Detection and Null Model Resolution
+
+Community detection algorithms partition networks by internal density contrasts whose resolutions and significance depend on null models, objective functions, and graph scales chosen by analysts. This lesson develops modularity optimization and Louvain greedy agglomeration, resolution limits merging small communities provably, and significance testing against degree-preserving null ensembles with consensus clustering stabilizing partitions. Students finish by explaining why modularity finds communities in pure random graphs, and how resolution parameters manufacture granularity choices discoveries must disclose.
+
+Modularity Q compares observed intra-community edge fractions against configuration-model expectations from degree sequences, maximizing Q over partitions yielding dense-inside sparse-outside groupings. Louvain algorithms greedily move nodes improving Q locally then aggregate communities into supernodes iterating multiresolution passes, speed enabling million-node graphs modern toolkits process. Leiden refinements fix disconnected-community pathologies Louvain passes can produce guaranteeing internally connected communities. Modularity maximization overfits fluctuations finding positive Q partitions even in Erdos-Renyi graphs where no planted structure exists, significance against degree-preserving randomized ensembles required before community claims. Resolution limit theory proves communities below size scales set by total graph edges merge regardless internal density under default resolution, small cliques in large graphs swallowed by Q optimization's null term scaling.
+
+Resolution parameters gamma scaling null expectations tune granularity continuously: higher resolution favors smaller communities detecting clique-scale structure, lower resolution coarse macro-partitions stable policy uses. Hierarchical modularity dendrograms expose partition stability across scales where natural organizational levels appear as persistent branches. Consensus clustering aggregates many runs randomized initializations into co-assignment matrices thresholding stable cores, partitions varying run-to-run on ambiguous graphs summarized by ensemble agreement rather than single outputs. Spectral and label propagation methods offer alternative objective landscapes whose disagreements diagnose structures no algorithm owns definitively. Ground-truth benchmarks with planted partitions measure algorithm recovery across size, density, and mixing regimes LFR generators parameterize.
+
+Applications from brain modules to market sectors inherit null-model sensitivities: rewiring nulls preserving degrees answer whether communities exceed degree explanations, spatial nulls additionally preserve distance-edge necessities geography imposes. Significance claims report ensemble null distributions of Q maxima, resolution parameters, and consensus stability beside named communities downstream readers consume. Graduate community practice treats partitions as estimates with algorithmic variance, publishing parameter settings others need reproducing results exact software defaults otherwise hide. Detection limits are scientific findings about graph information content, not engineering embarrassments optimization tuning should conceal.
+
+Software defaults hide consequential choices analysts rarely inspect before publishing partitions. Node ordering, seed initialization, and aggregation stopping rules vary outputs across implementations nominally optimizing identical criteria. Reproducibility packages recording versions, seeds, and resolution parameters belong in methods sections community claims depend on.
+
+Students should derive modularity against configuration null expectations. Students should trace Louvain local moves and aggregation passes. Students should explain resolution limits merging small dense communities. Students should describe consensus clustering stabilizing stochastic partitions. Students should diagnose spurious communities in random graph nulls.
+
+Students should check that Q values compare against degree-preserving ensemble maxima. Students should verify that resolution parameters match target community scales. Students should confirm that communities stay internally connected under refinements. Students should recheck planted recovery across mixing parameter regimes. Students should examine gamma sweeps exposing hierarchical stability levels. Students should test consensus cores across randomized algorithm runs. Students should sanity check spatial nulls where geography constrains edges.
+
+Students should apply these mechanisms to a brain functional network module analysis. They should separate algorithmic resolution artifacts from neuroanatomical organization evidence. They should verify predictions against spatial null ensembles. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should compute modularity for a sample small partition. They should sketch Louvain move evaluations on a toy graph. Finally, they should explain why random graphs yield modularity maxima.
+
+## Key ideas
+
+- Modularity contrasts internal density against degree-preserving nulls.
+- Greedy agglomeration scales community search to large graphs.
+- Resolution limits merge small communities below graph scales.
+- Null ensembles test whether detected structure exceeds chance.
+- Consensus partitions stabilize algorithmic stochasticity publicly.

@@ -1,0 +1,27 @@
+# Graph Embeddings and Network Representation Learning
+
+Graph embeddings vectorize nodes or graphs into Euclidean spaces preserving proximity, structural roles, or community affiliation for downstream prediction tasks. This lesson develops random-walk methods node2vec biased sampling between breadth and depth exploration, matrix factorization embeddings from adjacency spectral structure, and graph neural message passing generalizing aggregations to attributed graphs. Students finish by explaining why random walk co-occurrence factorizes pointwise mutual information analogously to word embeddings, and how structural-role embeddings differ from proximity embeddings fundamentally.
+
+DeepWalk treats random walk traversals as sentences feeding skip-gram word2vec machinery, nodes appearing in similar walk contexts receiving similar vectors. Node2vec biases walks with return and in-out parameters interpolating between breadth-first local neighborhood sampling and depth-first exploratory chains, proximity-versus-structure preservation tunings downstream tasks validate. GraRep and HOPE factorize higher-order adjacency proximities including Katz and personalized PageRank matrices into embeddings capturing transitive similarities. LINE preserves first and second order proximities explicitly through edge sampling objectives. Matrix factorization interpretations unify these methods: walk-based embeddings approximately factorize shifted PMI matrices of node co-occurrences, negative sampling machinery transferred directly from distributional semantics.
+
+Structural role embeddings pursue different invariance: nodes occupying equivalent positions in different graph regions receive similar vectors despite distance, roles defined by degree patterns, motif participation, and neighborhood equivalence rather than proximity. Struc2Vec builds multilayer graphs over degree sequences measuring role similarity across scales. RolX factorizes recursive feature sets extracting role indicators interpretable axes analysts name post hoc. Proximity and role embeddings answer different downstream questions conflated when benchmark leaderboards rank methods tasks whose target concepts differ. Evaluation suites separate link prediction, node classification, and role classification tasks because method rankings reverse across objectives routinely reported pooled averages conceal.
+
+Graph neural networks generalize embeddings through learned message passing aggregations over neighbors iterations, permutation-invariant pooling functions transforming attributed graphs into node or graph representations end-to-end for tasks. Graph convolutional spectral approximations and GraphSAGE inductive samplers handle unseen nodes at deployment scales transductive embeddings cannot. Over-smoothing deepens as layers increase node representations converge indistinguishably, residual and jumping connections mitigating. Expressiveness bounds through Weisfeiler-Lehman isomorphism tests limit message passing discrimination regular graph structures require higher-order extensions. Graduate representation learning evaluates embeddings on downstream task suites matched to deployment objectives with leakage controls walk sampling including test edges otherwise inflates link prediction claims audits catch.
+
+Graph-level embeddings pool node representations into whole-graph vectors for classification tasks such as molecule property prediction. Pooling choices including mean, sum, and attention readouts encode size sensitivity downstream evaluations vary deliberately. Self-supervised contrastive methods augment graphs through edge dropout and subgraph sampling pretraining representations without labels.
+
+Students should derive random-walk skip-gram formulations for node contexts. Students should trace node2vec bias parameters shaping exploration patterns. Students should explain PMI factorization unifying walk embeddings algebraically. Students should contrast proximity embeddings against structural role representations. Students should diagnose over-smoothing in deep message passing stacks.
+
+Students should check that walk sampling excludes test edges from training contexts. Students should verify that bias parameters match exploration objectives. Students should confirm that factorization ranks capture spectral energy adequately. Students should recheck role invariance across disjoint graph regions. Students should examine pooling functions preserving permutation invariance. Students should test inductive generalization to unseen nodes. Students should sanity check leakage controls in link prediction evaluations.
+
+Students should apply these mechanisms to a fraud ring detection embedding design. They should separate proximity similarity from structural role equivalence evidence. They should verify predictions against held-out investigation outcomes. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should generate biased random walks on a sample graph conceptually. They should sketch message passing aggregation layers. Finally, they should explain why walks factorize co-occurrence matrices.
+
+## Key ideas
+
+- Random walks convert graph neighborhoods into contexts.
+- Bias parameters interpolate local against exploratory sampling.
+- Walk embeddings factorize shifted co-occurrence information.
+- Role embeddings capture position equivalence across regions.
+- Message passing generalizes aggregation learned end-to-end.

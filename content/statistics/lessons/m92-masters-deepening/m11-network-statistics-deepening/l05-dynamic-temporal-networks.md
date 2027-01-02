@@ -1,0 +1,27 @@
+# Dynamic and Temporal Networks: TERGMs and Relational Events
+
+Temporal networks evolve through edge formations and dissolutions whose timing carries causal information static snapshots discard. This lesson develops separable temporal ERGMs decomposing formation from persistence, stochastic actor-oriented models modeling tie changes as actor decisions, and relational event models analyzing timestamped interaction sequences directly. Students finish by explaining why pooling snapshots as independent graphs understates persistence, and how event histories identify order effects static models cannot represent.
+
+Separable temporal ERGMs factor transitions between waves into formation models for new edges among previously absent dyads and persistence models for existing ties surviving, each with own statistics and stability terms. Lagged network statistics enter conditioning snapshots on previous wave configurations, control terms capturing inertia while substantive effects estimate change drivers. Stochastic actor-oriented models in the RSiena tradition posit actors optimizing objective functions over network configurations plus behavior variables, ministeps permitting one tie change at a time under multinomial logit choices. Actors control outgoing ties only in directed implementations, structural effects like reciprocity and transitivity are interpreted through goal-seeking microfoundations. Estimation simulates trajectories method-of-moments matching target statistics, computational burdens scaling actors and waves.
+
+Relational event models take timestamped interaction records as ordered events shifting network state per event realization. Hazard formulations model next event sender-receiver choices conditional on event history statistics counting prior interactions, reciprocation recency, and participation shifts. Case-control sampled estimation handles massive event streams sampling non-events risk sets per observed event. Interevent timing models point processes like Hawkes dynamics where events excite subsequent interactions temporarily, burstiness distinguishing bursty communication from Poisson baselines. Network snapshots aggregated from event streams at arbitrary windows destroy ordering information causal questions about response sequences need, window sensitivity itself diagnostic evidence about process timescales. Nonstationarity through campaigns and shocks breaks homogeneous rate assumptions segmented analyses must accommodate.
+
+Design choices follow observation regimes organizations actually collect. Panel wave surveys support SAOM and TERGM transitions at survey frequencies. Digital trace logs support relational event modeling at event resolution with missingness patterns platform policies impose. Privacy constraints coarsening timestamps or identities degrade event-order identification measurably. Graduate temporal network analysis names timescale assumptions, actor decision levels, and persistence-versus-formation decompositions before interpreting dynamics coefficients, because static ERGM habits imported into longitudinal settings confuse stocks with flows systematically.
+
+Continuous-time multiplex networks layer communication channels whose interactions cross-boost activity across media. Temporal motifs counting ordered interaction patterns distinguish forwarding chains from broadcast bursts event aggregations blur. Survival models for tie durations estimate dissolution hazards conditioning on embeddedness covariates time-varying throughout tie lifetimes.
+
+Students should decompose temporal transitions into formation and persistence processes. Students should trace actor-oriented ministeps modeling individual tie decisions. Students should explain relational event hazards conditioning on interaction histories. Students should describe burstiness diagnostics against Poisson event baselines. Students should diagnose snapshot aggregation destroying ordering information.
+
+Students should check that formation and persistence statistics condition on correct lagged waves. Students should verify that actor objective effects separate from structural tendencies. Students should confirm that risk sets sampled represent non-event alternatives. Students should recheck interevent distributions against fitted excitation kernels. Students should examine window sensitivity in aggregated snapshot analyses. Students should test stationarity segmentations across campaign regimes. Students should sanity check privacy coarsening effects on event identification.
+
+Students should apply these mechanisms to an organizational email network evolution study. They should separate tie persistence inertia from formation drivers substantively. They should verify predictions against held-out interaction sequences. Finally, they should state which measurement would most improve the diagnosis.
+
+For practice, students should classify dyad transitions into formation persistence dissolution categories. They should sketch relational event risk sets for a sample event. Finally, they should explain why persistence dominates snapshot correlations.
+
+## Key ideas
+
+- Formation and persistence follow distinct transition processes.
+- Actor-oriented ministeps model tie decisions microfoundationally.
+- Relational events condition hazards on interaction histories.
+- Burstiness exposes self-exciting dynamics in event streams.
+- Snapshot windows destroy ordering information irreversibly.
